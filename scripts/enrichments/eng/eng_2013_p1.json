@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2013_q01",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】Some companies might not let you rent a car unless you have a credit card. 除非你有信用卡，否则有些公司可能不会让你租车。\n【白话点拨】这道题考的是状语从句连词的逻辑关系。前半句说“可能不让你租车”（否定结果），后半句说“你有信用卡”（必要条件），合起来最符合日常常识的逻辑就是“除非你有信用卡，不然不租给你”，所以要选表示否定条件的连词。\n【选项逐个排雷】A. where 意为“在哪里/在……的地方”，引导地点状语从句，放进句中语义不通；B. since 意为“自从/既然”，若选它句子会变成“既然你有信用卡就不让你租车”，逻辑完全相反；C. because 意为“因为”，放进去同样变成“因为你有信用卡反而不租给你”，违背常理；D. unless 意为“除非/如果不”，相当于 if...not，代入后句意通顺自然，因此正确。",
+    "cheatTip": "前面表否定、后面给条件，看到unless就翻成“除非/如果不”，代入顺口就选它！"
+  },
+  {
+    "id": "eng_2013_q02",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】In his opinion, success in life mainly depends on how we get along with other people. 在他看来，人生的成功主要取决于我们如何与他人相处。\n【白话点拨】这道题考的是动词与介词 on 的高频固定搭配和词义辨析。空格后面紧跟着介词 on，主语是抽象名词 success（成功），句意要表达“成功取决于……”，直接锁定 depend on 这个专升本必背短语即可。\n【选项逐个排雷】A. keeps 意为“保持”，keep on 意为“继续做某事”，后面通常接动词-ing形式，不接从句且意思不对；B. depends 意为“依靠、取决于”，depend on 意为“取决于/依赖于”，意思和语法搭配全部契合，正确；C. insists 意为“坚持”，insist on 意为“坚持某事/坚决要求”，但“成功坚持于如何相处”语意不通；D. spends 意为“花费”，虽然也有 spend...on... 的搭配，但主语必须是人，且中间要接时间或金钱，不能直接用物作主语加 on。",
+    "cheatTip": "看到空格后面紧跟on，主语又是物不是人，表达“取决于”直接选depend on！"
+  },
+  {
+    "id": "eng_2013_q03",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】We will have finished building the bridge by the end of next month. 到下个月底之前，我们将会完成这座桥的建造。\n【白话点拨】这道题考的是动词时态，核心信号词是句尾的 by the end of next month（到下个月底为止）。记住一个铁律：by 加上一个将来的时间点，表示“到未来那个时间为止某事已经做完”，必须用将来完成时，也就是 will have + 动词过去分词。\n【选项逐个排雷】A. are finishing 是现在进行时表将来，通常指按计划即将开始或正在收尾的动作，不搭配 by + 将来时间强调的“截至某时已完成”；B. would finish 是过去将来时，一般用在有过去时态背景的宾语从句或虚拟语气中，本句没有任何过去动作铺垫；C. have finished 是现在完成时，表示截止到现在已经做完，与 next month（下个月）的时间矛盾；D. will have finished 是将来完成时，精准呼应 by the end of next month，因此正确。",
+    "cheatTip": "看到by加将来时间点，别犹豫直接找will have done将来完成时！"
+  },
+  {
+    "id": "eng_2013_q04",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Our company’s service is available in nearly 80 countries around the word（注：原卷此处word应为world）. 我们公司的服务在全球近80个国家均可使用。\n【白话点拨】这道题考的是形容词词义辨析。主语是 service（服务），后面说在近80个国家里怎么样，显然是要表达这种服务在这么多国家“都可以获得、可以使用、有提供”。\n【选项逐个排雷】A. available 意为“可获得的、可用的、可提供的”，专门用来形容商品买得到、服务用得上或人有空，完全符合句意，正确；B. relative 意为“相对的、有关系的”，代入后无法表达服务在各国提供；C. natural 意为“自然的、天生的”，与公司的商业服务覆盖范围无关；D. careful 意为“细心的、小心的”，通常用来形容人的做事态度，不能形容 service（服务）。",
+    "cheatTip": "形容服务或商品“有提供、能用得上”，专升本高频词直接锁定available！"
+  },
+  {
+    "id": "eng_2013_q05",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】It was in Johnson’s hotel that the business meeting was held last year. 那场商务会议去年就是在约翰逊的酒店里举行的。\n【白话点拨】这道题考的是经典强调句型：It is/was + 被强调部分 + that/who + 句子其余部分。教你一个零基础秒判强调句的方法：把 It was 和空格同时遮住不看，剩下的 in Johnson’s hotel the business meeting was held last year 调一下语序就是一句完全成立的完整句子！只要是强调句，不管前面强调的是时间还是地点，连接词都只能用 that（强调人时还可以用 who），千万不能看前面有 hotel 就掉进定语从句的坑里去选 which 或 where。\n【选项逐个排雷】A. this 是指示代词，不能用来连接强调句；B. that 是强调句的标准连接词，用来强调地点状语 in Johnson’s hotel 完全正确；C. what 不能用来引导强调句，只能引导名词性从句；D. which 是常见干扰项，这里不是定语从句（定语从句不会把地点状语连带介词 in 一起放前面再用 which），因此错误。",
+    "cheatTip": "去掉It was和空格句子还完整就是强调句，哪怕强调地点也只填that！"
+  },
+  {
+    "id": "eng_2013_q06",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】It is true that excessive drinking is bad for the health. 过量饮酒确实有害健康。\n【白话点拨】这道题考的是形容词词义辨析。看后面的结果 is bad for the health（对健康有害），既然有害健康，那前面修饰 drinking（饮酒）的词就一定是负面的、过头的程度词，也就是“过度饮酒/过量饮酒”。\n【选项逐个排雷】A. sufficient 意为“充足的、足够的”，表示刚刚好够用，不符合“有害健康”的语境；B. little 意为“很少的、几乎没有的”，少喝一点通常不会导致有害健康，语义矛盾；C. enough 意为“足够的”，和 sufficient 一样，无法搭配出“有害健康”的因果关系；D. excessive 意为“过度的、过量的”，excessive drinking 即“过量饮酒/酗酒”，完全符合逻辑，正确。",
+    "cheatTip": "看到bad for the health有害健康，前面找负面词excessive过量！"
+  },
+  {
+    "id": "eng_2013_q07",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Rising prices may reflect the rise in demand for these goods. 物价上涨可能反映了人们对这些商品需求的增加。\n【白话点拨】这道题考的是动词词义辨析。主语是 Rising prices（上涨的价格），宾语是 the rise in demand（需求的上升）。价格上涨是一种市场现象，它能够“反映/体现”背后需求的变化，这是经济类句子里最常见的搭配。\n【选项逐个排雷】A. reflect 意为“反映、体现、反射”，物价上涨“反映”出需求增加，语意最地道准确，正确；B. remind 意为“提醒、使想起”，常用结构是 remind sb. of sth. 或 remind sb. to do sth.，后面需要接人作宾语，语法和意思都不对；C. convey 意为“传达、传递、运送”，一般用于传达情感、想法、信息或货物，不用于价格反映需求；D. explain 意为“解释、说明”，通常表示“解释原因或概念”，不如 reflect“反映（现象背后的变化）”准确贴切。",
+    "cheatTip": "物价、数据“反映”某种趋势或需求变化，首选高频动词reflect！"
+  },
+  {
+    "id": "eng_2013_q08",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The airplane arrived one hour behind schedule. 这架飞机比预定时间晚点了一个小时到达。\n【白话点拨】这道题考的是介词 behind 构成的固定短语搭配。英语里描述飞机、火车“晚点”或工程“落后于进度”，固定用 behind schedule；顺便记住它的反义词 ahead of schedule（提前）以及 on schedule（准时/按计划）。\n【选项逐个排雷】A. plan 意为“计划”，常说 according to plan（按计划），没有 behind plan 表晚点的用法；B. date 意为“日期”，常说 out of date（过时的），不与 behind 组成固定表达；C. time 意为“时间”，准时是 on time，及时是 in time，没有 behind time 表示晚点一小时的说法（behind the times 才是指思想落后于时代）；D. schedule 意为“时刻表、日程安排”，behind schedule 即“晚于时刻表/晚点”，是标准固定搭配，正确。",
+    "cheatTip": "飞机火车“晚点、落后于时刻表”，固定搭配认准behind schedule！"
+  },
+  {
+    "id": "eng_2013_q09",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Fresh air, enough exercise and nutritious food contribute to good health. 新鲜空气、充足的锻炼和营养丰富的食物有助于身体健康。\n【白话点拨】这道题考的是动词与介词 to 组成的固定搭配，四个选项长得很像但意思完全不同。空格前面列举了新鲜空气、锻炼、营养食物，后面是好健康，显然是要表达“促成、有助于”。记住高频词组 contribute to 表示“有助于、导致、促成”。\n【选项逐个排雷】A. contribute 意为“贡献、有助于”，contribute to 意为“有助于/促成”，符合“好习惯有助于健康”的句意，正确；B. add 意为“增加”，add to 的意思是“增添、加重”（比如 add to our trouble 增加麻烦），不表示“促成健康”；C. attribute 意为“把……归因于”，固定句型是 attribute A to B（把A归因于B），中间必须有宾语，不能直接连用 attribute to；D. distribute 意为“分发、分配”，一般用于分东西、发传单，和健康完全搭不上边。",
+    "cheatTip": "看见空格后有to且表达“有助于、促成”，直接秒选contribute to！"
+  },
+  {
+    "id": "eng_2013_q10",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Our English professor is a man of French origin. 我们的英语教授是一位法国血统的人。\n【白话点拨】这道题考的是名词固定搭配。英语里要介绍某个人的出身、籍贯或血统，常把国籍形容词放在 origin 前面，构成 of + 国籍形容词 + origin（……血统/原籍……）。\n【选项逐个排雷】A. birth 意为“出生”，用 birth 表示出身时固定搭配是 by birth（例如 French by birth），而不是 of French birth；B. origin 意为“起源、出身、血统”，a man of French origin 意为“法国血统的男子”，是地道固定搭配，正确；C. source 意为“来源、源头”，通常指消息来源、水源、资金来源等，不能用来指人的民族血统；D. breed 意为“品种”，一般指动物或植物的品种（如狗的品种），用来指人是不恰当的。",
+    "cheatTip": "表示某人“有……血统/原籍某地”，固定结构认准of加国籍加origin！"
+  },
+  {
+    "id": "eng_2013_q11",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】My advice is that she go to apologize to him. 我的建议是她应该去向他道歉。\n【白话点拨】这道题一举两得考了两个关键点：第一看句子结构，that 引导表语从句，从句里已经有主语 she 和后面的不定式 to apologize，明显缺少一个真正的谓语动词，所以只能从动词里选；第二看为什么主语是第三人称单数 she，后面却用原形 go 而不是 goes？因为主语是 advice（建议），在表示“建议、命令、要求”的名词（如 advice, suggestion, order）后面的表语从句或同位语从句中，必须用虚拟语气，结构为 (should) + 动词原形，且 should 经常省略。\n【选项逐个排雷】A. go 为动词原形，前面省略了虚拟语气标志词 should，既充当了从句谓语动词又符合虚拟语气规则，正确；B. where 是副词性连接词，不能作谓语动词；C. which 是代词性连接词，同样不能作谓语动词；D. when 是副词性连接词，从句已经由 that 引导且缺少谓语动词，不能填连接词。",
+    "cheatTip": "看到advice/suggestion后的从句，谓语直接用(should)加动词原形！"
+  },
+  {
+    "id": "eng_2013_q12",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】After the earthquake, a new school building was put where there had once been a theatre. 地震过后，在曾经是一座剧院的地方建起了一座新的教学楼。\n【白话点拨】这道题考的是地点状语从句的引导词。很多同学容易误以为这是定语从句，但仔细看空格前面是动词 was put（建造/放置），并没有出现“地方（the place）”之类的名词作先行词，所以后面整个从句是在补充说明教学楼“建在哪里”，也就是地点状语从句，中文翻作“在……的地方”，要用 where 引导。\n【选项逐个排雷】A. that 不能引导地点状语从句，且前面没有名词作先行词；B. where 意为“在……的地方”，专门引导地点状语从句，正好衔接“建在曾经是剧院的地方”，正确；C. which 引导定语从句时需要前面有名词作先行词，且在从句中要作主语或宾语，而本句从句 there had once been a theatre 成分已经完整，缺的只是地点状语；D. when 引导时间状语从句表示“当……的时候”，但前后句说的是建筑位置关系而不是时间关系，语意不对。",
+    "cheatTip": "动词后无先行词又表“在……的地方”，直接用where引导地点状语从句！"
+  },
+  {
+    "id": "eng_2013_q13",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Any man who wants to start a business must have some capital. 任何想创业的人都必须有一些启动资金。\n【白话点拨】这道题考的是近义名词的词义辨析。四个选项都和“钱”有关系，但语境是 start a business（创业/开公司）。做生意、创业起步最需要的不是已经赚到的收入，也不是流通货币的统称，而是“本钱、资本、启动资金”。\n【选项逐个排雷】A. currency 意为“货币、通货”，指的是某个国家市面上流通的钱币种类（如美元、人民币），不指创业本金；B. income 意为“收入、收益”，是工作或生意做起来之后赚进来的钱，不是创业前必须具备的；C. wealth 意为“财富”，泛指一个人拥有的大量资产和金钱，范围太大，创业者不一定一开始就有大量财富；D. capital 意为“资本、资金”，专指拿去投资或开办生意的本钱，与 start a business 完美匹配，正确。",
+    "cheatTip": "想要创业做生意start a business，必须先有“本钱/资本”capital！"
+  },
+  {
+    "id": "eng_2013_q14",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】Whatever you decide to do, you should try to make it a success. 无论你决定做什么，你都应该努力把它做成功。\n【白话点拨】这道题考的是让步状语从句的引导词。先看空格所在的从句：you decide to do，注意动词 do 后面缺少宾语（决定做“什么”）。因此这个引导词不仅要在句意上表达“无论……”，还得在语法上充当 do 的宾语，只有名词性的连接代词 whatever（= no matter what）能同时胜任这两个任务。\n【选项逐个排雷】A. If only 意为“要是……就好了”，后面通常接虚拟语气表示愿望，且无法作 do 的宾语；B. Unless 意为“除非”，代入句中语义不通，也不能作宾语；C. Wherever 意为“无论在哪里”，是地点副词，只能作状语，不能作动词 do 的宾语；D. whatever 意为“无论什么”，既表让步又正好充当 to do 的宾语，语义和语法双达标，正确。",
+    "cheatTip": "从句动词缺宾语又要表“无论什么”，直接用whatever来填空！"
+  },
+  {
+    "id": "eng_2013_q15",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】If it isn’t too much trouble I’d love a cup of tea. 如果不太麻烦的话，我很想喝一杯茶。\n【白话点拨】这道题是一个非常经典的“伪虚拟语气”大陷阱！很多同学一看见后面的 I’d love（I would love）就条件反射去选虚拟语气 weren’t，这就上当了。其实 I’d love... 在口语和日常交际中只是礼貌、客气地表达“我很想要……”，并不表示“与现在事实相反的假话”。前面的条件句说“如果现在不太麻烦的话”，询问的是对方当下的真实情况，属于真实条件句，所以直接用一般现在时 isn’t 就行。\n【选项逐个排雷】A. isn’t 为一般现在时，在 If it isn’t too much trouble 这句固定礼貌用语中用来表达真实条件，正确；B. weren’t 是对现在情况的虚拟语气，但说话人并不是假设“这事本来很麻烦但我瞎编它不麻烦”，而是礼貌询问真实条件，不能用虚拟；C. wasn’t 是一般过去时，对话发生在当前，没有过去时间背景；D. hadn’t been 是对过去情况的虚拟语气，更不符合现在的喝茶请求。",
+    "cheatTip": "别被I'd love骗去选虚拟！礼貌说“如果不麻烦”If it isn't用一般现在时！"
+  },
+  {
+    "id": "eng_2013_q16",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】If you don’t go. Neither shall I. 如果你不去，我也不去。\n【白话点拨】这道题同时考了两个专升本核心语法：第一是部分倒装。否定词 Neither 放在句子开头表示“某人也不这样”时，后面必须采用部分倒装语序，即 Neither + 助动词/情态动词/be动词 + 主语，直接排除陈述语序。第二是条件句“主将从现”原则：前面 If you don’t go 是条件状语从句，用一般现在时表示将来；那主句“我也不去”就得用一般将来时，第一人称 I 配助动词 shall 或 will（这里给了 shall），表示将来不去，不能用一般现在时的 do。\n【选项逐个排雷】A. shall I 既满足了 Neither 放句首的部分倒装语序，又用将来时助动词 shall 呼应了 If 从句的“主将从现”，正确；B. do I 虽然倒装了，但用的一般现在时助动词 do，不符合主句该用将来时的时态要求；C. I do 是正常陈述语序，没有倒装，而且时态不对；D. I shall 同样是陈述语序，没有按照 Neither 规则把助动词提前到主语前面，错误。",
+    "cheatTip": "Neither放句首要倒装，再配If从句“主将从现”直接选shall I！"
+  },
+  {
+    "id": "eng_2013_q17",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】Don’t talk about such things of which you are not sure. 不要谈论那些你没有把握的事情。\n【白话点拨】这道题考的是定语从句中“介词 + 关系代词”的用法。本来这句话的语序是 you are not sure of such things（你对这些事没有把握），把短语 be sure of 里的介词 of 提前到了定语从句引导词的前面。记住一条黄金规则：定语从句中，介词后面如果指代“物”（这里的先行词是 things），只能用 which，绝对不能用 that、what 或 as。\n【选项逐个排雷】A. which 可以跟在介词 of 后面指代前面提到的物 such things，构成“介词 + which”引导定语从句，完全正确；B. what 只能引导名词性从句，绝对不能用在先行词后面引导定语从句；C. as 虽然看到前面有 such 时容易想到 such...as...，但第一这里有介词 of 提前，介词后不能用 as，第二从句 you are not sure 放在 of 后面并不缺少主语或宾语，因此不能选 as；D. those 是指示代词，不能作定语从句的连词，放进去会导致两个分句缺少连接词。",
+    "cheatTip": "定语从句遇“介词加空格”指代物，啥都别想直接填which！"
+  },
+  {
+    "id": "eng_2013_q18",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】I don’t like the way you speak to her. 我不喜欢你跟她说话的方式。\n【白话点拨】这道题考的是先行词 the way 后接定语从句的特殊铁律。当名词 the way（方式/方法）后面的从句成分是完整的，只是想表达“用这种方式去做什么”（即在从句中作方式状语，比如本句中 you speak to her 主谓宾齐全，表达“你用这种方式对她说话”）时，引导词有且只有三种正确写法：1. 用 that；2. 用 in which；3. 什么都不写，直接省略。\n【选项逐个排雷】A. the way 这里就是把后面的引导词 that 或 in which 给直接省略了，完全符合语法规则，正确；B. the way in that 是常见陷阱，记住关系代词 that 前面绝对不能直接加介词，只能用 in which；C. the way which 错误在于从句 you speak to her 不缺主语也不缺宾语，单独的 which 放进去没位置作成分，必须带介词 in 才能作方式状语；D. the way of which 介词搭配错了，表示“用……方式”介词要用 in（in a way），不能用 of。",
+    "cheatTip": "先行词the way后接从句表方式，只能填that、in which或直接省略！"
+  },
+  {
+    "id": "eng_2013_q19",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】After what seemed ages, the newsman disclosed the facts. 过了似乎漫长无比的一段时间后，那位记者披露了事实。\n【白话点拨】这道题考的是介词后面的宾语从句引导词。介词 After 后面接了一整个句子 ____ seemed ages，构成宾语从句，而从句里缺少主语（“似乎过了好几个世纪的东西/那段时间”）。既能引导名词性从句，又能在从句里亲自充当主语且不需要先行词的词，就是 what。注意原卷中 C、D 两个选项印刷重复均为 what，标准答案锁定为 C。\n【选项逐个排雷】A. there 不能引导名词性从句，且 there seemed 后面通常需要接 to be 才能带名词，不能直接充当从句主语；B. which 在名词性从句中表示“哪一个”，必须有明确的选择范围，而且不能用来泛指“所……的时间/事情”；C. what 在介词 After 后引导宾语从句，并在从句中作主语，意为“似乎过了很久的一段时间”，正确；D. what 与 C 项印刷完全重复，遵循原卷标准答案选 C 即可。",
+    "cheatTip": "介词后缺主语的名词性从句，没有选择范围就用what来扛大梁！"
+  },
+  {
+    "id": "eng_2013_q20",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】Whoever has finished the work ahead of time will be rewarded though we don’t know who it will be. 无论谁提前完成了这项工作都将获得奖励，尽管我们不知道那个人会是谁。\n【白话点拨】这道题考的是主语从句引导词的辨析。先看句子结构，will be rewarded 是整个主句的谓语动词，说明它前面的整个部分 ______ has finished the work ahead of time 都在充当主语，这是一个主语从句。记住两条核心规则就能秒杀：第一，从句谓语是单数 has finished，主语只能是单数；第二，no matter + 疑问词（如 no matter who）只能引导让步状语从句，绝对不能引导主语从句或宾语从句，表“无论谁”作主语只能用 Whoever（相当于 anyone who）。\n【选项逐个排雷】A. Those who 表示“那些……的人”，是复数概念，但后面动词是单数 has finished，主谓不一致；B. Anyone 只是普通代词，后面缺少定语从句引导词 who，直接跟 has finished 会导致句子缺少连词连接两个谓语；C. Whoever 相当于 Anyone who，既能引导主语从句又在从句中作单数主语，完全匹配单数动词 has finished，正确；D. No matter who 只能引导状语从句，绝对不能引导主语从句，放在主语位置属于严重语法错误。",
+    "cheatTip": "no matter加疑问词不作主宾语，表“无论谁”作主语只能用Whoever！"
+  }
+]

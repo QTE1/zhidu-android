@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2019_q01",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Let's walk to the shops instead of taking the car, shall we? 咱们走路去商店，别开车了，好吗？\n【白话点拨】这道题考的是祈使句的反意疑问句固定搭配。遇到 Let 开头的反意疑问句，先看是不是“Let's（Let us 的缩写，包含说话人和听话人，意为‘咱们一起……吧’）”。只要是 Let's 开头表建议，后面的反意疑问句永远固定用 shall we；如果是 Let us 表“请求对方允许我们……”，才用 will you。\n【选项逐个排雷】A. shall we 符合“Let's ..., shall we?”固定句型，正确；B. don't we 一般用于陈述句主语为 we 且含实义动词的反意疑问，不符合祈使句规则；C. will we 搭配错误，Let's 不配 will we；D. won't we 同样不符合 Let's 的固定搭配。",
+    "cheatTip": "Let's表建议反意疑问固定用shall we，Let us请求允许才用will you。"
+  },
+  {
+    "id": "eng_2019_q02",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】The travel agency is arranging for us to stay at a really nice hotel. 这家旅行社正在安排我们住进一家非常不错的酒店。\n【白话点拨】这道题考的是动词固定搭配和非谓语动词。记住黄金搭档“arrange for sb. to do sth.”，意思是“安排某人去做某事”。空格前面已经有“arranging for us”，后面接“住酒店”这个具体动作时，必须用动词不定式 to do 形式，表示“将要去做的事”。\n【选项逐个排雷】A. stay 是动词原形，arrange for sb. 后不能直接跟动词原形；B. of staying 介词搭配错误，arrange 不用 of；C. to stay 符合“arrange for sb. to do sth.”固定结构，正确；D. staying 是动名词/现在分词，arrange 后不接 doing 作宾补。",
+    "cheatTip": "看见arrange for sb.别犹豫，后面紧跟to do表示安排某人做某事。"
+  },
+  {
+    "id": "eng_2019_q03",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】I wouldn't want either of my parents to know I have a boyfriend. 我不想让我父母中的任何一方知道我有男朋友了。\n【白话点拨】这道题考的是不定代词的辨析与否定句搭配。首先看清后面的“my parents”，父母一共是“两个人”（两者范围）。其次看清前面的“wouldn't want”，句中已经有了否定词 not。表达“两者之中任何一个都不……”，英语里用“not ... either”的组合。如果再选本身带否定的词，就会变成双重否定，意思就反了。\n【选项逐个排雷】A. either 表示“（两者中的）任何一个”，与前面的 wouldn't 构成“两者都不”，符合句意，正确；B. any 表示“（三者及以上的）任何一个”，父母只有两人，范围不对；C. neither 表示“两者都不”，但前面已有 wouldn't，再用 neither 会变成双重否定“不想让父母都不知道”，逻辑错误；D. none 表示“（三者及以上）都不”，既超出了“两人”的范围，也会造成双重否定。",
+    "cheatTip": "父母两人看清数，前面有not再选either，绝不和neither双重否定。"
+  },
+  {
+    "id": "eng_2019_q04",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】I am beginning to think that what people say about him is true. 我开始觉得人们关于他的评价是真的。\n【白话点拨】这道题考的是名词性从句引导词的辨析。先把句子拆开看：“that”后面是宾语从句，而在这个宾语从句里面，“______ people say about him”整体作主语，后面的“is true”是谓语和表语。再看“people say about him”，动词 say 后面缺少宾语（缺少“说的内容/事情”），而且前面也没有任何被修饰的名词。从句里缺成分、又指“……的事情/话”，就必须请出万能代词 what。\n【选项逐个排雷】A. which 意思是“哪一个”，通常在定语从句中用，或表示在已知范围内选择，不符合此处“人们说的话”；B. this 是指示代词“这个”，不能用来引导主语从句；C. what 既能引导主语从句，又在从句中充当 say 的宾语，意为“……的话/事情”，正确；D. / 表示不填，但主语从句的引导词绝对不能省略，所以不能不填。",
+    "cheatTip": "宾语或主语从句缺主宾语且无先行词，直接请出万能代词what来占位。"
+  },
+  {
+    "id": "eng_2019_q05",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】I had read the whole of War and Peace by the time I was seven years old. 到我七岁的时候，我已经读完了整部《战争与和平》。\n【白话点拨】这道题考的是动词的时态与语态。句尾出现了一个非常明显的信号词组：“by the time + 一般过去时（I was seven years old）”，意思是“到过去七岁那年为止”。既然动作是在“过去某个时间点之前”就已经完成了，那就是“过去的过去”，必须用过去完成时（had + 过去分词）。read 的过去分词拼写不变，依然是 read。\n【选项逐个排雷】A. was reading 是过去进行时，表示七岁当时正在读，无法体现“到七岁时已读完整部”；B. had read 是过去完成时主动语态，“我读完”是主动动作，且符合“到过去某时已完成”的语境，正确；C. had been reading 是过去完成进行时，强调动作一直在持续且可能没读完，而句中有“the whole of（整部）”，强调结果已经完成；D. had been read 是过去完成时的被动语态，“我被读”意思荒谬。",
+    "cheatTip": "看到by the time加过去时间，主句动作在它之前已完成，必用had done。"
+  },
+  {
+    "id": "eng_2019_q06",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Paul is a real introvert in contrast to his brother Andrew. 与他哥哥安德鲁相比，保罗真是个性格内向的人。\n【白话点拨】这道题考的是固定介词短语搭配。句中出现“in contrast ______”，意思是“与……形成鲜明对比”。在专升本高频固定搭配中，“in contrast to ...”是最核心的标准表达，直接记忆即可拿分。\n【选项逐个排雷】A. with 虽偶尔在部分词典中见于 contrast with，但专升本标准固定搭配考点优先认准 in contrast to；B. by 不能与 in contrast 构成“与……对比”的搭配；C. to 构成固定短语 in contrast to“与……形成对比”，符合真题标准答案，正确；D. against 不能与 in contrast 搭配表示对比。",
+    "cheatTip": "表示“与……形成对比”，牢记固定介词搭配in contrast to，千万别用错介词。"
+  },
+  {
+    "id": "eng_2019_q07",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】If I won the lottery, I'd give some of the money to each member of my family. 如果我中了彩票，我会把其中一部分钱分给家里的每一个人。\n【白话点拨】这道题考的是非真实条件句（虚拟语气）。从句意看，“中彩票后分钱给家人”是现在或将来不太可能实现的假设。再看主句的谓语动词是“I'd give”（即 I would give，“would + 动词原形”），这正是“与现在或将来事实相反”的虚拟语气主句标志！按照虚拟语气“时态往后退一格”的规则，if 从句的动词必须用一般过去时（win 的过去式是 won）。\n【选项逐个排雷】A. win 是一般现在时，用于真实条件句（主将从现），不能配主句的 would give；B. have won 是现在完成时，不符合虚拟语气时态规则；C. will win 是一般将来时，if 条件句里通常不能直接用 will；D. won 是一般过去时，与主句 would give 完美匹配，构成对现在/将来的虚拟，正确。",
+    "cheatTip": "主句出现would do对现在或将来作假设，if条件句动词果断用一般过去时。"
+  },
+  {
+    "id": "eng_2019_q08",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】Medicine should not be kept where it is approachable to children. 药品不应该放在孩子们够得到的地方。\n【白话点拨】这道题考的是地点状语从句的引导词。先把句子读顺：主句“Medicine should not be kept（药不应该被存放）”意思还没完，缺一个说明“放在哪儿”的地点状语；后面“it is approachable to children（它对孩子来说是可接触到的）”本身主谓宾齐全。因为空格前面没有表示“地方”的名词（比如 place），所以这里不是定语从句，而是由 where 直接引导的地点状语从句，相当于“in the place where（在……的地方）”。\n【选项逐个排雷】A. when 引导时间状语从句，意为“当……时”，放在这里变成“孩子们够得到的时候不该保存药”，逻辑不通；B. where 引导地点状语从句，意为“在……的地方”，表示不要把药放在孩子能拿到的位置，正确；C. which 引导定语从句时前面必须有名词作先行词，且在从句中作主语或宾语，此处两者都不满足；D. that 无法在没有先行词的情况下引导地点状语从句。",
+    "cheatTip": "句中缺“在……的地方”且前面没地点名词，直接用where引导地点状语从句。"
+  },
+  {
+    "id": "eng_2019_q09",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Most people are obviously more nervous in a dentist's office than in a doctor's office. 大多数人在牙医诊所里明显比在普通医生诊所里更紧张。\n【白话点拨】这道题考的是形容词比较级与副词修饰语的语序。句子里有明显的比较标志词 than，说明要比较的是“紧张程度（more nervous，更紧张）”。而副词 obviously（明显地）是用来修饰整个“更紧张”的状态，说明“明显更紧张”，而不是“更明显地紧张”。所以副词 obviously 必须放在比较结构 more nervous 的前面。\n【选项逐个排雷】A. obviously nervous 没有使用比较级，无法与后面的 than 呼应；B. more obviously nervous 中 more 修饰了 obviously，意思变成“更明显地紧张”，语意重心偏了；C. obviously more nervous 把程度副词放在最前面修饰“更紧张”，语序和语意完全准确，正确；D. more nervous obviously 把副词硬塞在比较级后面、地点状语前面，不符合英语习惯语序。",
+    "cheatTip": "副词修饰形容词比较级，程度词放最前头，记住“副词+more+形容词”语序。"
+  },
+  {
+    "id": "eng_2019_q10",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】If we had had enough rain last year, we could have gained a good harvest. 如果我们去年雨水充足的话，本来能获得一个好收成的。\n【白话点拨】这道题考的是与过去事实相反的虚拟语气。句子里有明显的过去时间词“last year（去年）”，说明讨论的是过去已经发生且无法改变的事。主句用的是“could have gained（could + have + 过去分词）”，这是典型的对过去虚拟的主句形式。因此，if 条件从句必须用过去完成时（had + 过去分词）。因为“有雨水”的动词本身就是 have，它的过去分词是 had，所以助动词 had 加上实义动词过去分词 had，就变成了“had had”。\n【选项逐个排雷】A. have 是一般现在时，无法用于对过去事实的虚拟；B. had 是一般过去时，只用于对现在或将来事实的虚拟，不配 last year 和 could have gained；C. have had 是现在完成时，不能用于虚拟条件句；D. had had 是过去完成时，与过去时间 last year 及主句 could have gained 完美搭配，正确。",
+    "cheatTip": "出现过去时间last year且主句是could have done，if从句必用had done。"
+  },
+  {
+    "id": "eng_2019_q11",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】We had our homework checked today and I got into trouble because I hadn't done it. 我们今天被检查作业了，我因为没做作业惹上了麻烦。\n【白话点拨】这道题考的是使役动词“have + 宾语 + 过去分词（have sth. done）”的非谓语动词结构。这个句型既可以表示“让别人做某事”，也可以表示“遭遇某事（老师检查我们的作业）”。分析逻辑关系：“our homework（我们的作业）”和“check（检查）”之间是被动关系——作业是被老师检查的，所以宾语补足语要用过去分词 checked，语序必须是“had + 作业 + checked”。\n【选项逐个排雷】A. had checked our homework 意思是“我们自己检查了我们的作业”，与后半句“我没做作业惹了麻烦”矛盾；B. had our homework checked 构成“have sth. done”被动结构，表示作业被检查了，符合逻辑，正确；C. were checked our homework 语态混乱，check 不能直接接双宾语变成被动；D. have checking our homework 语法错误，have 后不能直接跟 doing 表示此意，且与后文 got 的过去时态不符。",
+    "cheatTip": "看见have+物+过去分词表“让别人做某事”，作业是被检查，直接选done。"
+  },
+  {
+    "id": "eng_2019_q12",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】Bill asked me why I hadn't invited him to go shopping with me. 比尔问我为什么没有邀请他和我一起去逛街。\n【白话点拨】这道题考的是宾语从句的语序。记住一条铁律：不管是陈述句还是疑问词引导的宾语从句，从句里面永远要用“陈述句语序”，也就是“引导词 + 主语 + 谓语”，绝不能把助动词或 did/had 提前到主语前面去。本题中 Bill asked me 后面接 why 引导的宾语从句，主语 I 必须排在助动词 hadn't 前面，动词 invited 紧跟其后，宾语 him 放在动词后面。\n【选项逐个排雷】A. i hadn't invited him（原卷小写 i 属排版疏漏，正常写作 I）符合“主语 + 助动词 + 谓语 + 宾语”的陈述语序，正确；B. hadn't invited him 缺少主语 I，句子成分不完整；C. i hadn't him invited 把宾语 him 错误地插到了助动词和实义动词中间；D. hadn't him invited 既缺主语 I，又把语序颠倒了。",
+    "cheatTip": "宾语从句要乖乖站队，引导词后面必须用“主语+谓语”的陈述句正常语序。"
+  },
+  {
+    "id": "eng_2019_q13",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】After finishing her course, Rachel went on to become a well-known lawyer. 在完成学业课程之后，瑞秋接着成为了一名知名律师。\n【白话点拨】这道题考的是动词 go on 后接不定式（to do）与动名词（doing）的词义区分。这两个搭配意思完全不同：“go on to do sth.”表示“做完一件事之后，接着去做另一件新的事”；而“go on doing sth.”表示“接着做同一件事（刚才在做的事继续做下去）”。句中瑞秋先是“完成课程”，接着“成为律师”，明显是前后两件不同的事情，因此必须选 to become。\n【选项逐个排雷】A. to become 构成 go on to do sth.，表示做完前事接着做另一件事，符合从毕业到当律师的语境，正确；B. becoming 构成 go on doing sth.，意思变成“继续一直做律师”，与前面的“刚完成课程”衔接不顺；C. to becoming 搭配错误，这里的 go on 后不接介词 to 加动名词；D. become 是动词原形，go on 后不能直接跟动词原形。",
+    "cheatTip": "go on to do换件事接着干，go on doing同一件事继续干，换场必用to do。"
+  },
+  {
+    "id": "eng_2019_q14",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】This is the book in which Foster described his experience of the war. 这就是福斯特在书中描述他战争经历的那本书。\n【白话点拨】这道题考的是“介词 + 关系代词”引导的定语从句。先行词是“the book（这本书，指物）”，从句意思是“福斯特在这本书里描述了他的战争经历”，也就是“described ... in the book”。当把介词 in 提前放在关系词前面时，指物只能用 which，绝对不能用 that。\n【选项逐个排雷】A. that 不能直接放在介词后面引导定语从句（没有 in that 这种定语从句写法）；B. what 绝对不能引导定语从句，它前面不能有先行词 the book；C. where 是关系副词，它本身就相当于“in which”，前面不能再多加一个介词 in（in where 是重复错误）；D. which 在介词 in 后面指代前面的物 the book，构成“in which”引导定语从句，正确。",
+    "cheatTip": "定语从句“介词提前”指代物，后面死死绑定which，绝不能用that或what。"
+  },
+  {
+    "id": "eng_2019_q15",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Never was there a greater day in the history of mankind. 在人类历史上，从来没有过比这更伟大的一天。\n【白话点拨】这道题考的是否定词置于句首引起的部分倒装。只要看见 never、seldom、hardly、little、not only 等否定含义的词放在句子最开头，后面的句子就必须“部分倒装”（也就是像变一般疑问句一样，把 be 动词、情态动词或助动词提到主语前面）。本来正常的句子是“There was never a greater day...”，现在把 Never 提前了，就要把 be 动词 was 提到 there 前面，变成“Never was there ...”。\n【选项逐个排雷】A. did there be 语法严重错误，there be 句型的倒装直接提前 be 动词，绝不借用助动词 did；B. was there 把 be 动词 was 正确提前到了 there 之前，完成部分倒装，正确；C. there was 没有倒装，违背了否定词在句首的倒装规则；D. there has been 同样没有把助动词 has 提前倒装。",
+    "cheatTip": "Never等否定词坐句首，句子必须部分倒装，there be句型直接把be提在there前。"
+  },
+  {
+    "id": "eng_2019_q16",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】Gymnastics refers to activities which require skills such as speed and adaptability. 体操指的是那些需要诸如速度和适应能力等技巧的活动。\n【白话点拨】这道题考的是动词时态与主谓一致。首先注意主语 Gymnastics（体操），虽然结尾带着字母 s，但它是一门运动项目名称，属于单数概念，谓语动词要用单数。其次看语境，这句话是在给“体操”下客观定义，讲客观真理或事实定义，必须用一般现在时；而且“refer to”在表示“指的是、涉及”这种静态概念时，通常不用进行时态。\n【选项逐个排雷】A. is referring 是现在进行时，refer to 表“指的是”一般不用进行时；B. refers 是一般现在时第三人称单数，既符合 Gymnastics 作单数主语的要求，又符合客观定义的时态要求，正确；C. referred 是一般过去时，给体操下定义不是过去才成立的事，不能用过去时；D. has referred 是现在完成时，不用于表达事物的常规定义。",
+    "cheatTip": "表示学科或客观定义用一般现在时，且refer to表“指的是”不用进行时。"
+  },
+  {
+    "id": "eng_2019_q17",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】Apple is said to have put a lot of effort into developing wireless ear-buds. 据说苹果公司在研发无线耳机方面投入了大量精力。\n【白话点拨】这道题考的是“据说某人/某物做了某事”的固定被动句型。英语里有两种表达“据说”的套路：一种是“It is said that + 句子”；另一种是直接把人或公司放前面当主语，即“sb./sth. + be said + to do / to have done”。本题开头已经给出了主语 Apple（苹果公司），苹果不能自己说自己，只能是“被人们说（据说）”，所以必须用被动语态 is said，后面顺理成章接“to have put（已经投入）”。\n【选项逐个排雷】A. said 是主动语态过去式，变成“苹果公司说……”且缺少宾语，搭配错误；B. it is said 多出了一个形式主语 it，和句首的 Apple 冲突，句子变成两个主语；C. has said 是现在完成时主动语态，意思成“苹果已经说了”，后面不能接 to have put；D. is said 构成“sth. is said to have done”固定被动句型，表示“据说苹果公司已经投入……”，正确。",
+    "cheatTip": "主语不是It而是具体人或物时，表示“据说……”必须用be said to do被动结构。"
+  },
+  {
+    "id": "eng_2019_q18",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】There are twice as many Chinese restaurants in New York City as in Boston. 纽约市的中餐馆数量是波士顿的两倍。\n【白话点拨】这道题考的是英语经典的倍数比较句型。大家只要死记硬背一个黄金公式就行：“倍数 + as + 形容词/副词原级 + (名词) + as”。具体到本题：第一，倍数词 twice（两倍）必须冲在最前面，放在第一个 as 的前头；第二，后面修饰的名词是“Chinese restaurants（中餐馆，复数）”，可数名词复数前表示“多”，要用 many，不能用修饰不可数名词的 much。\n【选项逐个排雷】A. twice as many 把倍数 twice 放在最前，且用 many 修饰可数名词复数 restaurants，完全符合公式，正确；B. twice as much 错在 much 只能修饰不可数名词，而 restaurants 是可数复数；C. as twice many 倍数 twice 位置错了，不能插进 as ... as 中间；D. as twice much 既放错了 twice 的位置，又错用了修饰不可数名词的 much。",
+    "cheatTip": "英语倍数句型口诀：“倍数+as+原级+as”，可数名词复数毫无疑问配many。"
+  },
+  {
+    "id": "eng_2019_q19",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】The old temple whose roof was damaged in a storm is now under repair. 那座屋顶在暴风雨中受损的古庙现在正在修缮中。\n【白话点拨】这道题考的是定语从句中关系代词 whose 的用法。先找先行词是“The old temple（这座古庙）”，再看空格紧后面跟着一个名词“roof（屋顶）”。把两者连起来读一读：“古庙的屋顶”，刚好是一个“……的”所属关系！在定语从句中，只要能翻译成“先行词的 + 空后名词”，不管是人是物，统统无脑选表示所属关系的 whose。\n【选项逐个排雷】A. where 在从句中作地点状语，后面不能直接用来修饰 roof；B. which 在从句中作主语或宾语，不能表示“……的”，放进去会多出两个主语；C. its 是物主代词，没有引导定语从句的连接功能，如果选 its 就会造成两句话硬拼在一起（缺少连词）；D. whose 既能连接定语从句，又表示“古庙的”，在从句中作 roof 的定语，正确。",
+    "cheatTip": "先看空后紧跟名词且能译成“先行词的……”，无论指人指物全选whose。"
+  },
+  {
+    "id": "eng_2019_q20",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】The engineers are so busy that they don't have time for outdoor sports activities, even if they have the interests. 工程师们太忙了，以至于即使他们有兴趣，也没有时间参加户外体育活动。\n【白话点拨】这道题考的是状语从句连词的词义与逻辑辨析。先看前后的逻辑关系：前半句说“工程师们忙到没时间做户外运动”，后半句说“他们有这些兴趣”。一边“有兴趣”，一边却“没时间去”，明显构成了一种让步转折关系，翻译成中文就是“即使/哪怕他们有兴趣，也没时间”。所以要选表让步的连词 even if。\n【选项逐个排雷】A. wherever 意为“无论在哪里”，表地点让步，与“有兴趣”搭配逻辑不通；B. whenever 意为“无论何时”，表时间让步，不符合“即使有兴趣”的语境；C. even if 意为“即使、纵然”，引导让步状语从句，完美连接前后转折逻辑，正确；D. as if 意为“好像、似乎”，放在句中意思变成“好像他们有兴趣似的”，不符合“有兴趣却没时间”的现实语境。",
+    "cheatTip": "前后句意思一正一反在让步，翻译成“即使/哪怕”，果断锁定even if。"
+  }
+]

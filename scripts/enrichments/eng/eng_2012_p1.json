@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2012_q01",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The police are searching for the thief in the region now. 警察现在正在这一带搜寻那个小偷。\n【白话点拨】这道题考“动词+介词 for”的固定搭配。题干说警察正在抓小偷，空格后面紧跟着介词 for，四个选项里只有 search 和 for 连用表示“搜寻、寻找（人或物）”。\n【选项逐个排雷】A. running：run for 意为“竞选；跑去拿”，不符合警察抓贼语境，错误；B. reaching：reach for 意为“伸手去拿/够”，不能用来搜寻小偷，错误；C. searching：search for 意为“搜寻、寻找”，完美契合警察找小偷，正确；D. charging：charge for 意为“索价、收费”，意思完全无关，错误。",
+    "cheatTip": "见介词for找人选search for；reach for伸手够，charge for要收费"
+  },
+  {
+    "id": "eng_2012_q02",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】What is the reason for your not coming on time? 你没按时来的原因是什么？\n【白话点拨】这道题考“介词后的动名词复合结构及否定形式”。记住两条铁律：第一，介词 for 后面不能直接跟动词原形或不定式（to do），必须跟动名词（-ing形式）；第二，动名词的否定词 not 必须放在动名词前面，而动作的发出者（用形容词性物主代词 your）要放在最前面，顺序是“your + not + doing”。\n【选项逐个排雷】A. not your coming：否定词 not 错放在了逻辑主语 your 前面，语序错误；B. you not come：介词 for 后不能直接跟动词原形 come，错误；C. your not coming：符合“物主代词 + not + doing”动名词复合结构规则，正确；D. you not to come：介词 for 后不能接不定式 to come，错误。",
+    "cheatTip": "介词后接doing，动名词否定not放前，逻辑主语your放最前。"
+  },
+  {
+    "id": "eng_2012_q03",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The college is planning to offer more English courses to meet the needs of beginners of English. 这所学院正计划开设更多英语课程，以满足英语初学者的需求。\n【白话点拨】这道题考动词与“需求（needs）”的固定搭配，以及及物动词的用法。“满足……的需求”英文固定说 meet the needs of 或 satisfy the needs of。这两个动词都是及物动词，后面直接加宾语 the needs，绝对不能多此一举加介词 with。\n【选项逐个排雷】A. meet with：意为“偶然遇到；遭遇”，且不能和 needs 搭配表满足，错误；B. meet：meet the needs of 是高频固定搭配，意为“满足……的需要”，正确；C. supply：意为“提供、供应”，常说 supply sth. to sb.，不能与 needs 搭配表示“满足需求”，错误；D. satisfy with：satisfy 本身是及物动词，直接接宾语，不能加 with（只有被动语态 be satisfied with 才用 with），错误。",
+    "cheatTip": "满足需求用meet或satisfy the needs，及物动词后绝不加with。"
+  },
+  {
+    "id": "eng_2012_q04",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】He kept silent, so I couldn't know whether he agreed or not. 他保持沉默，所以我不知道他是否同意。\n【白话点拨】这道题考宾语从句中“是否”引导词的辨析。虽然平时 if 和 whether 都能表示“是否”，但在河南专升本考试里有一个死规矩：只要看到句子后面紧跟着 or not，前面就只能用 whether，绝对不能用 if。\n【选项逐个排雷】A. if; or：if 不能直接与 or not 连用，看到句尾 or not 必须排除 if，错误；B. whether; or：whether ... or not 是固定搭配，意为“是否……”，完美匹配宾语从句语境，正确；C. either; or：意为“要么……要么……”，表示二选一，不表示“是否”，错误；D. neither; nor：意为“既不……也不……”，表示两者都不，不符合句意，错误。",
+    "cheatTip": "句尾出现or not表“是否”，引导词只能选whether，if靠边站。"
+  },
+  {
+    "id": "eng_2012_q05",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】He had never given a speech to so many people, so he felt nervous. 他以前从未向这么多人做过演讲，所以他感到很紧张。\n【白话点拨】这道题考形容词词义辨析和情感表达。先看句意逻辑：第一次面对这么多人演讲，人的正常反应肯定是“紧张”。同时要注意 -ing 结尾的形容词（如 exciting）通常是用来形容“事物令人……”，不能用来形容“人自己感到……”。\n【选项逐个排雷】A. exciting：意为“令人兴奋的”，用来修饰事物（人感到兴奋要用 excited），且语境不符，错误；B. stupid：意为“愚蠢的”，不符合演讲紧张的常理，错误；C. disappointed：意为“失望的”，没演讲谈不上失望，错误；D. nervous：意为“紧张的”，符合从未在众人面前演讲的心理状态，正确。",
+    "cheatTip": "没做过演讲自然紧张选nervous；-ing饰物不饰人，别选exciting。"
+  },
+  {
+    "id": "eng_2012_q06",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Once you arrive in a new place, you’d better follow the local custom. 一旦你到了一个新地方，你最好遵循当地的风俗习惯。\n【白话点拨】这道题考动词词义和常见动宾搭配。表示“入乡随俗、遵循风俗/规则”，英语习惯用 follow（遵循、跟随）搭配 the custom。\n【选项逐个排雷】A. keep：意为“保持、保留”，常搭配 keep a promise（信守承诺）或 keep silent，一般不与 local custom 搭配表“入乡随俗”，错误；B. make：意为“制造、制作”，不能说制造当地习俗，错误；C. follow：意为“遵循、依照”，follow the local custom 意为“遵循当地习俗”，符合句意，正确；D. return：意为“返回、归还”，与习俗完全无法搭配，错误。",
+    "cheatTip": "入乡随俗记牢follow the custom，follow表遵循，keep表保持。"
+  },
+  {
+    "id": "eng_2012_q07",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】The manner in which he talked reminded us of his grandfather. 他说话的方式让我们想起了他的祖父。\n【白话点拨】这道题一题两考点：第一空考“介词 + which”引导定语从句，先行词是 manner（方式），平时我们说“以这种方式”用的是介词 in（in this manner），所以还原到定语从句里介词就用 in，构成 in which；第二空考动词固定搭配 remind sb. of sb./sth.，意思是“使某人想起某人或某事”。\n【选项逐个排雷】A. on; towards：manner 不与 on 搭配，remind 也不与 towards 搭配，错误；B. at; in：manner 不与 at 搭配，remind 也不与 in 搭配，错误；C. for; by：manner 不与 for 搭配，remind 也不与 by 搭配，错误；D. in; of：in which 对应 in the manner（以这种方式），remind us of 对应 remind sb. of（使某人想起），两空全中，正确。",
+    "cheatTip": "固定搭配in a manner，定语从句把介词in提前；remind...of提醒想起。"
+  },
+  {
+    "id": "eng_2012_q08",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】All of us still remember the terrible earthquake that struck Wenchuan four years ago. 我们所有人都仍然记得四年前袭击汶川的那场可怕地震。\n【白话点拨】这道题考动词词义辨析。表示地震、暴风雨、疾病等灾难“袭击、打击”某个地方，地道表达是用 strike，它的过去式是 struck（注：2012年原卷及不少真题汇编将 B 项 stuck 作为 struck 的印刷形近词出现，题目考查的核心词义仍是“袭击、发生于”，做题时直接认准 B 即可）。\n【选项逐个排雷】A. interrupted：意为“打断、中断（谈话或进程）”，不能说地震“打断”汶川，错误；B. stuck：此处对应真题原考查词 strike 的过去式 struck，意为“袭击、重创”，符合地震袭击汶川的句意，按标准答案选 B；C. knocked：意为“敲、叩”，常作不及物动词接 at/on（如 knock at the door），不直接接地点表灾害袭击，错误；D. exploded：意为“爆炸”，地震不是“炸毁”城市，且 explode 表爆炸时不及物，不能直接接宾语 Wenchuan，错误。",
+    "cheatTip": "地震“袭击”某地用strike过去式struck，原卷常印作stuck直接选它。"
+  },
+  {
+    "id": "eng_2012_q09",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】-- “Our holiday cost a lot of money.” --“Did it? Well, that doesn’t matter as long as you enjoyed yourselves.” ——“我们的假期花了很多钱。”——“是吗？嗯，只要你们玩得开心，那都不要紧。”\n【白话点拨】这道题考状语从句连词辨析。把说话人的逻辑理顺就能做对：前面说“花钱不要紧”，后面接“你们玩得开心”，中间明显需要填“只要”，英文“只要”就是 as long as，用来引导条件状语从句。\n【选项逐个排雷】A. unless：意为“除非、如果不”，代进去变成“除非你们玩得开心，否则不要紧”，逻辑反了，错误；B. as far as：意为“就……而言；远到”，常说 as far as I know（据我所知），不表“只要”，错误；C. as long as：意为“只要”，完美衔接“只要玩开心，花钱就不算事”，正确；D. until：意为“直到……为止”，表示时间，不符合这里的条件关系，错误。",
+    "cheatTip": "译成“只要”选as long as；unless表除非，as far as表就……而言。"
+  },
+  {
+    "id": "eng_2012_q10",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】I didn’t hear what he said because there was too much noise where I was sitting. 我没听清他说了什么，因为我坐的地方太吵了。\n【白话点拨】这道题考宾语从句的语序。专升本只要考宾语从句（跟在 hear, know, ask, tell 等动词后面的从句），首先记住一条：从句必须用“陈述句语序”，也就是“连接词 + 主语 + 谓语”，绝不能把 did、was、is、can 这些助动词或 be 动词提前放到主语前面。\n【选项逐个排雷】A. what did he say：把助动词 did 放到了主语 he 前面，是疑问句语序，错误；B. what he said：连接词 what + 主语 he + 谓语 said，是标准的陈述句语序，正确；C. what was he saying：把 be 动词 was 放到了主语 he 前面，是疑问句语序，错误；D. what for him to say：结构残缺，缺少谓语动词且表达不地道，错误。",
+    "cheatTip": "宾语从句语序要拉直，选“疑问词+主语+谓语”陈述语序，助动词别提前。"
+  },
+  {
+    "id": "eng_2012_q11",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】I found her sitting in the corner, reading a newspaper, with tears in her eyes. 我发现她坐在角落里看报纸，眼里含着泪水。\n【白话点拨】这道题考名词的可数性与习惯用法。第一空，“看一份报纸”中的 newspaper 是可数名词，直接用 a newspaper 就行（注意：a piece of paper 是一张纸，不是报纸）；第二空，tear 表示“眼泪”时是可数名词，人流泪通常不止一滴，所以习惯用复数 tears，固定说 with tears in one's eyes（眼里含着泪水）。\n【选项逐个排雷】A. a; tear：第一空正确，但第二空 tear 作“眼泪”通常不用单数，错误；B. a piece; tears：不能直接说 a piece newspaper，piece 和不可数名词搭配时中间必须加 of，错误；C. a; tears：a newspaper 表“一份报纸”，tears 表“泪水”，两空均符合习惯用法，正确；D. a piece of; tear：一份报纸直接用 a newspaper，不用 a piece of，且第二空 tear 单数不恰当，错误。",
+    "cheatTip": "一份报纸用a newspaper，眼里含泪常用复数tears，成对记忆秒杀。"
+  },
+  {
+    "id": "eng_2012_q12",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】Whatever you decide to do, you should try to make it a success. 无论你决定做什么，你都应该努力把它做成功。\n【白话点拨】这道题考让步状语从句引导词的语法成分判断。做从句题一定要看“缺不缺成分”：从句是 you decide to do，其中的动词 do（做）后面没有宾语，缺一个表示“什么”的词作它的宾语，所以必须选连接代词 Whatever（无论什么，等于 no matter what）。\n【选项逐个排雷】A. If only：意为“要是……就好了”，常引导虚拟语气感叹句，且不能作 do 的宾语，错误；B. Unless：意为“除非”，连词不能充当 do 的宾语，且句意不通，错误；C. Wherever：意为“无论在哪里”，是连接副词，只能作地点状语，不能作动词 do 的宾语，错误；D. Whatever：意为“无论什么”，既能引导让步状语从句，又能充当动词 do 的宾语，正确。",
+    "cheatTip": "do后缺宾语表示“无论什么”，选连接代词Whatever；wherever不作宾语。"
+  },
+  {
+    "id": "eng_2012_q13",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】So loudly did he shout that all the people in the room got a fright. 他喊得如此大声，以至于屋里所有人都吓了一跳。\n【白话点拨】这道题考“so + 形容词/副词”开头的倒装句。当“so + 副词(loudly)”被提前放到句首表示强调时，后面的句子必须用“部分倒装”，也就是像变一般疑问句一样，把助动词提前到主语前面，后面的实义动词还原成原形。从句 got a fright 提示事情发生在过去，所以借用过去式助动词 did 提前，动词 shout 保持原形。\n【选项逐个排雷】A. he shouted：没有倒装，违反了 so 放句首需倒装的规则，错误；B. shout he：这是把实义动词整个提前的“完全倒装”，只有表示地点的词放句首才这样用，此处错误；C. did he shout：过去时助动词 did 提到主语 he 之前，动词 shout 恢复原形，完美部分倒装，正确；D. he did shout：助动词 did 没有提到主语 he 前面，语序不对，错误。",
+    "cheatTip": "so+形/副放句首，主句要部分倒装，过去时把did提主语前，动词还原。"
+  },
+  {
+    "id": "eng_2012_q14",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Let’s put the matter to the vote and not waste our time arguing about it, shall we? 咱们把这件事付诸表决吧，别浪费时间争论了，好吗？\n【白话点拨】这道题考祈使句的反意疑问句固定规则，零基础同学直接背死结论就行：凡是以 Let's（= Let us，包括说话人和听话人双方，“咱们一起”）开头的祈使句，后面的反意疑问句一律固定用 shall we；而如果是 Let us（不包括听话人，“请让我们……”），后面才用 will you。\n【选项逐个排雷】A. shall we：Let's 开头祈使句的唯一标准反意疑问形式，正确；B. can we：祈使句反意疑问句不用 can we，错误；C. may I：祈使句反意疑问句不用 may I，错误；D. will you：用于普通祈使句或 Let us 开头的句子，不用于 Let's 开头，错误。",
+    "cheatTip": "Let's开头祈使句反意疑问用shall we；Let us才用will you。"
+  },
+  {
+    "id": "eng_2012_q15",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】You children must stop annoying me by asking for candy all day long. I am annoyed every day by the slow bus service in this town. 你们这些孩子别再整天要糖果烦我了。我每天都被这个镇上慢吞吞的公交车服务烦死了。\n【白话点拨】这道题考两个高频非谓语动词点：第一空，stop doing sth. 表示“停止正在做的事情”，stop to do sth. 表示“停下来去做另一件事”，这里是要孩子停止“烦我”这个动作，所以用 stop annoying；第二空，-ed 和 -ing 分词作表语的区别：主语是人（I）“感到厌烦”，要用 -ed 结尾的 annoyed；-ing 结尾的 annoying 表示“令人厌烦的”，一般用来形容物或事。\n【选项逐个排雷】A. annoyed, annoying：第一空 stop 后不能用过去分词 annoyed，第二空主语是人不能用 annoying，全反了，错误；B. to annoy, annoying：stop to annoy 意思是“停下来去烦我”，意思相反，且第二空主语是人应用 annoyed，错误；C. annoying; annoying：第一空正确，但第二空主语 I 是人，不能用修饰物的 annoying，错误；D. annoying; annoyed：stop annoying 表停止烦人，I am annoyed 表我感到很烦，两空全对，正确。",
+    "cheatTip": "stop doing表停止正在做的事；人作主语用-ed形式annoyed表感到厌烦。"
+  },
+  {
+    "id": "eng_2012_q16",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】He happened to be seen by his sister at that moment. 那时他碰巧被他姐姐看见了。\n【白话点拨】这道题考主动表被动与不定式的被动形式，抓住两个核心：第一，happen 表示“碰巧、发生”时是不及物动词，绝对没有被动语态，所以凡是看到 be happened 的选项直接一秒划掉；第二，句中有 by his sister（被他姐姐），说明主语 He 是“被看见”，所以 happen to 后面的动词 see 要用不定式被动形式 to be seen。\n【选项逐个排雷】A. happened to see：句意变成“他碰巧看见被他姐姐”，与后面的 by his sister 逻辑冲突，错误；B. was happened to see：happen 没有被动语态，绝不能写成 was happened，错误；C. was happened to be seen：同样犯了 happen 用被动语态（was happened）的大忌，错误；D. happened to be seen：happen 用主动式，后面的不定式用被动式 to be seen，意为“碰巧被看见”，完全正确。",
+    "cheatTip": "happen是不及物动词绝不用被动；人“被看见”用不定式被动to be seen。"
+  },
+  {
+    "id": "eng_2012_q17",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】We consider it necessary that the machine should be adjusted each time it is used. 我们认为每次使用这台机器时都应该调整一下，这是有必要的。\n【白话点拨】这道题考形式宾语 it 的固定句型。英语不喜欢把很长的宾语从句直接夹在中间，于是派 it 当“替身”（形式宾语）先占住宾语位置，紧跟形容词作宾补，再把真正的宾语 that 从句放到句尾。固定公式就是：consider + it + 形容词 + that 从句（find、think、make 也常用这个套路）。\n【选项逐个排雷】A. that it necessary：把连词 that 错放到了最前面，打乱了形式宾语结构，错误；B. necessary it that：把形容词 necessary 放到了形式宾语 it 前面，语序颠倒，错误；C. it that necessary：把 that 夹在 it 和形容词中间，句型结构混乱，错误；D. it necessary that：严格符合“consider + it + 形容词 + that从句”公式，正确。",
+    "cheatTip": "consider it+形容词+that从句，it作形式宾语占坑，不可漏也不能错位。"
+  },
+  {
+    "id": "eng_2012_q18",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】--“I don’t drink coffee at all” -- “Neither do I.” ——“我一点儿也不喝咖啡。”——“我也不喝。”\n【白话点拨】这道题考表示“我也不……”的倒装句。当别人先说了一句否定的话，你要表示“我也一样（不……）”，固定公式是：Neither/Nor + 助动词/be动词/情态动词 + 主语。注意两点：第一，必须倒装（助动词在主语前）；第二，因为 Neither 本身就已经带有“不”的意思，后面的助动词必须用肯定形式（do），千万不能重复用否定词（don't）。\n【选项逐个排雷】A. So don’t I：So 只能用于承接前面的肯定句，否定句不能用 So，且 don't 与否定含义不能这样混用，错误；B. I do either：句意矛盾，且 either 只能用于否定句句末（应为 I don't either），错误；C. Nor I do：没有把助动词 do 提到主语 I 前面进行倒装，错误；D. Neither do I：前句是否定句且为一般现在时，用 Neither + 肯定助动词 do + 主语 I 构成倒装，正确。",
+    "cheatTip": "前句否定表“我也不”，用Neither+助动词+主语；Neither已含否定不加not。"
+  },
+  {
+    "id": "eng_2012_q19",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】He made another wonderful discovery, which I think is of great importance to science. 他又做出了一项了不起的发现，我认为这项发现对科学非常重要。\n【白话点拨】这道题考“非限制性定语从句 + 插入语”。逗号前面已经是一个完整的句子，逗号后面不能直接另起一个句子，需要用关系代词 which 引导非限制性定语从句（指代前面的 discovery）。中间的 I think 是“插入语”（相当于“我认为”），解题时可以先把 I think 捂住不看：剩下的部分就变成了 which is of great importance，which 已经在从句里当主语了，后面直接接谓语 is，绝对不能再多加一个主语 it。\n【选项逐个排雷】A. which I think is：which 引导定语从句并作主语，I think 作插入语，后面直接跟谓语动词 is，结构严密，正确；B. which I think it is：which 已经作主语了，后面又多出个 it，主语重复，错误；C. which I think it：既多出了多余的 it，又缺少系动词 is，错误；D. I think is：缺少关系代词 which 连接两个句子，导致两个独立句子直接用逗号拼接，语法错误。",
+    "cheatTip": "非限从句which代前词作主语，插I think后直接接谓语，不可再加it。"
+  },
+  {
+    "id": "eng_2012_q20",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】His fellow workers saw him fall down and blood came out from the open wound. 他的工友们看到他倒了下来，鲜血从裂开的伤口处流了出来。\n【白话点拨】这道题考四个表示“伤、损坏”的近义名词辨析。题干前面明确提到“blood came out（流血了）”，后面又有修饰词 open（裂开的、开放性的），专指皮肤破损流血的“伤口、创伤”，最精准的词就是 wound（open wound 也是固定搭配，意为“开放性伤口”）。\n【选项逐个排雷】A. wound：指刀枪、外伤等造成的流血“伤口、创口”，与 blood came out 和 open 完美匹配，正确；B. injury：多指意外事故造成的身体“损伤”（如扭伤、骨折等），不如 wound 贴切流血的“创口”，排除；C. hurt：作名词时常指心理创伤或较轻微的疼痛，一般不与 open 连用指流血伤口，错误；D. damage：指对物品、财产或名誉等的“损坏、破坏”，一般不指人体流血伤口，错误。",
+    "cheatTip": "流血开放性伤口选wound；injury泛指身体损伤，damage指物体损坏。"
+  }
+]

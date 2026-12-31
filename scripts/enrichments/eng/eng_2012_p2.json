@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2012_q21",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】She heard a continual strange noise coming from the next room, her heart beating fast. 她听到隔壁房间不断传来奇怪的声音，她的心怦怦直跳。\n【白话点拨】这道题考的是“独立主格结构”。前半句已经有完整的主语和谓语动词 heard（听到），中间用逗号隔开，既没有连词 and/with，后面又带出了一个新主语 her heart（她的心），所以空格处不能再填谓语动词，只能填非谓语动词来构成独立主格作伴随状语。因为心脏是“主动”快速跳动，所以用现在分词 doing 形式。\n【选项逐个排雷】A. beat（动词原形或过去式，此处缺乏连词不能充当谓语，且不表主动进行，错）；B. beats（动词第三人称单数谓语形式，逗号后无连词不能再接谓语，错）；C. beating（现在分词，与逻辑主语 her heart 构成主动伴随关系，正确）；D. beaten（过去分词，表示“被敲打”，语义和主被动关系均错误）。",
+    "cheatTip": "逗号隔开无连词，自带主语考独立主格；主动跳动用doing，被动承受选done。"
+  },
+  {
+    "id": "eng_2012_q22",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】--You should have thanked her before you left. --I meant to, but when I was leaving I couldn't find her anywhere. ——你离开前本该谢谢她的。——我本来打算谢她的，但我要走的时候到处都找不到她。\n【白话点拨】这道题考的是“不定式作宾语及其省略”。表达“打算做某事”要用固定搭配 mean to do sth.，而 mean doing sth. 的意思是“意味着……”。此外，为了避免重复前面说过的动作 thank her，英语口语和考试中通常会把不定式后面的动词原形省掉，只保留一个不定式符号 to 放在末尾（完整形式是 I meant to thank her）。\n【选项逐个排雷】A. to do（如果用 do 替代前面的动作，必须补上代词 so 写成 to do so，单独一个 to do 缺宾语，错）；B. to（不定式的标准省略形式，保留 to 替代前面的 thank her，正确）；C. doing（mean doing 表示“意味着”，不符合“本来打算做”的语境，错）；D. doing so（意义同 C，表示“意味着这样做”，不合题意，错）。",
+    "cheatTip": "mean to打算做，mean doing意味着；避免重复省动词，只留小尾巴to就行。"
+  },
+  {
+    "id": "eng_2012_q23",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】He is the sort of businessman who would do anything in his pursuit of profit. 他是那种为了追逐利润什么事都干得出来的商人。\n【白话点拨】这道题考的是名词词义辨析与高频固定搭配。看到介词结构 in his _____ of profit，表达“在追求利益的过程中/为了追求利益”，英语里固定搭配就是 in one's pursuit of sth.（或 in pursuit of sth.），意为“追求……”。\n【选项逐个排雷】A. pursuit（名词，意为“追求、追赶”，构成固定搭配 in one's pursuit of，正确）；B. catch（作名词意为“捕捉、接球、隐患”，不能与 in his ... of 搭配表示追求，错）；C. grasp（作名词意为“抓住、理解力”，常见搭配是 beyond one's grasp，不表追求利润，错）；D. master（名词“大师、主人”或动词“精通”，不能接在此介词短语中，错）。",
+    "cheatTip": "固定搭配in one’s pursuit of表追求，见of求利益直接锁pursuit。"
+  },
+  {
+    "id": "eng_2012_q24",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Either of the girls is quite capable of the work.（注：原卷题干中 quit 应为 quite）这两个女孩中的任何一个都完全能够胜任这项工作。\n【白话点拨】这道题考的是不定代词 either of 的名词搭配规则。either 表示“两者中的任意一个”，既然是从“两者”当中挑一个，那么 of 后面跟的名词必须是特指的复数名词（即加上定冠词 the 或物主代词，且名词本身用复数）。另外注意后面的谓语动词用单数 is，恰好印证了主语是 either（两者之一）。\n【选项逐个排雷】A. girl（可数名词单数既没有限定词也没有变复数，不能跟在 either of 后，错）；B. the girls（特指的复数名词，完美符合“either of + 限定词 + 复数名词”结构，正确）；C. girls（泛指复数，缺少限定词 the，不能表示确定的“这两个女孩”，错）；D. the girl（单数名词，“一个女孩”无法从中选“两者之一”，错）。",
+    "cheatTip": "either of表两者之一，后面必须特指加复数，the和复数词尾s缺一不可。"
+  },
+  {
+    "id": "eng_2012_q25",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】This treatment works for people of all ages, for the baby as well as for the old man. 这种疗法对所有年龄段的人都有效，对婴儿和对老人都适用。\n【白话点拨】这道题考的是常见 as...as 短语辨析。前半句说“对所有年龄段的人都有效”，后半句把婴儿（the baby）和老人（the old man）列出来作补充说明，意为“对婴儿，也对老人”，需要一个表示“既……又……、和……一样”的并列连接短语，所以选 as well as。\n【选项逐个排雷】A. as far as（意为“远到……、就……而言”，不表两者并列，错）；B. as much as（意为“多达、和……一样多”，侧重数量或程度比较，不适合直接并列两个 for 短语，错）；C. as long as（意为“只要、长达……”，引导条件状语或表长度时间，语义不通，错）；D. as well as（意为“既……又……、不仅……而且……”，连接两个并列的介词短语 for the baby 和 for the old man，正确）。",
+    "cheatTip": "表“既……又……”并列连词用as well as，遇到老人小孩都适用直接选它。"
+  },
+  {
+    "id": "eng_2012_q26",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】I like watching TV more than going to the cinema. 我喜欢看电视胜过看电影。\n【白话点拨】这道题同时考查比较结构与非谓语动词的平行对称。首先，表达“喜欢做 A 胜过做 B”可以用 like doing A more than doing B，前面没有出现比较级，所以必须要有 more than（不能光用一个 than）；其次，more than 前后连接的两个动作必须形式对称，前面是动名词 watching TV，后面也必须用动名词 going to the cinema。\n【选项逐个排雷】A. more than to go（后面的 to go 与前面的 watching 形式不对称，错）；B. than going（前面句子里没有 more 或其他比较级形容词/副词，不能凭空只用 than，错）；C. more than going（既有比较词组 more than，又保持了 watching 与 going 的动名词对称，正确）；D. rather than to go（like 一般不与 rather than 连用表偏好，且 to go 也不对称，错）。",
+    "cheatTip": "like后面接doing，more than前后要对称，前watching后就得选going。"
+  },
+  {
+    "id": "eng_2012_q27",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】Until then, his family hadn't heard from him for six months. 直到那时为止，他的家人已经有六个月没有收到他的消息了。\n【白话点拨】这道题考的是动词时态，核心信号词是句首的 Until then（直到那时）。在英语里，then 指代“过去的某个时间点”；再加上后面有 for six months（长达六个月），表示从更早之前一直持续到“过去那个时间点”的动作，也就是“过去的过去”，必须用过去完成时（had + 过去分词）。\n【选项逐个排雷】A. didn't hear（一般过去时，无法体现持续到过去某个时间点的状态，错）；B. hasn't been hearing（现在完成进行时，时间基准是“现在”而不是过去的 then，错）；C. hasn't heard（现在完成时，同样是以“现在”为截止点，与 until then 冲突，错）；D. hadn't heard（过去完成时，完美对应“截止到过去某时持续了半年”，正确）。",
+    "cheatTip": "看到until then就是过去时间点，加for一段时间就是过去的过去，必选had done。"
+  },
+  {
+    "id": "eng_2012_q28",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】--\"Have you finished reading the novel?\" --\"Not yet. I'm afraid I need another couple of days to finish it.\" ——“你读完那本小说了吗？”——“还没有。恐怕我还需要几天时间才能读完。”\n【白话点拨】这道题考的是限定词 another 的固定用法。对话说小说还没读完，“还需要再多几天”，英语里表达在原有基础上“再、又（几个/几天）”，固定结构是“another + 数词/couple/few + 复数名词”，例如 another two days 或 another couple of days。\n【选项逐个排雷】A. several（several 后面直接加复数名词 days，不和 couple of 连用，错）；B. another（构成固定表达 another couple of days，意为“再多几天”，正确）；C. some other（some other 意为“另外的一些”，强调不同类别或另外的人/物，不与 couple of 连用表“再多几天”，错）；D. other（other 表“其他的”，直接修饰复数名词，不与 couple of 搭配表“再来几天”，错）。",
+    "cheatTip": "表示“再多几个/几天”，记住固定结构another + 数词/couple/few + 复数。"
+  },
+  {
+    "id": "eng_2012_q29",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】I'd like to see him in my office the moment he arrives. 他一到我就想在办公室见他。\n【白话点拨】这道题考的是时间状语从句的特殊引导词。先数动词：前面有主谓 I'd like to see...，后面也有主谓 he arrives，两个完整句子之间没有任何连词（and/but/when 等），所以空格处必须填一个能当“连词”用的词组。the moment 可以直接充当时间连词，意思等于 as soon as（一……就……）。\n【选项逐个排雷】A. for the moment（介词短语，意为“暂时、目前”，不能引导从句，错）；B. the moment（名词短语转化来的时间连词，意为“一……就……”，成功连接前后两个句子，正确）；C. in a moment（介词短语，意为“一会儿、立刻”，不能连接从句，错）；D. at any moment（介词短语，意为“随时”，不能引导从句，错）。",
+    "cheatTip": "前后两套主谓缺连词，the moment直接当“一……就……”引导时间状语从句。"
+  },
+  {
+    "id": "eng_2012_q30",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】A new technique having been worked out, the output as a whole increased by 20 percent. 一项新技术被研发出来后，总产量提高了 20%。\n【白话点拨】这道题考的是“独立主格结构”中非谓语动词的被动与完成形式。逗号后面是完整主句，前面 A new technique 自己带着动作 work out（研发出），中间没有连词，因此构成独立主格。判断两步走：第一，技术是“被”研发出来的，要用被动；第二，先有新技术，产量才提高，动作明显发生在主句之前，所以用完成被动式 having been done。\n【选项逐个排雷】A. working out（主动形式，技术不能自己研发自己，错）；B. having worked out（主动完成形式，同样缺少被动关系，错）；C. to have been worked out（不定式表示目的或将要发生，与“已经研发出来才增产”的事实不符，错）；D. having been worked out（现在分词的完成被动式，既体现“被研发”又体现动作先于主句发生，正确）。",
+    "cheatTip": "独立主格先看主被动，技术是“被”研发且先发生，果断选having been done。"
+  },
+  {
+    "id": "eng_2012_q31",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Tom's bedroom was in a mess, for books and papers were here and there. 汤姆的卧室一团糟，因为书和试卷扔得到处都是。\n【白话点拨】这道题考的是名词词义与固定介词搭配。后半句提示“书和纸张到处都是”，说明房间很乱。空格前面有介词和不定冠词 in a _____，在英语里表示“乱七八糟、一团糟”的固定短语就是 in a mess。注意另一个容易混的词 disorder（混乱），它的固定搭配是 in disorder，中间绝对不能加 a！\n【选项逐个排雷】A. litter（意为“乱扔的垃圾”，是不可数名词，不与 in a 搭配，错）；B. disorder（意为“混乱、失调”，只用 in disorder，前面不能加冠词 a，错）；C. rubbish（意为“垃圾、废物”，不可数名词，不构成 in a rubbish，错）；D. mess（意为“杂乱、脏乱”，固定搭配 in a mess 表“一团糟”，正确）。",
+    "cheatTip": "看见in a且房间乱糟糟，秒选mess；disorder虽表混乱但前面不能加a。"
+  },
+  {
+    "id": "eng_2012_q32",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】A car ran over Jane's cat and sped away. 一辆汽车轧过简的猫后疾驰而去。\n【白话点拨】这道题考的是动词 run 搭配不同介词的短语辨析。句意是汽车把猫压过去然后飞驰逃跑，在英语里表达车辆“碾过、轧过（人或动物）”最标准、最常用的高频短语就是 run over。\n【选项逐个排雷】A. ran over（意为“（车辆）碾过、轧过”，完全贴合汽车轧过猫并逃逸的语境，正确）；B. ran into（意为“撞上（树/墙等障碍物）”或“偶遇”，侧重撞击而非从身上碾过，错）；C. ran through（意为“穿过、贯穿、浏览、挥霍”，不表车辆压过动物，错）；D. ran down（意为“撞倒、追捕、贬低、耗尽”，虽然也有撞倒之意，但在专升本真题中“车轧过小动物”固定考 run over，错）。",
+    "cheatTip": "汽车碾压小动物用run over，撞树撞墙碰熟人用run into，别记混介词。"
+  },
+  {
+    "id": "eng_2012_q33",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The idea of hers sounds much better than Clare's. 她的那个主意听起来比克莱尔的主意好得多。\n【白话点拨】这道题考的是“双重所有格”与名词性物主代词。句尾出现了 Clare's（= Clare's idea，克莱尔的主意），所以前半句也需要表达“她的主意”。在“限定词 + 名词 + of + 物主代词”这个双重所有格结构里，of 后面必须相当于一个名词，所以要用名词性物主代词 hers（= her idea），而不能用形容词性物主代词 her；同时注意物主代词 hers 本身绝不加撇号。\n【选项逐个排雷】A. The; hers（定冠词 the 特指那个主意，of 后接名词性物主代词 hers，语法和语义均正确）；B. That; her（her 是形容词性物主代词，后面必须跟名词，不能单独放在 of 后，错）；C. That; her's（英语里根本没有 her's 这种拼写，属于典型错误拼写干扰项，错）；D. One; her（错误原因同 B，her 不能单独放在 of 后作宾语，错）。",
+    "cheatTip": "of后接名词性物主代词才叫双重所有格，只能用hers（无撇号），不能用her。"
+  },
+  {
+    "id": "eng_2012_q34",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】I made this myself but it was he who taught me. 这是我自己做的，不过是他教我的。\n【白话点拨】这道题考的是强调句型（It is/was + 被强调部分 + that/who + 句子其余部分）中人称代词的格。判断技巧非常简单：把外层的 it was 和 who 去掉，把句子还原成正常语序，即“_____ taught me”。显然空格处缺少的是句子主语（谁教了我），而在规范书面语和专升本语法考试中，强调主语时要用主格代词 he，不能用宾格 him。\n【选项逐个排雷】A. he（人称代词主格，还原后充当 taught me 的主语，符合规范语法考点，正确）；B. him（人称代词宾格，虽然口语中偶有使用，但在标准语法单选里强调主语必须用主格，错）；C. himself（反身代词，不能单独作“他教我”的主语，错）；D. by him（介词短语，还原后无法构成完整主语，错）。",
+    "cheatTip": "it was...who强调句，去掉框架还原句子，缺主语就用主格he不用宾格him。"
+  },
+  {
+    "id": "eng_2012_q35",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】It was in the factory where you worked five years ago that you learned the technique. 你正是在五年前工作过的那家工厂里学到了这项技术。\n【白话点拨】这道题是经典的“强调句套定语从句”双考点组合。咱们分两步拆解：先看第二个空，把句首的 It was 和第二个空一起当作强调句框架“It was ... that ...”，去掉它们之后剩下 In the factory (where you worked five years ago) you learned the technique，句子意思和结构完全完整，说明这是个强调句，所以第二空必须填 that；再看第一空，先行词是 the factory，后面从句 you worked five years ago 主谓完整，只缺“在工厂里”这个地点状语，所以定语从句引导词填 where。\n【选项逐个排雷】A. that; where（两空正好写反，第二空在强调句中只能用 that 不能用 where，错）；B. where: when（第二空不是时间状语从句，强调句固定用 that，错）；C. where; where（第二空误用了 where，强调地点状语时强调句连词仍必须是 that，错）；D. where; that（第一空 where 引导定语从句作地点状语，第二空 that 构成强调句框架，正确）。",
+    "cheatTip": "先做后空找强调句框架it was...that，再看前空缺地点状语填where。"
+  },
+  {
+    "id": "eng_2012_q36",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】We must get there before 7 o'clock. That's why we have to start so early. 我们必须在7点前赶到那里。这就是为什么我们得这么早出发。\n【白话点拨】这道题考的是表语从句中 why 的固定用法。前一句给出原因（必须在7点前到），后一句紧接着说“那就是……的原因（因此我们必须早出发）”。在英语里，“That's why + 结果从句”是超级高频的固定句型，直接表示“这就是为什么……”，不需要画蛇添足再加上 the reason。\n【选项逐个排雷】A. the reason that（如果要表达“那就是为什么……”，reason 后面应该用 why 而不是 that；the reason that 通常用于 The reason ... is that... 的结构中，错）；B. the reason for why（语法冗余，reason 本身就含“原因”，后面绝对不能再加 for why，错）；C. why that（why 和 that 两个从句引导词不能叠放在一起，错）；D. why（直接引导表语从句，构成 That's why...“这就是为什么……”，正确）。",
+    "cheatTip": "That’s why直接引出结果“这就是为什么”，后面不加that也不用the reason。"
+  },
+  {
+    "id": "eng_2012_q37",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】You can only fly to London this evening provided you don't mind changing planes in Paris. 只要你不介意在巴黎转机，你今天晚上就能飞往伦敦。\n【白话点拨】这道题考的是特殊连词 provided 引导条件状语从句。很多同学看到 provided 以为是动词“提供”的过去分词，其实在句中接完整从句时，provided（相当于 provided that 或 if）是高频连词，意思是“只要、倘若、条件是”。这句话说“你可以今晚飞伦敦，条件是你不介意在巴黎转机”，逻辑完全顺畅。\n【选项逐个排雷】A. except（作介词意为“除了……之外”，后面不能直接接完整的句子，要接从句必须用 except that，且语义也不合，错）；B. provided（作连词意为“只要、假如”，引导条件状语从句，正确）；C. although（意为“虽然、尽管”，表示让步转折，放进去逻辑正好相反，错）；D. where（意为“在……地方”，引导地点状语从句，不符合条件逻辑，错）。",
+    "cheatTip": "provided放句中不译“提供”，直接当连词“只要/倘若”，引导条件状语从句。"
+  },
+  {
+    "id": "eng_2012_q38",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】All the women present looked up in alarm. 在场的所有女士都惊恐地抬起头来。\n【白话点拨】这道题考两个小细节，非常简单好记：第一，限定词词序上，all 永远要放在定冠词 the 的前面，即 all the + 名词（不能说 the all）；第二，形容词 present 放的位置不同意思完全不一样——放在名词前面（present women）表示“现在的、当前的女性”，而放在名词后面（women present）才表示“在场的、出席的女士们”。这里惊恐地抬头看，肯定是指“在场的所有女士”，所以要选 All the women present。\n【选项逐个排雷】A. All the present women（present 放在前面变成了“当前的/现今的女士”，不符合“在场”的语境，错）；B. All the women present（all 在 the 之前，且 present 后置修饰表“在场的”，完全正确）；C. The all women present（the 和 all 顺序颠倒了，错）；D. The all present women（既颠倒了 the 和 all 的顺序，又放错了 present 的位置，错）。",
+    "cheatTip": "all在the前记心间，present前表“现在”后表“在场”，后置修饰选B。"
+  },
+  {
+    "id": "eng_2012_q39",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】The cost of living in Glasgow is among the lowest in Britain, while the quality of life is probably one of the highest. 格拉斯哥的生活成本在英国属于最低之列，而生活质量却可能是最高的之一。\n【白话点拨】这道题考的是并列连词 while 的对比用法。读句子时抓两个反义词：前面说生活成本“最低（the lowest）”，后面说生活质量“最高（the highest）”，一低一高形成非常鲜明的对比！遇到这种前后两件事对着干、进行对比的句子，果断选 while，这里不翻译成“当……时”，而是翻译成“而、然而”。\n【选项逐个排雷】A. since（意为“自从”或“既然、因为”，不表前后对比，错）；B. when（意为“当……时候”，表示时间关系而非对比转折，错）；C. as（意为“因为、随着、当……时”，无法体现“最低”与“最高”的对比，错）；D. while（作并列连词意为“而、然而”，专门用于连接前后两种相反或对比的情况，正确）。",
+    "cheatTip": "句中出现一高一低、一好一坏鲜明对比，果断选while译作“然而”。"
+  },
+  {
+    "id": "eng_2012_q40",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】--Do you like the material? --Yes, it feels very soft. ——你喜欢这块布料吗？——喜欢，它摸起来很柔软。\n【白话点拨】这道题考的是“感官系动词”的三大铁律。像 feel（摸起来）、look（看起来）、sound（听起来）、smell（闻起来）、taste（尝起来）这类感官系动词：1. 用主动形式表示被动含义（布料“被摸起来很软”，但绝不用被动语态）；2. 通常没有进行时态；3. 看问句 Do you like... 是一般现在时，描述物品固有属性也用一般现在时，主语 it 是第三人称单数，所以动词加 s 选 feels。\n【选项逐个排雷】A. is felling（拼写和时态均错：fell 是砍倒/feel 的过去式，且感官系动词不用进行时，错）；B. felt（过去式，对话询问的是现在对布料的感受，时态不符，错）；C. feels（一般现在时第三人称单数，主动表被动“摸起来”，正确）；D. is felt（感官系动词作“……起来”讲时不能用被动语态，错）。",
+    "cheatTip": "感官系动词主动表被动，没有进行无被动；问现在答现在，单三加s选feels。"
+  }
+]

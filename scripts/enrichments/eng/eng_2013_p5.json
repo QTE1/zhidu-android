@@ -1,0 +1,68 @@
+[
+  {
+    "id": "eng_2013_q91",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】她是一位非常好的老师，所有的学生都喜欢她。\n【错因拆解】(B) [so] -> [such]。很多同学只背过 so...that 和 such...that 都表示“如此……以至于……”，但忘了它们后面接名词的顺序完全不同！请看后面紧跟着的词序：a good teacher（冠词 a + 形容词 good + 单数可数名词 teacher），中心词是名词 teacher。在英语里，修饰“名词”必须用形容词性的 such，也就是 such + a/an + 形容词 + 单数可数名词；而 so 是副词，只能直接修饰形容词或副词，如果非要用 so，顺序必须改成 so good a teacher。本题中 a good teacher 的语序已经固定且没有标错，所以只能把 B 处的 so 改成 such。\n【同类搭配与口诀】易混对比：such a good teacher = so good a teacher（都表“如此好的一位老师”）；但注意当名词前出现 many / much / few / little（表“多少”）时，固定只用 so（如 so many books，不用 such）。记忆口诀：名在前 such 挑，形在前 so 跑；若遇“多少”四词到，统统只认 so！",
+    "cheatTip": "名在前用such，形在前用so；看到a good teacher，果断把so改成such！"
+  },
+  {
+    "id": "eng_2013_q92",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】假如他不来的话，我们不带他就走了吗？\n【错因拆解】(A) [Supposed] -> [supposing]。这里考查分词作条件连词的固定用法。句子前半句是一个条件假设，意思是“假如他不来”，英语中表示“假如、假设”可以放在句首引导条件状语从句，用的是现在分词形式的 supposing（或 assuming），相当于 if。而过去分词 supposed 通常只用在固定短语 be supposed to do sth.（应该做某事）中，不能单独放在句首当“假如”讲，因此必须把 Supposed 改为 Supposing（字母大小写按选项规范改作 supposing）。\n【同类搭配与口诀】同类表“假如”的高频引导词：supposing (that)... / assuming (that)... / provided (that)...，在句中全部等价于 if。记忆口诀：句首表“假如”，常用 supposing / assuming（主动 -ing），千万别用 supposed。",
+    "cheatTip": "句首表“假如”，固定用现在分词supposing，千万别错用成supposed！"
+  },
+  {
+    "id": "eng_2013_q93",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】他们俩身体都不太好，但两人都工作得非常努力。\n【错因拆解】(B) [were] -> [was]。虽然句首出现了复数代词 them，但真正的主语是前面的 Neither（两者都不）。在英语规范语法里，“neither of + 复数名词/代词”作主语时，强调“两者中没有任何一个”，谓语动词一般要按单数处理！同时看后半句的 worked 可知整句话是一般过去时，所以 B 处的复数过去式 were 要改成单数过去式 was。\n【同类搭配与口诀】易混对比：neither of + 复数名词/代词 -> 谓语用单数（两者都不）；both of + 复数名词/代词 -> 谓语用复数（两者都，如后半句 both worked）；neither A nor B 连接两个主语 -> 谓语遵循“就近原则”（看 B 是单数还是复数）。",
+    "cheatTip": "neither of作主语谓语用单数，both of才用复数，结合过去时果断把were改was！"
+  },
+  {
+    "id": "eng_2013_q94",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】我正期待着收到你的好消息。\n【错因拆解】(A) [look] -> [looking]。句首的 I'm 是 I am 的缩写。记住最基本的铁律：be 动词（am/is/are/was/were）后面绝对不能直接跟动词原形！因为这里表示“我（目前）正期待着……”，必须用“be + 动词 -ing”构成现在进行时，所以 A 处的动词原形 look 要改成现在分词 looking。另外顺便提醒，B 处的 to hearing 很多同学会误以为错，其实 look forward to（期待）里的 to 是介词而不是不定式符号，后面本来就要接动词 -ing，所以 B 处完全正确。\n【同类搭配与口诀】高频介词 to + doing 搭配对照：look forward to doing（期待做）、be used to doing（习惯于做）、pay attention to doing（注意做）、devote...to doing（致力于做）。口诀：be 动词后别跟原形，进行时态加 -ing；期待短语 to 是介词，后面接 doing 没毛病！",
+    "cheatTip": "am后不能直接接动词原形look，必须改looking；记住to hearing里to是介词别乱改！"
+  },
+  {
+    "id": "eng_2013_q95",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】她越来越想和别人交流了。\n【错因拆解】(C) [for] -> [with]。这里考查动词的固定介词搭配。动词 communicate 表示“交流、沟通”时，和某人交流必须搭配介词 with，即 communicate with sb.，不能用表示“为了/给”的介词 for。另外 A 处的 More and more 放在句首修饰整个动作，表示“越来越（频繁地）”，用法是正确的。\n【同类搭配与口诀】常考“与某人……用 with”的固定搭配：communicate with sb.（与某人交流）、agree with sb.（同意某人）、quarrel with sb.（与某人争吵）、get along well with sb.（与某人相处融洽）。口诀：交流沟通双向跑，手拉手来用 with，千万别把 for 来套！",
+    "cheatTip": "“与某人交流”固定搭配是communicate with sb.，看见for/to果断改成with！"
+  },
+  {
+    "id": "eng_2013_q96",
+    "routineId": "eng_ec_tense_voice",
+    "analysis": "【整句翻译】她的钱包从她没锁的车里被偷了，完全是因为她粗心大意。\n【错因拆解】(A) [has been stolen] -> [was stolen]。先把主被动看清：钱包是被偷的，用被动语态没问题，错在时态上！现在完成时（has been stolen）通常用来强调动作持续到现在或有明确“对现在的影响/已经完成”语境（常带 already、yet、so far、since 等词）；而“钱包从没锁的车里被偷”是过去某一次已经发生并结束的具体事件，应该用一般过去时的被动语态 was stolen。\n【同类搭配与口诀】易混时态对比：一般过去被动（was/were + done）只交代过去发生的动作，如 The window was broken yesterday；现在完成被动（have/has been + done）强调“到现在为止已经被……”，常带 since / for / so far。口诀：单次过去发生事，莫乱套用完成时；一般过去加被动，was done 最踏实！",
+    "cheatTip": "钱包被偷是一次性发生在过去的动作，无现在完成时标志词，果断改一般过去被动was stolen！"
+  },
+  {
+    "id": "eng_2013_q97",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】如果天气允许，约翰逊一家将举办一场露天花园派对。\n【错因拆解】(A) [permit] -> [permitting]。逗号前后是两个独立的主谓结构，中间却没有任何连词（比如 if），英语里不能用逗号直接把两个完整的谓语动词句子连在一起！所以逗号前面的 Weather permit 不能当成完整句子，而必须变成“独立主格结构”来作条件状语：名词 Weather + 分词。因为“天气（Weather）”和“允许（permit）”之间是主动关系（天气主动允许），所以要用现在分词 permitting，即 Weather permitting，相当于 If weather permits。\n【同类搭配与口诀】专升本必背“独立主格”黄金搭档：Weather permitting（天气允许的话）、Time permitting（时间允许的话）、Everything considered（考虑到所有因素，因为事物是被考虑，用过去分词）。口诀：两句之间无连词，前面名词配分词；天气时间“主动许”，记住加上 -ing！",
+    "cheatTip": "逗号前无连词if，出现“天气/时间允许”，直接用独立主格主动形式Weather/Time permitting！"
+  },
+  {
+    "id": "eng_2013_q98",
+    "routineId": "eng_ec_conj_parallel",
+    "analysis": "【整句翻译】他们一到那里，就接到命令返回伦敦。\n【错因拆解】(C) [when] -> [than]。这是一道极经典的固定句型搭配题。句首的 No sooner... 必须和后面的 than 搭配构成“no sooner ... than ...”，意思是“一……就……”。为什么不能用 when 呢？很简单，因为 sooner 带着比较级后缀 -er，比较级天生的搭档就是 than！另外 A、B 处把 No sooner 放在句首，句子要用部分倒装（had they reached，且主句用过去完成时、than 后从句用一般过去时），这部分完全正确。\n【同类搭配与口诀】最容易混淆的“一……就……”三剑客对比：1. no sooner ... than ...（前用 had done，后用 did）；2. hardly ... when ... / scarcely ... when ...（前用 had done，后用 did）。考试最爱把 than 和 when 互换挖坑！口诀：sooner 有 er 配 than，hardly/scarcely 才配 when！",
+    "cheatTip": "“一……就……”认准配对：no sooner配than，hardly/scarcely才配when！"
+  },
+  {
+    "id": "eng_2013_q99",
+    "routineId": "eng_ec_tense_voice",
+    "analysis": "【整句翻译】他昨晚肯定熬夜了，不是吗？\n【错因拆解】(C) [mustn't] -> [didn't]。考查含情态动词推测结构的反意疑问句。句中的 must have stayed up 并不是“必须熬夜”，而是表示对过去事情的肯定推测，意思是“一定/肯定熬夜了”。凡是 must + have done 表对过去的推测，后面的反意疑问句绝对不能顺手照抄 mustn't！怎么改呢？看句子里有没有明确的过去时间状语：这里明确写了 last night（昨晚），说明动作发生在一般过去时，所以反意疑问句的助动词要回归真实时间，用一般过去时的否定形式 didn't！\n【同类搭配与口诀】must 表推测的反意疑问句三大规则：1. 对现在推测（must be / must do）-> 按真实动词用 isn't / doesn't；2. 对过去推测且有过去时间状语（如 last night / yesterday）-> 用 didn't（或 wasn't/weren't）；3. 对过去推测但无过去具体时间状语 -> 用 haven't / hasn't。口诀：must 表推测，疑问别抄 mustn't；看到昨晚等过去时，直接出手用 didn't！",
+    "cheatTip": "must have done表推测，反意疑问别用mustn't！有last night等过去时间直接用didn't！"
+  },
+  {
+    "id": "eng_2013_q100",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】测试是否真的能衡量学生的语言能力，这一点受到许多老师的质疑。\n【错因拆解】(C) [are] -> [is]。先找主干主语！这句话从开头的 That 一直到 of the students，是一个由 That 引导的完整主语从句，意思是“测试能够真正衡量学生语言能力这件事”。很多同学看见离空格最近的词是复数名词 students，就以为要用 are，其实彻底被带偏了！“一整个主语从句”在语法上只代表“一件事”，所以主句的谓语动词必须用单数形式，把 C 处的 are 改成 is。\n【同类搭配与口诀】主语单复数高频陷阱：1. 单个从句（That.../Whether.../What...）作主语 -> 谓语用单数；2. 动名词短语（Doing sth.）或不定式（To do sth.）作主语 -> 谓语用单数；3. 切勿被介词短语（of the students）里的复数名词迷惑，介词后面的名词绝对不做主语！口诀：主语从句是一件事，谓语单数别迟疑；介词后面复数词，全是干扰迷魂阵！",
+    "cheatTip": "That引导的单个主语从句当成“一件事”，谓语必须用单数is，千万别被前面复数名词students带偏！"
+  },
+  {
+    "id": "eng_2013_q101",
+    "routineId": "eng_writing_argument",
+    "analysis": "【审题拆解】\n原卷写作未附参考范文，以下按专升本阅卷标准编写保底示范范文。\n本题为图画哲理类议论文（Argumentative Essay），并且题干明确要求“Please entitle and write it on the Answer Sheet”，动笔前千万别忘了在第一行居中写一个英文标题！图画是一双运动鞋配上一句俗语“穿鞋的人是唯一知道鞋是否合脚的人”，本质上是提醒我们：人生做选择（选专业、找工作、交友等）不能盲从别人，适合自己的才是最好的。建议采用稳妥的三段式结构：\n- 第一段（描图+点题）：用 2 句话简要描述图中鞋子与名言，顺势引出中心观点——适合自己的选择才是最好的。\n- 第二段（对比论证）：指出很多人容易盲目跟风，并用选专业/找工作的例子对比说明“不合脚即使再好看也会难受”，只有契合自己兴趣和能力才能进步。\n- 第三段（总结呼吁）：重申应该结合自身情况理性选择，不要盲从他人。\n\n【保底高分模板句】\n1. 描图引出主题句：As is vividly shown in the picture, there is ... with a meaningful saying: \"...\"（正如图中生动展示的那样，有一……配着一句富有意义的话：“……”）\n2. 哲理升华句：Simple as it is, the drawing tells us that what suits us is the best.（尽管图画很简单，但它告诉我们适合自己的才是最好的。）\n3. 倒装论证加分句：Only by choosing what truly fits us can we feel happy and make real progress.（只有选择真正适合我们的事物，我们才能感到快乐并取得真正的进步。）\n\n【参考范文与白话译文】\nSuitability Matters Most\n\nAs is vividly shown in the picture, there is a pair of shoes with a meaningful saying: \"People who wear the shoes are the only ones who know if they are suitable.\" Simple as it is, the drawing tells us that what suits us is the best.\n\nNowadays, many people follow others blindly without thinking about their own needs. However, just like buying shoes, a popular major or job may look nice, yet it will cause discomfort if it fails to match our interests and abilities. Only by choosing what truly fits us can we feel happy and make real progress.\n\nIn conclusion, we should make choices based on our own situation instead of copying others blindly. After all, only we ourselves know whether the shoes fit.\n\n（白话译文）\n最适合的才最重要\n正如图中生动展示的那样，画中有一双鞋，配着一句意味深长的话：“穿鞋的人是唯一知道鞋是否合适的人。”尽管这幅画很简单，但它告诉我们：适合自己的才是最好的。\n如今，许多人不考虑自身需求就盲目跟风他人。然而，就像买鞋一样，一个热门专业或工作表面上看起来不错，但如果不能契合我们的兴趣和能力，就会带来不适。只有选择真正适合我们的东西，我们才能感到快乐并取得真正的进步。\n总之，我们应该根据自身情况做选择，而不是盲目模仿别人。毕竟，只有我们自己才知道鞋合不合脚。\n\n【亮点句子注解】\n1. 让步状语从句倒装：\"Simple as it is...\" 把形容词 Simple 提前到 as 之前，比普通的 \"Although it is simple\" 句式更高级，是专升本阅卷老师最爱给高分的亮点句型。\n2. Only 倒装强调句：\"Only by choosing what truly fits us can we feel happy...\" 把 \"Only + 方式状语\" 放在句首引起部分倒装（can 提前到主语 we 前面），既点明了核心观点，又直接展示出高级语法掌控力。",
+    "cheatTip": "图画作文别忘加标题！首段描图点明“适合自己最好”，中段举学习工作例，尾段呼应不盲从！"
+  }
+]

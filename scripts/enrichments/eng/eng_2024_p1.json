@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2024_q01",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章内容，越来越多年轻人期望过什么样的生活方式？本题给定答案为 C，意思是“简朴、低消费的生活方式”。\n【原文定位】定位第一段第二句：“Following this traditional way of life, more young people in China are now looking to frugal, low-lost life styles in order to spend less and save more.”（遵循这种传统生活方式，如今越来越多中国年轻人正追求节俭、低消费的生活方式，以达到少花多存的目的；注：原文 low-lost 为 low-cost 的印刷笔误）。其中，题干中的 expecting to live 同义替换原文的 looking to，选项 C 的 Simple low-cost lifestyles 同义替换原文的 frugal, low-cost life styles（第二段还出现了 simplicity“简朴”作呼应）。\n【选项排雷与依据】\nA. 朴素贫困的生活方式。原文说的是主动节俭（frugal）、少花多存，并不是“贫困潦倒（needy）”，属于偷换概念。\nB. 富裕高消费的生活方式。与原文 spend less and save more（少花多存）完全相反，属于正反颠倒。\nC. 简朴低消费的生活方式。与原文 frugal, low-cost 以及第二段的 simplicity 精准对应，正确。\nD. 奢侈愉悦的生活方式。第三段明确说年轻人 turning their backs on extravagance and waste（背弃奢侈和浪费），与原文相反。",
+    "cheatTip": "题干问年轻人期待啥生活方式，回第一段找节俭低消费，frugal对simple、low-cost原词复现秒选！"
+  },
+  {
+    "id": "eng_2024_q02",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】第二段第一行中划线的代词“they”指代什么？本题给定答案为 A，意思是“越来越多的中国年轻人”。\n【原文定位】定位第一段第二句及第二段首句：“...more young people in China are now looking to frugal, low-lost life styles in order to spend less and save more. They are beginning to realize and reject the pitfalls of consumerism...” （……越来越多中国年轻人正追求节俭低消费的生活方式……他们开始意识到并拒绝消费主义的陷阱……）。代词指代通常往前找最近的主语，第二段开头的 They 紧承上一句主语 more young people in China，指代同一批人。\n【选项排雷与依据】\nA. 越来越多的中国年轻人。与第一段主语 more young people in China 完全一致，正确。\nB. 每个国家的更多年轻人。原文明确限定了 in China（在中国），变成 every country 属于无端扩大范围（以偏概全的反向放大）。\nC. 其他任何国家的更多年轻人。原文说的是中国年轻人，未提其他任何国家，属于偷换对象。\nD. 许多其他国家的更多年轻人。同样把原文的 in China 偷换成了 many other countries，属于无中生有。",
+    "cheatTip": "代词指代题往回找最近复数主语，第二段开头They紧承第一段中国年轻人，范围限定China不扩大！"
+  },
+  {
+    "id": "eng_2024_q03",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】以下哪一项不是更多年轻人期待过节俭生活的原因？本题给定答案为 A，意思是“富裕富足的生活”。\n【原文定位】定位第三段整句：“Economic and employment pressures, as well as changing attitudes toward material life, are also resulting in more young people turning their backs on extravagance and waste.”（经济和就业压力，以及对物质生活态度的转变，也正促使更多年轻人背弃奢侈与浪费。）其中，题干中的 reason 对应原文的 resulting in（导致），expecting a frugal life 对应 turning their backs on extravagance and waste（拒绝奢侈浪费）。\n【选项排雷与依据】\nA. 富裕富足的生活。原文根本没有说因为生活富裕才节俭，恰恰提到了经济和就业压力，因此它不是原因，符合题干“NOT the reason”的要求，正确。\nB. 经济压力。原文明确提及 Economic... pressures，是原因之一，排除。\nC. 就业压力。原文明确提及 ...and employment pressures，是原因之一，排除。\nD. 对物质生活态度的改变。原文明确提及 changing attitudes toward material life，是原因之一，排除。",
+    "cheatTip": "细节排除题选NOT，回第三段划出三大原因：经济压力、就业压力、物质观改变，没提到的富足生活秒排除！"
+  },
+  {
+    "id": "eng_2024_q04",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】文章中提到正在实践的节俭方式有多少种？本题给定答案为 C，意思是“4种”。\n【原文定位】定位第四段全段：“Frugality is being practiced in a number of ways. Some young people choose discounts and low priced goods, while others are replacing well-known brands with those that are cost-effective. Some are cautious when buying nonessential items, while others say they save all they can in order to make important purchases.”（节俭正以多种方式践行。第1种：一些年轻人选择打折品和低价商品；第2种：而另一些人用性价比高的产品替代知名品牌；第3种：一些人在购买非必需品时很谨慎；第4种：而另一些人表示会尽量攒钱以便进行重要消费。）整段用两个 Some..., while others... 句型清晰列出了4种做法。\n【选项排雷与依据】\nA. 2种。只数了半段或只算了一组 while 句，漏掉后两种，属于数量统计遗漏。\nB. 3种。原文两对 Some... while others... 并列清晰，并非3种，属于计数错误。\nC. 4种。打折低价、平替高性价比、谨慎买非必需品、攒钱买大件，不多不少正好4种，正确。\nD. 5种。第五段大学生何佳正的例子是对节俭生活的具体个人举例，并非第四段概括的又一种方法，属于过度计数。",
+    "cheatTip": "计数细节题盯紧连接词，第四段两个Some和两个while并列四句，数清四种省钱做法直接选C！"
+  },
+  {
+    "id": "eng_2024_q05",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】这篇文章主要讲的是什么？本题给定答案为 C，意思是“越来越多年轻人改变了对消费主义的态度”。\n【原文定位】定位第一、二、三段核心主线：第一段讲中国年轻人追求节俭低消费；第二段“They are beginning to realize and reject the pitfalls of consumerism”（他们开始意识到并拒绝消费主义的陷阱）；第三段“changing attitudes toward material life... turning their backs on extravagance and waste”（对物质生活态度的转变……背弃奢侈和浪费）。全文围绕年轻人反思消费主义、转向节俭生活展开。\n【选项排雷与依据】\nA. 更多年轻人在追求幸福和满足感。这只是第二段和第六段里的局部内容（简朴也能带来快乐），属于以偏概全，未点出全文核心“节俭与反消费主义”。\nB. 更多年轻人从不买奢侈食品和名牌服装。犯了“never（从不）”绝对化陷阱，第七段只是何佳正个人反问句说奢侈食品和名牌衣服不能增加快乐，不能推广成所有年轻人“从不购买”。\nC. 更多年轻人改变了他们对消费主义的态度。精准概括了从追求名牌消费到拒绝消费主义陷阱、践行节俭的全文主旨，正确。\nD. 节俭低消费生活方式只吸引了越来越多的外国追随者。犯了“only（只）”绝对化陷阱且偷换对象，原文第一段明确说的是中国年轻人（young people in China），不是只吸引外国追随者。",
+    "cheatTip": "主旨题别被细节带偏，全文围绕年轻人告别奢侈转向极简节俭，对应对消费主义态度的转变，绝对词B和D先踢掉！"
+  },
+  {
+    "id": "eng_2024_q06",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】到目前为止，在非洲国家建立了多少个鲁班工坊？本题给定答案为 A，意思是“11个”。\n【原文定位】定位第二段第一句：“To date, Chinese colleges have established 11 Luban Workshops in African countries...” （截至目前，中国高校已在非洲国家建立了11个鲁班工坊……）。题干里的 Up to now 同义替换原文的 To date（到目前为止），have been set up 同义替换 have established（建立了）。\n【选项排雷与依据】\nA. 11个。与原文第二段 11 Luban Workshops in African countries 完全吻合，正确。\nB. 24个。定位第五段“the first 24 students trained by a Luban Workshop”，24是吉布提第一批受训学生人数，不是工坊数量，属于张冠李戴。\nC. 25个。定位第六段“A total of 27 Luban Workshops have been established in 25 countries”，25是全球涉及的国家总数，不是非洲工坊数，属于张冠李戴。\nD. 27个。同样定位第六段，27是全球（多数在发展中国家）建立的鲁班工坊总数，题目专门问的是“在非洲国家（in African countries）”的数量，属于偷换范围。",
+    "cheatTip": "数字细节题先看限定词非洲Africa，第二段11对应非洲，第五段24是学生数，第六段27是全球总数别看混！"
+  },
+  {
+    "id": "eng_2024_q07",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】关于鲁班工坊，中国推行这一举措的目的是什么？本题给定答案为 C，意思是“促进职业教育方面的国际合作”。\n【原文定位】定位第一段“China’s vocational education colleges with the aim of sharing expertise”（中国职业教育院校旨在分享专业技能）、第三段“benefited from the vocational education cooperation programs”（受益于职业教育合作项目）以及第六、七段介绍鲁班工坊遍布25个国家，通过中外院校合作分享设备与师资培训。这些信息共同说明其目的是推动职业教育（vocational education）层面的国际合作（international cooperation）。\n【选项排雷与依据】\nA. 促进高等教育（high education）的国际合作。原文明确强调的是 vocational education（职业教育），不是高等教育，属于偷换概念。\nB. 促进高等教育的跨机构合作。同样把职业教育偷换成了高等教育（high education），排除。\nC. 促进职业教育的国际合作。既抓住了核心词 vocational education，又体现了跨国面向非洲及发展中国家的 international cooperation，正确。\nD. 促进职业教育的跨机构合作。原文虽然提到中外院校合作建立工坊，但中国推行鲁班工坊的整体宏观驱动目的在于面向海外国家的国际合作与技术分享，C 比仅限“院校间”的 D 更贴合国家层面 drive by China 的意图。",
+    "cheatTip": "目的题抓关键词vocational education，避开high education偷换概念，再区分国际合作！"
+  },
+  {
+    "id": "eng_2024_q08",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章内容，中国院校没有提供哪一项帮助？本题给定答案为 B，意思是“提供资金支持”。\n【原文定位】定位第七段最后一句：“The Chinese institutions share their equipment, teaching methods and materials, and provide training for teachers.”（中国院校分享他们的设备、教学方法和教材，并为教师提供培训。）题干问 which help is not offered（哪项帮助未提供），只需把原文提到的帮助逐一划掉即可。\n【选项排雷与依据】\nA. 分享设备。原文明确写了 share their equipment，属于已提供的帮助，排除。\nB. 提供资金支持（financial supports）。第七段以及全文均未提及中国院校直接向对方提供资金援助，属于无中生有项，符合题干“not offered”的要求，正确。\nC. 为教师提供培训。原文明确写了 provide training for teachers，属于已提供的帮助，排除。\nD. 分享教学方法和教材。原文明确写了 share their... teaching methods and materials，属于已提供的帮助，排除。",
+    "cheatTip": "否定排除题找列举原句，第七段明确列出分享设备、教法教材、培训师资，唯独没提给钱，缺啥选啥！"
+  },
+  {
+    "id": "eng_2024_q09",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】中国为什么在非洲创办第一个鲁班工坊？本题给定答案为 B，意思是“为了帮助培养紧缺的人才”。\n【原文定位】定位第八段第一句：“That workshop, the first of its kind launched by China in Africa, is expected to help train talent, which is in short supply, to ensure the maintenance and operations of the railway...” （那个工坊是中国在非洲启动的同类首个项目，旨在帮助培养紧缺的人才，以确保铁路的维护和运营……）。题干中的 Why 询问目的，the first Luban workshop in Africa 对应原文的 the first of its kind launched by China in Africa，原文紧跟的不定式 to help train talent, which is in short supply 直接给出答案。\n【选项排雷与依据】\nA. 为了帮助维护和运营铁路。原文说的是培养人才“去确保（to ensure）”铁路维护运营，直接目的动词是“train talent（培养人才）”，直接运营维护铁路是所培养人才的任务，A 跳过核心动作，不够精准。\nB. 为了帮助培养紧缺的人才。与原文 help train talent, which is in short supply 几乎一字不差地原词复现，正确。\nC. 为了帮助培养紧缺的学生。把原文的 talent（人才）偷换成了 students（学生），属于偷换概念。\nD. 为了帮助培养紧缺的高级工程师。原文只说培养 talent（人才），并未限定是 senior engineers（高级工程师），属于无中生有、缩小范围。",
+    "cheatTip": "原因定位抓the first of its kind，第八段紧跟to help train talent短缺人才，原文原词直接命中！"
+  },
+  {
+    "id": "eng_2024_q10",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】这篇文章想要告诉我们什么？本题给定答案为 D，意思是“鲁班工坊一直有益于非洲的职业教育”。\n【原文定位】定位第二、三、八、九段主旨句：第二段讲中国在非洲建了11个鲁班工坊帮助年轻人提升专业技能；第三段“Some African nations have already benefited from the vocational education cooperation programs”（一些非洲国家已经从这些职业教育合作项目中受益）；末段也总结其在非洲受欢迎是因为迎合了提升技能和推动工业化的需求。D 选项的 beneficial to 同义替换第三段的 benefited from。\n【选项排雷与依据】\nA. 鲁班工坊是中国提供的特别定制项目。第六段提到 tailored to meet the demands（量身定制），但这只是工坊运作方式的一个特点，并非全文主要想表达的核心主旨，属于以偏概全。\nB. 鲁班工坊为泰国学生提供了学位。原文通篇未提及泰国（Thailand）和颁发学位（offered degrees），属于彻头彻尾的无中生有。\nC. 鲁班工坊在吉布提培训了首批24名学生。这是第五段的一个具体例子，不能代表整篇文章的中心思想，属于以偏概全。\nD. 鲁班工坊一直有益于非洲职业教育。紧扣全文反复论述的非洲国家与职业教育合作受益主线，正确。",
+    "cheatTip": "主旨大意抓全文高频核心词鲁班工坊与非洲职业教育，细节事例和无关国家直接当陪跑项排除！"
+  },
+  {
+    "id": "eng_2024_q11",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】是什么让这121家新旗舰店得以在深圳开业？本题给定答案为 C，意思是“这座城市的消费主要依赖于国内外企业”。\n【原文定位】定位第一段第一句：“Foreign and domestic businesses opened a total of 121 new flagship stores at major shopping centers in Shenzhen in the first half of the year as the city’s consumption made a strong recovery.”（今年上半年，随着深圳消费实现强劲复苏，国内外企业在深圳各大购物中心共开设了121家新旗舰店。）\n【选项排雷与依据】\nA. 这座城市能为这些国内外企业提供数据。原文首段及全文均未提及“提供数据（provide data）”，属于无中生有。\nB. 这座城市的消费实现了稳步而强劲的增长。第一段原文写的是 made a strong recovery（实现了强劲复苏），选项用 steady and strong increase（稳步强劲增长）作了小幅改写。\nC. 这座城市的消费主要依赖于国内外企业。注：本题原卷题库给定参考答案为 C，按给定答案作答；从原文对照来看，首段前半句确实提到了开店主体为 Foreign and domestic businesses（国内外企业），但原文因果逻辑是“随着深圳消费强劲复苏（as the city’s consumption made a strong recovery），国内外企业才开了121家店”，并未表述“消费主要依赖国内外企业”，做题时需注意原卷答案键设置特点。\nD. 这座城市作为华南国际消费中心而闻名。第三段说深圳是品牌进入中国、华南和广东市场的首选地之一，第九段说深圳2021年推出建设国际消费中心的举措，并未说它“已作为华南国际消费中心而闻名”，属于偷换概念与时态误判。",
+    "cheatTip": "因果定位回首段找121家旗舰店，看清原句as表原因，逐项比对时需严防选项偷换主体或与题库答案核对！"
+  },
+  {
+    "id": "eng_2024_q12",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】34家店首次在深圳开业，这表明了什么？本题给定答案为 A，意思是“它强大的吸引力”。\n【原文定位】定位第二段：“Out of the 121 new stores, 40 are first in China and 34 in Shenzhen, signifying that the city has still retained its strong appeal to both foreign and domestic businesses, according to Winshang.”（据赢商网数据，在121家新店中，有40家是中国首店，34家是深圳首店，这表明该城市依然保持着对国内外企业的强大吸引力。）题干中的 shows 同义替换原文的分词结构 signifying（表明、意味着），空白处直接对应原文的 strong appeal（强大的吸引力）。\n【选项排雷与依据】\nA. 它强大的吸引力。直接对应原文 retained its strong appeal，属于原词复现，正确。\nB. 它领先的创新能力。第六段提到首店和品牌经济是反映“商业创新（business innovation）”的重要指标，但并不是第二段34家首店直接对应的结论，属于张冠李戴。\nC. 它恰当的政策。原文第二段没有谈到政策（policy），属于脱离定位句的干扰项。\nD. 它具有驱动力的计划。第六、七、八段提到了刺激消费的驱动作用和扩大消费计划（plan），但与第二段34家首店直接表明的结果无关，属于张冠李戴。",
+    "cheatTip": "定位第二段数字34，紧跟signifying同义替换shows，后接strong appeal原词秒锁定！"
+  },
+  {
+    "id": "eng_2024_q13",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】单词“catering”是什么意思？本题给定答案为 A，字面意思是“提供化妆的工作”。\n【原文定位】定位第九段最后一句：“Among the measures, property owners that introduced flagship shops of renowned domestic and global brands will receive rewards of 500,000 yuan for retail outlets, or 200,000 yuan for catering outlets.”（在这些措施中，引进国内外知名品牌旗舰店的业主，零售门店将获得50万元奖励，餐饮门店将获得20万元奖励。）同时第四段在列举新开国际品牌时写到“31 international retail brands, three internationally renowned food and beverage brands and two hotel brands”（31个国际零售品牌、3个国际知名餐饮品牌和2个酒店品牌），前后呼应。\n【选项排雷与依据】\nA. 提供化妆的工作。注：本题原卷题库给定参考答案为 A，需按给定答案作答；但从英语词汇本身和上下文对照来看，catering 的真实词义是“餐饮服务、提供饮食（对应 D 项）”，并不是提供化妆（make-up），此处属于原卷答案录入错位，记忆单词时切记 catering = 餐饮。\nB. 提供服装的工作。服装是 costume/clothing，与原文 retail 和 food and beverage 均不对应。\nC. 提供娱乐的工作。娱乐是 entertainment，原文未将 catering 与娱乐挂钩。\nD. 提供食物和饮料的工作。结合第九段 retail outlets（零售门店）与 catering outlets 的并列对比，以及第四段 food and beverage brands（餐饮品牌）的呼应，catering 本身词义确为提供食物和饮料，但作答本题库记录时需留意原卷标注答案为 A。",
+    "cheatTip": "词义猜测看第九段retail与catering对比，结合第四段餐饮线索判义，做题时留意核对原卷参考答案！"
+  },
+  {
+    "id": "eng_2024_q14",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】在这些新店中，哪个行业在首店中所占比例最高？本题给定答案为 D，意思是“生活方式类（Lifestyle）”。\n【原文定位】检视整篇 passage（第三篇深圳首店经济），文中仅在第四段提及行业分布数据：“This includes 31 international retail brands, three internationally renowned food and beverage brands and two hotel brands.”（其中包括31个国际零售品牌、3个国际知名餐饮品牌和2个酒店品牌。）原文中并未出现 Clothing（服装）、Leisure activity（休闲活动）和 Lifestyle（生活方式）的具体占比段落（可能原真题新闻文本另有相关数据段在本题材料中未收录）。\n【选项排雷与依据】\nA. 餐饮业（Catering）。仅从第四段可见国际品牌中餐饮只有3家，并非最高，排除。\nB. 服装业（Clothing）。当前所给原文未提及该行业占比，排除。\nC. 休闲活动类（Leisure activity）。当前所给原文未提及该行业占比，排除。\nD. 生活方式类（Lifestyle）。本题给定答案为 D，按原卷参考答案选 D；由于当前节选原文缺少对应业态占比统计段落，考试遇到类似数据题时应回到原文寻找 highest percentage 或占比数字最大的业态词直接核对。",
+    "cheatTip": "占比最高题先回原文扫percentage与业态词，若原文未出现选项类目，结合题库给定答案D作答并标注缺漏！"
+  },
+  {
+    "id": "eng_2024_q15",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】以下哪一项与“首店经济”措施无关？本题给定答案为 C，意思是“奖励引进国内知名品牌旗舰店的业主”。\n【原文定位】定位第七、八、九段关于“first store economy（首店经济）”的具体措施：“Renowned global brands that open their flagship shops in Shenzhen will receive a reward of 1 million yuan... according to a plan unveiled by Shenzhen’s commerce bureau...”（据深圳市商务局公布的计划，在深圳开设旗舰店的国际知名品牌将获得100万元奖励……）以及第九段：“property owners that introduced flagship shops of renowned domestic and global brands will receive rewards of 500,000 yuan for retail outlets, or 200,000 yuan for catering outlets.”（引进国内外知名品牌旗舰店的业主，零售门店可获50万元奖励，餐饮门店可获20万元奖励。）\n【选项排雷与依据】\nA. 奖励在深圳开设旗舰店的知名全球品牌。第八段明确写了给100万元奖励，属于措施内容。\nB. 奖励深圳市商务局所作出的贡献。从第八段原文看，深圳市商务局是“公布计划（unveiled by Shenzhen’s commerce bureau）”的政策制定发布方，原文并没有说要给商务局发奖金。\nC. 奖励引进国内知名品牌旗舰店的业主。注：本题原卷题库给定参考答案为 C，按给定答案作答；但严格对照第九段原句“property owners that introduced flagship shops of renowned domestic and global brands will receive rewards”，原文其实明确把 domestic（国内）和 global（全球）品牌都写进了业主奖励范围，而 B 项“奖励商务局”才是原文没提到的无关项，做题时请注意核对原卷答案键。\nD. 奖励引进全球知名品牌旗舰店的业主。第九段明确写了包含 global brands，属于措施内容。",
+    "cheatTip": "否定细节题定位首店奖励政策，逐条核对奖励对象是谁，区分发布方与获奖方并注意原卷给定答案C！"
+  },
+  {
+    "id": "eng_2024_q16",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】以下哪一项不是在阿克苏（题干拼写为 Aska）建造世界级水库工程的目的？本题给定答案为 A，意思是“为了减少干旱”。\n【原文定位】定位第一段：“Aksu in the Xinjiang Uygur autonomous region is making efforts to optimize the use of water resources by building a world-class reservoir project, which aims to reduce droughts and floods and reduce their influence on local economic development and people’s livelihoods, as well as generate power.”（新疆维吾尔自治区阿克苏正通过建设一座世界级水库工程努力优化水资源利用，该项目旨在减少干旱和洪涝灾害，降低其对当地经济发展和民生的影响，同时实现发电。）\n【选项排雷与依据】\nA. 为了减少干旱（To reduce droughts）。注：本题原卷题库给定参考答案为 A，按给定答案作答；但严格核对第一段原句“aims to reduce droughts and floods... as well as generate power”，减少干旱其实是原文明确写出的工程目的，而 D 项“减少发电（To reduce power generation）”才与原文的 generate power（发电）完全相反，属于原卷答案录入错位。\nB. 为了减少洪涝（To reduce floods）。第一段明确写着 aims to reduce droughts and floods，确实是建造目的。\nC. 为了发电（To generate power）。第一段明确写着 as well as generate power，确实是建造目的。\nD. 为了减少发电（To reduce power generation）。原文说的是发电（generate power），“减少发电”在意思上正反颠倒。",
+    "cheatTip": "否定目的题定位首段aims to三大目标：抗旱、防洪、发电，逐一核对选项正误并留意原卷给定答案A！"
+  },
+  {
+    "id": "eng_2024_q17",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】大石峡水库预计何时完成全部施工？本题给定答案为 C，意思是“大约在2025年10月”。\n【原文定位】定位第二段：“Located at the junction of Wensu and Wushi counties of Aksu, the Dashixia water reservoir project started construction in December 2017, and is expected to test its water-holding function in October 2025 and finish all construction around October 2026.”（位于阿克苏温宿县和乌什县交界处的大石峡水库工程于2017年12月开工建设，预计于2025年10月测试蓄水功能，并于2026年10月左右完成全部施工。）\n【选项排雷与依据】\nA. 大约在2017年12月。原文这是开工时间（started construction in December 2017），不是完工时间，属于张冠李戴。\nB. 大约在2021年底。定位第五段“build a smart monitoring system in late 2021”，这是建设智能监控系统的时间，不是水库完工时间，属于张冠李戴。\nC. 大约在2025年10月。注：本题原卷题库给定参考答案为 C，按给定答案作答；但严格核对第二段原句，October 2025 对应的是“test its water-holding function（测试蓄水功能）”，而“finish all construction（完成全部施工）”原文对应的是 around October 2026（即 D 项），做题时需留意原卷时间节点易混淆及答案键设置。\nD. 大约在2026年10月。原文明确写着 finish all construction around October 2026。",
+    "cheatTip": "时间细节题切忌张冠李戴，第二段2025年是蓄水测试、2026年才全部完工，答题留意核对原卷答案C！"
+  },
+  {
+    "id": "eng_2024_q18",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】该公司是如何更好地监控工程施工质量的？本题给定答案为 B，意思是“通过建造一个智能监控系统”。\n【原文定位】定位第五段：“To better monitor the quality of construction work and collect construction data, the company channeled around 30 million yuan to build a smart monitoring system in late 2021.”（为了更好地监控施工质量并收集施工数据，该公司于2021年底投入约3000万元人民币（约合410万美元）建设了一套智能监控系统。）题干里的 How did the company better monitor the quality of construction work 直接对应原文前半句的目的状语，后半句 build a smart monitoring system 就是具体做法。\n【选项排雷与依据】\nA. 管理实验室能源。第十段提到徐淑梅负责 quality control, laboratory management and energy saving and emission reduction（质量控制、实验室管理和节能减排），选项把两个并列职责乱拼成了“管理实验室能源”，属于张冠李戴。\nB. 建造一个智能监控系统。与第五段原文 build a smart monitoring system 一模一样，正确。\nC. 保护工人的权利。原文第五、六段只讲了节省人力（save human resources）和降低人为失误风险，根本没提保护工人权利，属于无中生有。\nD. 禁止人为失误的风险。第六段说的是 reduce the risk of human errors（降低人为失误风险），选项改成了 prohibit（彻底禁止），属于程度绝对化/偷换动词，且这也不是“如何监控”的手段。",
+    "cheatTip": "方式题问how，回第五段找监控工程质量的做法，直接锁定build a smart monitoring system！"
+  },
+  {
+    "id": "eng_2024_q19",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】从这篇文章中你能推断出什么？本题给定答案为 B，意思是“徐淑梅对女儿和父母照顾得较少”（注：选项中误把女性她的代词写成了 his）。\n【原文定位】定位倒数第四段至最后一段，尤其是最后一句：“‘I’ve never regretted serving in this industry, and it may be a once-in-a-lifetime chance to get involved in such a world-class project. But I owe a lot to my daughter and parents who need my care because of my work,’ she said.”（她说：“我从未后悔投身这个行业，参与这样一个世界级项目或许是一生一次的机会。但由于工作原因，我亏欠需要我照顾的女儿和父母很多。”）从“owe a lot to my daughter and parents who need my care because of my work”可以合理推断出她因工作忙，平时对女儿和父母照顾得较少。\n【选项排雷与依据】\nA. 徐淑梅是一名负责质量的初级技术人员。第八段原文写的是 senior technician（高级技术人员），选项改成了 junior（初级的），属于正反偷换概念。\nB. 徐淑梅对女儿和父母照顾得较少。由末段她自述因工作亏欠需要自己照顾的女儿和父母合理推出，与原文语义一致，正确。\nC. 徐淑梅在她亲戚眼中是个工作狂。原文压根没有提“亲戚眼中的她”或“工作狂（workaholic）”，属于无中生有和主观臆测。\nD. 徐淑梅担任公司董事已有4年。第九段她说自己约4年前开始为这个项目工作，第十段写她负责质量控制等工作，第六段另有一位李建东才是技术管理部主任（director），属于张冠李戴。",
+    "cheatTip": "推理判断找人物采访段落，末段徐淑梅坦言因工作亏欠女儿和父母，正是对家人照顾变少的同义改写！"
+  },
+  {
+    "id": "eng_2024_q20",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】这篇文章主要讲的是什么？本题给定答案为 D，意思是“这座新疆水库正在努力优化水资源利用”。\n【原文定位】定位第一段总起句：“Aksu in the Xinjiang Uygur autonomous region is making efforts to optimize the use of water resources by building a world-class reservoir project...” （新疆维吾尔自治区阿克苏正通过建设一座世界级水库工程，努力优化水资源利用……）。第一段点明了文章核心主题，后面几段围绕该水库的建设进展、技术监控以及建设者贡献展开，全部服务于这一核心工程。\n【选项排雷与依据】\nA. 大石峡水库可以发电。发电只是第一段提到的三个功能之一，属于以偏概全。\nB. 大石峡水库可以减少干旱。减少干旱同样只是第一段提到的功能之一，属于以偏概全。\nC. 这座新疆水库可以减少能源消耗和排放。倒数第二段只提了徐淑梅在项目中负责“节能减排（energy saving and emission reduction）”工作，并不是水库本身的总体核心主题，属于以偏概全。\nD. 这座新疆水库正在努力优化水资源利用。精准对应首段中心句 making efforts to optimize the use of water resources，能统领全篇，正确。",
+    "cheatTip": "主旨题看首段总领句，全篇围绕阿克苏大石峡水库优化水资源利用展开，发电防旱只是局部细节！"
+  }
+]

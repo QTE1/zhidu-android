@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2018_q01",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Lovely weather, isn't it? 多好的天气啊，不是吗？\n【白话点拨】这道题考的是“反意疑问句”。前面的“Lovely weather”其实是一句省略句，完整写法是“It is lovely weather”（今天天气真好）。反意疑问句遵循“前肯后否、前否后肯”的铁律：前面是肯定句，后面的小尾巴就得用否定形式；又因为指代天气要用 it，前面省略的 be 动词是 is，所以后面变成“isn't it”。\n【选项逐个排雷】A. is it：前肯后肯违背了“前肯后否”规则（除非表示惊讶/怀疑，但此处是感叹赞美）；B. isn't it：完全符合“前肯后否”且用 it 指代天气，正确；C. right：口语中虽偶尔用“right?”，但专升本语法题只考标准反意疑问句结构；D. ok：同样不是标准反意疑问句形式，属于口语干扰项。",
+    "cheatTip": "反意疑问句前肯后否，省了It is就用isn't it来收尾。"
+  },
+  {
+    "id": "eng_2018_q02",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Looked at in his way, the situation doesn't seem so desperate. 从他的角度来看，局势似乎并没有那么绝望。\n【白话点拨】这道题考的是“非谓语动词作状语”。做这类题只有两步：第一步找主句主语，这里是 the situation（局势/情况）；第二步看主语和空格动词 look at（看待）是什么关系。“局势”自己是长不出眼睛去“看”的，它只能“被（人们）从他的角度看待”，所以是被动关系！表示被动且作条件/方式状语，直接选过去分词 Looked。\n【选项逐个排雷】A. Looking：现在分词表主动，说明主语“局势”自己去“看”，逻辑不通；B. Looked：过去分词表被动，符合“局势被看待”，正确；C. Being looked：强调“正在被看”，这里只是讲一种假设或看问题的角度，不强调正在进行；D. To look：动词不定式通常表目的（为了看）且表主动，不符合句意和主被动关系。",
+    "cheatTip": "非谓语作状语看主语，情况是被看待，被动关系直接选过去分词done。"
+  },
+  {
+    "id": "eng_2018_q03",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Mathematics is the language of science. 数学是科学的语言。\n【白话点拨】这道题考的是“主谓一致”和“时态”。很多同学看到 Mathematics 后面有个 s，就以为它是复数，其实它是“数学”这门学科的名字。英文里像 mathematics（数学）、physics（物理）、politics（政治）这类以 -ics 结尾的学科名词，都是“表面复数、实际单数”，谓语必须用单数！另外，“数学是科学的语言”是一个客观真理，用一般现在时即可，不需要用完成时。\n【选项逐个排雷】A. is：单数、一般现在时，完美匹配学科名词与客观真理，正确；B. has been：虽然是单数，但现在完成时表示“到目前为止一直是”，不如一般现在时陈述客观真理地道；C. are：复数形式，错把学科名词当成了复数；D. have been：既是复数又是完成时，双重错误。",
+    "cheatTip": "学科名词ics结尾形复意单，客观真理用一般现在时，谓语直接选is。"
+  },
+  {
+    "id": "eng_2018_q04",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】We have been there for hundreds of times. 我们已经去过那里好几百次了。\n【白话点拨】这道题考的是数词 hundred（百）的固定用法。记住一条死规则：hundred、thousand、million 这几个大数词，如果前面有具体数字（比如 two, five），后面不能加 s，也不能加 of（如 two hundred）；如果前面没有具体数字，想表达“成百上千的、好几百的”这种模糊概数，就必须把 s 和 of 全部加上，固定写成 hundreds of。\n【选项逐个排雷】A. hundred of：缺了复数 s，不能这样搭配；B. hundreds：前面没有数词且后面直接接名词 times，缺少介词 of；C. hundreds of：表示“好几百的、成百上千的”，符合“好几百次”的语义与语法，正确；D. hundred：前面没有具体数字（如 a 或 one），不能直接用单数修饰复数名词 times。",
+    "cheatTip": "具体数字不加s也不加of，表示成百上千概数时，s和of必须成对出现。"
+  },
+  {
+    "id": "eng_2018_q05",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】By the time you get to New York, I shall have left for London. 等你到达纽约的时候，我就已经出发去伦敦了。\n【白话点拨】这道题考的是“将来完成时”。看到句首的时间状语“By the time + 从句”，就要立刻提高警惕！这里从句的动词 get 是一般现在时，这是英文“主将从现”的套路，表示“到将来你到达纽约的那个时候”。站在将来的那个时间点往回看，“出发去伦敦”这个动作到那时就已经完成了，所以主句必须用“将来完成时”，即 will/shall have + 过去分词。\n【选项逐个排雷】A. would be leaving：过去将来进行时，时态不对，且强调“正在离开”而非“已经离开”；B. am leaving：现在进行时表即将发生，无法体现“到某时间点为止已经完成”；C. have already left：现在完成时，指到现在为止已经离开，不能和“到将来你到达时”呼应；D. shall have left：将来完成时（第一人称 I 可用 shall 代替 will），准确表达“届时已经离开”，正确。",
+    "cheatTip": "看到By the time加一般现在时，主句直接锁定将来完成时will/shall have done。"
+  },
+  {
+    "id": "eng_2018_q06",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】If I had known the whole situation, I wouldn't have said it. 如果我当时知道全部情况，我就不会说那句话了。\n【白话点拨】这道题考的是“与过去事实相反的虚拟语气”。先看主句“I wouldn't have said it”，这是标准的“would + have done”结构，专门用来表达对过去事情的后悔（当时就不会说了）。既然主句是对过去虚拟，那前面 if 条件句的时态就得“往前退一步”，用过去完成时“had + 过去分词”（注：原卷选项 C 印刷时漏写了 known 末尾的 n 印成了 know，做题时认准 had 过去完成时结构即可）。\n【选项逐个排雷】A. If I should know：表示对将来万一发生的虚拟，和主句“对过去虚拟”不匹配；B. If I knew：一般过去时，用于“与现在事实相反”的虚拟，和主句 wouldn't have said 时态不对应；C. If I had know：采用过去完成时表示与过去事实相反的假设（原卷印刷微瑕，应为 known），与主句构成标准“前 had done，后 wouldn't have done”，正确；D. If I were to know：表示对将来的虚拟，时态不匹配。",
+    "cheatTip": "主句would have done表过去虚拟，if从句退一步用had done。"
+  },
+  {
+    "id": "eng_2018_q07",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】The master was very angry and had all the slaves brought before him. 主人非常生气，下令把所有的奴隶都带到他面前来。\n【白话点拨】这道题考的是使役动词的“have + 宾语 + 过去分词”结构。这里的 had 不是“有”，而是“叫/让（别人去做某事）”。宾语是 all the slaves（所有的奴隶），后面的动作是 bring（带来）。奴隶们不是自己走来，而是“被（卫兵）带到”主人面前，宾语和动作之间是被动关系！因此必须用过去分词 brought 作宾语补足语。\n【选项逐个排雷】A. to be brought：动词 have 表示“让某人/某物被……”时，后面不接 to be done 不定式；B. be brought：have sb. do sth. 用动词原形表主动，被动不能直接用 be done；C. brought：过去分词表被动，构成“have + 宾语 + done”，表示“让奴隶被带来”，正确；D. being brought：表示“正在被带”，不符合“下令叫人带过来”的动作结果含义。",
+    "cheatTip": "使役动词have遇被动，牢记have sth. done结构，表示让某事被做。"
+  },
+  {
+    "id": "eng_2018_q08",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Never before that night had I felt the extent of my own power. 在那一晚之前，我从未感受到过自己力量的极限。\n【白话点拨】这道题一箭双雕，同时考“部分倒装”和“过去完成时”。第一步看句首：Never（从不）是个否定词，只要否定词放在句首，后面的句子就必须“部分倒装”——也就是把助动词提前放到主语 I 前面，这样直接排除没倒装的 B 和 D。第二步看时间：before that night（在那一晚之前），“那一晚”本身已经是过去，“在那一晚之前”就是“过去的过去”，必须用过去完成时 had felt，把 had 提前就是 had I felt。\n【选项逐个排雷】A. had I felt：既满足了否定词放句首的部分倒装，又用了过去完成时体现“过去的过去”，正确；B. I felt：语序没有倒装，且一般过去时不如过去完成时准确；C. did I feel：虽然倒装了，但用一般过去时 did，不能体现“在过去那一晚之前”的先后关系；D. I had felt：时态对了，但语序没有倒装，直接淘汰。",
+    "cheatTip": "Never放句首必须部分倒装，before过去时间表过去的过去，用had提前。"
+  },
+  {
+    "id": "eng_2018_q09",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】He is determined to get a seat for the concert even if it means standing in a queue all night. 他下定决心要买到音乐会的座位，哪怕这意味着要排一整夜的队。\n【白话点拨】这道题考的是状语从句连词的词义与逻辑判断。读懂前后两句话的逻辑关系就能秒选：前半句说“他决心一定要弄到票”，后半句说“这意味着得通宵排队（是一件很辛苦的事）”。不管有多困难都要去办，这是典型的“让步关系”，中文意思就是“即使、哪怕”，对应的英文连词正是 even if。\n【选项逐个排雷】A. as if：意思是“好像、仿佛”，引导方式或表语从句，放在这里变成“好像要排一晚队”，逻辑不通；B. even if：意思是“即使、纵然”，引导让步状语从句，完美契合“就算通宵排队也要去”，正确；C. provided：意思是“假如、只要”，引导条件状语从句，意思反了（难道必须通宵排队他才想去？）；D. whatever：意思是“无论什么”，在句中要充当主语或宾语成分，而后面 it means... 成分已经完整，不需要它。",
+    "cheatTip": "前后句意是转折让步，“即使/哪怕”用even if，别和“好像”as if弄混。"
+  },
+  {
+    "id": "eng_2018_q10",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】I was very interested in all that he told me. 我对他告诉我的所有事情都非常感兴趣。\n【白话点拨】这道题考的是定语从句中先行词为不定代词 all 的特殊规则。介词 in 后面缺少宾语，意思是“他告诉我的所有事”。如果用先行词 all（所有事），后面接定语从句“he told me”（缺宾语）来修饰它时，记住一条铁律：当先行词是 all, everything, nothing 等不定代词时，定语从句的关系代词只能用 that，绝不能用 which！同时，what 本身相当于“all that”，不能再和 all 连在一起写。\n【选项逐个排雷】A. all that：all 作介词 in 的宾语，that 引导定语从句修饰不定代词 all 并作 told 的宾语，完全正确；B. all which：先行词是不定代词 all 时，不能用 which 引导定语从句；C. all what：what 不能引导定语从句，而且 what 就等于 all that，加上 all 就重复了；D. that：如果只填 that，前面没有先行词，介词 in 后面一般不能直接跟 that 引导的宾语从句（in that 意为“因为”，不合句意）。",
+    "cheatTip": "先行词是不定代词all，定语从句关系词只认that，坚决不用which和what。"
+  },
+  {
+    "id": "eng_2018_q11",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Only under special circumstances are freshmen permitted to take make-up tests. 只有在特殊情况下，新生才被允许参加补考。\n【白话点拨】这道题考的是“Only + 状语”放句首引发的部分倒装。记住一个高频考点：只要“Only + 介词短语/副词/状语从句”抢占了句首的位置，后面的主句就必须部分倒装！所谓部分倒装，不是把整个谓语全搬到前面，而是只把“助动词、情态动词或 be 动词”提到主语前面，剩下的动词原形或分词老老实实待在主语后面。主句本来是 freshmen are permitted，把 are 提到 freshmen 前面就对了。\n【选项逐个排雷】A. are freshmen permitted：只把 be 动词 are 提前到主语 freshmen 前面，属于标准的部分倒装，正确；B. freshmen are permitted：正常陈述语序，没有倒装，错；C. permitted are freshmen：把过去分词和 be 动词一起乱倒装了，语序错误；D. are permitted freshmen：把整个谓语 are permitted 全倒装到了主语前面（完全倒装），不符合 Only 倒装规则。",
+    "cheatTip": "Only加状语放句首，主句要部分倒装：把be/助动词/情态动词提到主语前。"
+  },
+  {
+    "id": "eng_2018_q12",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】What a lovely party! It's worth remembering all my life. 多棒的聚会啊！它值得我铭记一生。\n【白话点拨】这道题考的是高频固定搭配“be worth doing”（值得做某事）。这个短语是专升本最爱考的“主动形式表被动含义”的典型代表！虽然中文理解起来是“聚会值得被铭记”，但在英语语法里，worth 后面必须直接跟动词的 -ing 形式（动名词），既不能用不定式 to do，也绝对不能用被动形式 being done。\n【选项逐个排雷】A. remembering：符合“be worth + doing”固定搭配，主动形式表被动意义，正确；B. to remember：worth 后面不能接动词不定式 to do（只有 worthy 才用 be worthy to be done）；C. to be remembered：同上，worth 不接不定式；D. being remembered：worth 后面习惯用主动形式的动名词表被动，不能写成被动形式 being done。",
+    "cheatTip": "be worth doing是铁搭配，用主动形式表被动意义，千万别选being done。"
+  },
+  {
+    "id": "eng_2018_q13",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】She ran back to the kitchen, eggs held carefully in her hands. 她跑回厨房，手里小心翼翼地捧着鸡蛋。\n【白话点拨】这道题考的是“独立主格结构”。仔细看句型：逗号前面“She ran back to the kitchen”已经是一个完整的主谓句，逗号后面没有任何连词（没有 and，也没有 with），所以后面的空格绝对不能再填谓语动词，否则就犯了“一句话里两个谓语”的大忌！逗号后面是一个独立主格结构作伴随状语，eggs 是逻辑主语，鸡蛋和“握/捧在手里(hold)”之间是被动关系（鸡蛋被捧在手里），因此要用过去分词 held。\n【选项逐个排雷】A. to be held：不定式表将来“将要被拿”，不符合“一边跑回厨房一边捧着”的伴随状态；B. held：过去分词表被动和伴随状态，“鸡蛋被小心捧在手里”，正确；C. was held：这是谓语动词形式，逗号前后没有连词不能直接再跟谓语；D. holding：现在分词表主动，难道鸡蛋长手了去“拿”别人吗？主被动关系搞反了。",
+    "cheatTip": "逗号前后无连词不能用谓语，eggs被握在手里表被动，独立主格选done。"
+  },
+  {
+    "id": "eng_2018_q14",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】It's necessary that he return the dictionary immediately. 他很有必要立刻归还这本词典。\n【白话点拨】这道题考的是“虚拟语气”的固定句型。当你看到“It is + 形容词（necessary 必要的 / important 重要的 / essential 必不可少的 / natural 自然的 / strange 奇怪的）+ that 从句”时，要马上反应过来：that 里面的从句要用虚拟语气！规则非常简单粗暴：不管主语是不是第三人称单数（这里主语是 he），不管前面是什么时态，从句里的谓语一律用“should + 动词原形”，而且 should 通常省略，直接裸奔一个动词原形 return！\n【选项逐个排雷】A. that he will return：加了 will 是将来时陈述语气，不符合虚拟语气要求；B. that he returned：过去式，不符合该句型的虚拟要求；C. that he return：省略了 should，直接使用动词原形 return，完美符合“It is necessary that + 主语 + (should) do”句型，正确；D. that he has returned：现在完成时，不符合虚拟语气规则。",
+    "cheatTip": "It is necessary that句型考虚拟，从句动词直接用原形，不加s也不加will。"
+  },
+  {
+    "id": "eng_2018_q15",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】The boy whom you lent the bike to was hit by a car. 你把自行车借给他的那个男孩被车撞了。\n【白话点拨】遇到这种长句子别慌，先用“剥洋葱法”删掉修饰语！“whom you lent the bike to”是一个定语从句，专门用来修饰前面的 The boy（那个男孩）。把从句先捂住不看，主句其实就是“The boy ______ by a car.”。主句缺少核心谓语动词！男孩是“被车撞”，要用被动语态；再看前面借车用的动词 lent 是过去式，说明事情发生在过去，所以用一般过去时的被动语态 was hit。\n【选项逐个排雷】A. hit：如果是过去式主动语态，意思变成“男孩撞了车”，后面又有 by a car，主被动搞反了；B. be hit：动词原形不能直接作主句谓语，前面没有情态动词或助动词；C. having been hit：是非谓语动词形式，放进去整个主句就没有谓语动词了；D. was hit：一般过去时的被动语态，既作主句谓语，又与前面 lent 的过去时间一致，正确。",
+    "cheatTip": "先剥离定语从句找主句主语，男孩被撞选被动，结合过去时态锁定was hit。"
+  },
+  {
+    "id": "eng_2018_q16",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】He will not be at the picnic, much to my disappointment. 他不会来参加野餐了，这让我非常失望。\n【白话点拨】这道题考的是“程度副词与介词短语的固定搭配”。英文里想表达“令某人非常……的是”，有一个高频满分公式：“much to one's + 情感名词”（如 much to my surprise 令我大吃一惊的是，much to my disappointment 令我大失所望的是）。这里的 much 用作副词，专门加强介词短语“to my disappointment”的程度，记住固定用 much 即可。\n【选项逐个排雷】A. much：固定搭配“much to one's disappointment”，意为“令某人非常失望的是”，正确；B. more：比较级，句中没有和谁比较，不能说 more to my disappointment；C. too much：通常修饰动词或作名词/形容词修饰不可数名词，“too much to my...”不地道且常含“太过了”之意，标准搭配不用它；D. much more：意为“多得多”，同样用于比较语境，不符合固定搭配。",
+    "cheatTip": "much to one's + 情感名词是固定搭配，表示“令某人非常……的是”。"
+  },
+  {
+    "id": "eng_2018_q17",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】In Britain, the best season of the year is probably late spring. 在英国，一年中最好的季节大概是晚春。\n【白话点拨】这道题考的是形容词词义辨析与常见时间搭配。英文里表达季节或月份的“早期/初”用 early（比如 early spring 早春），表达“晚期/末”就用原级形容词 late（比如 late spring 晚春、late autumn 深秋）。这几个长相相似的 l 开头词经常混在一起出题，一定要按词义区分清楚。\n【选项逐个排雷】A. later：late 的比较级，意为“更晚的、后来的”，这里没有作比较，不能说“更晚的春天”；B. last：意为“最后的、上一个”，last spring 指“去年春天”，不是“晚春”；C. latest：late 的最高级，意为“最新的、最迟的”，常说 the latest news（最新消息），不和季节连用；D. late：形容词原级，表示“末期的、晚期的”，late spring 为地道固定表达“晚春”，正确。",
+    "cheatTip": "late加季节表示“晚/末期”，late spring就是晚春，别错选比较级later。"
+  },
+  {
+    "id": "eng_2018_q18",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】This is such a wonderful party! 这真是一个棒极了的派对！\n【白话点拨】这道题考的是“such”与“so”的核心区别，是专升本必背基础点。记住口诀：“名用 such，形用 so”！空格后面是一个带形容词的单数可数名词短语“wonderful party”（精彩派对），中心词是名词 party。用 such 时，不定冠词 a 要放在 such 后面，构成“such + a/an + 形容词 + 单数可数名词”，即 such a wonderful party；如果非要用 so，就必须把形容词提到前面，写成 so wonderful a party。\n【选项逐个排雷】A. so a：语序完全错误，so 后面必须直接跟形容词，不能直接跟冠词 a；B. such a：完美符合“such + a + 形容词 + 单数可数名词”结构，正确；C. such：party 是单数可数名词，前面不能缺少不定冠词 a；D. so：首先 so 不能直接修饰名词短语，其次还缺了冠词 a。",
+    "cheatTip": "牢记such a + 形 + 单数名词，so + 形 + a + 单数名词，位置别放反。"
+  },
+  {
+    "id": "eng_2018_q19",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】I can hardly imagine spending so much money on a coat like that. 我简直无法想象花这么多钱买那样一件外套。\n【白话点拨】这道题考的是“只接动名词（doing）作宾语的动词搭配”。有些英语动词非常挑食，后面不能跟 to do，只能跟 doing，imagine（想象）就是其中最常考的一个！“想象做某事”固定写成 imagine doing sth.，所以直接选 spending 就搞定了。同类的还有 enjoy, finish, mind, practice, avoid 等。\n【选项逐个排雷】A. spending：动名词形式，符合“imagine doing sth.”固定搭配，正确；B. spend：动词原形，imagine 不是使役动词或情态动词，后面不能直接跟动词原形；C. to spend：动词不定式，imagine 后面不接 to do 作宾语；D. spent：过去分词或过去式，此处需要动名词作 imagine 的宾语，不合语法。",
+    "cheatTip": "imagine后面只接doing作宾语，遇到想象做某事直接选动词ing形式。"
+  },
+  {
+    "id": "eng_2018_q20",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】We have to take a taxi so that we can arrive at the airport earlier. 我们得打辆出租车，以便能早点到达机场。\n【白话点拨】这道题考的是“目的状语从句连词与不定式短语的区分”。做题先看空格后面接了什么：后面是“we can arrive at the airport earlier”，既有主语 we，又有谓语 can arrive，是一个完整的句子！既然接的是完整句子，就必须选“连词”来引导从句，排除只能接动词原形的短语。再结合句意，“打车”是为了“早点到机场”，表目的，所以选 so that（以便、为了）。\n【选项逐个排雷】A. as soon as：意思是“一……就……”，引导时间状语从句，放进句中意思不对（不可能“一早到就得打车”）；B. in order to：虽然意思也是“为了”，但它后面只能直接加动词原形（如 in order to arrive），不能接带主语 we 的完整句子；C. so as to：同样只能加动词原形，不能加完整句子；D. so that：引导目的状语从句，后面接完整句子且常含有 can/could/may 等情态动词，完全符合，正确。",
+    "cheatTip": "so that后接完整句子表目的，in order to和so as to后只接动词原形。"
+  }
+]

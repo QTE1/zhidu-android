@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2016_q21",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】She insisted that the seats in the theater be booked in advance to insure a better view. 她坚持要求提前预订剧院的座位，以确保有更好的观演视野。\n【白话点拨】这道题考的是“虚拟语气 + 被动语态”。动词 insist 在这里表示“坚持要求”，后面跟 that 引导的宾语从句时，从句谓语要用“should + 动词原形”，且 should 经常省略。同时，从句主语 the seats（座位）是“被预订”，所以要用被动语态 be booked（省略了 should）。另外要注意，insist 如果表示“坚持说某个事实”（比如坚持说自己没偷东西），就不用虚拟语气，按正常时态走。\n【选项逐个排雷】A. booked 是过去式主动语态，既没有体现虚拟语气，座位也不能自己预订自己；B. (should) be booked 符合“坚持要求”的虚拟语气和被动语态，正确；C. arc booked（原卷疑似 are booked 印错）是一般现在时被动，不符合 insist 表“要求”时的虚拟语气规则；D. were to book 表示过去将来或主动意图，同样不符合虚拟语态和被动关系。",
+    "cheatTip": "一坚持二命令四建议，从句用should加原形，座位被动用be done"
+  },
+  {
+    "id": "eng_2016_q22",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】We are sometimes guilty of selfishness in our lives, though we are mostly generous in personality. 虽然我们性格大多很慷慨，但在生活中偶尔也会犯自私的毛病（对自己的自私感到内疚）。\n【白话点拨】这道题考形容词和介词 of 的固定搭配，同时结合前后转折逻辑解题。空格后是介词 of 和名词 selfishness（自私），固定搭配 be guilty of... 意思是“犯有……过错；对……感到愧疚”。后半句用 though（虽然）引出对比“mostly generous（大多很慷慨）”，所以前半句应表达“偶尔也会有点自私的毛病”。\n【选项逐个排雷】A. miserable 意为“悲惨的、痛苦的”，不与 of 搭配表示犯有某种缺点；B. greedy 意为“贪婪的”，常与 for 搭配（be greedy for 渴望……），不与 of 连用；C. guilty 意为“内疚的、有过失的”，be guilty of selfishness 固定搭配且逻辑通顺，正确；D. sorry 意为“抱歉的、难过的”，通常用 be sorry for/about sth.，不用 of。",
+    "cheatTip": "be guilty of对……感到内疚或犯有……毛病，后接名词或动名词"
+  },
+  {
+    "id": "eng_2016_q23",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】The teacher doesn't allow his students to cheat on the exam. 老师不允许他的学生在考试中作弊。\n【白话点拨】这道题考非谓语动词的固定用法。动词 allow（允许）有两种常见结构：如果后面直接跟动作，没人称在中间，要用 allow doing sth.（允许做某事）；如果中间插了“某人”，就要用 allow sb. to do sth.（允许某人做某事）。本题空格前有 his students（他的学生），属于“有人在中间”，所以必须选不定式 to cheat。\n【选项逐个排雷】A. cheated 是过去分词或过去式，不能接在 allow sb. 后面表示“允许某人做某事”；B. cheating 是动名词，只能用在 allow 后没有宾语人称时（即 allow cheating），这里中间有 his students，不能直接用；C. cheat 是动词原形，allow 不是使役动词，不能接不带 to 的原形；D. to cheat 符合 allow sb. to do sth. 结构，正确。",
+    "cheatTip": "allow后面无人加doing，有人在中间必须跟to do"
+  },
+  {
+    "id": "eng_2016_q24",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】There is a lot of evidence that to(o) much stress is partly responsible for the disease. 有大量证据表明，过大的压力在一定程度上是导致这种疾病的原因。（注：原卷题干中 to much 为 too much 的拼写笔误）\n【白话点拨】这道题考名词性从句中的“同位语从句”。看空前的抽象名词 evidence（证据），再看空后的句子“压力过大在一定程度上导致了这种疾病”，句子成分非常完整（主语、系动词、表语全齐），它的作用就是把“证据到底是什么内容”具体解释出来，这就是同位语从句。因为从句什么成分都不缺，只需要一个没有具体意思的连接词把两句话连起来，所以只能选 that。\n【选项逐个排雷】A. what 引导从句时必须在从句里充当主语或宾语等成分，而空后句子已经完整，且 what 不能引导同位语从句；B. which 引导定语从句时也要在从句里充当主语或宾语，空后句子不缺成分，故排除；C. As 通常引导非限制性定语从句或状语从句，不能接在抽象名词后引导同位语从句；D. that 只起连接作用，不作成分，专用于引导成分完整的同位语从句，正确。",
+    "cheatTip": "抽象名词后接完整句解释内容叫同位语从句，不缺成分只选that"
+  },
+  {
+    "id": "eng_2016_q25",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】“Now that everyone's here,” she said, “let's begin to discuss the solution to the problems we have found.” “既然大家都到齐了，”她说，“那我们就开始讨论已经发现的这些问题的解决办法吧。”\n【白话点拨】这道题考四个由 far/now 构成的常见高频短语辨析。前半句说“大家都到齐了”，后半句说“咱们开始讨论吧”，前后是明显的因果顺承关系，表示“既然……”。Now that 在英语里专门用来引出大家已经知道的事实或原因，意思是“既然”，后面接原因状语从句。\n【选项逐个排雷】A. As far as 意为“就……而言；远至”（如 as far as I know 就我所知），不符合“既然大家都到了”的因果语境；B. Now that 意为“既然”，相当于 since，完美连接前半句已知前提和后半句的提议，正确；C. So far 意为“到目前为止”，常作时间状语且与现在完成时连用，不能直接这样引导原因状语从句；D. By far 意为“到目前为止；……得多”，常用来修饰形容词比较级或最高级，放句首无法连接主从句。",
+    "cheatTip": "now that译为“既然”表原因，so far到目前为止，by far最"
+  },
+  {
+    "id": "eng_2016_q26",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Most computer users are under threat from computer viruses. 大多数电脑用户都处于电脑病毒的威胁之下。\n【白话点拨】这道题考介词固定搭配。英语里表达“处于某种状态、压力、控制或威胁之下”，习惯用介词 under（在……之下）。be under threat (from...) 就是专升本高频固定搭配，意思是“受到（来自……的）威胁”。平时还可以顺带记住 under pressure（在压力下）、under control（在控制中）。\n【选项逐个排雷】A. within 意为“在……范围之内”（如时间或空间之内），不与 threat 搭配；B. upon 意为“在……之上”（相当于 on），没有 upon threat 的表达；C. towards 意为“朝向、对于”，多表方向或态度，不用于表示遭受威胁的状态；D. under 与 threat 构成固定搭配 under threat，表示“处于威胁之下”，正确。",
+    "cheatTip": "在……威胁/压力/控制之下，介词固定用under：under threat"
+  },
+  {
+    "id": "eng_2016_q27",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】No matter how smart a businessman is, it's impossible that he has never lost money. 无论一个商人有多聪明，他都不可能从来没有赔过钱。\n【白话点拨】这道题考让步状语从句的固定语序。记住这个铁律：当 no matter how（或者 however）表示“无论多么……”引导让步状语从句时，how 后面必须立刻紧跟它所修饰的“形容词或副词”，然后再接正常语序的“主语 + 谓语”（不能倒装，也就是说 be 动词 is 必须老老实实待在主语后面）。套进公式就是：No matter how + smart（形容词）+ a businessman（主语）+ is（谓语）。\n【选项逐个排雷】A. a businessman smart is 词序混乱，没有把 smart 紧贴在 how 后面；B. a businessman is smart 没有把形容词 smart 提到 how 后面，结构错误；C. smart is a businessman 把 is 提到了主语前面，变成了疑问句倒装语序，而从句必须用陈述语序；D. smart a businessman is 严格符合“No matter how + 形容词 + 主语 + 谓语”的规则，正确。",
+    "cheatTip": "no matter how后必须紧跟形容词或副词，再接主语加谓语陈述语序"
+  },
+  {
+    "id": "eng_2016_q28",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】David told the truth on purpose to annoy her, and she was angry for being betrayed by her good friend. 大卫故意说出真相来惹恼她，而她因为被好友背叛而非常生气。\n【白话点拨】这道题考介词短语词义辨析。看句意，后半句有 to annoy her（为了惹恼她）和 she was angry（她很生气），说明大卫说出真相不是无心的，而是“故意地”。四个选项里，on purpose 就是“故意地、有意地”的意思，代入句中逻辑完全严丝合缝。\n【选项逐个排雷】A. on purpose 意为“故意地、有意地”，与“为了惹恼她”完全呼应，正确；B. in need 意为“在困难中、需要帮助的”，带入后语义不通；C. in detail 意为“详细地”，虽然能修饰“说出真相”，但和“故意惹恼她”及被背叛的愤怒感搭配不如 on purpose 贴切，原卷语境明显强调主观故意；D. at all 意为“根本、丝毫”，通常只用在否定句、疑问句或条件句中加强语气（如 not at all），不能放肯定句中这么用。",
+    "cheatTip": "on purpose故意地，in need在困难中，in detail详细地"
+  },
+  {
+    "id": "eng_2016_q29",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The classroom is quite clean except for some waste paper on the floor. 除了地板上有一些废纸之外，这间教室相当干净。\n【白话点拨】这道题考“除了……”这一组高频介词的区分。很多人分不清 except 和 except for，其实超简单：如果前后是同类东西（比如“除了张三之外，大家都来了”，张三和大家都是人），用 except；如果前面先给了一个整体评价（教室很干净），后面指出美中不足的一个小瑕疵（地上有废纸，教室和废纸不是同一类东西），就必须用 except for。\n【选项逐个排雷】A. except for 用于在肯定整体之后对局部小细节做扣分修正，且前后不是同类事物，完全符合句意，正确；B. besides 意为“除……之外（还有）”，表示做加法，说成“教室很干净，另外还有废纸”逻辑矛盾；C. except 用于从整体中剔除同类事物（如 all the students except Tom），不用于修正整体评价中的细节瑕疵；D. without 意为“没有”，说成“没有地板上的废纸教室很干净”不符合日常表达逻辑，且如果没废纸就不存在需要补充说明的情况。",
+    "cheatTip": "整体评价带个小瑕疵、前后不同类用except for；同类排除用except"
+  },
+  {
+    "id": "eng_2016_q30",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The bad weather set back the building program by several weeks. 恶劣的天气使建筑工程推迟了好几个星期。\n【白话点拨】这道题考常用动词短语辨析。主语是“坏天气”，宾语是“建筑工程”，后面还有时间幅度“by several weeks（好几个星期）”。坏天气肯定会对工程进度造成拖延或阻碍，表示“推迟、延误、使受挫”的固定短语是 set back。\n【选项逐个排雷】A. went on 意为“继续”，坏天气不可能让建筑工程“继续”几周；B. put on 意为“穿上；上演；增加（体重）”，不能用来推迟工程；C. set back 意为“推迟、延误、使受挫”，坏天气把工期往后推了几周，意思完全契合，正确；D. built up 意为“建立、增进、积累”，与恶劣天气造成的负面影响相反。",
+    "cheatTip": "set back表“推迟、延误、使受挫”，常和工期、计划、进度连用"
+  },
+  {
+    "id": "eng_2016_q31",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】They naturally hope that their choice of the play will be popular with the school and parents. 他们自然希望自己挑选的这部戏剧能受到学校和家长们的欢迎。\n【白话点拨】这道题考形容词和介词的固定搭配。很多同学会纠结“受欢迎”不是也可以用 welcome 吗？注意看空格后面的介词是 with！在英语里，“受某人欢迎”如果搭配介词 with，固定只能用 be popular with sb.；而如果用 welcome，后面习惯接介词 to（be welcome to sb.），所以看到 with 就直接锁定 popular。\n【选项逐个排雷】A. pleasing 意为“令人愉快的”，通常搭配介词 to（be pleasing to sb.），不与 with 搭配；B. welcome 意为“受欢迎的”，通常搭配介词 to（be welcome to sb.），不接 with；C. kind 意为“善良的、友好的”，常搭配 to（be kind to sb.），且剧目不能说“善良”；D. popular 构成固定搭配 be popular with...（受……欢迎），搭配和语义都正确。",
+    "cheatTip": "看到空后有介词with，表达“受……欢迎”直接秒选be popular with"
+  },
+  {
+    "id": "eng_2016_q32",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】These two pictures are so similar that it's very difficult to tell them apart. 这两幅画如此相似，以至于很难把它们区分开来。\n【白话点拨】这道题考形容词词义辨析。做题关键在后半句的 tell them apart（把它们区分开）。既然两幅画“很难区分开”，说明它们长得非常像，即“相似的（similar）”。另外可以记住固定搭配 be similar to（与……相似）。\n【选项逐个排雷】A. exact 意为“精确的、准确的”，通常修饰时间、数字、描述等，不说两幅画“是精确的”；B. familiar 意为“熟悉的”，常说某人对某物熟悉（be familiar with）或某物对某人来说熟悉（be familiar to），不能表示两张画彼此长得像；C. likely 意为“可能的”，常用于 sb./sth. is likely to do（某人/某物可能做某事），修饰人或物不表示“相似”；D. similar 意为“相似的、相像的”，正好导致“很难区分”，正确。",
+    "cheatTip": "difficult to tell apart（很难区分）提示前文必选similar（相似的）"
+  },
+  {
+    "id": "eng_2016_q33",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】These tickets for the performance are available until the end of the month. 这场演出的门票在月底前都可以买到（一直有效）。\n【白话点拨】这道题考四个长相很像、都是 a 开头且以 -able 结尾的形容词词义辨析。主语是“演出的门票”，时间是“直到月底”，表达门票“可买到、可用、有效”，专升本最爱考的词就是 available。\n【选项逐个排雷】A. acceptable 意为“可接受的”（如条件、提议让人满意），一般不用来形容演出票直到月底有效；B. available 意为“可获得的、可用的、有效的”，用来指门票有售或在某日期前有效非常地道，正确；C. advisable 意为“明智的、可取的”，常用于 It is advisable to do sth.（做某事是明智的），不能形容门票；D. applicable 意为“适用的、适合应用的”（如规则、法律适用于某情况），常与 to 搭配，不形容门票有效。",
+    "cheatTip": "available表“可获得的、可用的、有效的”，门票或资源语境超高频"
+  },
+  {
+    "id": "eng_2016_q34",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Please turn off the water tap when you have finished your washing. 洗完东西后请把水龙头关掉。\n【白话点拨】这道题考由 turn 构成的常见动词短语辨析。看语境：the water tap 是“水龙头”，when you have finished your washing 是“当你洗完东西的时候”。生活常识告诉我们，洗完了当然要把水龙头“关掉”，对应的短语就是 turn off。\n【选项逐个排雷】A. turn on 意为“打开（水龙头、灯、电器等）”，洗完之后不应该打开水龙头；B. turn off 意为“关掉（水龙头、灯、电器等）”，符合生活常识和句意，正确；C. turn out 意为“结果是、证明是；生产”，不能接水龙头表示关闭；D. turn over 意为“翻转、移交”，与开关水龙头无关。",
+    "cheatTip": "turn on打开，turn off关掉，turn out结果是，turn over翻转"
+  },
+  {
+    "id": "eng_2016_q35",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Don't associate with bad boys or your whole life will be ruined. 不要和坏孩子来往，否则你的一生都会被毁掉。\n【白话点拨】这道题考特殊句型：“祈使句 + and / or + 一般将来时陈述句”。这是一个专门给别人提建议或警告的固定套路：如果前半句做到了后面会有“好结果”，中间就用 and（翻译成“那么就会……”）；如果前半句不照做后面会出现“坏后果”，中间就用 or（翻译成“否则、要不然就会……”）。这里“毁掉一生”显然是不听劝的坏后果，所以用 or。\n【选项逐个排雷】A. or 意为“否则、要不然”，连接否定祈使句与后面发生的坏结果，正确；B. but 意为“但是”，不能直接用于“祈使句 + 连词 + 将来时”表警告的固定结构；C. and 意为“那么、和”，如果用 and 就变成“别跟坏孩子来往，那么你的一生就会被毁掉”，逻辑正好说反了；D. so that 意为“以便、为了”，引导目的状语从句，总不能说“别跟坏孩子玩是为了毁掉一生”。",
+    "cheatTip": "祈使句后接will句，好结果用and（那么），坏后果用or（否则）"
+  },
+  {
+    "id": "eng_2016_q36",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】I shall have a companion in the house after all these lonely years. 经历了这么多孤独寂寞的岁月之后，我家里终于要有个伴儿了。\n【白话点拨】这道题考近义词 alone 和 lonely 的核心区别，非常经典！记住两点就行：第一，词义上，alone 只表示客观数量上“单独一个人”，不带感情色彩；lonely 表示内心情感上“孤独的、寂寞的”。第二，位置上，alone 只能放在 be 动词或实义动词后面（如 I am alone / live alone），绝对不能直接放在名词前面修饰名词；而 lonely 可以直接放在名词前面作定语，比如这里的 lonely years（孤独的岁月）。\n【选项逐个排雷】A. alone 不能放在名词 years 前面作前置定语，只能作表语或副词；B. lonely 意为“孤独的、寂寞的”，既符合“一直没伴儿”的情感色彩，又能直接放在名词 years 前作定语，正确；C. single 意为“单个的、单身的”，通常指人“未婚单身”或数量“单一的”，很少用来形容多年岁月；D. simple 意为“简单的、朴素的”，与前文“终于有了同伴（a companion）”形成不了对比。",
+    "cheatTip": "alone只作表语（放be后表独自），lonely可修饰名词（表孤独寂寞）"
+  },
+  {
+    "id": "eng_2016_q37",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】You would have got scholarship if you had had higher score in the examination. 如果你当时在考试中取得了更高的分数，你原本就能拿到奖学金了。\n【白话点拨】这道题考 if 条件句的“虚拟语气”（与过去事实相反）。做这类题只看两个半句的动词搭配公式：先看 if 从句，里面用的是 had had（即“had + 过去分词”），这说明是在假设“过去原本没考高分，假如当时考高分了”。既然从句虚拟的是过去，主句就必须套用固定公式“would / could / should / might + have + 过去分词”。对照选项，只有 B 项的 would have got 完美符合公式。\n【选项逐个排雷】A. must have got 表示对过去事情的肯定猜测（“当时一定拿到了”），不能用于虚拟语气的结果主句；B. would have got 符合“对过去情况虚拟”的主句标准公式（would + have + 过去分词），正确；C. should get 是现在时态，没有加 have done，不能对应对过去的虚拟；D. had got 是过去完成时，这是 if 从句该用的形式，主句不能直接用 had done。",
+    "cheatTip": "if从句用had done虚拟过去，主句对应秒选would have done"
+  },
+  {
+    "id": "eng_2016_q38",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The bank has established branches in many big cities in the world. 这家银行已经在世界上许多大城市设立了分行。\n【白话点拨】这道题考名词词义辨析及“熟词僻义”。很多同学只背过 branch 的意思是“树枝”，其实在公司、银行、商店等商业语境中，branch 最常考的意思是“分支机构、分行、分店”。主语是 The bank（银行），动词是 established（建立、设立），在世界各地大城市设立的当然是“分行（branches）”。\n【选项逐个排雷】A. parts 意为“部分、零件”，银行在各地设立机构不说“部分”；B. twigs 意为“小树枝、嫩枝”，只指树上的细枝，没有“分行”的意思；C. benches 意为“长凳、工作台”，与银行设立网点毫无关系；D. branches 本义为“树枝”，引申为机构或银行的“分行、分部”，完全符合句意，正确。",
+    "cheatTip": "branch本义树枝，在银行或公司语境下考熟词僻义“分支机构、分行”"
+  },
+  {
+    "id": "eng_2016_q39",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】While studying abroad, he financially depended on his wife. 在国外留学期间，他在经济上依靠他的妻子。\n【白话点拨】这道题考动词与介词的固定搭配，属于必拿送分题。depend 意为“依靠、依赖、取决于”，它后面固定只能接介词 on 或者 upon，构成短语 depend on sb./sth.（依靠某人/取决于某事）。这里前面插了个副词 financially（经济上），依然不影响 depend 和 on 的搭配关系。\n【选项逐个排雷】A. on 与 depend 构成固定搭配 depend on，表示“依靠、依赖”，正确；B. of 不能跟在 depend 后面表示依靠；C. to 不能与 depend 搭配；D. from 不能与 depend 搭配。",
+    "cheatTip": "看到depend后面选介词，固定搭配闭眼选depend on（依靠/取决于）"
+  },
+  {
+    "id": "eng_2016_q40",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Only in this way can you talk him out of the plan. 只有用这种方式，你才能劝说他放弃这个计划。\n【白话点拨】这道题考的是“部分倒装”必考句型：当“Only + 状语（副词、介词短语或状语从句）”放在整个句子开头做强调时，后面的主句必须发生部分倒装——也就是把情态动词（如 can）、助动词（如 do/did/have）或者 be 动词提到主语前面，有点像一般疑问句的语序。本题句首是 Only in this way（只有用这种方式），所以后面要把 can 提到主语 you 前面，变成 can you talk him...。另外顺带记住短语 talk sb. out of sth. 意为“劝说某人放弃某事”。\n【选项逐个排雷】A. you can talk him 没有把情态动词 can 提到主语 you 前面，缺少部分倒装，错；B. can you talk him 正确把情态动词 can 提到了主语 you 之前，且动宾结构 talk him out of 语序正确，选 B；C. him you can talk 把宾语 him 乱提到了最前面，且未倒装；D. him can you talk 同样错误地把宾语 him 放在了动词前面。",
+    "cheatTip": "Only加状语放句首，后面主句要部分倒装（情态或助动词提主语前）"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "eng_2020_q91",
+    "routineId": "eng_ec_tense_voice",
+    "analysis": "【整句翻译】下周学校礼堂将举办一场关于中国历史的讲座。\n【错因拆解】(C) will give -> will be given。这里主语是“一场讲座（A talk）”，讲座自己不会开口“举办/作报告”，而是“被别人举办”，所以主语和动作 give 之间是被动关系。又因为句尾有 next week（下周），表示还没发生的事，要用一般将来时的被动语态，结构是 will be + 过去分词（give 的过去分词是 given）。原句写成 will give 成了“讲座主动去给”，逻辑反了。\n【同类搭配与口诀】常见同考点表达：give a talk（作报告）变被动是 a talk is/will be given；hold a meeting（开会）变被动是 a meeting is/will be held。记住：看到物作主语，先问一句“它能自己做吗？”，不能就用被动 be + 过去分词。",
+    "cheatTip": "物作主语先辨主被动，演讲只能被举办，一般将来时被动直接套用 will be + 过去分词。"
+  },
+  {
+    "id": "eng_2020_q92",
+    "routineId": "eng_ec_pronoun_noun",
+    "analysis": "【整句翻译】我们来这所大学学习已经半年了。\n【错因拆解】(A) That -> It。英语里表达“做某事已经有多长时间了”，有一个铁打的固定句型：It has been + 一段时间 + since + 一般过去时的从句（也可以说 It is + 一段时间 + since 从句）。这里的 It 叫形式主语，专门用来占坑引出后面的时间长度，不能换成指示代词 That 或 This。\n【同类搭配与口诀】易混对比：It is / has been + 时间段 + since + 过去式（自从……已经多久了）；It will be + 时间段 + before + 一般现在时（要过多久才……）。口诀：时间段加 since，开头只认 It。",
+    "cheatTip": "看到“时间段 + since 从句”，句首形式主语只能用 It，不能用 That 或 This 来替代。"
+  },
+  {
+    "id": "eng_2020_q93",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】我叔叔说，他不记得前天读过这篇文章了。\n【错因拆解】(C) to read -> reading。动词 remember 后面接 to do 和接 doing 意思完全不同：remember to do sth. 表示“记得要去做某事”（事情还没做）；remember doing sth. 表示“记得曾经做过某事”（事情已经发生过）。句尾明确给了时间状语 the day before yesterday（前天），说明“读文章”是已经发生过的动作，所以必须把 to read 改成动名词 reading。\n【同类搭配与口诀】同类“一词两态”高频词对照：forget to do（忘记要去做，没做）vs. forget doing（忘记曾做过，做了但忘了）；regret to do（遗憾要去做）vs. regret doing（后悔做过）。口诀：to do 表未做，doing 表已做。",
+    "cheatTip": "remember 接 to do 表未做，接 doing 表已做；看到“前天”表过去，果断选 doing。"
+  },
+  {
+    "id": "eng_2020_q94",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】我爷爷受邀参加的那个聚会非常令人愉快。\n【错因拆解】(A) by which -> to which。两个逗号之间是非限制性定语从句，先行词是前面的 The party（聚会），关系词 which 指代的正是 the party。很多同学看到后面有被动语态 was invited，就顺手用介词 by，其实完全错了！被动句里“by + 人”表示“被某人邀请”，而“邀请某人去某个聚会”的固定搭配是 invite sb. to the party，把介词提前到 which 前面，就必须保留原搭配里的介词 to，写成 to which。\n【同类搭配与口诀】常见“介词 + which”定语从句易混搭配：look forward to -> to which（盼望）；depend on -> on which（依赖）；be famous for -> for which（因……闻名）。口诀：介词加 which 别乱猜，先把动词搭配还原回来！",
+    "cheatTip": "“介词+which”定语从句先还原动词搭配，invite sb. to 某地决定介词必须用 to 不用 by。"
+  },
+  {
+    "id": "eng_2020_q95",
+    "routineId": "eng_ec_conj_parallel",
+    "analysis": "【整句翻译】她不仅抱怨食物，而且还拒绝付钱。\n【错因拆解】(A) she complained -> did she complain。英语有一条硬规则：含有否定或半否定意义的词（如 Not only、Never、Seldom、Hardly 等）放在句首时，后面的句子要使用“部分倒装”，也就是把助动词（do/does/did）、be 动词或情态动词提到主语前面。Not only ... (but) also ... 连接两个分句且 Not only 放句首时，遵循“前倒后不倒”原则——前面那半句要倒装。看后半句的 refused 是过去时，说明这是过去发生的事，所以要把过去式助动词 did 提到主语 she 前面，原来动词 complained 退回原形 complain。\n【同类搭配与口诀】常见句首倒装词对照：Not only ... (but) also ...（前句倒装，后句正常语序）；Not until ...（主句倒装，从句不倒装）。口诀：否定词领头站，助动情态往前窜，动词记得变原形。",
+    "cheatTip": "Not only 放句首，前倒后不倒！找准后半句过去时态，把 did 提至主语前且动词变原形。"
+  },
+  {
+    "id": "eng_2020_q96",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】住宾馆的花费是在宿舍租一间房住一周费用的两倍。\n【错因拆解】(C) twice much as -> twice as much as。英语表达“A 是 B 的几倍”时，最核心的公式是：倍数 + as + 形容词/副词原级 + as。这里的 twice（两倍）后面漏掉了第一个 as，直接写成了 twice much as，导致句型残缺，必须补全为 twice as much as。\n【同类搭配与口诀】三大倍数句型对照（以“两倍”为例）：① twice as + 原级 + as（是……的两倍）；② twice + 比较级 + than（比……多两倍/是……的三倍，考试常考固定结构）；③ twice the + 名词（size/length/cost 等）+ of。口诀：倍数后面接原级，前后两个 as 一个不能少。",
+    "cheatTip": "倍数表达认准“倍数 + as + 原级 + as”，看见 twice much as 缺了前一个 as 立刻补上！"
+  },
+  {
+    "id": "eng_2020_q97",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】你的头发太长了。你最好明天让人把它剪一下。\n【错因拆解】(D) to cut -> cut。这里考查固定结构 have sth. done（让某事被别人做）。句中的 it 指代前面的 Your hair（头发），头发不能自己拿起剪刀剪自己，而是“被理发师剪”，it 和 cut 之间是被动关系，所以宾语补足语要用过去分词形式（cut 的原形、过去式、过去分词同形，都是 cut），不能用表示“还没做/主动去做的”不定式 to cut。\n【同类搭配与口诀】易混使役动词搭配对照：have sb. do sth.（让某人去做某事，主动用原形）；have sth. done（让某事被做/请人做某事，被动用过去分词）。日常常用例句：have my hair cut（去理发）、have the car repaired（让人修车）。",
+    "cheatTip": "“让某事被别人做”用固定结构 have sth. done，头发只能被剪，所以宾补直接用过去分词 cut！"
+  },
+  {
+    "id": "eng_2020_q98",
+    "routineId": "eng_ec_tense_voice",
+    "analysis": "【整句翻译】到这个月底，我们就将在这所学校工作满一年了。\n【错因拆解】(B) have worked -> will/shall have worked。判断时态先看时间标志词：句首是 By the end of this month（到这个月底），“这个月底”属于未来的时间点。表示“到将来某个时间为止，某个动作已经持续或完成”，必须用将来完成时，基本结构是 will/shall + have + 过去分词。原句只用了现在完成时 have worked，忽略了时间点在将来，所以必须加上 will 或 shall（主语是第一人称 we，will 和 shall 都可以）。\n【同类搭配与口诀】By 短语与完成时三兄弟对照：by + 过去时间（如 by last year）-> 过去完成时 had done；by + 现在（如 by now）-> 现在完成时 have/has done；by + 将来时间（如 by next month）-> 将来完成时 will/shall have done。",
+    "cheatTip": "看见“By + 将来时间”，立刻锁定将来完成时 will/shall have done，表示到那时动作已持续完成。"
+  },
+  {
+    "id": "eng_2020_q99",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】这位老师和一些学生正在一起策划一场运动会。\n【错因拆解】(C) are -> is。这道题专门坑粗心的同学：很多同学一看到动词前面挨着复数名词 students，就顺手选了复数谓语 are。但注意中间的夹心部分叫 together with some students（和一些学生一起），在英语里，当主语后面跟着 with、together with、along with、as well as 等介词短语时，它们只是附带成分，真正的主语依然是最前面的 The teacher（单数），这就叫“就远原则”，所以谓语动词必须跟 The teacher 保持一致，用单数 is。\n【同类搭配与口诀】主谓一致“就远”与“就近”对照：就远原则（看最前面）有 with, together with, as well as, rather than；就近原则（看最近）有 there be, or, either...or..., neither...nor..., not only...but also...。口诀：看到 with/as well as 别看后面，只跟开头主语走。",
+    "cheatTip": "A together with/with/as well as B 作主语“就远原则”，动词单复数只看最前面的 A！"
+  },
+  {
+    "id": "eng_2020_q100",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】我非常感激您对我儿子无微不至的关怀。\n【错因拆解】(A) excessive -> excessively。先看词性位置：be 动词 am 后面接的是形容词 grateful（感激的），构成系表结构“be grateful for...（对……感激）”。而 excessive 也是个形容词，意思是“过度的、极度的”，英语里形容词不能用来修饰另一个形容词，修饰形容词、动词或副词时必须使用副词，所以要把形容词 excessive 加上 -ly 变成副词 excessively（非常地、极度地）。\n【同类搭配与口诀】形副互改高频提醒：deeply grateful（深深感激）、extremely important（极其重要）、completely different（完全不同）。口诀：名用形来修，动形副全靠副词（-ly）来搭救。",
+    "cheatTip": "修饰名词用形容词，修饰形容词/动词/副词必须用副词！看见 adj.+adj. 结构先查前面是否缺 -ly。"
+  },
+  {
+    "id": "eng_2020_q101",
+    "routineId": "eng_writing_argument",
+    "analysis": "【审题拆解】本文是一篇典型的“现象分析+个人经历与做法”三段式提纲议论文，题目要求以 How to Relieve My Pressure 为题写一篇不少于 120 词的短文。三段结构安排非常清晰：第一段紧扣提纲第 1 点，概述当前大学生普遍面临学习、经济和就业等压力，并点明过度压力的危害及妥善减压的必要性；第二段把提纲第 2 点和第 3 点自然衔接，先列举自己生活中的几大压力来源（重点点出最困扰自己的就业压力），再具体说明自己平时是如何减压的（向父母老师求助、采纳亲友建议等）；第三段收尾升华，强调直面压力而非逃避的重要性，并用倒装句拔高文采。\n\n【保底高分模板句】\n1. 现象引入句：Nowadays, college students are faced with various kinds of pressure, such as study pressure, financial pressure and employment pressure.（如今，大学生面临着各种各样的压力，如学习压力、经济压力和就业压力。）\n2. 过渡引出下文句：When it comes to relieving pressure, people may vary in their ways.（谈到缓解压力，人们的方法各不相同。）\n3. 结尾升华倒装句：All in all, it is important to recognize the pressure and deal with it rather than escape from it. Only in this way can we really enjoy the beauty of life.（总而言之，认清压力并应对它而不是逃避它非常重要。只有这样，我们才能真正享受生活之美。）\n\n【参考范文与白话译文】\nHow to Relieve My Pressure\n\nNowadays, college students are faced with various kinds of pressure, such as study pressure, financial pressure and employment pressure. Though pressure encourages motivation, too much pressure can seriously affect people's physical and mental health, so it is necessary to handle it properly.\n\nWhen it comes to relieving pressure, people may vary in their ways. In my life, I have pressure from family members, friends, study, future employment, etc. Among them the most troublesome is employment pressure. In order to reduce my anxiety, I turn to my parents and teachers for help. They help me analyze my advantages and disadvantages. Besides, my relatives and friends give me much useful advice and many helpful resources. These all help relieve my pressure.\n\nAll in all, it is important to recognize the pressure and deal with it rather than escape from it. Only in this way can we really enjoy the beauty of life.\n\n白话译文：\n如何缓解我的压力\n如今，大学生面临着各种各样的压力，比如学习压力、经济压力和就业压力。虽然压力能激发动力，但过大的压力会严重影响人们的身心健康，因此很有必要妥善处理它。\n谈到缓解压力，不同的人有不同的方法。在我的生活中，我的压力来自家人、朋友、学习以及未来的就业等。其中最令我头疼的是就业压力。为了减轻焦虑，我会向父母和老师寻求帮助，他们帮我分析自身的优势和劣势。此外，亲戚朋友也给了我很多有用的建议和宝贵的资源。这些都帮助我缓解了压力。\n总而言之，认清压力并积极应对，而不是逃避它，这一点非常重要。只有这样，我们才能真正享受生活的美好。\n\n亮点句子注解：\n1. “Though pressure encourages motivation, too much pressure can seriously affect people's physical and mental health...” 用让步状语从句一分为二客观看待压力，既体现思辨性又顺理成章引出减压话题，physical and mental health（身心健康）是专升本阅卷老师最爱的高频加分短语。\n2. 结尾句“Only in this way can we really enjoy the beauty of life.”用上了“Only + 状语”放句首的部分倒装结构（can 提到主语 we 前面），放在作文最后一句能直接把文章档次拉高一截。",
+    "cheatTip": "减压作文套三段：首段点现象与危害，中段举自身压力加做法，尾段用 Only in this way 倒装升华！"
+  }
+]

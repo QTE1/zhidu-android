@@ -1,0 +1,1722 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>专升本空间几何3D</title>
+<meta name="claude:search" content="专升本高数“向量代数与空间解析几何”的 3D 可转动学习页：向量点乘叉乘、平面与直线、距离与夹角、二次曲面与旋转曲面、切平面。拖动滑块看图形实时变化，白纸和黑板两种风格。">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+/* 默认：白纸风 */
+:root{color-scheme:light;--bg:#f3f1ea;--stage:#f4f2ec;--stage-mid:#ffffff;--card:#ffffff;--line:#dcd7ca;--ink:#22283a;--muted:#6c7284;--hi:#2b59d6;--on-hi:#ffffff;--tab-on:#ffffff;--tab-off:#e9e6dd;--thumb:#ffffff;--glass:rgba(255,255,255,.9);--shade:rgba(30,34,48,.28);
+ --c-pink:#d42c68;--c-yellow:#b98200;--c-cyan:#0080b2;--c-violet:#7a48d0;--c-green:#188c4e}
+/* 黑板风 */
+:root[data-skin="board"]{color-scheme:dark;--bg:#14241f;--stage:#0d1a16;--stage-mid:#17302a;--card:#1b2f29;--line:#31483f;--ink:#eef3ea;--muted:#9db5aa;--hi:#ffd666;--on-hi:#1a2420;--tab-on:#24403a;--tab-off:#1b2f29;--thumb:#eef3ea;--glass:rgba(27,47,41,.9);--shade:rgba(0,0,0,.45);
+ --c-pink:#ff8fb1;--c-yellow:#ffd666;--c-cyan:#6fd6ff;--c-violet:#c094ff;--c-green:#7ede96}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button.on{background:var(--hi);border-color:var(--hi);color:var(--on-hi);font-weight:600}
+button:focus-visible,input:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+body{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+
+/* 顶栏：上一个 / 目录 / 下一个 / 换风格 */
+#top{flex:none;display:flex;gap:6px;padding:7px 10px;border-bottom:1px solid var(--line)}
+#top button{height:38px;border-radius:10px}
+.step{flex:none;width:40px;display:grid;place-items:center}
+#title{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
+#name{font-weight:700;font-size:16.5px;overflow:hidden;text-overflow:ellipsis}
+#title small{color:var(--muted);font-size:12px}
+#skin{flex:none;padding:0 10px;font-size:13px}
+svg.ic{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+/* 目录 */
+#menu{position:fixed;inset:0;z-index:10;background:var(--shade)}
+#menu>div{background:var(--bg);max-height:92%;overflow-y:auto;padding:4px 12px 16px;border-radius:0 0 16px 16px;box-shadow:0 8px 24px var(--shade)}
+#menu h2{font-size:12.5px;color:var(--muted);font-weight:600;margin:12px 0 6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:7px}
+.grid button{padding:9px 4px;font-size:14px;border-radius:10px;line-height:1.3}
+.menu-head{display:flex;justify-content:space-between;align-items:center;padding-top:8px}
+.menu-head b{font-size:15px}
+.menu-head button{padding:3px 12px;font-size:13px;border-radius:99px}
+
+main{flex:1;min-height:0;display:flex;flex-direction:column}
+#stage{position:relative;flex:1;min-height:180px;background:radial-gradient(ellipse at 50% 40%,var(--stage-mid),var(--stage) 80%);overflow:hidden}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%}
+#stage canvas.ov{touch-action:none;cursor:grab}
+#stage canvas.ov:active{cursor:grabbing}
+.hint{position:absolute;top:6px;left:10px;font-size:11px;color:var(--muted);pointer-events:none;transition:opacity .5s}
+.hint.off{opacity:0}
+#views{position:absolute;left:0;right:0;bottom:0;display:flex;gap:6px;overflow-x:auto;padding:6px 8px;scrollbar-width:none}
+#views::-webkit-scrollbar,.row::-webkit-scrollbar{display:none}
+#views button{flex:none;padding:4px 11px;font-size:13px;background:var(--glass);border-radius:99px}
+#views button.key{border-color:var(--hi);color:var(--hi)}
+#views button.on{background:var(--hi);color:var(--on-hi)}
+</style>
+<header id="top">
+<button class="step" id="prev" aria-label="上一个"><svg class="ic" viewBox="0 0 16 16"><path d="M10 3 5 8l5 5"/></svg></button>
+<button id="title" aria-haspopup="dialog"><span id="name"></span><small id="pos"></small></button>
+<button class="step" id="next" aria-label="下一个"><svg class="ic" viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg></button>
+<button id="skin">换风格</button>
+</header>
+<div id="menu" role="dialog" aria-label="目录" hidden></div>
+<main>
+<div id="stage"><canvas class="gl"></canvas><canvas class="ov" role="img" aria-label="可旋转的三维图形"></canvas><div class="hint">单指转动 · 双指缩放 · 虚线=被挡住</div><div id="views"></div></div>
+<style>
+#sheet{flex:none;max-height:56%;display:flex;flex-direction:column;background:var(--bg);border-top:1px solid var(--line);border-radius:14px 14px 0 0;padding-bottom:env(safe-area-inset-bottom)}
+.bar{flex:none;display:flex;align-items:center;gap:8px;padding:8px 12px 6px}
+#result{flex:1;min-width:0;font-weight:600;font-size:15.5px;line-height:1.4;font-variant-numeric:tabular-nums;overflow-wrap:break-word}
+#more,#fold{flex:none;height:30px;border-radius:99px;font-size:13px}
+#more{padding:0 11px}
+#fold{width:34px;display:grid;place-items:center}
+#sheet.min #body,#sheet.min #more{display:none}
+#sheet.min .bar{padding-bottom:10px}
+#sheet.min #fold svg{transform:rotate(180deg)}
+#body{min-height:0;overflow-y:auto;padding:0 12px 10px}
+.tabs{display:flex;gap:6px;margin-bottom:4px}
+.tabs button{flex:1;min-width:0;padding:4px 2px;line-height:1.3;border-radius:10px;border-bottom-width:3px;background:var(--tab-off)}
+.tabs small{display:block;font-size:11.5px;color:var(--muted);white-space:nowrap}
+.tabs b{display:block;font-size:13.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tabs button.on{background:var(--tab-on);border-color:var(--c);color:var(--ink)}
+.tabs button.on small{color:var(--c);font-weight:600}
+.sl{display:flex;align-items:center;gap:10px;height:40px}
+.sl>label{flex:none;width:22px;text-align:center;font-style:italic;font-size:16px;color:var(--muted)}
+.sl>output{flex:none;width:38px;text-align:right;font-weight:700;font-size:17px;font-variant-numeric:tabular-nums}
+.sl input{-webkit-appearance:none;appearance:none;flex:1;min-width:0;height:36px;background:transparent;touch-action:none;cursor:pointer}
+.sl input::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(to right,var(--line) var(--a),var(--c) var(--a),var(--c) var(--b),var(--line) var(--b))}
+.sl input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-10px;border-radius:50%;background:var(--thumb);border:5px solid var(--c);box-shadow:0 1px 4px var(--shade)}
+.sl input::-moz-range-track{height:6px;border-radius:3px;background:linear-gradient(to right,var(--line) var(--a),var(--c) var(--a),var(--c) var(--b),var(--line) var(--b))}
+.sl input::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--thumb);border:5px solid var(--c)}
+.play{flex:none;width:34px;height:34px;border-radius:50%;font-size:12px}
+.row{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-top:8px}
+.row.cut{-webkit-mask-image:linear-gradient(to right,#000 86%,transparent);mask-image:linear-gradient(to right,#000 86%,transparent)}
+.row button{flex:none;padding:4px 12px;font-size:13.5px;border-radius:99px;white-space:nowrap}
+.row button.pre{border-style:dashed}
+.row.seg{flex-wrap:wrap}
+.row .cap{flex:none;align-self:center;font-size:12.5px;color:var(--muted)}
+.eq{display:flex;gap:10px;padding:7px 0;border-top:1px solid var(--line)}
+.eq>i{flex:none;width:56px;font-style:normal;font-size:12.5px;color:var(--muted);padding-top:2px}
+.eq>div{flex:1;min-width:0;overflow-x:auto;font-variant-numeric:tabular-nums}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.3;margin:0 2px;font-size:.95em}
+.fr>span{padding:0 3px;white-space:nowrap}.fr>span+span{border-top:1px solid currentColor}
+.sym{white-space:nowrap}
+.det{display:inline-table;vertical-align:middle;border-left:1.5px solid;border-right:1.5px solid;border-collapse:collapse;margin-left:4px}
+.det td{padding:0 9px;text-align:center}
+.verdict{margin:8px 0;padding:8px 12px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+.small{font-size:13px;color:var(--muted)}
+.inset{display:block;width:100%;height:170px;margin-top:8px;background:var(--stage-mid);border:1px solid var(--line);border-radius:8px}
+h3{font-size:14px;color:var(--hi);margin:10px 0 4px}
+ul{padding-left:1.25em}
+li{margin-bottom:4px}
+@media (min-aspect-ratio:1/1) and (min-width:640px){
+ main{flex-direction:row}
+ #sheet{width:380px;max-height:none;border-radius:0;border-top:0;border-left:1px solid var(--line)}
+ #sheet.min{width:200px}
+ #body{flex:1}
+ #menu>div{max-width:620px;margin:0 auto}
+}
+@media (max-height:620px){.sl{height:34px}#body>div[style*="min-height"]{min-height:0!important}}
+@media (max-height:520px){#top{padding:3px 8px}#top button{height:32px}}
+</style>
+<section id="sheet"><div class="bar"><div id="result" aria-live="polite"></div><button id="more">看算式</button><button id="fold" aria-label="收起面板"><svg class="ic" viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg></button></div><div id="body"></div></section>
+</main>
+<noscript>这个页面需要开启 JavaScript 才能画 3D 图。</noscript>
+<script>
+'use strict';
+/* 自写的小型 3D 引擎：BSP 分割 + 从远到近绘制，半透明面相交时遮挡顺序也正确；
+   相机只缩放投影、不向前移动，所以永远不会钻进物体里。 */
+const V = {
+  add: (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]],
+  sub: (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]],
+  mul: (a, k) => [a[0] * k, a[1] * k, a[2] * k],
+  dot: (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2],
+  cross: (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]],
+  len: a => Math.hypot(a[0], a[1], a[2]),
+  norm: a => { const l = Math.hypot(a[0], a[1], a[2]); return l < 1e-12 ? [0, 0, 0] : [a[0] / l, a[1] / l, a[2] / l]; },
+  lerp: (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t]
+};
+
+const C = {
+  chalk: [238, 243, 234], dim: [150, 176, 165], yellow: [255, 214, 102], cyan: [111, 214, 255],
+  pink: [255, 143, 177], orange: [255, 159, 69], green: [126, 222, 150], blue: [86, 160, 255],
+  violet: [192, 148, 255], red: [255, 112, 112], grid: [120, 158, 144],
+  halo: [11, 24, 20], paper: false // halo：文字和点的描边色；paper：浅色底时换一套光照
+};
+
+/* ---------- 几何收集器 ---------- */
+class Geo {
+  constructor(box = 5) { this.polys = []; this.segs = []; this.pts = []; this.labels = []; this.box = box; this.extent = 0; }
+  grow(p) { const l = V.len(p); if (l > this.extent) this.extent = l; }
+
+  poly(pts, color, alpha = 0.4, o = {}) {
+    const v = [], e = [];
+    for (let i = 0; i < pts.length; i++) {
+      const p = pts[i], q = pts[(i + 1) % pts.length];
+      if (V.len(V.sub(p, q)) < 1e-7) continue;
+      v.push(p); e.push(o.edges ? o.edges[i] : o.edge !== false);
+    }
+    if (v.length < 3) return;
+    let n = [0, 0, 0];
+    for (let i = 0; i < v.length; i++) {
+      const a = v[i], b = v[(i + 1) % v.length];
+      n[0] += (a[1] - b[1]) * (a[2] + b[2]); n[1] += (a[2] - b[2]) * (a[0] + b[0]); n[2] += (a[0] - b[0]) * (a[1] + b[1]);
+    }
+    if (V.len(n) < 1e-9) return;
+    n = V.norm(n);
+    this.polys.push({ v, e, n, d: V.dot(n, v[0]), color, alpha, ec: o.edgeColor || color, ea: o.edgeAlpha ?? Math.min(1, alpha + 0.3), ew: o.edgeWidth || 1 });
+  }
+
+  seg(a, b, color, o = {}) {
+    if (V.len(V.sub(a, b)) < 1e-7) return;
+    this.segs.push({ a, b, A: a, B: b, t0: 0, t1: 1, color, w: o.w || 2, alpha: o.alpha ?? 1, dash: !!o.dash, arrow: !!o.arrow, xray: o.xray !== false });
+  }
+  vec(from, to, color, label, o = {}) {
+    this.seg(from, to, color, { w: o.w || 3, arrow: true, dash: o.dash, alpha: o.alpha, xray: o.xray });
+    this.grow(to);
+    if (label) this.label(o.mid ? V.lerp(from, to, 0.55) : to, label, color, { pri: o.pri ?? 3 });
+  }
+  path(pts, color, o = {}) { for (let i = 0; i + 1 < pts.length; i++) this.seg(pts[i], pts[i + 1], color, o); }
+  point(p, color, label, o = {}) {
+    this.pts.push({ p, color, r: o.r || 4.5 }); this.grow(p);
+    if (label) this.label(p, label, color, { pri: o.pri ?? 4 });
+  }
+  label(p, text, color = C.chalk, o = {}) { this.labels.push({ p, text, color, pri: o.pri ?? 1, size: o.size }); }
+
+  rightAngle(H, u, v, s = 0.35, color = C.chalk) {
+    u = V.norm(u); v = V.norm(v);
+    if (!V.len(u) || !V.len(v)) return;
+    const a = V.add(H, V.mul(u, s)), b = V.add(a, V.mul(v, s)), c = V.add(H, V.mul(v, s));
+    this.path([a, b, c], color, { w: 1.5 });
+  }
+  /* 从方向 u 转到方向 v 的圆弧 */
+  arc(O, u, v, r, color, label, o = {}) {
+    u = V.norm(u); v = V.norm(v);
+    const cos = Math.max(-1, Math.min(1, V.dot(u, v))), th = Math.acos(cos);
+    if (th < 0.02 || !V.len(u) || !V.len(v)) return;
+    let w = V.norm(V.sub(v, V.mul(u, cos)));
+    if (!V.len(w)) return;
+    const N = Math.max(6, Math.ceil(th * 10)), pts = [];
+    for (let i = 0; i <= N; i++) { const t = th * i / N; pts.push(V.add(O, V.add(V.mul(u, r * Math.cos(t)), V.mul(w, r * Math.sin(t))))); }
+    for (let i = 0; i < N; i++) this.seg(pts[i], pts[i + 1], color, { w: 1.8, arrow: o.arrow && i === N - 1 });
+    if (label) { const t = th / 2; this.label(V.add(O, V.add(V.mul(u, r * 1.3 * Math.cos(t)), V.mul(w, r * 1.3 * Math.sin(t)))), label, color, { pri: 2 }); }
+  }
+
+  /* 平面 n·x + D = 0，裁剪在边长 2*box 的立方体内 */
+  plane(n, D, color, alpha = 0.34, o = {}) {
+    const L = V.len(n); if (L < 1e-9) return null;
+    const nh = V.mul(n, 1 / L), base = o.box || this.planeBox || this.box, need = Math.abs(D) / (Math.abs(n[0]) + Math.abs(n[1]) + Math.abs(n[2]));
+    const box = Math.max(base, need + 0.8);
+    const p0 = V.mul(nh, -D / L);
+    if (box > base) this.grow(p0);
+    let e1 = V.cross([0, 0, 1], nh); e1 = V.len(e1) < 1e-6 ? [1, 0, 0] : V.norm(e1);
+    const e2 = V.norm(V.cross(nh, e1));
+    const S = 100;
+    let poly = [[1, 1], [-1, 1], [-1, -1], [1, -1]].map(([i, j]) => V.add(p0, V.add(V.mul(e1, i * S), V.mul(e2, j * S))));
+    for (let ax = 0; ax < 3; ax++) for (const sg of [1, -1]) {
+      const out = [];
+      for (let i = 0; i < poly.length; i++) {
+        const a = poly[i], b = poly[(i + 1) % poly.length], da = sg * a[ax] - box, db = sg * b[ax] - box;
+        if (da <= 0) out.push(a);
+        if (da * db < 0) out.push(V.lerp(a, b, da / (da - db)));
+      }
+      poly = out; if (poly.length < 3) return null;
+    }
+    this.poly(poly, color, alpha, { edgeAlpha: 0.95, edgeWidth: 1.6 });
+    if (o.grid !== false) {
+      for (const [d1, d2] of [[e1, e2], [e2, e1]]) for (let k = -12; k <= 12; k++) {
+        const q = V.add(p0, V.mul(d2, k * box / 3.2));
+        const c = clipLine(q, d1, box - 1e-3);
+        if (c) this.seg(c[0], c[1], color, { w: 1, alpha: 0.28, xray: false });
+      }
+    }
+    return { p0, e1, e2, nh, poly };
+  }
+
+  /* 参数曲面 f(u,v)；every 控制每隔几格画一条网格线 */
+  surface(f, us, ue, nu, vs, ve, nv, color, alpha = 0.5, o = {}) {
+    const P = [];
+    for (let i = 0; i <= nu; i++) { P[i] = []; for (let j = 0; j <= nv; j++) { const p = f(us + (ue - us) * i / nu, vs + (ve - vs) * j / nv); P[i][j] = p; this.grow(p); } }
+    const eu = o.everyU || 2, ev = o.everyV || 2, ea = o.edgeAlpha ?? 0.55;
+    for (let i = 0; i < nu; i++) for (let j = 0; j < nv; j++) {
+      const a = P[i][j], b = P[i + 1][j], c = P[i + 1][j + 1], d = P[i][j + 1];
+      const eA = j % ev === 0, eB = (i + 1) % eu === 0 || i + 1 === nu, eC = (j + 1) % ev === 0 || j + 1 === nv, eD = i % eu === 0;
+      const opt = { edgeAlpha: ea };
+      let n = V.cross(V.sub(c, a), V.sub(d, b)); n = V.norm(n);
+      const flat = [b, c, d].every(p => Math.abs(V.dot(n, V.sub(p, a))) < 2e-5);
+      if (flat) this.poly([a, b, c, d], color, alpha, { ...opt, edges: [eA, eB, eC, eD] });
+      else { this.poly([a, b, c], color, alpha, { ...opt, edges: [eA, eB, false] }); this.poly([a, c, d], color, alpha, { ...opt, edges: [false, eC, eD] }); }
+    }
+  }
+
+  axes(L = this.box + 0.8, o = {}) {
+    const names = ['x', 'y', 'z'];
+    for (let i = 0; i < 3; i++) {
+      const lo = [0, 0, 0], hi = [0, 0, 0], len = i === 2 && o.zL ? o.zL : L; lo[i] = -L * 0.75; hi[i] = len;
+      this.seg(lo, [0, 0, 0], C.dim, { w: 1.2, alpha: 0.5, xray: false });
+      this.seg([0, 0, 0], hi, C.chalk, { w: 1.5, alpha: 0.85, arrow: true });
+      this.label(hi, names[i], C.chalk, { pri: 5, size: 15 });
+      const step = o.tick || 1;
+      if (o.ticks !== false) for (let k = step; k < len - 0.5; k += step) {
+        const p = [0, 0, 0]; p[i] = k; const q = p.slice(); q[i === 2 ? 0 : 2] += 0.1;
+        this.seg(p, q, C.dim, { w: 1.2, xray: false });
+      }
+    }
+    this.label([0, 0, 0], 'O', C.dim, { pri: 0, size: 12 });
+    if (o.ground !== false) {
+      const g = Math.floor(this.box);
+      for (let k = -g; k <= g; k++) {
+        if (!k) continue;
+        this.seg([k, -g, 0], [k, g, 0], C.grid, { w: 1, alpha: 0.17, xray: false });
+        this.seg([-g, k, 0], [g, k, 0], C.grid, { w: 1, alpha: 0.17, xray: false });
+      }
+    }
+  }
+}
+
+/* 直线 q + t d 与立方体 [-b,b]^3 的交段 */
+function clipLine(q, d, b) {
+  let lo = -1e9, hi = 1e9;
+  for (let i = 0; i < 3; i++) {
+    if (Math.abs(d[i]) < 1e-9) { if (Math.abs(q[i]) > b) return null; continue; }
+    let t1 = (-b - q[i]) / d[i], t2 = (b - q[i]) / d[i];
+    if (t1 > t2) [t1, t2] = [t2, t1];
+    lo = Math.max(lo, t1); hi = Math.min(hi, t2);
+  }
+  if (hi - lo < 1e-6) return null;
+  return [V.add(q, V.mul(d, lo)), V.add(q, V.mul(d, hi))];
+}
+
+/* ---------- BSP ---------- */
+const EPS = 1e-5;
+function sideOf(p, n, d) { const s = n[0] * p[0] + n[1] * p[1] + n[2] * p[2] - d; return s > EPS ? 1 : s < -EPS ? -1 : 0; }
+
+function splitPoly(P, n, d) {
+  const s = P.v.map(p => sideOf(p, n, d));
+  let pos = false, neg = false;
+  for (const k of s) { if (k > 0) pos = true; if (k < 0) neg = true; }
+  if (!pos && !neg) return { on: true };
+  if (!neg) return { front: P };
+  if (!pos) return { back: P };
+  const fv = [], fe = [], bv = [], be = [], m = P.v.length;
+  for (let i = 0; i < m; i++) {
+    const a = P.v[i], b = P.v[(i + 1) % m], sa = s[i], sb = s[(i + 1) % m], flag = P.e[i];
+    if (sa >= 0) { fv.push(a); fe.push(sa === 0 && sb < 0 ? false : flag); }
+    if (sa <= 0) { bv.push(a); be.push(sa === 0 && sb > 0 ? false : flag); }
+    if (sa * sb < 0) {
+      const da = V.dot(n, a) - d, db = V.dot(n, b) - d, I = V.lerp(a, b, da / (da - db));
+      fv.push(I); fe.push(sa > 0 ? false : flag);
+      bv.push(I); be.push(sa < 0 ? false : flag);
+    }
+  }
+  return { front: { ...P, v: fv, e: fe }, back: { ...P, v: bv, e: be } };
+}
+
+function chooseSplitter(polys) {
+  const n = polys.length;
+  if (n < 3) return 0;
+  const cands = Math.min(7, n), step = Math.max(1, Math.floor(n / 60));
+  let best = 0, bs = 1e18;
+  for (let c = 0; c < cands; c++) {
+    const i = Math.floor((c + 0.5) * n / cands), S = polys[i];
+    let f = 0, b = 0, sp = 0;
+    for (let j = 0; j < n; j += step) {
+      let pos = false, neg = false;
+      for (const p of polys[j].v) { const k = sideOf(p, S.n, S.d); if (k > 0) pos = true; else if (k < 0) neg = true; }
+      if (pos && neg) sp++; else if (pos) f++; else if (neg) b++;
+    }
+    const score = sp * 6 + Math.abs(f - b);
+    if (score < bs) { bs = score; best = i; }
+  }
+  return best;
+}
+
+function buildBSP(polys, items) {
+  if (!polys.length) return items.length ? { leaf: items } : null;
+  const S = polys[chooseSplitter(polys)];
+  const node = { n: S.n, d: S.d, on: [], items: [], front: null, back: null };
+  const pf = [], pb = [], lf = [], lb = [];
+  for (const P of polys) {
+    if (P === S) { node.on.push(P); continue; }
+    const r = splitPoly(P, S.n, S.d);
+    if (r.on) node.on.push(P);
+    else { if (r.front) pf.push(r.front); if (r.back) pb.push(r.back); }
+  }
+  for (const it of items) {
+    if (it.p) { const k = sideOf(it.p, S.n, S.d); (k > 0 ? lf : k < 0 ? lb : node.items).push(it); continue; }
+    const sa = sideOf(it.a, S.n, S.d), sb = sideOf(it.b, S.n, S.d);
+    if (!sa && !sb) node.items.push(it);
+    else if (sa >= 0 && sb >= 0) lf.push(it);
+    else if (sa <= 0 && sb <= 0) lb.push(it);
+    else {
+      const da = V.dot(S.n, it.a) - S.d, db = V.dot(S.n, it.b) - S.d, t = da / (da - db);
+      const M = V.lerp(it.a, it.b, t), tm = it.t0 + (it.t1 - it.t0) * t;
+      const first = { ...it, b: M, t1: tm }, second = { ...it, a: M, t0: tm };
+      (sa > 0 ? lf : lb).push(first); (sb > 0 ? lf : lb).push(second);
+    }
+  }
+  node.items.sort((a, b) => (a.p ? 1 : 0) - (b.p ? 1 : 0));
+  node.front = buildBSP(pf, lf); node.back = buildBSP(pb, lb);
+  return node;
+}
+
+/* ---------- 显示器 ---------- */
+class Viewer {
+  constructor(stage) {
+    this.stage = stage;
+    this.cv = stage.querySelector('canvas.gl');
+    this.ov = stage.querySelector('canvas.ov');
+    this.ctx = this.ov.getContext('2d');
+    this.az = 0.52; this.el = 0.40; this.zoom = 1; this.fit = 6;
+    this.target = [0, 0, 0]; this.geo = null; this.tree = null; this.auto = false; this.anim = null;
+    this.reserved = [];
+    this.bottom = 44;
+    this.fitNow = null; this.targetNow = [0, 0, 0]; this.easing = false;
+    this.calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.initGL();
+    this.bind();
+    new ResizeObserver(() => this.resize()).observe(stage);
+    this.resize();
+  }
+  initGL() {
+    const gl = this.cv.getContext('webgl', { antialias: true, premultipliedAlpha: true, alpha: true });
+    this.gl = gl;
+    if (!gl) { this.ctx2 = this.cv.getContext('2d'); return; }
+    const sh = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); return o; };
+    const pr = gl.createProgram();
+    gl.attachShader(pr, sh(gl.VERTEX_SHADER, 'attribute vec2 p;attribute vec4 c;uniform vec2 r;varying vec4 v;void main(){v=c;gl_Position=vec4(p.x/r.x*2.0-1.0,1.0-p.y/r.y*2.0,0,1);}'));
+    gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, 'precision mediump float;varying vec4 v;void main(){gl_FragColor=v;}'));
+    gl.linkProgram(pr); gl.useProgram(pr);
+    this.uR = gl.getUniformLocation(pr, 'r');
+    this.buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, this.buf);
+    const ap = gl.getAttribLocation(pr, 'p'), ac = gl.getAttribLocation(pr, 'c');
+    gl.enableVertexAttribArray(ap); gl.enableVertexAttribArray(ac);
+    gl.vertexAttribPointer(ap, 2, gl.FLOAT, false, 24, 0);
+    gl.vertexAttribPointer(ac, 4, gl.FLOAT, false, 24, 8);
+    gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+    this.cv.addEventListener('webglcontextlost', e => e.preventDefault());
+    this.cv.addEventListener('webglcontextrestored', () => { this.initGL(); this.draw(); });
+  }
+  resize() {
+    const r = this.stage.getBoundingClientRect(), dpr = Math.min(2.5, window.devicePixelRatio || 1);
+    this.W = Math.max(50, r.width); this.H = Math.max(50, r.height); this.dpr = dpr;
+    for (const c of [this.cv, this.ov]) { c.width = Math.round(this.W * dpr); c.height = Math.round(this.H * dpr); }
+    this.reserved = [[0, this.H - this.bottom, this.W, this.bottom], [0, 0, 236, 24]];
+    this.draw();
+  }
+  setGeo(geo, o = {}) {
+    this.geo = geo;
+    this.tree = buildBSP(geo.polys.slice(), [...geo.segs, ...geo.pts]);
+    if (o.fit) this.fit = o.fit;
+    this.target = o.target || [0, 0, 0];
+    if (this.fitNow === null || this.calm) { this.fitNow = this.fit; this.targetNow = this.target.slice(); }
+    else this.ease();
+    this.draw();
+  }
+  /* 取景大小和中心点平滑过渡，改参数时画面不会突然跳 */
+  ease() {
+    if (this.easing) return;
+    this.easing = true;
+    let last = performance.now();
+    const step = now => {
+      const k = 1 - Math.exp(-Math.max(0, now - last) / 90); last = now;
+      this.fitNow += (this.fit - this.fitNow) * k;
+      this.targetNow = V.lerp(this.targetNow, this.target, k);
+      const done = Math.abs(this.fit - this.fitNow) < 0.01 && V.len(V.sub(this.target, this.targetNow)) < 0.01;
+      if (done) { this.fitNow = this.fit; this.targetNow = this.target.slice(); this.easing = false; }
+      this.draw();
+      if (!done) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+  basis() {
+    const a = this.az, e = this.el, ca = Math.cos(a), sa = Math.sin(a), ce = Math.cos(e), se = Math.sin(e);
+    return { c: [ce * ca, ce * sa, se], r: [-sa, ca, 0], u: [-se * ca, -se * sa, ce] };
+  }
+  draw() {
+    if (this.pending) return;
+    this.pending = true;
+    requestAnimationFrame(t => { this.pending = false; this.render(t); });
+  }
+  render() {
+    if (!this.geo) return;
+    const { c, r, u } = this.basis(), T = this.targetNow;
+    const room = this.H - this.bottom;
+    const D = this.fitNow * 7, S = Math.min(this.W, room * 1.12) / (2 * this.fitNow) * this.zoom;
+    const cam = V.add(T, V.mul(c, D));
+    const cx = this.W / 2, cy = room / 2;
+    const pj = p => {
+      const x = p[0] - T[0], y = p[1] - T[1], z = p[2] - T[2];
+      const dz = x * c[0] + y * c[1] + z * c[2], f = D / Math.max(D * 0.25, D - dz);
+      return [cx + S * f * (x * r[0] + y * r[1]), cy - S * f * (x * u[0] + y * u[1] + z * u[2]), dz];
+    };
+    this.pj = pj;
+    const out = [];
+    const tri = (a, b, cc, col, al) => {
+      const R = col[0] / 255 * al, G = col[1] / 255 * al, B = col[2] / 255 * al;
+      out.push(a[0], a[1], R, G, B, al, b[0], b[1], R, G, B, al, cc[0], cc[1], R, G, B, al);
+    };
+    const line = (a, b, w, col, al, cap = 0) => {
+      let dx = b[0] - a[0], dy = b[1] - a[1]; const l = Math.hypot(dx, dy);
+      if (l < 0.05) return;
+      dx /= l; dy /= l;
+      const nx = -dy * w / 2, ny = dx * w / 2;
+      const A = [a[0] - dx * cap, a[1] - dy * cap], B = [b[0] + dx * cap, b[1] + dy * cap];
+      const p1 = [A[0] + nx, A[1] + ny], p2 = [B[0] + nx, B[1] + ny], p3 = [B[0] - nx, B[1] - ny], p4 = [A[0] - nx, A[1] - ny];
+      tri(p1, p2, p3, col, al); tri(p1, p3, p4, col, al);
+    };
+    const disk = (p, rad, col, al) => {
+      for (let i = 0; i < 16; i++) {
+        const a = i / 16 * Math.PI * 2, b = (i + 1) / 16 * Math.PI * 2;
+        tri(p, [p[0] + Math.cos(a) * rad, p[1] + Math.sin(a) * rad], [p[0] + Math.cos(b) * rad, p[1] + Math.sin(b) * rad], col, al);
+      }
+    };
+    /* 线段（含虚线、箭头）。虚线和箭头按整条原始线段计算，被分割后也连续 */
+    const segment = (s, xray) => {
+      const PA = pj(s.A), PB = pj(s.B), L = Math.hypot(PB[0] - PA[0], PB[1] - PA[1]);
+      if (L < 0.3) return;
+      const ux = (PB[0] - PA[0]) / L, uy = (PB[1] - PA[1]) / L;
+      const at = d => [PA[0] + ux * d, PA[1] + uy * d];
+      const head = s.arrow ? Math.min(12, L * 0.6) : 0;
+      const pa = pj(s.a), pb = pj(s.b);
+      let d0 = (pa[0] - PA[0]) * ux + (pa[1] - PA[1]) * uy, d1 = (pb[0] - PA[0]) * ux + (pb[1] - PA[1]) * uy;
+      d1 = Math.min(d1, L - head * 0.8);
+      const w = xray ? Math.max(1, s.w * 0.6) : s.w, al = xray ? s.alpha * 0.4 : s.alpha;
+      if (s.dash || xray) {
+        const on = xray ? 4 : 7, per = on + (xray ? 5 : 5);
+        for (let k = Math.floor(d0 / per) * per; k < d1; k += per) {
+          const a = Math.max(k, d0), b = Math.min(k + on, d1);
+          if (b > a) line(at(a), at(b), w, s.color, al);
+        }
+      } else if (d1 > d0) line(at(d0), at(d1), w, s.color, al, al > 0.9 ? 0.4 : 0);
+      if (s.arrow && s.t1 > 0.9999 && !xray) {
+        const bx = PB[0] - ux * head, by = PB[1] - uy * head, hw = head * 0.42;
+        tri([PB[0], PB[1]], [bx - uy * hw, by + ux * hw], [bx + uy * hw, by - ux * hw], s.color, s.alpha);
+      }
+    };
+    const light = V.norm(V.add(c, V.add(V.mul(u, 0.55), V.mul(r, -0.35))));
+    const polygon = P => {
+      const p = P.v.map(pj), lit = Math.abs(V.dot(P.n, light));
+      // 深色底：背光面压暗；白纸底：受光面掺白，避免发灰发脏
+      const col = C.paper ? P.color.map(v => { const d = v * (0.84 + 0.16 * lit); return d + (255 - d) * 0.34 * lit; })
+        : P.color.map(v => Math.min(255, v * (0.52 + 0.55 * lit)));
+      for (let i = 1; i + 1 < p.length; i++) tri(p[0], p[i], p[i + 1], col, P.alpha);
+      for (let i = 0; i < p.length; i++) if (P.e[i]) line(p[i], p[(i + 1) % p.length], P.ew, P.ec, P.ea * (P.ew > 1.2 ? 1 : 0.8));
+    };
+    const item = it => { if (it.p) { const q = pj(it.p); disk(q, it.r + 1.5, C.halo, 0.9); disk(q, it.r, it.color, 1); } else segment(it, false); };
+    const walk = node => {
+      if (!node) return;
+      if (node.leaf) {
+        const z = it => it.p ? pj(it.p)[2] + 0.05 : (pj(it.a)[2] + pj(it.b)[2]) / 2;
+        node.leaf.map(it => [z(it), it]).sort((a, b) => a[0] - b[0]).forEach(e => item(e[1]));
+        return;
+      }
+      const front = V.dot(node.n, cam) - node.d > 0;
+      walk(front ? node.back : node.front);
+      node.on.forEach(polygon);
+      node.items.forEach(item);
+      walk(front ? node.front : node.back);
+    };
+    walk(this.tree);
+    /* 被挡住的部分再用淡虚线描一遍（和课本画法一致） */
+    for (const s of this.geo.segs) if (s.xray) segment(s, true);
+    for (const q of this.geo.pts) { const p = pj(q.p); disk(p, q.r * 0.55, q.color, 0.55); }
+    this.flush(out);
+    this.drawLabels(pj);
+  }
+  flush(out) {
+    const gl = this.gl, k = this.dpr;
+    if (!gl) {
+      const x = this.ctx2; x.setTransform(k, 0, 0, k, 0, 0); x.clearRect(0, 0, this.W, this.H);
+      for (let i = 0; i < out.length; i += 18) {
+        const a = out[i + 5] || 1;
+        x.fillStyle = `rgba(${out[i + 2] / a * 255 | 0},${out[i + 3] / a * 255 | 0},${out[i + 4] / a * 255 | 0},${a})`;
+        x.beginPath(); x.moveTo(out[i], out[i + 1]); x.lineTo(out[i + 6], out[i + 7]); x.lineTo(out[i + 12], out[i + 13]); x.fill();
+      }
+      return;
+    }
+    gl.viewport(0, 0, this.cv.width, this.cv.height);
+    gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.uniform2f(this.uR, this.W, this.H);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(out), gl.DYNAMIC_DRAW);
+    gl.drawArrays(gl.TRIANGLES, 0, out.length / 6);
+  }
+  /* 文字永远画在最上层，并自动错开，避免互相压住 */
+  drawLabels(pj) {
+    const x = this.ctx, k = this.dpr;
+    x.setTransform(k, 0, 0, k, 0, 0); x.clearRect(0, 0, this.W, this.H);
+    const placed = this.reserved.slice();
+    for (const q of this.geo.pts) { const p = pj(q.p); placed.push([p[0] - 5, p[1] - 5, 10, 10]); }
+    const overlap = b => placed.reduce((s, a) => s + Math.max(0, Math.min(a[0] + a[2], b[0] + b[2]) - Math.max(a[0], b[0])) * Math.max(0, Math.min(a[1] + a[3], b[1] + b[3]) - Math.max(a[1], b[1])), 0);
+    const list = this.geo.labels.slice().sort((a, b) => b.pri - a.pri);
+    for (const L of list) {
+      const p = pj(L.p), size = L.size || 13.5;
+      x.font = `600 ${size}px -apple-system,"PingFang SC","Noto Sans SC",sans-serif`;
+      const w = x.measureText(L.text).width + 4, h = size + 5;
+      let best = null, bs = 1e18;
+      for (const d of [8, 22, 38]) {
+        for (const [ax, ay] of [[1, -1], [-1, -1], [1, 1], [-1, 1], [0, -1], [0, 1], [1, 0], [-1, 0]]) {
+          let bx = p[0] + (ax > 0 ? d : ax < 0 ? -d - w : -w / 2), by = p[1] + (ay > 0 ? d : ay < 0 ? -d - h : -h / 2);
+          bx = Math.max(2, Math.min(this.W - w - 2, bx)); by = Math.max(2, Math.min(this.H - h - 2, by));
+          const s = overlap([bx, by, w, h]) + d * 0.3;
+          if (s < bs) { bs = s; best = [bx, by, w, h, d]; }
+          if (s <= d * 0.3) break;
+        }
+        if (bs <= d * 0.3) break;
+      }
+      placed.push(best);
+      const [bx, by, , , d] = best;
+      if (d > 10 && L.size !== 15) {
+        x.strokeStyle = `rgba(${L.color},.55)`; x.lineWidth = 1; x.beginPath(); x.moveTo(p[0], p[1]);
+        x.lineTo(Math.max(bx, Math.min(bx + w, p[0])), Math.max(by, Math.min(by + h, p[1]))); x.stroke();
+      }
+      x.lineJoin = 'round'; x.lineWidth = 4; x.strokeStyle = `rgba(${C.halo},.94)`; x.textBaseline = 'middle';
+      x.strokeText(L.text, bx + 2, by + h / 2); x.fillStyle = `rgb(${L.color})`; x.fillText(L.text, bx + 2, by + h / 2);
+    }
+  }
+  /* 平滑转到朝向 dir 的视角（dir 是“相机所在方向”） */
+  lookFrom(dir, zoom = 1) {
+    const d = V.norm(dir);
+    let el = Math.asin(Math.max(-1, Math.min(1, d[2])));
+    let az = Math.hypot(d[0], d[1]) < 1e-6 ? 0 : Math.atan2(d[1], d[0]);
+    this.animateTo(az, el, zoom);
+  }
+  animateTo(az, el, zoom = 1) {
+    this.stopAuto();
+    let da = az - this.az; da = Math.atan2(Math.sin(da), Math.cos(da));
+    const from = [this.az, this.el, this.zoom], t0 = performance.now(), id = this.anim = {};
+    const step = now => {
+      if (this.anim !== id) return;
+      let t = Math.min(1, Math.max(0, (now - t0) / 550)); const e = t * t * (3 - 2 * t);
+      this.az = from[0] + da * e; this.el = from[1] + (el - from[1]) * e; this.zoom = from[2] + (zoom - from[2]) * e;
+      this.draw();
+      if (t < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+  toggleAuto() {
+    this.auto = !this.auto;
+    if (this.auto) {
+      let last = performance.now();
+      const spin = now => { if (!this.auto) return; this.az += (now - last) * 0.00035; last = now; this.draw(); requestAnimationFrame(spin); };
+      requestAnimationFrame(spin);
+    }
+    this.onauto && this.onauto(this.auto);
+  }
+  stopAuto() { if (this.auto) { this.auto = false; this.onauto && this.onauto(false); } }
+  bind() {
+    const el = this.ov, ptrs = new Map();
+    let pinch = 0;
+    el.addEventListener('pointerdown', e => { el.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, [e.clientX, e.clientY]); this.anim = null; this.stopAuto(); pinch = 0; });
+    el.addEventListener('pointermove', e => {
+      const prev = ptrs.get(e.pointerId); if (!prev) return;
+      const cur = [e.clientX, e.clientY]; ptrs.set(e.pointerId, cur);
+      if (ptrs.size === 1) {
+        this.az -= (cur[0] - prev[0]) * 0.009;
+        this.el = Math.max(-Math.PI / 2, Math.min(Math.PI / 2, this.el + (cur[1] - prev[1]) * 0.009));
+      } else {
+        const [a, b] = [...ptrs.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+        if (pinch) this.zoom = Math.max(0.45, Math.min(3.5, this.zoom * d / pinch));
+        pinch = d;
+      }
+      this.draw();
+    });
+    const up = e => { ptrs.delete(e.pointerId); pinch = 0; };
+    el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
+    el.addEventListener('wheel', e => { e.preventDefault(); this.zoom = Math.max(0.45, Math.min(3.5, this.zoom * Math.exp(-e.deltaY * 0.0012))); this.draw(); }, { passive: false });
+    el.addEventListener('dblclick', () => this.animateTo(...(this.home ? this.home() : [0.52, 0.40]), 1));
+  }
+}
+</script>
+<script>
+'use strict';
+/* ---------- 数学排版小工具 ---------- */
+const M = {
+  gcd(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) [a, b] = [b, a % b]; return a || 1; },
+  n(x) {
+    if (Math.abs(x) < 5e-10) return '0';
+    const s = Math.abs(x - Math.round(x)) < 1e-9 ? String(Math.round(x)) : (+x.toFixed(2)).toString();
+    return s.replace('-', '−');
+  },
+  p(x) { return x < 0 ? `(${M.n(x)})` : M.n(x); },
+  vec(a) { return `(${a.map(M.n).join(', ')})`; },
+  frac(a, b) { return `<span class="fr"><span>${a}</span><span>${b}</span></span>`; },
+  /* p/q 约分 */
+  rat(p, q) {
+    if (!Number.isInteger(p) || !Number.isInteger(q)) return M.n(p / q);
+    if (q < 0) { p = -p; q = -q; }
+    const g = M.gcd(p, q); p /= g; q /= g;
+    return q === 1 ? M.n(p) : (p < 0 ? '−' : '') + M.frac(Math.abs(p), q);
+  },
+  surd(n) { let k = 1, m = n; for (let i = 2; i * i <= m; i++) while (m % (i * i) === 0) { m /= i * i; k *= i; } return [k, m]; },
+  root(n) {
+    if (!Number.isInteger(n)) return '√' + M.n(n);
+    if (n === 0) return '0';
+    const [k, m] = M.surd(n); return m === 1 ? String(k) : (k === 1 ? '' : k) + '√' + m;
+  },
+  /* p / √q 的最简形式（分母有理化） */
+  over(p, q) {
+    if (!Number.isInteger(p) || !Number.isInteger(q)) return M.n(p / Math.sqrt(q));
+    if (p === 0) return '0';
+    let [k, m] = M.surd(q);
+    if (m === 1) return M.rat(p, k);
+    let den = k * m; const g = M.gcd(p, den); p /= g; den /= g;
+    const top = (Math.abs(p) === 1 ? '' : Math.abs(p)) + '√' + m;
+    return (p < 0 ? '−' : '') + (den === 1 ? top : M.frac(top, den));
+  },
+  deg(c) {
+    const d = Math.acos(Math.max(-1, Math.min(1, c))) * 180 / Math.PI;
+    return Math.abs(d - Math.round(d)) < 1e-6 ? `${Math.round(d)}°` : `≈ ${d.toFixed(1)}°`;
+  },
+  /* 一次式，例如 2x − y + 3 */
+  lin(coef, names, k = 0) {
+    let s = '';
+    coef.forEach((c, i) => {
+      if (Math.abs(c) < 1e-9) return;
+      const a = Math.abs(c), t = (Math.abs(a - 1) < 1e-9 ? '' : M.n(a)) + names[i];
+      s += s ? (c < 0 ? ' − ' : ' + ') + t : (c < 0 ? '−' : '') + t;
+    });
+    if (Math.abs(k) > 1e-9) s += s ? (k < 0 ? ' − ' : ' + ') + M.n(Math.abs(k)) : M.n(k);
+    return s || '0';
+  },
+  planeEq(n, D) { return M.lin(n, ['x', 'y', 'z'], D) + ' = 0'; },
+  shift(v, x0) { return Math.abs(x0) < 1e-9 ? v : `${v} ${x0 > 0 ? '−' : '+'} ${M.n(Math.abs(x0))}`; },
+  sym(p, s) { return ['x', 'y', 'z'].map((v, i) => M.frac(M.shift(v, p[i]), M.n(s[i]))).join(' = '); }
+};
+const X = [1, 0, 0], Y = [0, 1, 0], Z = [0, 0, 1];
+const vget = (P, k) => [P[k + 'x'], P[k + 'y'], P[k + 'z']];
+const vset = (k, a) => ({ [k + 'x']: a[0], [k + 'y']: a[1], [k + 'z']: a[2] });
+const vc = (k, label, color, min = -4, max = 4) => ({ t: 'vec', k: [k + 'x', k + 'y', k + 'z'], label, color, min, max });
+const up = d => d[2] < -1e-9 ? V.mul(d, -1) : d;
+/* 让平面看成一条线的视线方向 */
+const edgeOn = n => { const h = V.cross(n, Z); return V.len(h) < 1e-6 ? [1, 0.0001, 0] : V.norm(h); };
+const isZero = a => V.len(a) < 1e-9;
+const row = (a, b) => `<div class="eq"><i>${a}</i><div>${b}</div></div>`;
+const verdict = t => `<p class="verdict">${t}</p>`;
+
+/* 画一条直线（裁剪到立方体） */
+function drawLine(g, q, d, color, o = {}) {
+  const c = clipLine(q, d, o.box || g.box);
+  if (c) g.seg(c[0], c[1], color, { w: o.w || 2.6, ...o });
+  return c;
+}
+
+/* ---------- 各考点场景 ---------- */
+const SCENES = [];
+const scene = s => SCENES.push(s);
+
+scene({
+  id: 'vec', name: '坐标与向量',
+  params: [vc('p', '点 M', 'pink'), { t: 'check', k: 'ang', label: '显示方向角 α β γ' }],
+  def: { ...vset('p', [2, 3, 3]), ang: true },
+  presets: [['(2,3,3)', vset('p', [2, 3, 3])], ['各轴夹角相等', vset('p', [2, 2, 2])], ['带负数', vset('p', [3, -2, 2])], ['在 xOy 面上', vset('p', [3, 2, 0])]],
+  build(g, P) {
+    const m = vget(P, 'p'), [x, y, z] = m;
+    g.axes();
+    const c = [[0, 0, 0], [x, 0, 0], [x, y, 0], [0, y, 0], [0, 0, z], [x, 0, z], [x, y, z], [0, y, z]];
+    for (const [a, b] of [[0, 3], [0, 4], [3, 7], [4, 5], [4, 7], [5, 6], [6, 7], [1, 5]]) g.seg(c[a], c[b], C.dim, { dash: true, w: 1.4, xray: false });
+    for (const f of [[0, 1, 2, 3], [4, 5, 6, 7], [1, 2, 6, 5], [3, 2, 6, 7]]) g.poly(f.map(i => c[i]), C.cyan, 0.07, { edge: false });
+    g.seg(c[0], c[1], C.yellow, { w: 3.4 }); g.seg(c[1], c[2], C.cyan, { w: 3.4 }); g.seg(c[2], c[6], C.green, { w: 3.4 });
+    if (x) g.label([x / 2, 0, 0], `走x=${M.n(x)}`, C.yellow, { pri: 2 });
+    if (y) g.label([x, y / 2, 0], `走y=${M.n(y)}`, C.cyan, { pri: 2 });
+    if (z) g.label([x, y, z / 2], `走z=${M.n(z)}`, C.green, { pri: 2 });
+    g.vec([0, 0, 0], m, C.pink);
+    g.point(m, C.pink, `M${M.vec(m)}`);
+    if (P.ang && !isZero(m)) {
+      g.arc([0, 0, 0], X, m, 0.9, C.yellow, 'α'); g.arc([0, 0, 0], Y, m, 1.25, C.cyan, 'β'); g.arc([0, 0, 0], Z, m, 1.6, C.green, 'γ');
+    }
+    return { views: [['俯视看 x、y', Z], ['正看 y、z', X]] };
+  },
+  info(P) {
+    const m = vget(P, 'p'), q = V.dot(m, m);
+    if (!q) return verdict('零向量：模为 0，方向任意。');
+    const co = m.map(v => M.over(v, q)), d = m.map(v => M.deg(v / Math.sqrt(q)));
+    return row('模长', `|OM| = √(${m.map(v => M.p(v) + '²').join(' + ')}) = <b>${M.root(q)}</b>`)
+      + row('方向余弦', `cos α = ${co[0]}， cos β = ${co[1]}， cos γ = ${co[2]}`)
+      + row('方向角', `α ${d[0]}， β ${d[1]}， γ ${d[2]}`)
+      + row('单位向量', `(cos α, cos β, cos γ) = (${co.join(', ')})`)
+      + row('恒等式', 'cos²α + cos²β + cos²γ = 1');
+  },
+  tips: ['把坐标当成“走路”：沿 x 走、再沿 y 走、最后往上走 z。', '长方体的体对角线就是向量 OM，所以模长是三个棱的平方和再开方。', '方向角是向量和三根<b>坐标轴正向</b>的夹角，范围 0° 到 180°。']
+});
+
+scene({
+  id: 'dot', name: '点乘',
+  params: [vc('a', 'a', 'yellow'), vc('b', 'b', 'cyan')],
+  def: { ...vset('a', [1, 3, 0]), ...vset('b', [1, 1, 3]) },
+  presets: [['锐角', { ...vset('a', [1, 3, 0]), ...vset('b', [1, 1, 3]) }], ['垂直', { ...vset('a', [2, 2, 1]), ...vset('b', [1, -2, 2]) }], ['钝角', { ...vset('a', [1, 3, 0]), ...vset('b', [1, -2, 2]) }], ['平行', { ...vset('a', [1, 1, 1]), ...vset('b', [3, 3, 3]) }]],
+  build(g, P) {
+    const a = vget(P, 'a'), b = vget(P, 'b'), O = [0, 0, 0];
+    g.axes(undefined, { ground: true });
+    g.vec(O, a, C.yellow, 'a'); g.vec(O, b, C.cyan, 'b');
+    if (!isZero(a) && !isZero(b)) {
+      const u = V.norm(a), t = V.dot(b, u), F = V.mul(u, t), h = V.sub(b, F);
+      drawLine(g, O, u, C.yellow, { w: 1, alpha: 0.35, xray: false });
+      g.seg(O, F, C.orange, { w: 6, alpha: 0.95 });
+      if (Math.abs(t) > 0.05) g.label(V.mul(F, 0.6), 'b 在 a 上的投影', C.orange, { pri: 2 });
+      if (V.len(h) > 0.05) { g.seg(b, F, C.chalk, { dash: true, w: 1.6 }); if (Math.abs(t) > 0.3) g.rightAngle(F, V.mul(F, -1), h); }
+      g.arc(O, a, b, Math.min(1.1, V.len(a) * 0.6, V.len(b) * 0.6), C.chalk, 'θ');
+    }
+    const n = V.cross(a, b);
+    return { views: isZero(n) ? [] : [['正对着看真实夹角', up(n)]] };
+  },
+  info(P) {
+    const a = vget(P, 'a'), b = vget(P, 'b'), d = V.dot(a, b), A = V.dot(a, a), B = V.dot(b, b);
+    let h = row('坐标算', `a·b = ${a.map((v, i) => M.p(v) + '×' + M.p(b[i])).join(' + ')} = <b>${M.n(d)}</b>`);
+    if (!A || !B) return h + verdict('有零向量时，不谈夹角。');
+    h += row('模长', `|a| = ${M.root(A)}， |b| = ${M.root(B)}`)
+      + row('夹角', `cos θ = ${M.frac('a·b', '|a||b|')} = ${M.over(d, A * B)}，θ ${M.deg(d / Math.sqrt(A * B))}`)
+      + row('投影', `Prj<sub>a</sub> b = ${M.frac('a·b', '|a|')} = ${M.over(d, A)}`);
+    return h + verdict(d > 0 ? 'a·b &gt; 0：锐角（或同向），橙色投影和 a 同方向。' : d < 0 ? 'a·b &lt; 0：钝角（或反向），投影落在 a 的反方向。' : 'a·b = 0：<b>a ⊥ b</b>，影子缩成一个点。');
+  },
+  tips: ['点乘的结果是<b>一个数</b>，不是向量。', '几何意义：a·b = |a| × (b 在 a 上的影子长度，带正负)。', '考试最常用：<b>垂直 ⇔ a·b = 0</b>。']
+});
+
+scene({
+  id: 'cross', name: '叉乘',
+  params: [{ t: 'seg', k: 'ord', opts: [['ab', 'a × b'], ['ba', 'b × a']] }, vc('a', 'a', 'yellow', -3, 3), vc('b', 'b', 'cyan', -3, 3)],
+  def: { ord: 'ab', ...vset('a', [1, 2, 0]), ...vset('b', [-1, 1, 1]) },
+  presets: [['一般情况', { ...vset('a', [1, 2, 0]), ...vset('b', [-1, 1, 1]) }], ['i × j = k', { ...vset('a', [3, 0, 0]), ...vset('b', [0, 2, 0]) }], ['平行 → 零', { ...vset('a', [1, 1, 0]), ...vset('b', [2, 2, 0]) }]],
+  build(g, P) {
+    const a = vget(P, 'a'), b = vget(P, 'b'), O = [0, 0, 0];
+    const [u, v, un, vn, uc, vcol] = P.ord === 'ab' ? [a, b, 'a', 'b', C.yellow, C.cyan] : [b, a, 'b', 'a', C.cyan, C.yellow];
+    const c = V.cross(u, v);
+    g.axes();
+    g.vec(O, u, uc, un); g.vec(O, v, vcol, vn);
+    if (!isZero(c)) {
+      const s = V.add(a, b);
+      g.poly([O, a, s, b], C.violet, 0.38);
+      g.label(V.mul(s, 0.6), '面积 = |a×b|', C.violet, { pri: 2 });
+      g.vec(O, c, C.pink, `${un} × ${vn}`);
+      const k = Math.min(0.4, V.len(c) * 0.25);
+      g.rightAngle(O, c, a, k); g.rightAngle(O, c, b, k);
+      g.arc(O, u, v, Math.min(1.1, V.len(u) * 0.7, V.len(v) * 0.7), C.chalk, '四指转向', { arrow: true });
+    }
+    return { views: isZero(c) ? [] : [['顺着结果往下看', c], ['侧看（垂直）', V.norm(V.cross(c, V.norm(a)))]] };
+  },
+  info(P) {
+    const a = vget(P, 'a'), b = vget(P, 'b');
+    const [u, v, un, vn] = P.ord === 'ab' ? [a, b, 'a', 'b'] : [b, a, 'b', 'a'];
+    const c = V.cross(u, v), q = V.dot(c, c);
+    const det = `<table class="det"><tr><td>i</td><td>j</td><td>k</td></tr><tr>${u.map(x => `<td>${M.n(x)}</td>`).join('')}</tr><tr>${v.map(x => `<td>${M.n(x)}</td>`).join('')}</tr></table>`;
+    const m = (i, j) => `${M.p(u[i])}×${M.p(v[j])} − ${M.p(u[j])}×${M.p(v[i])}`;
+    return row('行列式', `${un} × ${vn} = ${det}`)
+      + row('展开', `i(${m(1, 2)}) <b>−</b> j(${m(0, 2)}) + k(${m(0, 1)})`)
+      + row('结果', `<b>${M.vec(c)}</b>`)
+      + (q ? row('面积', `平行四边形 = ${M.root(q)}；三角形 = ${M.over(q, 4 * q)}`) + row('验算', `结果·a = ${M.n(V.dot(c, a))}，结果·b = ${M.n(V.dot(c, b))}`) : '')
+      + verdict(q ? '右手四指从第一个向量弯向第二个，大拇指就是结果方向。交换顺序，方向反过来。' : '叉乘为零向量：<b>两向量平行</b>。');
+  },
+  tips: ['叉乘的结果是<b>一个向量</b>，同时垂直于 a 和 b。所以求平面法向量、直线方向向量都靠它。', '中间 j 那一项前面是<b>减号</b>，最容易丢分。', '点“顺着结果往下看”，能看到平行四边形的真实形状。']
+});
+
+const planeParams = (s = '') => [{ t: 'vec', k: ['A' + s, 'B' + s, 'C' + s], label: 'n' + s, color: s === '2' ? 'violet' : 'pink', min: -3, max: 3, names: ['A', 'B', 'C'] }, { t: 'step', k: 'D' + s, label: 'D' + s, min: -8, max: 8 }];
+const planeSet = (A, B, Cc, D, s = '') => ({ ['A' + s]: A, ['B' + s]: B, ['C' + s]: Cc, ['D' + s]: D });
+
+scene({
+  id: 'plane', name: '平面方程',
+  params: [...planeParams(), { t: 'check', k: 'icp', label: '显示截距三角形' }],
+  def: { ...planeSet(2, 3, 2, -6), icp: true },
+  presets: [['一般位置', planeSet(2, 3, 2, -6)], ['过原点 D=0', planeSet(1, 1, -2, 0)], ['∥ z 轴', planeSet(1, 1, 0, -3)], ['过 z 轴', planeSet(2, 3, 0, 0)], ['∥ xOy 面', planeSet(0, 0, 1, -2)]],
+  build(g, P) {
+    const n = [P.A, P.B, P.C], D = P.D;
+    const cut = n.map(c => c && D ? Math.abs(D / c) : 0), far = Math.max(...cut);
+    g.axes(Math.max(4.8, far + 0.8));
+    if (isZero(n)) return { views: [] };
+    g.planeBox = Math.max(3.8, far + 0.3);
+    const pl = g.plane(n, D, C.blue);
+    const base = V.add(V.mul(n, -D / V.dot(n, n)), V.mul(V.norm([pl.e1[0] + pl.e2[0], pl.e1[1] + pl.e2[1], pl.e1[2] + pl.e2[2]]), 1.6));
+    g.vec(base, V.add(base, V.mul(pl.nh, 2.2)), C.pink, `法向量 n=${M.vec(n)}`);
+    g.point(base, C.pink, 'M₀');
+    g.rightAngle(base, pl.e1, pl.nh);
+    if (P.icp && D) {
+      const pts = n.map((c, i) => { if (!c) return null; const p = [0, 0, 0]; p[i] = -D / c; return p; });
+      pts.forEach((p, i) => p && g.point(p, C.yellow, `${'abc'[i]}=${M.n(p[i])}`, { pri: 3 }));
+      const q = pts.filter(Boolean);
+      if (q.length === 3) g.path([...q, q[0]], C.yellow, { w: 2.4 });
+      else if (q.length === 2) g.path(q, C.yellow, { w: 2.4 });
+    }
+    return { views: [['沿着平面看（变成线）', edgeOn(n)], ['顺着法向量看', up(n)]] };
+  },
+  info(P) {
+    const n = [P.A, P.B, P.C], D = P.D, nm = ['x', 'y', 'z'];
+    if (isZero(n)) return verdict('A、B、C 不能同时为 0。');
+    const i = n.findIndex(c => c), x0 = [0, 0, 0]; x0[i] = -D / n[i];
+    let h = row('一般式', `<b>${M.planeEq(n, D)}</b>`) + row('法向量', `n = ${M.vec(n)}（就是 x、y、z 的系数）`)
+      + row('点法式', n.map((c, k) => c ? `${M.p(c)}(${M.shift(nm[k], x0[k])})` : null).filter(Boolean).join(' + ') + ' = 0');
+    if (n.every(c => c) && D) h += row('截距式', n.map((c, k) => M.frac(nm[k], M.rat(-D, c))).join(' + ') + ' = 1');
+    const zero = n.map((c, k) => c ? null : k).filter(k => k !== null);
+    let t = [];
+    if (zero.length === 2) { const k = 3 - zero[0] - zero[1]; const face = ['yOz', 'zOx', 'xOy'][k]; t.push(D ? `平行于 ${face} 面（垂直于 ${nm[k]} 轴）` : `就是 ${face} 坐标面`); }
+    else if (zero.length === 1) t.push(D ? `缺 ${nm[zero[0]]} ⇒ <b>平行于 ${nm[zero[0]]} 轴</b>` : `缺 ${nm[zero[0]]} 且 D=0 ⇒ <b>过 ${nm[zero[0]]} 轴</b>`);
+    else t.push(D ? '一般位置，与三根轴都相交' : 'D=0 ⇒ <b>过原点</b>');
+    return h + verdict(t.join('；'));
+  },
+  tips: ['定一个平面只要两样：<b>一个点 + 一个法向量</b>（粉色箭头）。', '口诀：<b>缺谁就平行于谁的轴，再缺 D 就穿过那根轴</b>。', '过 z 轴的平面一定能设成 Ax + By = 0，代一个点就解出来。']
+});
+
+scene({
+  id: 'p2pl', name: '点到平面',
+  params: [vc('p', '点 P', 'yellow'), ...planeParams()],
+  def: { ...vset('p', [2, 2, 3]), ...planeSet(1, 2, 2, -2) },
+  presets: [['例1', { ...vset('p', [2, 2, 3]), ...planeSet(1, 2, 2, -2) }], ['水平面', { ...vset('p', [2, 2, 3]), ...planeSet(0, 0, 1, 1) }], ['另一侧', { ...vset('p', [-2, -1, -2]), ...planeSet(1, 2, 2, -2) }]],
+  build(g, P) {
+    const n = [P.A, P.B, P.C], D = P.D, p = vget(P, 'p');
+    g.axes(undefined, { ground: false });
+    if (isZero(n)) return { views: [] };
+    const H0 = V.sub(p, V.mul(n, (V.dot(n, p) + D) / V.dot(n, n)));
+    g.planeBox = Math.min(5, Math.max(3.5, ...H0.map(v => Math.abs(v) + 0.5)));
+    const pl = g.plane(n, D, C.blue);
+    const H = V.sub(p, V.mul(n, (V.dot(n, p) + D) / V.dot(n, n)));
+    g.point(p, C.yellow, `P${M.vec(p)}`);
+    if (V.len(V.sub(p, H)) > 0.05) {
+      g.seg(p, H, C.orange, { w: 4 }); g.label(V.lerp(p, H, 0.5), '距离 d', C.orange, { pri: 4 });
+      g.point(H, C.orange, '垂足 H', { pri: 3 }); g.rightAngle(H, pl.e1, V.sub(p, H));
+    }
+    return { views: [['侧着看（d 是真长）', edgeOn(n)]] };
+  },
+  info(P) {
+    const n = [P.A, P.B, P.C], D = P.D, p = vget(P, 'p'), q = V.dot(n, n);
+    if (!q) return verdict('A、B、C 不能同时为 0。');
+    const v = V.dot(n, p) + D;
+    return row('平面', M.planeEq(n, D))
+      + row('公式', `d = ${M.frac('|Ax₀ + By₀ + Cz₀ + D|', '√(A² + B² + C²)')}`)
+      + row('代入', `分子 = |${n.map((c, i) => M.p(c) + '×' + M.p(p[i])).join(' + ')} + ${M.p(D)}| = ${M.n(Math.abs(v))}；分母 = ${M.root(q)}`)
+      + row('结果', `d = <b>${M.over(Math.abs(v), q)}</b>`)
+      + verdict(v === 0 ? 'P 就在平面上，距离为 0。' : `代入值 ${v > 0 ? '&gt; 0：P 在法向量指向的一侧' : '&lt; 0：P 在法向量背后的一侧'}。`);
+  },
+  tips: ['距离一定是<b>垂直</b>量的那一段，所以只和法向量方向有关。', '分子别忘了 <b>+D</b> 和绝对值；平面要先化成 … = 0 的形式。', '两平行平面距离：x、y、z 系数先化成一样，再用 |D₁ − D₂| ÷ |n|。']
+});
+
+scene({
+  id: 'planes', name: '两平面',
+  params: [...planeParams('1'), ...planeParams('2')],
+  def: { ...planeSet(1, -1, 2, -2, '1'), ...planeSet(2, 1, 1, -1, '2') },
+  presets: [['相交 60°', { ...planeSet(1, -1, 2, -2, '1'), ...planeSet(2, 1, 1, -1, '2') }], ['垂直', { ...planeSet(1, 1, 1, -1, '1'), ...planeSet(1, -2, 1, 1, '2') }], ['平行', { ...planeSet(1, 1, 2, -4, '1'), ...planeSet(1, 1, 2, 4, '2') }], ['重合', { ...planeSet(1, 1, 2, -2, '1'), ...planeSet(2, 2, 4, -4, '2') }]],
+  build(g, P) {
+    const n1 = [P.A1, P.B1, P.C1], n2 = [P.A2, P.B2, P.C2], D1 = P.D1, D2 = P.D2;
+    g.axes(undefined, { ground: false });
+    if (isZero(n1) || isZero(n2)) return { views: [] };
+    g.plane(n1, D1, C.blue, 0.33); g.plane(n2, D2, C.violet, 0.33);
+    const s = V.cross(n1, n2), u1 = V.norm(n1), u2 = V.norm(n2);
+    if (!isZero(s)) {
+      const p = V.mul(V.add(V.mul(V.cross(n2, s), -D1), V.mul(V.cross(s, n1), -D2)), 1 / V.dot(s, s));
+      const c = drawLine(g, p, s, C.chalk, { w: 3.4, box: g.planeBox });
+      if (c) g.label(V.lerp(c[0], c[1], 0.85), '交线 L', C.chalk, { pri: 3 });
+      g.vec(p, V.add(p, V.mul(u1, 2.2)), C.cyan, 'n₁'); g.vec(p, V.add(p, V.mul(u2, 2.2)), C.pink, 'n₂');
+      g.arc(p, u1, u2, 1, C.chalk, 'θ');
+      return { views: [['沿交线看二面角', up(s)]] };
+    }
+    const p1 = V.mul(n1, -D1 / V.dot(n1, n1)), p2 = V.mul(n2, -D2 / V.dot(n2, n2));
+    g.vec(p1, V.add(p1, V.mul(u1, 2)), C.cyan, 'n₁');
+    if (V.len(V.sub(p1, p2)) > 0.05) {
+      g.seg(p1, p2, C.orange, { w: 4 }); g.label(V.lerp(p1, p2, 0.5), '两面距离', C.orange, { pri: 3 });
+      const q = V.add(p2, V.mul(edgeOn(n1), 1.6));
+      g.vec(q, V.add(q, V.mul(u2, 2)), C.pink, 'n₂');
+    }
+    return { views: [['侧着看', edgeOn(n1)]] };
+  },
+  info(P) {
+    const n1 = [P.A1, P.B1, P.C1], n2 = [P.A2, P.B2, P.C2], D1 = P.D1, D2 = P.D2;
+    const A = V.dot(n1, n1), B = V.dot(n2, n2), d = V.dot(n1, n2), s = V.cross(n1, n2);
+    if (!A || !B) return verdict('法向量不能是零向量。');
+    let h = row('平面①', M.planeEq(n1, D1) + `， n₁ = ${M.vec(n1)}`) + row('平面②', M.planeEq(n2, D2) + `， n₂ = ${M.vec(n2)}`)
+      + row('夹角', `cos θ = ${M.frac('|n₁·n₂|', '|n₁||n₂|')} = ${M.over(Math.abs(d), A * B)}，θ ${M.deg(Math.abs(d) / Math.sqrt(A * B))}`);
+    if (!isZero(s)) return h + row('交线方向', `s = n₁ × n₂ = ${M.vec(s)}`) + verdict(d === 0 ? 'n₁·n₂ = 0 ⇒ <b>两平面垂直</b>。' : '法向量不平行 ⇒ <b>两平面相交</b>，交出一条直线。');
+    const i = n1.findIndex(c => c), k = n2[i] / n1[i], D2n = D2 / k;
+    if (Math.abs(D2n - D1) < 1e-9) return h + verdict('四个系数全部成比例 ⇒ <b>两平面重合</b>。');
+    return h + row('距离', `②化成和①同系数后 D = ${M.n(D2n)}，d = ${M.frac(`|${M.n(D1)} − ${M.p(D2n)}|`, M.root(A))} ≈ ${M.n(Math.abs(D1 - D2n) / Math.sqrt(A))}`) + verdict('法向量成比例、常数项不成比例 ⇒ <b>两平面平行</b>。');
+  },
+  tips: ['两平面的关系<b>全看法向量</b>：n₁∥n₂ 就平行或重合，n₁⊥n₂ 就垂直。', '夹角取锐角，所以点积要加<b>绝对值</b>。', '点“沿交线看”，两个面变成两条线，二面角一眼就看出来。']
+});
+
+scene({
+  id: 'line', name: '直线方程',
+  params: [vc('m', '点 M₀', 'cyan', -3, 3), vc('s', '方向 s', 'yellow', -3, 3), { t: 'slider', k: 't', label: '参数 t', min: -2, max: 2, step: 0.1, play: true }, { t: 'check', k: 'two', label: '显示“一般式”的两个平面' }, { t: 'check', k: 'proj', label: '显示在 xOy 面上的投影' }],
+  def: { ...vset('m', [1, -1, 1]), ...vset('s', [1, 2, 1]), t: 1, two: false, proj: false },
+  presets: [['例1', { ...vset('m', [1, -1, 1]), ...vset('s', [1, 2, 1]) }], ['∥ z 轴', { ...vset('m', [2, 2, 0]), ...vset('s', [0, 0, 1]) }], ['一个分量为 0', { ...vset('m', [0, 1, 1]), ...vset('s', [2, 1, 0]) }]],
+  build(g, P) {
+    const m = vget(P, 'm'), s = vget(P, 's');
+    g.axes(undefined, { ground: !P.two });
+    if (isZero(s)) return { views: [] };
+    if (P.two) linePlanes(m, s).forEach((e, i) => g.plane(e.n, e.D, i ? C.violet : C.blue, 0.28, { grid: false }));
+    drawLine(g, m, s, C.chalk);
+    g.vec(m, V.add(m, s), C.yellow, `s=${M.vec(s)}`, { w: 4.5 });
+    g.point(m, C.cyan, `M₀${M.vec(m)}`);
+    const q = V.add(m, V.mul(s, P.t));
+    if (q.every(v => Math.abs(v) <= g.box + 1)) g.point(q, C.orange, `M(t=${M.n(P.t)})`, { r: 6 });
+    if (P.proj && (s[0] || s[1])) {
+      const c = clipLine(m, s, g.box);
+      if (c) { const a = [c[0][0], c[0][1], 0], b = [c[1][0], c[1][1], 0]; g.seg(a, b, C.green, { w: 2.2 }); g.seg(c[0], a, C.green, { dash: true, w: 1.2 }); g.seg(c[1], b, C.green, { dash: true, w: 1.2 }); g.label(b, '投影', C.green); }
+    }
+    return { views: [['顺着直线看（缩成点）', up(s)], ['俯视', Z]] };
+  },
+  info(P) {
+    const m = vget(P, 'm'), s = vget(P, 's');
+    if (isZero(s)) return verdict('方向向量不能是零向量。');
+    const nm = ['x', 'y', 'z'];
+    return row('点向式', `<span class="sym">${M.sym(m, s)}</span>`)
+      + row('参数式', nm.map((v, i) => `${v} = ${M.lin([s[i]], ['t'], m[i])}`).join('， '))
+      + row('当前点', `t = ${M.n(P.t)} 时，M = ${M.vec(V.add(m, V.mul(s, P.t)))}`)
+      + row('一般式', linePlanes(m, s).map(e => M.planeEq(e.n, e.D)).join('<br>'))
+      + (s.some(v => !v) ? verdict('分母写 0 只是记号，意思是<b>对应的分子等于 0</b>。') : '');
+  },
+  tips: ['直线 = 起点 M₀ + 任意倍数的方向向量 s。拖 t（或点播放）看点怎么跑。', '一般式是“<b>两个平面的交线</b>”。它的方向向量 s = n₁ × n₂。', '两点式求直线：两点相减就是 s。']
+});
+/* 过直线的两个投影平面（点向式 → 一般式） */
+function linePlanes(m, s) {
+  const [a, b, c] = s;
+  const all = [[b, -a, 0], [0, c, -b], [c, 0, -a]].filter(n => !isZero(n));
+  const out = [all[0]];
+  for (const n of all.slice(1)) if (!isZero(V.cross(out[0], n))) { out.push(n); break; }
+  return out.map(n => ({ n, D: -V.dot(n, m) || 0 }));
+}
+
+scene({
+  id: 'lp', name: '线面关系',
+  params: [vc('m', '线上点', 'cyan'), vc('s', '方向 s', 'yellow', -3, 3), ...planeParams()],
+  def: { ...vset('m', [2, 1, 3]), ...vset('s', [1, 0, 1]), ...planeSet(1, 1, 2, -2) },
+  presets: [['斜交', { ...vset('m', [2, 1, 3]), ...vset('s', [1, 0, 1]), ...planeSet(1, 1, 2, -2) }], ['垂直', { ...vset('m', [2, 1, 3]), ...vset('s', [1, 1, 2]), ...planeSet(1, 1, 2, -2) }], ['平行', { ...vset('m', [1, 1, 3]), ...vset('s', [1, 1, -1]), ...planeSet(1, 1, 2, -2) }], ['在平面内', { ...vset('m', [2, 0, 0]), ...vset('s', [1, 1, -1]), ...planeSet(1, 1, 2, -2) }]],
+  build(g, P) {
+    const m = vget(P, 'm'), s = vget(P, 's'), n = [P.A, P.B, P.C], D = P.D;
+    g.axes(undefined, { ground: false });
+    if (isZero(n) || isZero(s)) return { views: [] };
+    const sn = V.dot(s, n), val = V.dot(n, m) + D;
+    const hit = sn ? V.add(m, V.mul(s, -val / sn)) : V.sub(m, V.mul(n, val / V.dot(n, n)));
+    g.planeBox = Math.min(5, Math.max(3.5, ...hit.map(v => Math.abs(v) + 0.5)));
+    const pl = g.plane(n, D, C.blue), nh = pl.nh;
+    drawLine(g, m, s, C.yellow);
+    g.point(m, C.cyan, 'M₀', { r: 4 });
+    let base;
+    if (sn) {
+      const Q = V.add(m, V.mul(s, -val / sn)); base = Q;
+      const inside = Q.every(v => Math.abs(v) <= g.planeBox);
+      if (inside) {
+        g.point(Q, C.orange, '交点', { r: 6 });
+        const pr = V.sub(s, V.mul(nh, V.dot(s, nh)));
+        g.vec(Q, V.add(Q, V.mul(nh, 2.2)), C.pink, 'n');
+        if (!isZero(pr)) {
+          drawLine(g, Q, pr, C.green, { w: 2, dash: true });
+          const up1 = sn > 0 ? s : V.mul(s, -1), pr1 = sn > 0 ? pr : V.mul(pr, -1);
+          g.vec(Q, V.add(Q, V.mul(V.norm(up1), 2.2)), C.yellow, 's');
+          g.arc(Q, pr1, up1, 1.2, C.chalk, 'φ');
+          g.label(V.add(Q, V.mul(V.norm(pr), 2.6)), '直线的投影', C.green);
+        } else g.rightAngle(Q, pl.e1, nh, 0.45);
+      }
+    } else {
+      base = V.sub(m, V.mul(n, val / V.dot(n, n)));
+      g.vec(m, V.add(m, V.mul(V.norm(s), 2.2)), C.yellow, 's');
+      const q = V.add(base, V.mul(pl.e1, 1.8));
+      g.vec(q, V.add(q, V.mul(nh, 2.2)), C.pink, 'n');
+      if (val) { g.seg(m, base, C.orange, { w: 4 }); g.label(V.lerp(m, base, 0.5), '线到面距离', C.orange, { pri: 3 }); g.rightAngle(base, V.norm(s), V.sub(m, base)); }
+    }
+    const h = V.cross(n, s);
+    return { views: [['侧着看夹角', isZero(h) ? edgeOn(n) : up(h)]] };
+  },
+  info(P) {
+    const m = vget(P, 'm'), s = vget(P, 's'), n = [P.A, P.B, P.C], D = P.D;
+    const sn = V.dot(s, n), val = V.dot(n, m) + D, S = V.dot(s, s), N = V.dot(n, n);
+    if (!S || !N) return verdict('方向向量和法向量都不能为零。');
+    let h = row('直线', `<span class="sym">${M.sym(m, s)}</span>`) + row('平面', M.planeEq(n, D))
+      + row('点积', `s·n = ${s.map((v, i) => M.p(v) + '×' + M.p(n[i])).join(' + ')} = <b>${M.n(sn)}</b>`)
+      + row('夹角', `sin φ = ${M.frac('|s·n|', '|s||n|')} = ${M.over(Math.abs(sn), S * N)}，φ ${M.n(+(Math.asin(Math.min(1, Math.abs(sn) / Math.sqrt(S * N))) * 180 / Math.PI).toFixed(1))}°`);
+    if (sn) {
+      const t = -val / sn;
+      h += row('交点', `代入参数式：t = ${M.rat(-val, sn)}，交点 ${M.vec(V.add(m, V.mul(s, t)))}`);
+      return h + verdict(isZero(V.cross(s, n)) ? 's ∥ n ⇒ <b>直线垂直于平面</b>。' : 's·n ≠ 0 ⇒ <b>斜交</b>（相交但不垂直）。');
+    }
+    h += row('代点', `把 M₀ 代入平面左边 = ${M.n(val)}`);
+    return h + verdict(val ? 's·n = 0 且点<b>不在</b>面上 ⇒ <b>平行</b>。' : 's·n = 0 且点<b>在</b>面上 ⇒ <b>直线在平面内</b>。');
+  },
+  tips: ['判断两步走：<b>先算 s·n，再代点</b>。只算第一步会把“平行”和“在面内”弄混。', '这里和别处<b>反着来</b>：s·n = 0 是平行，s ∥ n 是垂直。', '线面角用 <b>sin</b>（线线角、面面角用 cos）。φ 是直线和它的影子的夹角。']
+});
+
+scene({
+  id: 'p2l', name: '点到直线',
+  params: [vc('p', '点 P', 'pink'), vc('m', '线上点', 'cyan'), vc('s', '方向 s', 'yellow', -3, 3)],
+  def: { ...vset('p', [0, 1, 3]), ...vset('m', [-1, -2, 0]), ...vset('s', [1, 2, 0]) },
+  presets: [['例1', { ...vset('p', [0, 1, 3]), ...vset('m', [-1, -2, 0]), ...vset('s', [1, 2, 0]) }], ['课本题', { ...vset('p', [1, 2, 3]), ...vset('m', [0, 4, 3]), ...vset('s', [1, -3, -2]) }]],
+  build(g, P) {
+    const p = vget(P, 'p'), m = vget(P, 'm'), s = vget(P, 's');
+    g.axes();
+    if (isZero(s)) return { views: [] };
+    const w = V.sub(p, m), H = V.add(m, V.mul(s, V.dot(w, s) / V.dot(s, s)));
+    drawLine(g, m, s, C.chalk);
+    g.point(m, C.cyan, 'M₀'); g.point(p, C.pink, `P${M.vec(p)}`);
+    g.vec(m, V.add(m, s), C.yellow, 's', { w: 4.5 });
+    if (!isZero(V.cross(w, s))) {
+      g.poly([m, V.add(m, s), V.add(p, s), p], C.violet, 0.28);
+      g.vec(m, p, C.cyan, 'M₀P', { w: 2, mid: true, pri: 2 });
+      g.seg(p, H, C.orange, { w: 4 }); g.label(V.lerp(p, H, 0.5), '高 = 距离 d', C.orange, { pri: 4 });
+      g.point(H, C.orange, 'H', { pri: 2 }); g.rightAngle(H, V.norm(s), V.sub(p, H));
+    }
+    const n = V.cross(w, s);
+    return { views: isZero(n) ? [] : [['正对平行四边形', up(n)], ['顺着直线看', up(s)]] };
+  },
+  info(P) {
+    const p = vget(P, 'p'), m = vget(P, 'm'), s = vget(P, 's'), S = V.dot(s, s);
+    if (!S) return verdict('方向向量不能为零。');
+    const w = V.sub(p, m), c = V.cross(w, s), Q = V.dot(c, c);
+    return row('直线', `<span class="sym">${M.sym(m, s)}</span>`)
+      + row('向量', `M₀P = ${M.vec(w)}`) + row('叉乘', `M₀P × s = ${M.vec(c)}`)
+      + row('公式', `d = ${M.frac('|M₀P × s|', '|s|')} = ${M.frac(M.root(Q), M.root(S))}`)
+      + row('结果', `d = <b>${d2(Q, S)}</b>`) + (Q ? '' : verdict('P 就在直线上。'));
+  },
+  tips: ['紫色平行四边形：面积 = |M₀P × s|，底 = |s|，<b>高就是要求的距离</b>。', '记不住公式时，用“面积 ÷ 底”现推。']
+});
+/* √(a/b) 的最简形式 */
+function d2(a, b) {
+  if (!a) return '0';
+  const g = M.gcd(a, b); a /= g; b /= g;
+  const [k, mm] = M.surd(a * b); let num = k, den = b; const h = M.gcd(num, den); num /= h; den /= h;
+  const top = mm === 1 ? String(num) : (num === 1 ? '' : num) + '√' + mm;
+  return den === 1 ? top : M.frac(top, den);
+}
+
+scene({
+  id: 'll', name: '两直线',
+  params: [vc('m', 'L₁ 点', 'cyan', -3, 3), vc('a', 'L₁ 方向', 'yellow', -3, 3), vc('k', 'L₂ 点', 'cyan', -3, 3), vc('b', 'L₂ 方向', 'violet', -3, 3), { t: 'check', k: 'aux', label: '异面时显示辅助平面' }],
+  def: { ...vset('m', [0, 0, -1]), ...vset('a', [1, 1, 0]), ...vset('k', [0, 0, 2]), ...vset('b', [0, 1, 1]), aux: true },
+  presets: [['异面', { ...vset('m', [0, 0, -1]), ...vset('a', [1, 1, 0]), ...vset('k', [0, 0, 2]), ...vset('b', [0, 1, 1]) }], ['相交', { ...vset('m', [0, 0, 0]), ...vset('a', [1, 1, 1]), ...vset('k', [2, 0, 0]), ...vset('b', [-1, 1, 1]) }], ['平行', { ...vset('m', [-1, 0, 0]), ...vset('a', [1, 2, 1]), ...vset('k', [2, 0, 1]), ...vset('b', [1, 2, 1]) }], ['垂直相交', { ...vset('m', [0, 0, 1]), ...vset('a', [1, 1, 0]), ...vset('k', [0, 0, 1]), ...vset('b', [-1, 1, 0]) }]],
+  build(g, P) {
+    const p1 = vget(P, 'm'), a = vget(P, 'a'), p2 = vget(P, 'k'), b = vget(P, 'b');
+    g.axes();
+    if (isZero(a) || isZero(b)) return { views: [] };
+    const n = V.cross(a, b), w = V.sub(p2, p1);
+    const c1 = drawLine(g, p1, a, C.yellow, { w: 3 }), c2 = drawLine(g, p2, b, C.violet, { w: 3 });
+    if (c1) g.label(V.lerp(c1[0], c1[1], 0.9), 'L₁', C.yellow, { pri: 4 });
+    if (c2) g.label(V.lerp(c2[0], c2[1], 0.9), 'L₂', C.violet, { pri: 4 });
+    if (!isZero(n)) {
+      const N = V.dot(n, n), t = V.dot(V.cross(w, b), n) / N, u = V.dot(V.cross(w, a), n) / N;
+      const A = V.add(p1, V.mul(a, t)), B = V.add(p2, V.mul(b, u)), inside = [A, B].every(q => q.every(v => Math.abs(v) <= g.box + 1));
+      const skew = V.len(V.sub(A, B)) > 0.02;
+      if (inside) {
+        if (skew) {
+          g.seg(A, B, C.orange, { w: 4 }); g.label(V.lerp(A, B, 0.5), '公垂线 = 距离', C.orange, { pri: 3 });
+          g.point(A, C.orange); g.point(B, C.orange);
+          g.rightAngle(A, V.norm(a), V.sub(B, A)); g.rightAngle(B, V.norm(b), V.sub(A, B));
+          drawLine(g, A, b, C.violet, { w: 1.8, dash: true });
+          if (P.aux) g.plane(n, -V.dot(n, p1), C.blue, 0.2);
+        } else g.point(A, C.orange, '交点', { r: 6 });
+        const bb = V.dot(a, b) < 0 ? V.mul(b, -1) : b;
+        g.arc(A, a, bb, 1.1, C.chalk, 'θ');
+      }
+      return { views: [['沿公垂线看夹角', up(n)], ['沿 L₁ 看距离', up(a)]] };
+    }
+    const F = V.add(p1, V.mul(a, V.dot(w, a) / V.dot(a, a)));
+    if (V.len(V.sub(F, p2)) > 0.02) {
+      g.seg(p2, F, C.orange, { w: 4 }); g.label(V.lerp(p2, F, 0.5), '距离', C.orange, { pri: 3 }); g.rightAngle(F, V.norm(a), V.sub(p2, F)); g.point(p2, C.orange); g.point(F, C.orange);
+      const m = V.cross(a, w); g.plane(m, -V.dot(m, p1), C.blue, 0.18);
+    }
+    return { views: [['顺着直线看', up(a)]] };
+  },
+  info(P) {
+    const p1 = vget(P, 'm'), a = vget(P, 'a'), p2 = vget(P, 'k'), b = vget(P, 'b');
+    const A = V.dot(a, a), B = V.dot(b, b);
+    if (!A || !B) return verdict('方向向量不能为零。');
+    const d = V.dot(a, b), n = V.cross(a, b), w = V.sub(p2, p1), mix = V.dot(w, n);
+    let h = row('L₁', `<span class="sym">${M.sym(p1, a)}</span>`) + row('L₂', `<span class="sym">${M.sym(p2, b)}</span>`)
+      + row('夹角', `cos θ = ${M.over(Math.abs(d), A * B)}，θ ${M.deg(Math.abs(d) / Math.sqrt(A * B))}`)
+      + row('叉乘', `s₁ × s₂ = ${M.vec(n)}`) + row('混合积', `M₁M₂·(s₁ × s₂) = ${M.n(mix)}`);
+    if (isZero(n)) return h + verdict(isZero(V.cross(w, a)) ? '方向平行且共点 ⇒ <b>重合</b>。' : `s₁ ∥ s₂ ⇒ <b>平行</b>，距离 ${d2(V.dot(V.cross(w, a), V.cross(w, a)), A)}。`);
+    if (mix) return h + verdict(`混合积 ≠ 0 ⇒ <b>异面</b>${d === 0 ? '（且垂直）' : ''}，距离 = |混合积| ÷ |s₁×s₂| = ${M.over(Math.abs(mix), V.dot(n, n))}。`);
+    return h + verdict(`混合积 = 0 且不平行 ⇒ <b>${d === 0 ? '垂直相交' : '相交'}</b>。`);
+  },
+  tips: ['考纲重点是<b>平行、垂直、夹角</b>，只看两个方向向量。', '异面与相交要转着看：某个角度像交叉，换个角度就分开了。']
+});
+
+/* 旋转曲面 */
+const CURVES = {
+  line: { name: '直线', eq: 'z = y', pts: () => [t => [t, t], -3, 3], full: true, z: ['z² = x² + y²', '圆锥面'], y: ['y² = x² + z²', '圆锥面（轴是 y 轴）'] },
+  para: { name: '抛物线', eq: 'z = y²/2', z: ['z = (x² + y²)/2', '旋转抛物面'], y: ['x² + z² = y⁴/4', '喇叭形曲面（不是二次曲面）'] },
+  circ: { name: '圆', eq: 'y² + z² = 4', z: ['x² + y² + z² = 4', '球面'], y: ['x² + y² + z² = 4', '球面'] },
+  elli: { name: '椭圆', eq: 'y²/9 + z²/4 = 1', z: ['(x² + y²)/9 + z²/4 = 1', '旋转椭球面'], y: ['y²/9 + (x² + z²)/4 = 1', '旋转椭球面'] },
+  hyp: { name: '双曲线', eq: 'y² − z² = 1', z: ['x² + y² − z² = 1', '单叶双曲面（一整块）'], y: ['y² − x² − z² = 1', '双叶双曲面（两块）'] }
+};
+function genBranches(cur, ax) {
+  const H = Math.PI / 2;
+  if (cur === 'line') return [{ f: t => [t, t], a: -3, b: 3 }];
+  if (cur === 'para') return [{ f: t => [t, t * t / 2], a: ax === 'z' ? 0 : -2.6, b: 2.8 - (ax === 'z' ? 0 : 0.2) }];
+  if (cur === 'circ') return [ax === 'z' ? { f: t => [2 * Math.cos(t), 2 * Math.sin(t)], a: -H, b: H } : { f: t => [2 * Math.cos(t), 2 * Math.sin(t)], a: 0, b: Math.PI }];
+  if (cur === 'elli') return [ax === 'z' ? { f: t => [3 * Math.cos(t), 2 * Math.sin(t)], a: -H, b: H } : { f: t => [3 * Math.cos(t), 2 * Math.sin(t)], a: 0, b: Math.PI }];
+  if (ax === 'z') return [{ f: t => [Math.cosh(t), Math.sinh(t)], a: -1.7, b: 1.7 }];
+  return [1, -1].map(k => ({ f: t => [k * Math.cosh(t), Math.sinh(t)], a: 0, b: 1.7 }));
+}
+function genFull(cur) {
+  if (cur === 'line') return [[t => [t, t], -3, 3]];
+  if (cur === 'para') return [[t => [t, t * t / 2], -2.8, 2.8]];
+  if (cur === 'circ') return [[t => [2 * Math.cos(t), 2 * Math.sin(t)], 0, 2 * Math.PI]];
+  if (cur === 'elli') return [[t => [3 * Math.cos(t), 2 * Math.sin(t)], 0, 2 * Math.PI]];
+  return [1, -1].map(k => [t => [k * Math.cosh(t), Math.sinh(t)], -1.7, 1.7]);
+}
+scene({
+  id: 'rev', name: '旋转成圆锥',
+  params: [{ t: 'seg', k: 'cur', opts: Object.keys(CURVES).map(k => [k, CURVES[k].name]) }, { t: 'seg', k: 'ax', opts: [['z', '绕 z 轴'], ['y', '绕 y 轴']] }, { t: 'slider', k: 'ang', label: '转过角度', min: 0, max: 360, step: 5, play: true, unit: '°' }],
+  def: { cur: 'line', ax: 'z', ang: 240 },
+  build(g, P) {
+    const ax = P.ax, a = P.ang * Math.PI / 180;
+    const rot = ([y, z], p) => ax === 'z' ? [-y * Math.sin(p), y * Math.cos(p), z] : [z * Math.sin(p), y, z * Math.cos(p)];
+    g.axes(4.6, { ground: false });
+    for (const [f, lo, hi] of genFull(P.cur)) {
+      const pts = []; for (let i = 0; i <= 48; i++) pts.push(rot(f(lo + (hi - lo) * i / 48), 0));
+      g.path(pts, C.yellow, { w: 3.4 });
+    }
+    const br = genBranches(P.cur, ax);
+    for (const b of br) {
+      if (a > 0.01) g.surface((t, p) => rot(b.f(t), p), b.a, b.b, P.cur === 'line' ? 12 : 16, 0, a, Math.max(2, Math.round(P.ang / 12)), C.green, 0.42, { everyV: 3, everyU: 2 });
+      const cur = []; for (let i = 0; i <= 24; i++) cur.push(rot(b.f(b.a + (b.b - b.a) * i / 24), a));
+      if (P.ang % 360) g.path(cur, C.cyan, { w: 3 });
+    }
+    const b = br[0], q = b.f(b.a + (b.b - b.a) * (P.cur === 'line' ? 0.85 : P.cur === 'circ' || P.cur === 'elli' ? (ax === 'z' ? 0.68 : 0.25) : 0.8));
+    const circle = []; for (let i = 0; i <= 48; i++) circle.push(rot(q, i / 48 * Math.PI * 2));
+    g.path(circle, C.orange, { w: 1.8, dash: false });
+    const center = ax === 'z' ? [0, 0, q[1]] : [0, q[0], 0];
+    g.seg(center, rot(q, a), C.orange, { w: 2, dash: true });
+    g.point(rot(q, 0), C.yellow, '起点', { pri: 2 }); g.point(rot(q, a), C.orange, '转动中的点', { pri: 3 });
+    g.label(rot(genFull(P.cur)[0][0](genFull(P.cur)[0][P.cur === 'circ' || P.cur === 'elli' ? 1 : 2]), 0), '母线', C.yellow, { pri: 3 });
+    return { fit: 5.2, views: [['看母线所在的 yOz 面', X], [ax === 'z' ? '俯视看圆' : '沿 y 轴看圆', ax === 'z' ? Z : Y]] };
+  },
+  info(P) {
+    const c = CURVES[P.cur], [eq, name] = c[P.ax], ax = P.ax, other = ax === 'z' ? 'y' : 'z';
+    return row('母线', `yOz 面上的${c.name} <b>${c.eq}</b>`)
+      + row('规则', `绕 ${ax} 轴：<b>${ax} 不变</b>，把 ${other} 换成 ±√(x² + ${other}²)`)
+      + row('结果', `<b>${eq}</b>`) + verdict(name);
+  },
+  tips: ['点播放，看黄色曲线怎样“扫”出整个曲面。', '每个点都在画圆（橙色）：到轴的距离不变，这就是 ±√ 的来历。', '口诀：<b>绕谁谁不变，另一个换成另外两个的平方和开根</b>。']
+});
+
+/* 二次曲面图鉴 */
+const R2 = Math.SQRT2;
+const polar = (rf, zf) => (t, p) => [rf(t) * Math.cos(p), rf(t) * Math.sin(p), zf(t)];
+const QUAD = {
+  sph: { name: '球面', eq: 'x² + y² + z² = 9', q: [1, 1, 1, 0, 0, -9], bd: [3, 3, 3], parts: [[(t, p) => [3 * Math.cos(t) * Math.cos(p), 3 * Math.cos(t) * Math.sin(p), 3 * Math.sin(t)], -Math.PI / 2, Math.PI / 2, 14, 0, 2 * Math.PI, 28]] },
+  ell: { name: '椭球面', eq: 'x²/16 + y²/9 + z²/4 = 1', q: [1 / 16, 1 / 9, 1 / 4, 0, 0, -1], bd: [4, 3, 2], parts: [[(t, p) => [4 * Math.cos(t) * Math.cos(p), 3 * Math.cos(t) * Math.sin(p), 2 * Math.sin(t)], -Math.PI / 2, Math.PI / 2, 14, 0, 2 * Math.PI, 28]] },
+  cone: { name: '圆锥面', eq: 'z² = x² + y²', q: [1, 1, -1, 0, 0, 0], bd: [3.2, 3.2, 3.2], parts: [[polar(t => t, t => t), -3.2, 0, 8, 0, 2 * Math.PI, 28], [polar(t => t, t => t), 0, 3.2, 8, 0, 2 * Math.PI, 28]] },
+  par: { name: '旋转抛物面', eq: 'z = (x² + y²)/2', q: [0.5, 0.5, 0, 0, -1, 0], bd: [3, 3, 4.5], parts: [[polar(t => t, t => t * t / 2), 0, 3, 12, 0, 2 * Math.PI, 28]] },
+  sad: { name: '马鞍面', full: '双曲抛物面（马鞍面）', eq: 'z = (x² − y²)/4', q: [0.25, -0.25, 0, 0, -1, 0], bd: [3.6, 3.6, 3.24], parts: [[(x, y) => [x, y, (x * x - y * y) / 4], -3.6, 3.6, 14, -3.6, 3.6, 14]] },
+  h1: { name: '单叶双曲面', eq: 'x² + y² − z² = 1', q: [1, 1, -1, 0, 0, -1], bd: [3, 3, 2.75], parts: [[polar(Math.cosh, Math.sinh), -1.73, 1.73, 14, 0, 2 * Math.PI, 28]] },
+  h2: { name: '双叶双曲面', eq: 'z² − x² − y² = 1', q: [-1, -1, 1, 0, 0, -1], bd: [2.75, 2.75, 3], parts: [[polar(Math.sinh, Math.cosh), 0, 1.75, 8, 0, 2 * Math.PI, 28], [polar(Math.sinh, t => -Math.cosh(t)), 0, 1.75, 8, 0, 2 * Math.PI, 28]] },
+  cyl: { name: '圆柱面', eq: 'x² + y² = 4', q: [1, 1, 0, 0, 0, -4], bd: [2, 2, 3.6], parts: [[(z, p) => [2 * Math.cos(p), 2 * Math.sin(p), z], -3.6, 3.6, 6, 0, 2 * Math.PI, 28]] },
+  pcy: { name: '抛物柱面', eq: 'x² = 2y', q: [0.5, 0, 0, -1, 0, 0], bd: [3, 4.5, 3], parts: [[(z, x) => [x, x * x / 2, z], -3, 3, 6, -3, 3, 20]] },
+  hcy: { name: '双曲柱面', eq: '2x² − y² = 1', q: [2, -1, 0, 0, 0, -1], bd: [2.2, 2.95, 3], parts: [1, -1].map(k => [(z, t) => [k * Math.cosh(t) / R2, Math.sinh(t), z], -3, 3, 6, -1.8, 1.8, 16]) }
+};
+/* 截痕：平面 轴=h 与曲面的交线 */
+function sectionInfo(key, ax, h) {
+  const q = QUAD[key].q, i = 'xyz'.indexOf(ax), j = [0, 1, 2].filter(k => k !== i), lin = [0, q[3], q[4]], nm = 'xyz';
+  const a = q[j[0]], b = q[j[1]], gu = lin[j[0]], gv = lin[j[1]], k = q[i] * h * h + lin[i] * h + q[5];
+  const eq = () => {
+    const c = [a, b, gu, gv], t = [nm[j[0]] + '²', nm[j[1]] + '²', nm[j[0]], nm[j[1]]];
+    return M.lin(c.map(v => +v.toFixed(3)), t, +k.toFixed(2)) + ' = 0';
+  };
+  let name;
+  const z = v => Math.abs(v) < 1e-9;
+  if (!z(a) && !z(b)) {
+    if (a * b > 0) name = z(k) ? '一个点' : a * k < 0 ? (z(a - b) ? '圆' : '椭圆') : '没有交点';
+    else name = z(k) ? '两条相交直线' : '双曲线';
+  } else if (!z(a) || !z(b)) {
+    const lead = z(a) ? b : a, other = z(a) ? gu : gv;
+    name = !z(other) ? '抛物线' : z(k) ? '一条直线' : lead * k < 0 ? '两条平行直线' : '没有交点';
+  } else name = (!z(gu) || !z(gv)) ? '一条直线' : z(k) ? '整个平面' : '没有交点';
+  return { name, eq: eq(), i, j };
+}
+function sectionSegs(key, ax, h, N = 72) {
+  const S = QUAD[key], q = S.q, { i, j } = sectionInfo(key, ax, h), out = [];
+  if (Math.abs(h) > S.bd[i] + 1e-9) return out;
+  const U = S.bd[j[0]], W = S.bd[j[1]];
+  const F = (u, w) => { const p = []; p[i] = h; p[j[0]] = u; p[j[1]] = w; return q[0] * p[0] ** 2 + q[1] * p[1] ** 2 + q[2] * p[2] ** 2 + q[3] * p[1] + q[4] * p[2] + q[5] + 1e-7; };
+  for (let a = 0; a < N; a++) for (let b = 0; b < N; b++) {
+    const u0 = -U + 2 * U * a / N, u1 = -U + 2 * U * (a + 1) / N, w0 = -W + 2 * W * b / N, w1 = -W + 2 * W * (b + 1) / N;
+    const c = [[u0, w0], [u1, w0], [u1, w1], [u0, w1]], f = c.map(x => F(...x)), hit = [];
+    for (let e = 0; e < 4; e++) { const m = (e + 1) % 4; if (f[e] * f[m] < 0) { const t = f[e] / (f[e] - f[m]); hit.push([c[e][0] + (c[m][0] - c[e][0]) * t, c[e][1] + (c[m][1] - c[e][1]) * t]); } }
+    for (let e = 0; e + 1 < hit.length; e += 2) out.push([hit[e], hit[e + 1]]);
+  }
+  return out;
+}
+scene({
+  id: 'quad', name: '二次曲面',
+  params: [{ t: 'seg', k: 'type', opts: Object.keys(QUAD).map(k => [k, QUAD[k].name]) }, { t: 'seg', k: 'cut', label: '用平面切一刀', opts: [['z', 'z = h'], ['x', 'x = h'], ['y', 'y = h'], ['none', '不切']] }, { t: 'slider', k: 'h', label: '切面位置 h', min: -3.5, max: 3.5, step: 0.25, play: true }],
+  def: { type: 'sad', cut: 'z', h: 1 },
+  build(g, P) {
+    const S = QUAD[P.type];
+    g.box = 4.2; g.axes(5, { ground: false });
+    for (const [f, a, b, nu, c, d, nv] of S.parts) g.surface(f, a, b, nu, c, d, nv, C.green, 0.4, { everyU: 2, everyV: 2 });
+    let views = [['俯视', Z], ['正看', X], ['侧看', Y]];
+    if (P.cut !== 'none') {
+      const i = 'xyz'.indexOf(P.cut), j = [0, 1, 2].filter(k => k !== i);
+      const corner = (s, t) => { const p = []; p[i] = P.h; p[j[0]] = s * 4; p[j[1]] = t * 4; return p; };
+      g.poly([corner(1, 1), corner(-1, 1), corner(-1, -1), corner(1, -1)], C.blue, 0.2, { edgeColor: C.blue, edgeAlpha: 0.9 });
+      for (const [a, b] of sectionSegs(P.type, P.cut, P.h, 48)) {
+        const to = u => { const p = []; p[i] = P.h; p[j[0]] = u[0]; p[j[1]] = u[1]; return p; };
+        g.seg(to(a), to(b), C.orange, { w: 4, xray: false });
+      }
+      g.label(corner(1, 1), `平面 ${P.cut} = ${M.n(P.h)}`, C.blue, { pri: 2 });
+      const face = [X, Y, Z][i];
+      views = [['正对切面看截痕', face], ...views.filter(v => v[1] !== face).slice(0, 2)];
+    }
+    return { fit: 5.6, views };
+  },
+  info(P) {
+    const S = QUAD[P.type];
+    let h = row('名称', `<b>${S.full || S.name}</b>`) + row('方程', `<b>${S.eq}</b>`);
+    if (P.cut !== 'none') {
+      const s = sectionInfo(P.type, P.cut, P.h);
+      h += row('截痕', `${P.cut} = ${M.n(P.h)} 时是<b>${s.name}</b><br><span class="small">${s.eq}</span>`)
+        + `<canvas class="inset" data-key="${P.type}" data-ax="${P.cut}" data-h="${P.h}"></canvas>`;
+    }
+    return h;
+  },
+  tips: ['<b>缺一个字母 → 柱面</b>（沿缺的那个轴方向无限延伸）。', '三个平方项：同号是球/椭球；一负是单叶；两负是双叶；右边为 0 是锥面。', '两个平方 + 一个一次项：同号是抛物面，异号是马鞍面。']
+});
+
+scene({
+  id: 'ball', name: '球面配方',
+  params: [{ t: 'step', k: 'a', label: '球心 x', min: -3, max: 3 }, { t: 'step', k: 'b', label: '球心 y', min: -3, max: 3 }, { t: 'step', k: 'c', label: '球心 z', min: -3, max: 3 }, { t: 'step', k: 'r', label: '半径 R', min: 1, max: 4 }],
+  def: { a: 1, b: -2, c: 1, r: 2 },
+  build(g, P) {
+    const o = [P.a, P.b, P.c], R = P.r;
+    g.axes(5);
+    g.surface((t, p) => [o[0] + R * Math.cos(t) * Math.cos(p), o[1] + R * Math.cos(t) * Math.sin(p), o[2] + R * Math.sin(t)], -Math.PI / 2, Math.PI / 2, 12, 0, 2 * Math.PI, 24, C.green, 0.3);
+    g.point(o, C.yellow, `球心${M.vec(o)}`);
+    const e = V.add(o, V.mul(V.norm([0.3, 0.9, 0.5]), R));
+    g.seg(o, e, C.orange, { w: 3.5 }); g.point(e, C.orange); g.label(V.lerp(o, e, 0.6), `R = ${R}`, C.orange, { pri: 3 });
+    return { views: [['俯视', Z], ['正看', X]] };
+  },
+  info(P) {
+    const { a, b, c, r } = P, G = a * a + b * b + c * c - r * r;
+    const sq = (v, x) => x ? `(${M.shift(v, x)})²` : v + '²';
+    return row('一般式', `x² + y² + z²${[-2 * a, -2 * b, -2 * c].map((k, i) => k ? ` ${k > 0 ? '+' : '−'} ${Math.abs(k)}${'xyz'[i]}` : '').join('')}${G ? ` ${G > 0 ? '+' : '−'} ${Math.abs(G)}` : ''} = 0`)
+      + row('配方', `${sq('x', a)} + ${sq('y', b)} + ${sq('z', c)} = ${r * r}`)
+      + row('读出', `球心 <b>${M.vec([a, b, c])}</b>，半径 <b>${r}</b>`);
+  },
+  tips: ['配方：一次项系数<b>除以 2 再变号</b>就是球心坐标。', '三个平方项系数必须相等，才可能是球面。']
+});
+
+scene({
+  id: 'tan', name: '切平面法线',
+  params: [{ t: 'seg', k: 'f', opts: [['par', 'z = x² + y²'], ['sph', '球面'], ['sad', 'z = x² − y²']] }, { t: 'slider', k: 'x0', label: '切点 x₀', min: -2, max: 2, step: 0.5 }, { t: 'slider', k: 'y0', label: '切点 y₀', min: -2, max: 2, step: 0.5 }],
+  def: { f: 'par', x0: 1, y0: 2 },
+  build(g, P) {
+    const T = tanData(P);
+    g.box = 6;
+    g.axes(P.f === 'par' ? 4 : 5, { ground: false, zL: P.f === 'par' ? 8.8 : 0 });
+    let target = [0, 0, 0], fit = 5.4;
+    if (P.f === 'par') { g.surface(polar(t => t, t => t * t), 0, 2.85, 14, 0, 2 * Math.PI, 28, C.green, 0.36); target = [0, 0, 3.6]; fit = 6; }
+    else if (P.f === 'sad') g.surface((x, y) => [x, y, x * x - y * y], -2.1, 2.1, 14, -2.1, 2.1, 14, C.green, 0.36);
+    else { const R = Math.sqrt(14); g.surface((t, p) => [R * Math.cos(t) * Math.cos(p), R * Math.cos(t) * Math.sin(p), R * Math.sin(t)], -Math.PI / 2, Math.PI / 2, 14, 0, 2 * Math.PI, 28, C.green, 0.3); }
+    const p = T.p, nh = V.norm(T.n), e1 = edgeOn(nh), e2 = V.norm(V.cross(nh, e1)), k = 1.5;
+    g.poly([[1, 1], [-1, 1], [-1, -1], [1, -1]].map(([i, j]) => V.add(p, V.add(V.mul(e1, i * k), V.mul(e2, j * k)))), C.blue, 0.45, { edgeAlpha: 1, edgeWidth: 1.6 });
+    g.seg(V.sub(p, V.mul(nh, 1.8)), p, C.pink, { w: 3 });
+    g.vec(p, V.add(p, V.mul(nh, 2.3)), C.pink, '法线 / n');
+    g.rightAngle(p, e1, nh, 0.4);
+    g.point(p, C.yellow, `M${M.vec(p)}`, { r: 5.5 });
+    g.label(V.add(p, V.mul(e1, k)), '切平面', C.blue, { pri: 2 });
+    return { target, fit, views: [['侧着看相切', up(e1)], ['俯视', Z]] };
+  },
+  info(P) {
+    const T = tanData(P), n = T.n, p = T.p;
+    return row('曲面', `F(x,y,z) = ${T.F} = 0`)
+      + row('法向量', `n = (F<sub>x</sub>, F<sub>y</sub>, F<sub>z</sub>) = ${T.g}<br>代入 M${M.vec(p)}：n = <b>${M.vec(n)}</b>`)
+      + row('切平面', `<b>${tangentPlaneEq(T)}</b>`)
+      + row('法线', `<span class="sym">${M.sym(p, n)}</span>`)
+      + (P.f === 'sad' ? verdict('马鞍面的切平面会穿过曲面，这是正常现象：只要求在切点处贴合。') : '');
+  },
+  tips: ['套路固定：<b>移项成 F = 0 → 三个偏导 → 代点</b>。得到的向量既是切平面法向量，也是法线方向向量。', '对 z = f(x,y)，法向量直接写 (f<sub>x</sub>, f<sub>y</sub>, −1)。']
+});
+function tangentPlaneEq({ n, p }) {
+  if (n[0] === 0 && n[1] === 0 && n[2] !== 0 && p[2] === 0) return 'z = 0';
+  return M.planeEq(n, -V.dot(n, p));
+}
+function tanData(P) {
+  const x = P.x0, y = P.y0;
+  if (P.f === 'par') return { p: [x, y, x * x + y * y], n: [2 * x, 2 * y, -1], F: 'x² + y² − z', g: '(2x, 2y, −1)' };
+  if (P.f === 'sad') return { p: [x, y, x * x - y * y], n: [2 * x, -2 * y, -1], F: 'x² − y² − z', g: '(2x, −2y, −1)' };
+  const z = Math.sqrt(14 - x * x - y * y);
+  return { p: [x, y, z], n: [2 * x, 2 * y, 2 * z], F: 'x² + y² + z² − 14', g: '(2x, 2y, 2z)' };
+}
+
+const PROJ = {
+  cp: { name: '锥面与抛物面', s1: 'z = √(x² + y²)', s2: 'z = 2 − x² − y²', step: '√(x²+y²) = 2 − x² − y²，令 r = √(x²+y²)：r² + r − 2 = 0，r = 1', ans: 'x² + y² = 1', fit: 3, k: 1.7,
+    surf: g => { g.surface(polar(t => t, t => t), 0, 1.45, 8, 0, 2 * Math.PI, 36, C.cyan, 0.3); g.surface(polar(t => t, t => 2 - t * t), 0, 1.4, 8, 0, 2 * Math.PI, 36, C.green, 0.3); },
+    curve: t => [Math.cos(t), Math.sin(t), 1] },
+  sp: { name: '球面与平面', s1: 'x² + y² + z² = 9', s2: 'z = y', step: '把 z = y 代进球面：x² + 2y² = 9', ans: 'x²/9 + y²/(9/2) = 1（椭圆）', fit: 4.3, k: 1,
+    surf: g => { g.surface((t, p) => [3 * Math.cos(t) * Math.cos(p), 3 * Math.cos(t) * Math.sin(p), 3 * Math.sin(t)], -Math.PI / 2, Math.PI / 2, 12, 0, 2 * Math.PI, 24, C.green, 0.24); g.plane([0, -1, 1], 0, C.blue, 0.26, { box: 3.4, grid: false }); },
+    curve: t => [3 * Math.cos(t), 3 / R2 * Math.sin(t), 3 / R2 * Math.sin(t)] },
+  pp: { name: '抛物面与平面', s1: 'z = x² + y²', s2: 'z = 2y', step: 'x² + y² = 2y，配方得 x² + (y − 1)² = 1', ans: 'x² + (y − 1)² = 1', fit: 3.6, k: 1.2,
+    surf: g => { g.surface(polar(t => t, t => t * t), 0, 2.15, 10, 0, 2 * Math.PI, 36, C.green, 0.28); g.plane([0, -2, 1], 0, C.blue, 0.24, { box: 3, grid: false }); },
+    curve: t => [Math.cos(t), 1 + Math.sin(t), 2 + 2 * Math.sin(t)] }
+};
+scene({
+  id: 'proj', name: '交线与投影',
+  params: [{ t: 'seg', k: 'w', opts: Object.keys(PROJ).map(k => [k, PROJ[k].name]) }, { t: 'check', k: 'cyl', label: '显示投影线和投影区域 D' }],
+  def: { w: 'cp', cyl: true },
+  build(g, P) {
+    const S = PROJ[P.w], k = S.k, m = p => V.mul(p, k);
+    const t = new Geo(5); S.surf(t);
+    for (const q of t.polys) g.poly(q.v.map(m), q.color, q.alpha, { edges: q.e, edgeAlpha: q.ea, edgeColor: q.ec, edgeWidth: q.ew });
+    g.axes(S.fit * k * 0.95, { ground: false, ticks: false });
+    const N = 56, c = [], d = [];
+    for (let i = 0; i <= N; i++) { const p = S.curve(i / N * 2 * Math.PI); c.push(m(p)); d.push(m([p[0], p[1], 0])); }
+    g.path(c, C.orange, { w: 4 }); g.path(d, C.cyan, { w: 3.4 });
+    g.label(c[Math.round(N * 0.12)], '空间交线', C.orange, { pri: 4 });
+    g.label(d[Math.round(N * 0.87)], '投影曲线', C.cyan, { pri: 4 });
+    if (P.cyl) {
+      for (let i = 0; i < N; i += 4) if (V.len(V.sub(c[i], d[i])) > 0.05) g.seg(c[i], d[i], C.chalk, { dash: true, w: 1, alpha: 0.6, xray: false });
+      g.poly(d.slice(0, N), C.yellow, 0.3, { edge: false });
+      const mid = V.mul(d.slice(0, N).reduce(V.add, [0, 0, 0]), 1 / N); g.label(mid, 'D', C.yellow, { pri: 3 });
+    }
+    return { fit: S.fit * k * 0.92, target: [0, 0, P.w === 'pp' ? 2 : P.w === 'cp' ? 1.3 : 0], views: [['俯视看投影', Z], ['正看', X]] };
+  },
+  info(P) {
+    const S = PROJ[P.w];
+    return row('曲面', `${S.s1}<br>${S.s2}`) + row('消去 z', S.step) + row('投影', `在 xOy 面上：<b>${S.ans}，z = 0</b>`);
+  },
+  tips: ['求投影曲线：<b>联立两个方程消掉 z</b>，再补上 z = 0。', '这个区域 D 就是二重积分的积分区域，先把图看懂，积分限就好写了。']
+});
+</script>
+<script>
+'use strict';
+const $ = s => document.querySelector(s);
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* 无痕模式等场景下忽略 */ } }
+};
+
+const state = { scene: 'p2pl', P: {}, tab: {}, more: false, skin: 'paper', min: false };
+
+/* 两套配色。改 C 里的颜色，重新生成图形即可换风格 */
+const SKINS = {
+  paper: {
+    halo: [255, 255, 255], paper: true, chalk: [34, 40, 58], dim: [128, 135, 150], grid: [88, 104, 138],
+    yellow: [192, 134, 0], cyan: [0, 128, 178], pink: [212, 44, 104], orange: [232, 84, 8],
+    green: [24, 140, 78], blue: [42, 100, 224], violet: [122, 72, 208], red: [214, 52, 52]
+  },
+  board: Object.fromEntries(Object.entries(C))
+};
+const GROUPS = [['向量', ['vec', 'dot', 'cross']], ['平面和直线', ['plane', 'p2pl', 'planes', 'line', 'lp', 'p2l', 'll']], ['曲面', ['rev', 'quad', 'ball', 'tan', 'proj']]];
+SCENES.forEach(s => { state.P[s.id] = { ...s.def }; state.tab[s.id] = 0; });
+const viewer = new Viewer($('#stage'));
+const HOME = [0.52, 0.40];
+const curScene = () => SCENES.find(s => s.id === state.scene);
+let playing = null, paused = null, dragging = false;
+
+/* ---------- 一句话结果（拖滑块时实时变） ---------- */
+const P3 = (P, k) => [P[k + 'x'], P[k + 'y'], P[k + 'z']];
+const RESULT = {
+  vec: P => { const m = P3(P, 'p'); return `M${M.vec(m)}　模长 ${M.root(V.dot(m, m))}`; },
+  dot: P => {
+    const a = P3(P, 'a'), b = P3(P, 'b'), d = V.dot(a, b), q = V.dot(a, a) * V.dot(b, b);
+    return `a·b = ${M.n(d)}` + (q ? `　θ ${M.deg(d / Math.sqrt(q))}　${d > 0 ? '锐角' : d < 0 ? '钝角' : '垂直'}` : '');
+  },
+  cross: P => {
+    const a = P3(P, 'a'), b = P3(P, 'b'), c = P.ord === 'ab' ? V.cross(a, b) : V.cross(b, a);
+    return `${P.ord === 'ab' ? 'a×b' : 'b×a'} = ${M.vec(c)}　面积 ${M.root(V.dot(c, c))}`;
+  },
+  plane: P => isZero([P.A, P.B, P.C]) ? 'A、B、C 不能全为 0' : M.planeEq([P.A, P.B, P.C], P.D),
+  p2pl: P => {
+    const n = [P.A, P.B, P.C], q = V.dot(n, n);
+    return q ? `距离 d = ${M.over(Math.abs(V.dot(n, P3(P, 'p')) + P.D), q)}` : 'A、B、C 不能全为 0';
+  },
+  planes: P => {
+    const a = [P.A1, P.B1, P.C1], b = [P.A2, P.B2, P.C2], A = V.dot(a, a), B = V.dot(b, b), d = V.dot(a, b);
+    if (!A || !B) return '法向量不能为 0';
+    if (!isZero(V.cross(a, b))) return d === 0 ? '两平面垂直' : `两平面相交　夹角 ${M.deg(Math.abs(d) / Math.sqrt(A * B))}`;
+    const i = a.findIndex(c => c), k = b[i] / a[i];
+    return Math.abs(P.D2 / k - P.D1) < 1e-9 ? '两平面重合' : '两平面平行';
+  },
+  line: P => `t = ${M.n(P.t)}　M = ${M.vec(V.add(P3(P, 'm'), V.mul(P3(P, 's'), P.t)))}`,
+  lp: P => {
+    const m = P3(P, 'm'), s = P3(P, 's'), n = [P.A, P.B, P.C], S = V.dot(s, s), N = V.dot(n, n), sn = V.dot(s, n);
+    if (!S || !N) return '方向向量和法向量不能为 0';
+    const phi = M.n(+(Math.asin(Math.min(1, Math.abs(sn) / Math.sqrt(S * N))) * 180 / Math.PI).toFixed(1));
+    if (sn) return isZero(V.cross(s, n)) ? '直线垂直于平面' : `斜交　线面角 ${phi}°`;
+    return V.dot(n, m) + P.D ? '直线平行于平面' : '直线在平面内';
+  },
+  p2l: P => {
+    const s = P3(P, 's'), S = V.dot(s, s); if (!S) return '方向向量不能为 0';
+    const c = V.cross(V.sub(P3(P, 'p'), P3(P, 'm')), s);
+    return `距离 d = ${d2(V.dot(c, c), S)}`;
+  },
+  ll: P => {
+    const a = P3(P, 'a'), b = P3(P, 'b'), w = V.sub(P3(P, 'k'), P3(P, 'm')), A = V.dot(a, a), B = V.dot(b, b);
+    if (!A || !B) return '方向向量不能为 0';
+    const n = V.cross(a, b), th = M.deg(Math.abs(V.dot(a, b)) / Math.sqrt(A * B));
+    if (isZero(n)) { const c = V.cross(w, a); return isZero(c) ? '两直线重合' : `平行　距离 ${d2(V.dot(c, c), A)}`; }
+    const mix = V.dot(w, n);
+    return mix ? `异面　夹角 ${th}　距离 ${M.over(Math.abs(mix), V.dot(n, n))}` : `相交　夹角 ${th}`;
+  },
+  rev: P => { const [eq, name] = CURVES[P.cur][P.ax]; return `${name}　${eq}`; },
+  quad: P => `${QUAD[P.type].eq}` + (P.cut === 'none' ? '' : `　截痕：${sectionInfo(P.type, P.cut, P.h).name}`),
+  ball: P => { const sq = (v, x) => x ? `(${M.shift(v, x)})²` : v + '²'; return `${sq('x', P.a)} + ${sq('y', P.b)} + ${sq('z', P.c)} = ${P.r * P.r}`; },
+  tan: P => `切平面 ${tangentPlaneEq(tanData(P))}`,
+  proj: P => `投影：${PROJ[P.w].ans}`
+};
+
+/* ---------- 画面 ---------- */
+let queued = false;
+function refresh() {
+  if (queued) return; queued = true;
+  requestAnimationFrame(() => { queued = false; rebuild(); });
+}
+function rebuild() {
+  const s = curScene(), P = state.P[s.id], g = new Geo(4);
+  g.planeBox = 3.5;
+  const r = s.build(g, P) || {};
+  let fit = r.fit || Math.max(5, Math.min(12, Math.ceil(g.extent * 1.9) / 2));
+  if (dragging && !r.fit) fit = Math.max(fit, viewer.fit); // 拖动中只缩小不放大，画面不跳
+  viewer.setGeo(g, { fit, target: r.target });
+  renderViews(r.views || []);
+  $('#result').innerHTML = RESULT[s.id](P);
+  if (state.more) { $('#live').innerHTML = s.info(P); drawInset(); }
+}
+let viewSig = '';
+function renderViews(views) {
+  viewer.views = views;
+  const sig = views.map(v => v[0]).join('|');
+  if (sig === viewSig) return; viewSig = sig;
+  $('#views').innerHTML = `<button data-v="reset">复位</button>`
+    + views.map((v, i) => `<button class="key" data-v="${i}">${v[0]}</button>`).join('')
+    + `<button data-v="auto" class="${viewer.auto ? 'on' : ''}">自动转</button>`;
+}
+$('#views').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const v = b.dataset.v;
+  if (v === 'reset') viewer.animateTo(...HOME, 1);
+  else if (v === 'auto') viewer.toggleAuto();
+  else viewer.lookFrom(viewer.views[+v][1], 1);
+});
+viewer.onauto = on => { const b = $('#views [data-v="auto"]'); if (b) b.classList.toggle('on', on); };
+$('canvas.ov').addEventListener('pointerdown', () => $('.hint').classList.add('off'));
+
+function drawInset() {
+  const c = $('canvas.inset'); if (!c) return;
+  const key = c.dataset.key, ax = c.dataset.ax, h = +c.dataset.h, S = QUAD[key];
+  const W = c.clientWidth || 300, H = 170, k = window.devicePixelRatio || 1;
+  c.width = W * k; c.height = H * k;
+  const x = c.getContext('2d'); x.scale(k, k);
+  const { j } = sectionInfo(key, ax, h), U = S.bd[j[0]] * 1.12, Vv = S.bd[j[1]] * 1.12, s = Math.min(W / 2 / U, H / 2 / Vv);
+  const pt = p => [W / 2 + p[0] * s, H / 2 - p[1] * s];
+  x.strokeStyle = `rgba(${C.chalk},.4)`; x.lineWidth = 1; x.beginPath();
+  x.moveTo(W / 2 - U * s, H / 2); x.lineTo(W / 2 + U * s, H / 2); x.moveTo(W / 2, H / 2 + Vv * s); x.lineTo(W / 2, H / 2 - Vv * s); x.stroke();
+  x.fillStyle = `rgba(${C.chalk},.85)`; x.font = '12px sans-serif';
+  x.fillText('xyz'[j[0]], W / 2 + U * s - 8, H / 2 - 5); x.fillText('xyz'[j[1]], W / 2 + 6, H / 2 - Vv * s + 10);
+  x.strokeStyle = `rgb(${C.orange})`; x.lineWidth = 2.6; x.lineCap = 'round'; x.beginPath();
+  for (const [a, b] of sectionSegs(key, ax, h, 110)) { x.moveTo(...pt(a)); x.lineTo(...pt(b)); }
+  x.stroke();
+}
+
+/* ---------- 控件 ----------
+   同一时间只显示一组坐标的滑块（上面的标签切换），调节区高度固定，图一直看得见 */
+const COLORS = { pink: 'var(--c-pink)', yellow: 'var(--c-yellow)', cyan: 'var(--c-cyan)', violet: 'var(--c-violet)', green: 'var(--c-green)' };
+function groupsOf(s) {
+  const out = [];
+  for (const p of s.params) {
+    if (p.t === 'vec') {
+      const plane = !!p.names;
+      out.push({ name: plane ? '平面' + ({ n1: '①', n2: '②' }[p.label] || '') : p.label, color: COLORS[p.color], rows: p.k.map((k, i) => ({ k, cap: plane ? p.names[i] : 'xyz'[i], min: p.min, max: p.max })) });
+    } else if (p.t === 'step') {
+      const row = { k: p.k, cap: p.label.replace(/^(球心|半径) /, '').replace(/^D\d$/, 'D'), min: p.min, max: p.max };
+      if (out.length) out[out.length - 1].rows.push(row);
+      else out.push({ name: '球心和半径', color: COLORS.green, rows: [row] });
+    }
+  }
+  return out;
+}
+const groupValue = (g, P) => {
+  const v = g.rows.map(r => M.n(P[r.k]));
+  return g.name === '球心和半径' ? `(${v.slice(0, 3).join(',')})　R=${v[3]}` : `(${v.join(',')})`;
+};
+const slider = (r, P, color, extra = '') => `<div class="sl">${extra}<label for="r-${r.k}">${r.cap}</label><input type="range" id="r-${r.k}" data-k="${r.k}" min="${r.min}" max="${r.max}" step="${r.step || 1}" value="${P[r.k]}" style="--c:${color}" aria-label="${r.label || r.cap}"><output id="o-${r.k}"></output></div>`;
+
+function controls(s) {
+  const P = state.P[s.id], groups = groupsOf(s), ti = Math.min(state.tab[s.id], Math.max(0, groups.length - 1));
+  let h = '';
+  for (const p of s.params) if (p.t === 'seg')
+    h += `<div class="row seg">${p.label ? `<span class="cap">${p.label}</span>` : ''}${p.opts.map(([v, l]) => `<button data-seg="${p.k}" data-val="${v}">${l}</button>`).join('')}</div>`;
+  if (groups.length) {
+    const g = groups[ti];
+    h += `<div class="tabs" style="margin-top:${h ? 8 : 0}px">${groups.map((x, i) => `<button data-tab="${i}" class="${i === ti ? 'on' : ''}" style="--c:${x.color}"><small>${x.name}</small><b data-gv="${i}"></b></button>`).join('')}</div>`;
+    const most = Math.max(...groups.map(x => x.rows.length));
+    h += `<div style="min-height:${most * 40}px">${g.rows.map(r => slider(r, P, g.color)).join('')}</div>`;
+  }
+  for (const p of s.params) if (p.t === 'slider') {
+    const cap = { t: 't', ang: '角', h: 'h', x0: 'x₀', y0: 'y₀' }[p.k] || p.k;
+    h += slider({ k: p.k, cap, min: p.min, max: p.max, step: p.step, label: p.label }, P, p.k === 't' ? COLORS.yellow : COLORS.cyan, p.play ? `<button class="play" data-play="${p.k}" aria-label="播放${p.label}">▶</button>` : '');
+  }
+  const checks = s.params.filter(p => p.t === 'check');
+  if (s.presets || checks.length) {
+    h += '<div class="row">';
+    for (const p of checks) h += `<button data-check="${p.k}">${p.label.replace(/^显示(异面时)?/, '').replace(/^异面时显示/, '')}</button>`;
+    if (s.presets) h += s.presets.map((p, i) => `<button class="pre" data-preset="${i}">${p[0]}</button>`).join('');
+    h += '</div>';
+  }
+  return h;
+}
+function syncControls() {
+  const s = curScene(), P = state.P[s.id];
+  document.querySelectorAll('#body input[type=range]').forEach(r => {
+    const k = r.dataset.k, min = +r.min, max = +r.max, v = P[k];
+    r.value = v;
+    // 滑轨从 0（没有 0 就从最左端）填到当前值，正负一眼看出
+    const zero = Math.max(min, Math.min(max, 0)), a = (zero - min) / (max - min) * 100, b = (v - min) / (max - min) * 100;
+    r.style.setProperty('--a', Math.min(a, b) + '%'); r.style.setProperty('--b', Math.max(a, b) + '%');
+    $('#o-' + k).textContent = M.n(v) + (k === 'ang' ? '°' : '');
+  });
+  groupsOf(s).forEach((g, i) => { const e = $(`[data-gv="${i}"]`); if (e) e.textContent = groupValue(g, P); });
+  document.querySelectorAll('[data-seg]').forEach(b => b.classList.toggle('on', b.dataset.val === P[b.dataset.seg]));
+  document.querySelectorAll('[data-check]').forEach(b => b.classList.toggle('on', !!P[b.dataset.check]));
+}
+function renderBody() {
+  const s = curScene(), body = $('#body');
+  const scrolls = [...body.querySelectorAll('.row')].map(r => r.scrollLeft);
+  body.innerHTML = state.more
+    ? `<div id="live"></div><h3>怎么看懂</h3><ul>${s.tips.map(t => `<li>${t}</li>`).join('')}</ul>`
+    : controls(s);
+  $('#more').textContent = state.more ? '调参数' : '看算式';
+  body.querySelectorAll('.row').forEach((r, i) => { r.scrollLeft = scrolls[i] || 0; });
+  if (!state.more) syncControls();
+  markRows();
+}
+/* 一行放不下时右边渐隐，提示可以横滑 */
+function markRows() {
+  document.querySelectorAll('#body .row:not(.seg)').forEach(r => r.classList.toggle('cut', r.scrollLeft + r.clientWidth < r.scrollWidth - 4));
+}
+
+function stopPlay() { if (!playing) return; cancelAnimationFrame(playing.raf); const b = $(`[data-play="${playing.k}"]`); if (b) b.textContent = '▶'; playing = null; }
+function play(k) {
+  if (playing) { const same = playing.k === k; stopPlay(); if (same) { paused = k; return; } }
+  const s = curScene(), p = s.params.find(x => x.k === k), P = state.P[s.id];
+  if (P[k] >= p.max || (k === 'ang' && paused !== k)) { P[k] = p.min; syncControls(); rebuild(); }
+  paused = null;
+  let v = P[k], last = performance.now();
+  playing = { k };
+  $(`[data-play="${k}"]`).textContent = '❚❚';
+  const tick = now => {
+    if (!playing) return;
+    v += (p.max - p.min) * Math.max(0, now - last) / 5000; last = now;
+    const nv = Math.min(p.max, +(p.min + Math.round((v - p.min) / p.step) * p.step).toFixed(3));
+    if (nv !== P[k]) { P[k] = nv; syncControls(); rebuild(); }
+    if (v >= p.max) { stopPlay(); return; }
+    playing.raf = requestAnimationFrame(tick);
+  };
+  playing.raf = requestAnimationFrame(tick);
+}
+
+/* ---------- 事件 ---------- */
+const save = () => store.set('zsb-geo-last', { scene: state.scene, skin: state.skin });
+function show() {
+  stopPlay(); viewSig = '';
+  const s = curScene();
+  $('#name').textContent = s.name;
+  $('#pos').textContent = `${SCENES.indexOf(s) + 1}/${SCENES.length} ▾`;
+  renderBody(); rebuild(); $('#body').scrollTop = 0;
+  save();
+}
+function go(id) {
+  state.scene = id; viewer.zoom = 1; show(); viewer.animateTo(...HOME, 1);
+}
+const stepScene = d => go(SCENES[(SCENES.indexOf(curScene()) + d + SCENES.length) % SCENES.length].id);
+$('#prev').addEventListener('click', () => stepScene(-1));
+$('#next').addEventListener('click', () => stepScene(1));
+
+function openMenu() {
+  stopPlay();
+  $('#menu').innerHTML = `<div><div class="menu-head"><b>目录</b><button data-close>关闭</button></div>`
+    + GROUPS.map(([name, ids]) => `<h2>${name}</h2><div class="grid">${ids.map(id => `<button data-id="${id}" class="${id === state.scene ? 'on' : ''}">${SCENES.find(s => s.id === id).name}</button>`).join('')}</div>`).join('')
+    + '</div>';
+  $('#menu').hidden = false;
+  $('#menu button.on').focus({ preventScroll: true });
+}
+const closeMenu = () => { $('#menu').hidden = true; };
+$('#title').addEventListener('click', openMenu);
+$('#menu').addEventListener('click', e => {
+  if (e.target === $('#menu') || e.target.closest('[data-close]')) return closeMenu();
+  const b = e.target.closest('[data-id]'); if (!b) return;
+  closeMenu(); go(b.dataset.id);
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeMenu();
+  else if ($('#menu').hidden && e.target.tagName !== 'INPUT' && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) stepScene(e.key === 'ArrowLeft' ? -1 : 1);
+});
+
+function applySkin(name) {
+  state.skin = SKINS[name] ? name : 'paper';
+  Object.assign(C, SKINS[state.skin]);
+  document.documentElement.dataset.skin = state.skin;
+}
+$('#skin').addEventListener('click', () => {
+  applySkin(state.skin === 'paper' ? 'board' : 'paper');
+  rebuild(); save();
+});
+
+/* 收起面板，图占满屏幕 */
+$('#fold').addEventListener('click', () => {
+  state.min = !state.min;
+  $('#sheet').classList.toggle('min', state.min);
+  $('#fold').setAttribute('aria-label', state.min ? '展开面板' : '收起面板');
+  if (state.min) stopPlay(); else markRows();
+});
+$('#body').addEventListener('scroll', e => { if (e.target.classList.contains('row')) markRows(); }, true);
+window.addEventListener('resize', markRows);
+
+$('#more').addEventListener('click', () => { stopPlay(); state.more = !state.more; renderBody(); rebuild(); $('#body').scrollTop = 0; });
+$('#body').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const d = b.dataset, s = curScene(), P = state.P[s.id];
+  if (d.play) { play(d.play); return; }
+  stopPlay();
+  if (d.tab !== undefined) { state.tab[s.id] = +d.tab; renderBody(); return; }
+  if (d.preset !== undefined) Object.assign(P, s.presets[+d.preset][1]);
+  else if (d.seg) P[d.seg] = d.val;
+  else if (d.check) P[d.check] = !P[d.check];
+  syncControls(); refresh();
+});
+$('#body').addEventListener('input', e => {
+  const t = e.target; if (t.type !== 'range') return;
+  stopPlay(); dragging = true;
+  state.P[state.scene][t.dataset.k] = +t.value;
+  syncControls(); refresh();
+});
+$('#body').addEventListener('change', () => { dragging = false; refresh(); });
+
+(function boot() {
+  const hot = window.claude && window.claude.hot;
+  const saved = (hot && hot.data) || store.get('zsb-geo-last', null);
+  if (saved && SCENES.some(s => s.id === saved.scene)) state.scene = saved.scene;
+  applySkin(saved && saved.skin);
+  if (hot && hot.snapshot) hot.snapshot(() => ({ scene: state.scene, skin: state.skin }));
+  show();
+})();
+</script>
+
+<style id="zhidu-theme-bridge">
+/* 知渡 App 主题适配：中性深浅色 + 圆角/字号/按钮对齐 App 设计 token（仅配色与 chrome，不改几何/公式/算式） */
+:root{--bg:#ffffff;--stage:#f5f5f5;--stage-mid:#ffffff;--card:#ffffff;--line:#00000021;--ink:#181818;--muted:#717171;--hi:#1b1b1b;--on-hi:#ffffff;--tab-on:#ffffff;--tab-off:#f5f5f5;--thumb:#ffffff;--glass:rgba(255,255,255,.92);--shade:rgba(0,0,0,.28)}
+:root[data-skin="board"]{--bg:#171717;--stage:#171717;--stage-mid:#232323;--card:#232323;--line:#ffffff33;--ink:#f7f7f7;--muted:#aaaaaa;--hi:#f4f4f4;--on-hi:#161616;--tab-on:#282828;--tab-off:#232323;--thumb:#f7f7f7;--glass:rgba(35,35,35,.92);--shade:rgba(0,0,0,.5)}
+button{border-radius:10px}
+#top button{border-radius:12px}
+#skin{display:none!important}
+#stage canvas.ov{touch-action:none}
+</style>
+<script>
+(function(){
+  function setTheme(t){
+    var skin = t==='dark' ? 'board' : 'paper';
+    applySkin(skin);
+    /* 画布底色/线色跟随 App 中性主题；3D 强调色(黄/青/粉/绿/紫)保留，两主题下均清晰可辨 */
+    if(skin==='board'){ C.halo=[23,23,23]; C.chalk=[247,247,247]; C.dim=[170,170,170]; C.grid=[120,120,120]; }
+    else { C.halo=[255,255,255]; C.chalk=[24,24,24]; C.dim=[113,113,113]; C.grid=[150,150,150]; }
+    rebuild();
+  }
+  var params = new URLSearchParams(location.search);
+  var initial = params.get('theme') || 'light';
+  setTheme(initial);
+  window.addEventListener('message', function(e){
+    if(e.data && e.data.type==='zhidu-geo-theme' && (e.data.theme==='dark'||e.data.theme==='light')) setTheme(e.data.theme);
+  });
+})();
+</script>
+</body>
+</html>

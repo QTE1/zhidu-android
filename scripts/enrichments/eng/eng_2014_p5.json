@@ -1,0 +1,68 @@
+[
+  {
+    "id": "eng_2014_q91",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】直到你快要失去某个人时，你才会充分意识到自己有多珍视他们。\n【错因拆解】(B) [when] -> that。这句话考的是经典的强调句型“It is + 被强调部分 + that + 句子其余部分”。这里被强调的是时间状语从句“when you nearly lose someone（当你快要失去某个人时）”。很多同学看到前面已经有个 when，后面就顺手也填了 when，这就掉坑里了！强调句无论前面强调的是时间、地点还是人，后面连接的引导词固定只能用 that（强调人时可用 who）。检验方法很简单：把“It is”和“that”遮住去掉，剩下的句子“When you nearly lose someone, you become fully conscious of how much you value them.”依然完全通顺完整，这就证明它百分百是强调句，所以 B 处必须改为 that。\n【同类搭配与口诀】易混对比：It is ... when ... 并不是强调句，如 It was midnight when he arrived.（他到的时候是半夜，It 指时间）；而强调句去掉 It is ... that ... 后句子结构依然完整。口诀：去掉 It is 和 that，句子完整就没错！",
+    "cheatTip": "强调句框架是It is+被强调部分+that，去掉框架句子完整就用that，别重复填when。"
+  },
+  {
+    "id": "eng_2014_q92",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】读完这本小说后，那天晚上他兴奋得睡不着觉。\n【错因拆解】(C) [exciting] -> excited。这句话主语是“he（他）”，也就是说“人”是感受情绪的主体，表达的是“他感到很兴奋”。在英语里，由动词变来的 -ed 形容词和 -ing 形容词用法完全不同：-ed 结尾（excited）表示“（人）感到……的”，而 -ing 结尾（exciting）表示“（事物）令人……的”。这里用在了 he was too ... 后面形容“他”的心情，如果用 exciting 就变成了“他是个令人兴奋的人”，语义不对，因此必须把 exciting 改为 excited。\n【同类搭配与口诀】常见同类词对比：interesting（有趣的，修饰物）/ interested（感兴趣的，修饰人）；surprising（令人惊讶的）/ surprised（感到惊讶的）。口诀：人用 -ed 表感受，物用 -ing 表特征。",
+    "cheatTip": "修饰“人感到兴奋”用-ed（excited），修饰“物令人兴奋”用-ing（exciting），人ed物ing！"
+  },
+  {
+    "id": "eng_2014_q93",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】由于耗尽了燃料，这架飞机坠毁在了地面上。\n【错因拆解】(A) [Have] -> Having。先找句子的真正主干：逗号后面“the plane crashed to the ground”是一句完整的主谓宾/状结构（飞机坠毁了）。再看逗号前面没有任何连词（如 because / after），所以逗号前面不能再出现动词原形 Have，否则一个句子里就挤了两个互不连接的谓语，或者变成祈使句（语法大忌）。这里需要把前半部分变成非谓语动词作原因状语：飞机（the plane）与“耗尽燃料（run out of fuel）”之间是主动关系，而且“耗尽燃料”明显发生在“坠毁”这个动作之前，所以必须用现在分词的完成式 Having done，即把 Have 改为 Having。\n【同类搭配与口诀】同类对比：Having finished his homework, he went out.（完成作业后出去了，动作有先后用 Having done）；Walking in the street, he met a friend.（正走在街上时遇到朋友，动作同时发生用 Doing）。口诀：无连词不并列，先发主动用 Having done。",
+    "cheatTip": "逗号前后无连词，前面不能用动词原形；动作先发生且为主动，秒选Having done作状语。"
+  },
+  {
+    "id": "eng_2014_q94",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】本餐厅恭敬地要求所有男宾客穿上外套并系好领带。\n【错因拆解】(D) [put] -> put on。这里想表达的动作是“穿上外套、系上领带”。动词 put 单独用时只表示“放置”，必须和介词 on 组成固定短语 put on，才表示“穿上、戴上（衣物等）”。同时需要注意，主句动词 requested（要求）后面的 that 宾语从句要使用虚拟语气，即“request that sb. (should) + 动词原形”，且此处是指男宾客自己主动穿戴整齐，因此按标准答案需将 [put] 改为 put on（注：原卷题干中的 are 属排版冗余，规范句子应为 ...requested that they (should) put on coat and tie）。\n【同类搭配与口诀】易混穿着搭配对比：put on 强调“穿/戴上”的动作；wear 强调“穿着”的状态；dress 后接人（dress oneself 给自己穿衣）。口诀：动作穿上 put on，状态穿着 wear，穿人用 dress。",
+    "cheatTip": "“放”是put，“穿上”必须用put on！见到request that从句，记得里面动词用原形。"
+  },
+  {
+    "id": "eng_2014_q95",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】如果一个人分心了，他是无法把工作做好的。\n【错因拆解】(D) [distracting] -> distracted。动词 distract 的意思是“使分心、打扰”。在条件状语从句“if he is ...”中，主语是人（he），要表达的是“他受到干扰而分心了 / 处于注意力分散的状态”，应该用过去分词转化来的形容词 distracted（感到分心的、思想不集中的）。而 distracting 的意思是“令人分心的”，通常用来描述吵闹的声音、弹窗广告等事物，不能用来形容“他自己分心了”。\n【同类搭配与口诀】同类词对比：tire（使疲倦）→ tired（人感到累的）/ tiring（事物令人疲倦的）；confuse（使困惑）→ confused（人感到困惑的）/ confusing（问题令人困惑的）。口诀：人自身感受用 -ed，外界事物性质用 -ing。",
+    "cheatTip": "人作主语表“自己分心了”用被动感形容词distracted；事物“让人分心”才用distracting。"
+  },
+  {
+    "id": "eng_2014_q96",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】爱因斯坦的理论花了好多年才获得认可。\n【错因拆解】(D) [acceptably] -> acceptance。看清前面的动词 to gain（获得、赢得），gain 是一个及物动词，就像“获得成功、获得知识”一样，后面必须跟一个名词来作它的宾语，即“gain + 名词”。而原词 acceptably 是以 -ly 结尾的副词（意为“可接受地”），副词只能修饰动词或形容词，根本不能当宾语！所以必须把副词 acceptably 改成它对应的名词形式 acceptance（接受、认可），构成固定搭配 gain acceptance（获得认可）。\n【同类搭配与口诀】高频同款搭配：gain weight（长胖）、gain experience（获得经验）、win/gain acceptance（获得认可）。口诀：及物动词后缺宾语，副词 -ly 赶紧变名词！",
+    "cheatTip": "及物动词gain后面要接名词作宾语，“获得认可”固定搭配gain acceptance，不能用副词。"
+  },
+  {
+    "id": "eng_2014_q97",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】没有什么比一个为了他人而牺牲自己生命和幸福的人更令人钦佩的了。\n【错因拆解】(C) [whose] -> who。分析一下句子结构：先行词是“a man（一个人）”，后面接了一个定语从句来修饰这个人。我们把从句单独抽出来看：“_____ sacrifices his life and happiness for others”。你会发现谓语动词 sacrifices（牺牲）前面直接缺了一个主语！whose 的意思是“……的”，在定语从句中只能充当定语，后面必须紧跟一个名词（比如 a man whose life is...）。这里既然缺主语且先行词是人，就必须改用指代人并作主语的关系代词 who（或 that）。\n【同类搭配与口诀】定语从句指人关系词辨析：缺主语用 who / that；缺宾语用 whom / who / that；作定语表“某人的”且后接名词才用 whose。口诀：后接动词缺主语，指人果断选 who，后接名词才用 whose。",
+    "cheatTip": "定语从句缺主语指代人用who；whose只能作定语表“……的”，后面必须紧跟名词。"
+  },
+  {
+    "id": "eng_2014_q98",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】当人们粗心驾驶时，汽车就会变成致命的武器。\n【错因拆解】(B) [dead] -> deadly。很多人以为带 -ly 结尾的都是副词，不敢用 deadly 修饰名词 weapons（武器），其实恰恰相反！dead 的意思是“死掉的、失去生命的”（比如 a dead dog 死狗、dead leaves 枯叶），说汽车是“死掉的武器”完全讲不通。而 deadly 虽然以 -ly 结尾，但它是一个地地道道的形容词，意思是“致命的、致死的”，正好用来修饰后面的名词 weapons，构成 deadly weapons（致命武器）。\n【同类搭配与口诀】长着 -ly 脸却是形容词的专升本常考词：deadly（致命的）、friendly（友好的）、lovely（可爱的）、likely（可能的）、lively（活泼的）。口诀：dead 是死了没气息，deadly 才是“致命”形容词！",
+    "cheatTip": "dead是“死掉的”，deadly虽带-ly却是形容词“致命的”，修饰weapon必选deadly！"
+  },
+  {
+    "id": "eng_2014_q99",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】那名受伤的士兵努力想站起来，但将军制止了他。\n【错因拆解】(A) [wound] -> wounded。词性辨析：wound 作名词意思是“伤口”，作动词意思是“使……受伤”。把它放在 the _____ soldier 中间，意思是想表达“受伤的士兵”。士兵和“伤害”之间是被动且已经完成的关系（士兵是被人打伤的），所以在名词 soldier 前面需要用一个过去分词转化的形容词 wounded（受伤的）来作前置定语，而不能直接放动词原形或名词 wound。\n【同类搭配与口诀】同款过去分词作前置定语：a broken cup（一个破了的杯子）、boiled water（烧开过的水）、fallen leaves（落叶）。口诀：名词前面要修饰，被动已完成就用过去分词 -ed。",
+    "cheatTip": "士兵是“被打伤的”，被动关系作定语修饰名词，要用过去分词wounded，不能用名词原形wound。"
+  },
+  {
+    "id": "eng_2014_q100",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】克服恐惧的唯一方法就是去面对它，并且尽可能频繁地这样做。\n【错因拆解】(C) [doing] -> to do。看到连词 and 就要立刻警惕“平行对称”考点！看清楚句子的主干结构：“The only way to conquer a fear is to face it, and to do so...”。动词 is 后面需要两个并列的动作来说明“唯一的方法”具体是什么，and 前面已经用了动词不定式“to face it”，那么 and 后面的动作就必须和前面保持一模一样的形式，所以动名词 doing 必须改成不定式 to do，构成“is to face it and to do so”。\n【同类搭配与口诀】平行结构黄金法则：A and B 形式必须完全对等（to do and to do / doing and doing / adj. and adj.）。口诀：见到 and 查对称，前用 to do 后也 to do！",
+    "cheatTip": "看到and就查前后平行对称！前面是不定式to face，后面必须同形改为不定式to do。"
+  },
+  {
+    "id": "eng_2014_q101",
+    "routineId": "eng_writing_argument",
+    "analysis": "【审题拆解】本题是一篇典型的漫画看图议论文，题目要求不少于 120 词且需自拟标题。漫画讽刺了某些游客在旅游时养成“到此一游”乱刻乱画的恶习，以至于回到家门口还要拿小刀往自家门上刻字。写作采用专升本最稳妥的三段式结构：第一段先简洁描述漫画画面并点出核心主旨（旅游破坏环境的不文明现象）；第二段分条剖析该现象产生的原因（游客环保意识淡薄、不良习惯以及景区监管不力）；第三段提出解决对策（完善法律法规+加强宣传教育）并给出积极展望。\n【保底高分模板句】\n1. 描图点题句：From the picture, we can discover that..., which reflects a thought-provoking social phenomenon.（从图中我们可以发现……，这反映了一个发人深省的社会现象。）\n2. 原因过渡句：Why does this phenomenon take place? Several factors could account for it.（为什么会出现这种现象？有几个因素可以解释。）\n3. 措施建议句：In view of the seriousness of this issue, it is crucial that relevant laws and regulations be worked out to solve the problem.（鉴于这一问题的严重性，制定相关法律法规来解决它至关重要。）\n【参考范文与白话译文】\nIt Is Time to Stop Doodling\n\nFrom the picture, we can discover that a man is still carving “I have already travelled here” with a knife on the door of his own house after his return from a trip. Therefore, we can safely come to a conclusion that people tend to be doing some damage to the environment while traveling.\n\nWhy does this phenomenon take place? Several factors could account for it. To begin with, it is clear that people aren’t aware of the importance of protecting the environment when they travel. What’s more, most people are in the bad habit of leaving something in their scenic spot, of which their doodle is given the priority. Last but not least, the regulations and rules are not strict and specific enough in the travel destination.\n\nIn view of the seriousness of this issue, it is crucial that relevant laws and regulations be worked out to solve the problem. Meanwhile, people should be educated to pay special attention to environment protection while travelling. With joint efforts, I believe the bad phenomenon will be a thing of the past.\n\n白话译文：\n该停止乱涂乱画了\n\n从图画中我们可以看到，一名男子旅行归来后，竟然还拿着小刀在自家门上刻写“到此一游”。由此我们完全可以得出一个结论：人们在旅游时往往会对环境造成一定的破坏。\n\n为什么会出现这种现象呢？有几个原因可以解释。首先，很明显人们在旅游时没有意识到保护环境的重要性。其次，大多数人养成了在景区留下点什么的坏习惯，其中又以乱刻乱画最为常见。最后同样重要的是，旅游目的地的规章制度还不够严格和具体。\n\n鉴于这一问题的严重性，当务之急是制定相关法律法规来解决它。同时，应当教育人们在旅游时特别注意保护环境。只要大家共同努力，我相信这种不良现象终将成为过去。\n\n亮点句子注解：\n1. “To begin with... What’s more... Last but not least...”：第二段用这三个经典的递进逻辑词串起三条原因，层次一目了然，是阅卷老师最喜欢的得分衔接套路。\n2. “it is crucial that relevant laws and regulations be worked out...”：用了“It is crucial that + 主语 + (should) + 动词原形”的虚拟语气高级句型（省略了 should，直接用 be worked out），语法亮点极高，能瞬间拉高作文档次。",
+    "cheatTip": "图画作文三步走：一段描图点主旨，二段分条挖原因，三段法规教育齐上阵！"
+  }
+]

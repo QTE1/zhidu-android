@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2016_q66",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】第一段告诉我们什么？正确答案 C 的大白话意思是：人类应对自然灾害的能力是有限的。\n【原文定位】定位第一段：“It is a terrible illustration of man's weakness to nature, and the tsunami(海啸) that struck the Japanese coast in March. 2011 has illustrated the difficulty of fighting against natural disasters, even for a prosperous nation.”（这是人类在大自然面前显露脆弱的可怕例证，2011年3月袭击日本海岸的海啸也说明了对抗自然灾害的艰难——即便对一个富裕强盛的国家来说也是如此。）其中“man's weakness to nature（人类对自然的脆弱）”和“the difficulty of fighting against natural disasters（对抗自然灾害的困难）”直接同义替换为 C 项的“man's ability to cope with natural disasters is limited（人类应对自然灾害的能力有限）”。\n【选项排雷与依据】A. 人类可以轻易战胜自然（与原文“脆弱”“艰难”完全相反，属于反向干扰）；B. 海啸只发生在日本（出现绝对化词 only，原文只提到2011年海啸袭击日本，属于无中生有+绝对化）；C. 人类应对自然灾害的能力有限（与第一段中心意思完全吻合，正确）；D. 日本的海啸破坏没那么可怕（与原文 terrible 完全相反，属于反向干扰）。",
+    "cheatTip": "首段问主旨别瞎猜，找准转折与核心名词weakness/difficulty，直接秒选“人类能力有限”！"
+  },
+  {
+    "id": "eng_2016_q67",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】为了预防海啸破坏，以下措施都可以采取，除了哪一项？正确答案 D 的大白话意思是：让公众不知道海啸的严重性。\n【原文定位】定位第二段第三句：“Measures that can be taken include designing solid buildings, and developing early-warming systems, public education programs and evacuation（疏散）strategies.”（可采取的措施包括建造坚固的建筑、研发预警系统、开展公众教育项目以及制定疏散策略。）原文用“public education programs（公众教育项目）”来提高大家防灾意识，而 D 项却说“让公众不知道严重性（keeping the public unaware...）”，正好唱反调。\n【选项排雷与依据】A. 建造牢固的建筑（对应原文 designing solid buildings，firm 与 solid 同义替换，题目问 EXCEPT，故不选）；B. 开发预警系统（对应原文 developing early-warming/warning systems，故不选）；C. 制定疏散策略（对应原文 evacuation strategies，故不选）；D. 让公众不了解海啸的严重性（与“公众教育”完全相反，属于反向排除项，选 D）。",
+    "cheatTip": "细节EXCEPT排除题先划原文并列措施，意思完全唱反调的选项就是正确答案！"
+  },
+  {
+    "id": "eng_2016_q68",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章内容，以下哪项可能引发海啸？正确答案 C 的大白话意思是：海底地震。\n【原文定位】定位第三段第二句：“When people are faced with an unstoppable force like a tsunami the massive waves created by events like underwater earthquakes...” （当人们面对像海啸这样不可阻挡的力量——即由海底地震等事件制造出来的巨大海浪时……）原文中的“created by events like underwater earthquakes（由海底地震等事件造成）”直接同义替换为题干的“cause a tsunami（引发海啸）”。\n【选项排雷与依据】A. 风暴（文中未提及，属于无中生有）；B. 巨浪（原文说海啸就是巨浪本身，这是海啸的表现/同位语，不是引发海啸的原因，属于偷换因果）；C. 海底地震（原文明确写出海啸是由海底地震等事件制造的，正确）；D. 洪水（文中未提及，属于无中生有）。",
+    "cheatTip": "问原因盯紧created by或caused by，分清“谁制造谁”，别把结果当原因！"
+  },
+  {
+    "id": "eng_2016_q69",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】当海啸发生时，人们最好的行动方案是什么？正确答案 B 的大白话意思是：尽快向内陆和高处转移。\n【原文定位】定位第三段最后一句：“When people are faced with an unstoppable force like a tsunami the massive waves created by events like underwater earthquakes, the best course of action for them is to get inland and to the higher ground as quickly as possible.”（当人们面对海啸这种不可阻挡的力量时，最好的行动方案就是尽快前往内陆和高地。）该句结尾直接被原封不动搬进了 B 选项，属于原词复现定位。\n【选项排雷与依据】A. 收听广播电视获取信息（原文第二段末尾说的是各国政府用广播电视来向公众发出警报，不是海啸已经发生时人们逃生的最佳动作，属于张冠李戴）；B. 尽快撤到内陆和高地（与原文最后一句一模一样，正确）；C. 待在原地（文中未提且明显错误，属于无中生有）；D. 依赖预警系统（第三段开头明确说如果海啸发生在近处，预警系统并不太管用，属于偷换/反向干扰）。",
+    "cheatTip": "行动题找the best course of action原句定位，逃往高处比等预警更靠谱！"
+  },
+  {
+    "id": "eng_2016_q70",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章，下列哪一项说法是正确的？正确答案 C 的大白话意思是：正在逼近的海啸有可能被传感器探测到。\n【原文定位】定位第二段第四句：“Moreover, the approach of a tsunami is possibly picked up by the sensors of complicated international warming systems.”（此外，海啸的逼近有可能被复杂国际预警系统的传感器探测到。）原文中的“the approach of a tsunami（海啸的逼近）”同义替换为 C 项的“Approaching tsunamis（逼近的海啸）”，结构由主动/被动微调，意思完全一致。\n【选项排雷与依据】A. 完全预防海啸是可能的（第二段第一句明确说 Totally preventing tsunami-damage is impossible，完全相反）；B. 富裕国家受海啸影响比穷国小（第一段只说即便对富裕国家也很难对抗，并未与穷国作比较，属于无中生有）；C. 逼近的海啸有可能被传感器探测到（与原文第二段第四句完全一致，正确）；D. 当海啸就在附近时，预警系统很有效（第三段第一句说 if it's close by, the warning system is not going to be very effective，正好相反）。",
+    "cheatTip": "正误判断题逐项回原文比对，看到possibly别乱否，遇到绝对化或反义词直接排掉！"
+  },
+  {
+    "id": "eng_2016_q71",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】全球人道主义论坛（Global Humanitarian Forum）的调查发现是什么？正确答案 B 的大白话意思是：由于全球变暖，因疾病导致的死亡率上升了。\n【原文定位】定位第二段第二句：“It found that human-influenced climate change was raising the global death rates from illnesses including malnutrition (营养不良）and heat-related health problems.”（研究发现，受人类活动影响的气候变化正在推高全球因营养不良和高温相关健康问题等疾病导致的死亡率。）其中“human-influenced climate change（人类影响下的气候变化）”对应第一段的“Global warming（全球变暖）”，“was raising the global death rates from illnesses（推高疾病死亡率）”同义替换为“Rates of death from illnesses have risen（疾病死亡率上升）”。\n【选项排雷与依据】A. 全球气温影响经济发展速度（原文第一段说全球变暖带来每年巨大经济损失，未提“气温影响经济发展速度”，属于偷换概念）；B. 因疾病导致的死亡率因全球变暖而上升（与第二段发现完全吻合，正确）；C. 营养不良在贫困国家造成了严重的健康问题（原文只是把营养不良列为疾病之一，贫困国家是第四段说受气候变化影响的人所在地区，属于拼凑偷换）；D. 经济趋势与人口和自然灾害有关（第二段第一句只说报告分析了健康、灾害、人口和经济趋势的数据，没得出它们相互关联的结论，属于偷换概念）。",
+    "cheatTip": "报告发现找found that从句，专盯核心因果词raising与global warming的同义替换！"
+  },
+  {
+    "id": "eng_2016_q72",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】从文章中我们能了解到关于该论坛报告的什么信息？正确答案 A 的大白话意思是：它受到了一些气候和风险专家的质疑。\n【原文定位】定位第三段整句：“But even before its release, the report drew criticism from some experts on climate and risk, who questioned its methods and conclusions.”（但甚至在发布之前，这份报告就遭到了部分气候与风险专家的批评，他们质疑其研究方法和结论。）其中“drew criticism from... / questioned（遭到批评/质疑）”同义替换为 A 项的“was challenged by（受到质疑/挑战）”。\n【选项排雷与依据】A. 它受到了一些气候和风险专家的质疑（与第三段高度契合，正确）；B. 它在科学界引起了很大兴趣（原文未提 scientific circles 或兴趣，属于无中生有）；C. 它受到环保人士的热烈欢迎（原文未提 environmentalists，属于无中生有）；D. 它在发展中国家引起巨大轰动（原文未提引起轰动，属于无中生有）。",
+    "cheatTip": "问对报告的反应盯紧转折词But，criticism和questioned直接同义替换challenged！"
+  },
+  {
+    "id": "eng_2016_q73",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】皮尔克博士（Dr. Pielke）对论坛的报告有何评价？正确答案 B 的大白话意思是：它在研究方法上是站不住脚的（无效的）。\n【原文定位】定位第五段第一句和最后一句：“Roger Pielke Jr. ... said the Forum's report was “a methodological embarrassment” because there was no way to distinguish deaths or economic losses related to human-driven global warming... But the report, he said, “will harm the cause for action on both climate change and disasters because it is so deeply flawed (有瑕疵的).””（皮尔克说论坛的报告“在方法论上令人尴尬”，因为无法区分出人为全球变暖导致的死亡或损失……他说这份报告“存在严重瑕疵”。）“a methodological embarrassment（方法论尴尬）”与“deeply flawed（有严重瑕疵）”共同同义替换为 B 项的“invalid in terms of methodology（在方法论方面无效）”。\n【选项排雷与依据】A. 它的统计数据看起来很尴尬（原文说的是“方法论上的尴尬”，不是统计数据本身尴尬，属于偷换概念）；B. 它在方法论上站不住脚（精准对应“methodological embarrassment”与“deeply flawed”，正确）；C. 它值得我们最密切的关注（第五段第二句他说的是“climate change 气候变化”需要高度关注，而不是“the report 这份报告”，属于偷换对象）；D. 它的结论是故意夸大的（文中只说方法有缺陷，从未说故意夸大，属于无中生有）。",
+    "cheatTip": "人名观点题锁定引号原话，把methodological embarrassment精准译成“方法论无效”！"
+  },
+  {
+    "id": "eng_2016_q74",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】索伦·安德烈亚森（Soren Andreasen）对该报告是什么看法？正确答案 D 的大白话意思是：它粗略的估算数字是为了引起世界领导人的关注。\n【原文定位】定位第六段：“However, Soren Andreasen ... defended it, saying that it was clear that the numbers were rough estimates. He said the report was aimed at world leaders, who will meet in Copenhagen in December to negotiate a new international climate treaty.”（不过，安德烈亚森为报告辩护称，很明显这些数字只是粗略的估算。他表示，这份报告面向的是将于12月在哥本哈根会晤以谈判新国际气候条约的世界领导人。）其中“rough estimates（粗略估算）”原词复现，“was aimed at world leaders（面向/针对世界领导人）”同义替换为 D 项的“are meant to draw the attention of world leaders（意在引起世界领导人的注意）”。\n【选项排雷与依据】A. 它的结论基于仔细收集的数据（他自己都承认是粗略估算 rough estimates，与“仔细收集”相反）；B. 如果仔细审查统计数据，它很容易受到批评（这是对前文批评者的误读，安德烈亚森是在为报告辩护，而非说它经不起审查，属于无中生有）；C. 它将在哥本哈根会议上引发激烈讨论（原文只提到领导人将在哥本哈根谈判气候条约，没说报告会引发激烈讨论，属于无中生有）；D. 它的粗略估算旨在引起世界领导人的注意（与第六段两句话完美对应，正确）。",
+    "cheatTip": "长难句观点看两个关键词：承认rough estimates粗略估算，目的aimed at吸引领导人！"
+  },
+  {
+    "id": "eng_2016_q75",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】科菲·安南（Kofi Annan）说哥本哈根会议的焦点应该是什么？正确答案 D 的大白话意思是：富裕国家如何更好地帮助贫困地区减少气候灾害。\n【原文定位】定位第七段第一句：“In a press release describing the report, Mr. Annan stressed the need for the negotiations to focus on increasing the flow of money from rich to poor regions to help reduce their vulnerability to climate hazards while still curbing the emissions of the heat-trapping gases.”（在介绍该报告的新闻稿中，安南强调谈判需要聚焦于增加从富裕地区向贫困地区的资金流动，以帮助它们降低面对气候灾害的脆弱性，同时仍要遏制温室气体排放。）其中“focus on increasing the flow of money from rich to poor regions to help reduce their vulnerability to climate hazards”精准同义替换为 D 项的“How rich countries can better help poor regions reduce climate hazards”。\n【选项排雷与依据】A. 贫富地区如何在遏制全球变暖中分担责任（原文是富国向穷国提供资金帮助，并非“共同分担责任”，属于偷换概念）；B. 如何减少气候变化带来的人力和经济损失（表述太宽泛且偏离 focus on 的具体内容，属于偷换/以偏概全）；C. 如何在全球范围内减少温室气体排放（“curbing the emissions...”在 while 状语从句里，只是“同时兼顾”的事，不是他强调的谈判焦点 focus，属于主次颠倒）；D. 富裕国家如何更好地帮助贫困地区减少气候灾害（与核心宾语从句完全对应，正确）。",
+    "cheatTip": "问会议焦点找focus on后面内容，while后面只是顺带一提，千万别被带偏！"
+  },
+  {
+    "id": "eng_2016_q76",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】从文章中我们能了解到关于冰山之水（Iceberg Water）的什么信息？正确答案 C 的大白话意思是：它是一种瓶装水。\n【原文定位】定位第一段与第二段衔接处：“Reaching new peaks of popularity in North America is Iceberg Water, which is harvested from icebergs off the coast of Newfoundland, Canada.”（在北美正日益大受欢迎的是“冰山之水”，它采集自加拿大纽芬兰海岸外的冰山。）紧接着第二段就开始讲：“...where bottled water is consumed daily. Even then, he kept a water journal, noting the brands he liked best.”（……在那里人们每天都喝瓶装水，他记下自己最喜欢的瓶装水品牌。）再结合全文后半部分一直在讨论瓶装水（bottled water）为何受追捧，可知首段引出的 Iceberg Water 正是一种网红瓶装水品牌。\n【选项排雷与依据】A. 它是一种冰镇水（看到 Iceberg 就猜 iced water，属于望文生义）；B. 它只是普通的自来水（原文明确说它采集自加拿大冰山，与自来水相反）；C. 它是一种瓶装水（由第一段引出主题+第二段及后文围绕 bottled water 展开可合理推出，正确）；D. 它是一种矿泉水（原文从未提到 mineral water，属于无中生有）。",
+    "cheatTip": "第一段看不出类别别慌，往下读第二段高频核心词bottled water直接揭晓答案！"
+  },
+  {
+    "id": "eng_2016_q77",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】冯·维森伯格说“我的狗都能分辨出瓶装水和自来水的区别”（第二段第4行），是想传达什么信息？正确答案 B 的大白话意思是：瓶装水明显比自来水好。\n【原文定位】定位第二段末尾与第三段开头：“Even then, he kept a water journal, noting the brands he liked best. ‘my dog could tell the difference between bottled and tap water,’ He says. / But is plain tap water all that bad? Not at all.”（即便那时他也记水日记，记录自己最喜欢的品牌。他说：“我的狗都能尝出瓶装水和自来水的区别。” / 但普通自来水真的那么差吗？一点也不。）第二段铺垫他从小喜欢瓶装水，“连狗都能分辨差别”是用夸张口气嫌弃自来水、力挺瓶装水；第三段开头立刻反问“难道普通自来水就那么差吗？”也反向印证了他刚才的意思就是“瓶装水比自来水强多了”。\n【选项排雷与依据】A. 普通自来水肯定不适合饮用（certainly unfit 过于绝对化，且第三段马上有反驳）；B. 瓶装水明显优于自来水（精准读懂了这句话的弦外之音，正确）；C. 瓶装水往往更符合狗的口味（把修辞夸张当成真事，属于字面曲解）；D. 狗通常能察觉味道上的细微差别（同样属于脱离语境的字面曲解）。",
+    "cheatTip": "遇到人物比喻句别按字面翻译，结合下段转折句就能秒懂他在夸瓶装水比自来水好！"
+  },
+  {
+    "id": "eng_2016_q78",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】第五段第4行提到的“fancier brands”指的是什么？正确答案 D 的大白话意思是：名字高大上、价格昂贵的瓶装水。\n【原文定位】定位第五段：“As diners thirst for leading brands, bottlers and restaurateurs salivate(垂涎)over the profits. A restaurant's typical mark-up on wine is 100 to 150 percent, whereas on bottled water it's often 300 to 500 percent. But since water is much cheaper than wine, and many of the fancier brands aren't available in stores, most diners don't notice or care.”（随着食客们渴望顶级品牌，灌装商和餐厅老板对利润垂涎欲滴。餐厅对葡萄酒的常规加价是100%到150%，而对瓶装水往往高达300%到500%。但由于水比酒便宜得多，而且许多更高档/花哨的品牌在普通商店买不到，大多数食客不会注意到也不在乎。）前文一直在讲餐厅里的名牌/高加价瓶装水（leading brands / bottled water），因此“fancier brands”就指这类听起来更高档、价格较贵的瓶装水。\n【选项排雷与依据】A. 泰晤士河的自来水（来自第三段，与餐厅高价品牌水无关，属于张冠李戴）；B. 普通商店买不到的名酒（该句讨论的是水比酒便宜，所以高加价的水没被注意，主体是瓶装水而非名酒，属于偷换对象）；C. 百事的 Aquafina 和可口可乐的 Dasani（这两款在第四段提到，属于用自来水灌装的大众饮料水，商店随处可见，与“商店买不到的高级品牌”相反）；D. 名字听起来很高级的昂贵瓶装水（与上下文对高端瓶装水的描述完全吻合，正确）。",
+    "cheatTip": "引号词义猜测题往前后两句找线索，前文刚对比酒和水，fancier brands只能指高档瓶装水！"
+  },
+  {
+    "id": "eng_2016_q79",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】为什么有些餐厅要加大推销瓶装水的力度？正确答案 A 的大白话意思是：瓶装水能带来巨额利润。\n【原文定位】定位第五段与第六段开头：“As diners thirst for leading brands, bottlers and restaurateurs salivate(垂涎)over the profits. A restaurant's typical mark-up on wine is 100 to 150 percent, whereas on bottled water it's often 300 to 500 percent. ... As a result, some restaurants are turning up the pressure to sell bottled water.”（……灌装商和餐厅老板对利润垂涎欲滴。餐厅卖瓶装水加价率常达300%到500%……结果，一些餐厅正加大施压以推销瓶装水。）“As a result（因此/结果）”明确表示第六段的推销行为是由上一段的“垂涎高额利润（profits / 300 to 500 percent mark-up）”直接导致的，同义替换为 A 项的“brings in huge profits（带来巨额利润）”。\n【选项排雷与依据】A. 瓶装水带来巨额利润（与上一段的利润与高加价率构成直接因果，正确）；B. 来自葡萄酒行业的竞争非常激烈（原文只是把瓶装水和酒的加价率做对比，未提酒业竞争，属于无中生有）；C. 大多数食客觉得瓶装水价格能接受（原文说水比酒便宜所以食客没留意，这是食客不反感的原因，不是餐厅拼命推销的根本动机，属于偷换因果）；D. 瓶装水满足了食客追求时尚的愿望（原文第七段说的是显得“有教养/有品味 cultivated”，且讲的是消费者心理，不是餐厅推销的直接原因，属于偷换概念）。",
+    "cheatTip": "问原因题紧盯As a result前面那句，餐厅对300%到500%的高利润垂涎三尺！"
+  },
+  {
+    "id": "eng_2016_q80",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章，为什么瓶装水如此受欢迎？正确答案 B 的大白话意思是：它被认为更健康。\n【原文定位】定位最后一段（第七段）：“Regardless of how it’s sold, the popularity of bottled water taps into our desire for better health, our wish to appear cultivated, and even a longing for lost purity.”（不管它是怎么推销出去的，瓶装水的流行迎合了我们对更健康的渴望、想显得有品位的愿望，甚至还有对逝去纯净的向往。）其中“taps into our desire for better health（迎合我们对更健康的渴望）”直接同义替换为 B 项的“It is considered healthier（它被认为更健康）”。\n【选项排雷与依据】A. 它比葡萄酒便宜得多（第五段说的是因此食客不在意高加价，并非瓶装水在大众中流行起来的原因，属于偷换因果）；B. 它被认为更健康（对应最后一段的 desire for better health，正确）；C. 它吸引更有教养的人（原文说的是“our wish to appear cultivated 我们想显得有品位”，而不是“吸引本身更有教养的人”，属于偷换概念）；D. 它在市场上得到了更广泛的推广（最后一段开头明确说 Regardless of how it's sold 不管怎么推销，否定了促销是根本原因，且未说更广泛推广，属于无中生有/反向干扰）。",
+    "cheatTip": "原因题遇到Regardless of别看前面，直接锁定后面列举的desire for better health！"
+  },
+  {
+    "id": "eng_2016_q81",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：we will go swimming（我们将去游泳）；条件状语从句放句首：As long as it is fine tomorrow（只要明天天气好）。注：参考译文精简保留了主干，若考场中需补全“和同学一起”，可在句末加上 with our classmates。\n【必背词组与句型】1. 只要：as long as（引导条件状语从句）；2. 天气好：it is fine（主语用 it 指代天气）；3. 去游泳：go swimming（go + V-ing 表示去做某项活动）；4. 时态铁律：条件状语从句遵循“主将从现”——从句用一般现在时 is，主句用一般将来时 will go。参考译文：As long as it is fine tomorrow, we will go swimming.\n【避坑对比】✗ As long as it will be fine tomorrow, we will go swimming.（从句误用将来时，违反“主将从现”）\n✓ As long as it is fine tomorrow, we will go swimming.（从句用一般现在时 is，主句用 will go）",
+    "cheatTip": "“只要”用As long as，“主将从现”记心间，从句一般现在时，主句will别忘填！"
+  },
+  {
+    "id": "eng_2016_q82",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：she feels very happy（她感到非常幸福）；伴随状语放句首（with 复合结构）：With so many people to care about her（有这么多人关心她）。注：原题干含时间状语“在国外的最初几个月里”，参考译文以核心伴随句型作答，实际考场中可补充 in the first few months abroad 并将 feels 改为 felt。\n【必背词组与句型】1. with 复合结构：with + 名词/代词 + 宾语补足语（此处用不定式 to care about her，也可用现在分词 caring about her 表主动进行）；2. 这么多人：so many people；3. 关心某人：care about sb.；4. 感到非常幸福：feel very happy（系动词 feel 后直接接形容词）。参考译文：With so many people to care about her, she feels very happy.\n【避坑对比】✗ Have so many people care about her, she feels very happy.（把“有”直译成动词原形 Have 放句首，造成双谓语语法错误）\n✓ With so many people to care about her, she feels very happy.（用介词 With 引出伴随状态，避开双谓语坑）",
+    "cheatTip": "“有某人做某事”首选With复合结构，care about表关心，感官系动词feel后直接跟形容词！"
+  },
+  {
+    "id": "eng_2016_q83",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：The new library is three times as large as the old one（新图书馆是旧图书馆的三倍大）。注：没有额外从句，整句就是一个典型的倍数比较主干句型。\n【必背词组与句型】1. 倍数表达核心句型：A + be + 倍数 + as + 形容词原级 + as + B（表示“A 是 B 的……倍”）；2. 关键换算：中文里的“比……大两倍”，加上原本的1倍，实际上就是“是……的三倍大”，因此用 three times as large as（注意三倍以上用 times，不用 twice）；3. 指代前文单数名词 library：用代词 the old one 避免重复。参考译文：The new library is three times as large as the old one.\n【避坑对比】✗ The new library is two times as large as the old one.（中式直译“两倍”，把“大两倍”误当成“是两倍大”，少算了原有的1倍）\n✓ The new library is three times as large as the old one.（用 three times as large as 精准表达“大两倍/三倍大”）",
+    "cheatTip": "中文“比……大两倍”等于英文“三倍大”，套死公式：倍数 + as + 原级 + as！"
+  },
+  {
+    "id": "eng_2016_q84",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：The photo reminds me of the happy time（这张照片让我想起了快乐时光）；定语从句紧跟在名词 the happy time 后面：I spent in Shanghai（我在上海度过的，前面省略了关系代词 that 或 which）。\n【必背词组与句型】1. 使某人想起某事：remind sb. of sth.；2. 快乐时光：the happy time（time 作“时光/一段时间”讲时为不可数名词）；3. 定语从句“度过时光”：spend time in + 地点，由于“度过”发生在过去，从句动词用过去式 spent，而“照片现在让我想起”用一般现在时 reminds。参考译文：The photo reminds me of the happy time I spent in Shanghai.\n【避坑对比】✗ The photo lets me think of the happy time I spend in Shanghai.（“让我想起”硬译成 let me think of 不地道，且过去度过的时间误用了现在时 spend）\n✓ The photo reminds me of the happy time I spent in Shanghai.（用高频词组 remind...of...，从句时态精准用 spent）",
+    "cheatTip": "“让某人想起”固定用remind sb. of sth.，时间后面紧跟定语从句不用死抠关系词！"
+  },
+  {
+    "id": "eng_2016_q85",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：A lot of houses were seriously damaged in the earthquake（地震中许多房屋受损严重，时间/地点状语 in the earthquake 放句尾）；结果状语从句放后面：so that thousands of people were left homeless（以至于成千上万的人无家可归。注：题干“无价可归”为原卷录入错别字，实为“无家可归”）。\n【必背词组与句型】1. 一般过去时被动语态：were seriously damaged（房屋是“被破坏”，且地震已发生，用 were + 过去分词）；2. 结果连词：so that（因此/以至于）；3. 成千上万的：thousands of（固定复数加 s）；4. 使处于无家可归状态：be left homeless（leave sb. + 形容词的被动形式）。参考译文：A lot of houses were seriously damaged in the earthquake, so that thousands of people were left homeless.\n【避坑对比】✗ Many houses damaged seriously in the earthquake, thousand of people had no home.（房屋“受损”漏了被动语态 be damaged，且 thousand 漏加 s、逗号直接连接两个完整句子缺连词）\n✓ A lot of houses were seriously damaged in the earthquake, so that thousands of people were left homeless.（被动语态+so that 连词+thousands of 全部到位）",
+    "cheatTip": "房屋被损用被动were damaged，“以至于”用so that，成千上万thousands of别落s！"
+  },
+  {
+    "id": "eng_2016_q86",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：[The rising sales of] Professional hair-care products indicates that...（专业护发产品销量的增加表明……，注：原卷题干缺失句首 The rising sales of 且把 paying 误拼为 playing，翻译时按完整真题语义还原）；宾语从句放后面：that consumers are paying as much attention to their hair as to their skin（消费者既重视头发，也重视皮肤）。\n【必背词组与句型】1. professional hair-care products：专业护发产品；2. indicate that...：表明/显示……；3. pay attention to：重视/关注；4. 同级比较结构“as much... as...”：和……一样多（这里顺译为“既重视……，也重视……”更符合中文习惯）。参考译文：专业护发产品销量的增加表明消费者既重视护肤，也重视护发。\n【避坑对比】✗ 专业护发产品显示消费者正在和他们的皮肤一样多地把注意力放到头发上。（生硬直译，语序别扭且把 as...as... 译成了机器腔）\n✓ 专业护发产品销量的增加表明消费者既重视护肤，也重视护发。（把 as much attention to A as to B 意译为“既重视 B，也重视 A”，通顺地道）",
+    "cheatTip": "英译汉先抓主谓宾，再看as much...as...同级比较，译成“既重视……也重视……”超地道！"
+  },
+  {
+    "id": "eng_2016_q87",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：Women would double their risk of suffering from lung cancer（妇女患肺癌的风险就会加倍）；条件状语从句放后面（翻译时顺着中文习惯提到前面）：if they were exposed to 40 or more years of household tobacco smoke（如果她们暴露在家庭烟草烟雾中40年或更长时间）。\n【必背词组与句型】1. 虚拟条件句：主句用 would + 动词原形，if 从句用过去式/were，表示与现在或将来假设相反或假设性较强的条件；2. double one's risk of...：使……的风险加倍；3. suffer from lung cancer：患肺癌；4. be exposed to：暴露于/处于……环境中（高频被动搭配）。参考译文：妇女在吸烟的家庭环境中生活40 年或更长时间，她们患肺癌的风险就会加倍。\n【避坑对比】✗ 妇女将加倍她们遭受肺癌的风险，如果她们被暴露于40年或更多的家庭烟草烟雾。（英语语序照搬，把 be exposed to 死译成“被暴露于”）\n✓ 妇女在吸烟的家庭环境中生活40 年或更长时间，她们患肺癌的风险就会加倍。（条件前置，把 be exposed to 灵活译为“在……环境中生活”）",
+    "cheatTip": "遇到would+if+were/过去式，瞬间识别虚拟条件句，be exposed to译成“处于……环境中”！"
+  },
+  {
+    "id": "eng_2016_q88",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】让步状语从句放句首（省略了主语和系动词 the Internet is）：Though technically quite advanced today（尽管如今在技术上已经很先进）；主干（谁干啥）：the Internet is far from being popular with average household users in some developing countries（互联网在一些发展中国家还远远没有在普通家庭用户中普及）。\n【必背词组与句型】1. though 引导让步状语从句：“尽管/虽然……”；2. technically：在技术上（副词修饰形容词 advanced）；3. far from (being) + adj.：远远没有/远非……；4. be popular with：受……欢迎/在……中普及；5. average household users：普通家庭用户；developing countries：发展中国家。参考译文：尽管互联网技术现在已经很先进，但在一些发展中国家还远远没有普及到一般家庭。\n【避坑对比】✗ 虽然技术相当先进今天，互联网远离成为受欢迎的在平均家庭用户里。（漏掉 far from 的否定含义，且把 average 直译成“平均”）\n✓ 尽管互联网技术现在已经很先进，但在一些发展中国家还远远没有普及到一般家庭。（准确抓出 far from = 远远没有，average = 一般/普通）",
+    "cheatTip": "Though开头是让步“尽管”，far from being意思是“远远没有”，译顺了就能拿满分！"
+  },
+  {
+    "id": "eng_2016_q89",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：You [wouldn't] have sold so well（你们[的新产品]本来卖不了这么好，注：原卷题干略有漏词，完整句意含否定虚拟语气 wouldn't 且主语指新产品）；含蓄条件短语放后面（翻译时提到句首）：but for a lot of advertisements we put on the television（要不是我们在电视上投放了大量广告/若不是我们）。其中 we put on the television 是省略了 that/which 的定语从句修饰 advertisements。\n【必背词组与句型】1. 含蓄虚拟语气核心词组：but for + 名词/代词（意为“要不是/若不是”，相当于 if it were not for 或 if it had not been for）；2. sell well：销路好/畅销（主动形式表产品好卖，不用被动）；3. put advertisements on TV：在电视上打广告。参考译文：若不是我们，你们的新产品销路不会这么好。\n【避坑对比】✗ 你们卖得这么好，但是为了我们在电视上放的很多广告。（不认识 but for 词组，拆成“但是为了”，意思完全译反）\n✓ 若不是我们，你们的新产品销路不会这么好。（识别出 but for 表示“若不是”，顺出虚拟转折感）",
+    "cheatTip": "看见but for立刻反应“要不是/若不是”，后面名词作宾语，整句多带虚拟遗憾语气！"
+  },
+  {
+    "id": "eng_2016_q90",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：The regulation[s] make it safer（这些规章制度使它更安全——注意这里 it 是形式宾语，不要译成“它”）；真正宾语放后面：for you to use your credit card for shopping on the Internet or over the phone（对你来说使用信用卡在网上或通过电话购物）。\n【必背词组与句型】1. 黄金形式宾语句型：make it + 形容词 + for sb. to do sth.（使某人做某事变得……）；2. regulation：规章制度（注：原卷动词用复数 make，主语实为 regulations）；3. credit card：信用卡；4. on the Internet：在网上；over the phone：通过电话。参考译文：这些规章制度可以保证你在使用信用卡进行网上或者电话购物时更安全。\n【避坑对比】✗ 这条规则让它更安全为了你用信用卡在网络上或电话上买东西。（把形式宾语 it 死译成“它”，且把 over the phone 译成“在电话上”）\n✓ 这些规章制度可以保证你在使用信用卡进行网上或者电话购物时更安全。（跳过形式宾语 it，直接把真正宾语不定式放进句中顺译）",
+    "cheatTip": "make it + 形容词 + for sb. to do是形式宾语黄金句式，看到it别译成“它”！"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2010_q21",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】It is impossible for so few workers to do so much work in a single day. 这么少的工人一天之内做这么多工作是不可能的。\n【白话点拨】这道题考“可数名词与不可数名词的修饰词搭配”。先看两个空后面的名词：第一个空后是 workers（工人，加了 s，明显是可数名词复数），表示“这么少”只能用 few；第二个空后是 work（工作，英语里是不可数名词，不能加 s），表示“这么多”只能用 much。记住：few 和 many 只找可数名词复数做朋友，little 和 much 只找不可数名词做朋友。\n【选项逐个排雷】A. few 修饰可数名词复数 workers，much 修饰不可数名词 work，完全匹配，正确；B. many 只能修饰可数名词复数，不能修饰不可数名词 work，错；C. little 只能修饰不可数名词，不能修饰可数名词复数 workers，错；D. 两个空全部配反，little 不能修饰 workers，many 不能修饰 work，错。",
+    "cheatTip": "可数名词复数配few和many，不可数名词配little和much，work不可数只能选much。"
+  },
+  {
+    "id": "eng_2010_q22",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】No further discussions arising, the meeting was brought to an end. 因为没有进一步的讨论出现，会议结束了。\n【白话点拨】这道题考非谓语动词里的“独立主格结构”。看标点就知道门道：逗号前后两段话之间没有连词（没有 and、so、because 等），后半句 the meeting was brought to an end 已经有主语和谓语了，那么前半句就不能再出现常规的谓语动词，必须变成非谓语结构。前半句自己带了一个逻辑主语 No further discussions，和后面的动词 arise（出现、产生）是主动关系（讨论自己出现），而且 arise 是不及物动词没有被动语态，所以用现在分词 arising 构成独立主格作原因状语。\n【选项逐个排雷】A. arose 是过去式，属于谓语动词，两个完整句之间没有连词不能直接用逗号连，错；B. arising 是现在分词，和前面的名词构成独立主格结构，表主动出现，正确；C. to arise 是不定式，多表示“将来要发生或为了……”，而这里表示已经没有讨论出现，不符语境，错；D. be arisen 写法错误，arise 是不及物动词不能用被动形式，且原形形式也不能接在名词后作独立主格，错。",
+    "cheatTip": "两句之间无连词，先找独立主格；名词加现在分词表主动，arise无被动直接选arising。"
+  },
+  {
+    "id": "eng_2010_q23",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】The other day, Mum and I went to St. James’s Hospital, and they did lots and lots of tests on me, most of which are horrible and frightening. 前几天，妈妈和我去了圣詹姆斯医院，他们给我做了很多检查，其中大多数都很可怕、很吓人。\n【白话点拨】这道题考“非限制性定语从句（介词 + 关系代词）”。先看逗号后面的部分：前面句子已经很完整了，逗号后没有 and 或 but 这样的并列连词，所以后面不能是一个独立的普通句子，而是一个补充说明前面 tests 的定语从句。因为有介词 of 挡在前面，又是指代前面的“检查（物）”，所以只能用关系代词 which，构成 most of which。\n【选项逐个排雷】A. most of them 是普通代词短语，如果选它，前面必须加上连词 and 才能用逗号隔开，缺连词不能选，错；B. most of which 中 which 指代前面的 tests，引导非限制性定语从句，既替代了 tests 又起连接作用，正确；C. that 不能放在介词后面，也不能引导逗号隔开的非限制性定语从句，错；D. what 不能用来引导定语从句（只能引导名词性从句），错。",
+    "cheatTip": "逗号后无连词不能用them，指物介词后只能用which，that和what绝对不能放介词后。"
+  },
+  {
+    "id": "eng_2010_q24",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】He is a pleasant fellow to work with. 他是一个很好共事的伙伴。\n【白话点拨】这道题考“不定式作后置定语时介词不能省略”的规律。英语中说“和他一起工作”是 work with him，把 fellow 放到前面，用不定式 to work with 放到后面修饰 fellow。很多同学容易忘掉后面的介词 with，记住检验方法：把被修饰的名词放回动词后面看看通不通——“work fellow”不通，必须是“work with fellow”，所以介词 with 绝不能丢！另外在“主语 + be + 形容词 + 名词 + to do”结构中，不定式惯用主动形式表示被动含义，不需要变成被动。\n【选项逐个排雷】A. 漏掉了介词 with，work 是不及物动词，不能直接接人，错；B. work with 保留了必需的介词 with，且用主动不定式表“与之共事”，完全正确；C. be working 是进行时态，不符合此处说明特征的习惯表达，错；D. be worked 是被动形式，第一不应把不定式被动化，第二也缺少介词 with，错。",
+    "cheatTip": "不定式作定语修饰名词，原动词不及物时末尾介词不能丢，主动形式直接表被动意思。"
+  },
+  {
+    "id": "eng_2010_q25",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】On his way to the airport, it occurred to him that he had forgotten to take his passport. 在去机场的路上，他突然想起自己忘带护照了。\n【白话点拨】这道题考专升本高频固定句型：It occurs/occurred to sb. that...，意思是“某人突然想到某事”。其中 it 是形式主语，真正想到的内容是后面的 that 从句。只要记住“想到”对应 occur to sb.，遇到这个长相的句子就能秒选。\n【选项逐个排雷】A. happened 表示“发生”，常见搭配是 sth. happen to sb.（某事发生在某人身上）或 It happens that...（碰巧……），没有 It happened to sb. that... 这种表示“想到”的用法，错；B. occurred 构成 It occurred to him that... 固定句型，意为“他突然想到……”，完全正确；C. reflected 意为“反映、反思”，不用于此句型，错；D. took place 意为“发生、举行”，通常指有计划地发生，也没有这种带形式主语和 to sb. 的句型，错。",
+    "cheatTip": "看到It...to sb. that...直接锁occurred，记牢“某人突然想到”黄金固定句型。"
+  },
+  {
+    "id": "eng_2010_q26",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】Orlando, a city in Florida, is well known for its main attraction, Magic Kingdom. 奥兰多，佛罗里达州的一座城市，因它的主要景点魔法王国而闻名。\n【白话点拨】这道题考“去修饰找主干谓语”加上固定短语 be well known for（因……而闻名）。很多同学看到前面有逗号，就误以为要填从句或非谓语，其实两个逗号之间的 a city in Florida 只是主语 Orlando 的同位语（解释说明奥兰多是谁）。你可以先用笔把它划掉，剩下的句子就变成了：Orlando _______ for its main attraction... 很明显整个句子还缺一个正经的谓语动词！\n【选项逐个排雷】A. which is well known 多了一个关系代词 which，放进去会导致整个主句没有谓语动词，错；B. being well known 是非谓语形式，不能独立充当谓语，错；C. well known 只是形容词短语，没有动词，不能当谓语，错；D. is well known 是完整的一般现在时被动/系表谓语结构，与固定搭配 be well known for 契合，正确。",
+    "cheatTip": "主语后面夹带同位语很唬人，先砍掉插入成分查主干，缺谓语动词直接选is well known。"
+  },
+  {
+    "id": "eng_2010_q27",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Hard as he worked, he couldn’t earn enough to support the family. 虽然他工作很努力，但还是赚不够钱来养家糊口。\n【白话点拨】这道题考“as 引导让步状语从句的倒装规则”。虽然 as 可以表示“虽然、尽管”，但用它时必须把原本在句尾的副词（如 hard）、表语形容词或单数可数名词提前到 as 前面，形成“形容词/副词 + as + 主语 + 谓语”的半倒装格式。特别要注意：只有前面这一个词提前，后面的“主语 + 谓语（he worked）”必须老老实实保持正常顺序，千万不要画蛇添足把 did 也提前！\n【选项逐个排雷】A. Hard as he worked 符合“副词提前 + as + 主语 + 谓语”的标准让步倒装结构，正确；B. As he worked hard 没有把 hard 提前，这样写时 as 一般只表示“因为”或“当……时”，无法表示后文需要的“虽然/尽管”转折关系，错；C. As hard he worked 语序不对，hard 必须放在 as 的前面，错；D. Hard as did he work 多此一举把助动词 did 提前了，破坏了正常主谓语序，错。",
+    "cheatTip": "as引导让步状语从句要倒装，把副词或表语提到as前，后面主谓保持正常语序别再提前did。"
+  },
+  {
+    "id": "eng_2010_q28",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】I used to drive on the left in England, but I soon got used to driving on the right in China. 我过去在英国常常靠左开车，但我很快就习惯了在中国靠右开车。\n【白话点拨】这道题考专升本最经典的一对“双胞胎短语”辨析：1. used to do sth. 表示“过去常常做某事（现在不这样了）”，前面没有 be 或 get，to 是不定式符号，后面直接跟动词原形 drive；2. be / get used to doing sth. 表示“习惯于做某事”，前面有 be 或 get，这里的 to 是介词，后面必须跟动词的 ing 形式 driving（或者名词）。看清前面有没有 be 或 get 就能一秒分清！\n【选项逐个排雷】A. 第一空缺 be/get 却用了 driving，第二空有 got 却用了原形 drive，正好完全相反，错；B. 第一空 used to drive（过去常常开），第二空 got used to driving（习惯于开），完全吻合规则，正确；C. 第二空 got used to 后没有用动名词 driving，错；D. 第一空 used to 后误用了动名词 driving，错。",
+    "cheatTip": "used to加原形表过去常常，be或get used to加doing表习惯于做某事。"
+  },
+  {
+    "id": "eng_2010_q29",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】Can machines perform the same tasks as man does? 机器能完成和人类一样的任务吗？\n【白话点拨】这道题考“the same... as...”定语从句固定搭配。the same 后面通常有两个搭档：the same... that... 指“就是完全同一个东西（比如我丢的那支笔就是我昨天买的同一支）”；the same... as... 指“和……类似、同一类的东西”。机器做的任务和人类做的任务属于“同类型的工作”，并不是同一件具体活儿，而且题干有固定组合 the same + 名词 + as，所以果断选 as man does。\n【选项逐个排雷】A. that man does 表示“正是人类做的那个一模一样的具体任务”，不符合“同类任务”语境，在考试真题中此处固定考 the same... as... 搭配，错；B. what 不能用来引导修饰名词 tasks 的定语从句，错；C. how 表示方式，在从句中作状语，而这里需要一个关系代词在从句中充当 does（代替 perform）的宾语，缺宾语不能用 how，错；D. as man does 与前面的 the same 构成固定结构，as 作关系代词指代同类任务，正确。",
+    "cheatTip": "the same后接同类事物用as引导定语从句，记牢“同一类用as，同一个用that”。"
+  },
+  {
+    "id": "eng_2010_q30",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】It was in the 1960’s that the trade between the two countries reached its highest point. 正是在20世纪60年代，两国之间的贸易达到了最高点。\n【白话点拨】这道题考“强调句型”：It is / was + 被强调部分 + that / who + 句子剩余部分。教你一个百试百灵的判断口诀：把 It was 和后面的 that 捂住删掉，剩下的部分如果还能拼成一句语法完全通顺的话，就是强调句！这里强调的是时间状语“在20世纪60年代”，在英语里表示“在某个年代”必须带介词 in（in the 1960’s），这样删掉框架后，才是一句完整的“In the 1960’s the trade... reached its highest point.”。\n【选项逐个排雷】A. 如果只放 During the 1960’s，后面多了一个多余的连词 that 无法解释，错；B. It was in the 1960’s 既构成了标准强调句，又保留了时间状语必需的介词 in，删掉 It was... that 句子完全成立，正确；C. 前面多了个毫无作用的 That，导致句子结构混乱，错；D. 漏掉了介词 in，如果把 It was... that 删掉，名词短语 the 1960’s 不能直接作时间状语，句子不完整，错。",
+    "cheatTip": "强调句判定口诀：去掉It was和that后句子仍完整；强调时间状语别漏掉介词in。"
+  },
+  {
+    "id": "eng_2010_q31",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】It’s no use arguing with him since he has made up his mind. 既然他已经下定决心了，跟他争论也没用。\n【白话点拨】这道题考固定句型：It is no use doing sth.（做某事是没有用的）。句首的 It 只是占位置的形式主语，真正的主语是后面的动名词短语 arguing with him。类似的常考句型还有 It is no good doing sth.（做某事没好处）。记住这套模板，见到 It’s no use 就直接找动词 ing 形式。\n【选项逐个排雷】A. to argue 是不定式，在现代英语常规考试中 It’s no use 后面固定搭配动名词 doing，不用 to do，错；B. arguing 是动名词主动形式，且主语“我们/某人”跟他是主动去争论，完全符合句型要求，正确；C. to be argued 不定式且被动，语法和语意均不对，错；D. argued 是过去分词表被动完成，既不搭句型也非被动关系，错。",
+    "cheatTip": "记住固定句型It's no use doing sth.，表示做某事没用，use后面必须跟动名词。"
+  },
+  {
+    "id": "eng_2010_q32",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】The more he tried to please her, the less she seemed to appreciate it. 他越是想讨好她，她似乎就越不领情。\n【白话点拨】这道题考固定比较句型：“the + 比较级..., the + 比较级...”，翻译成“越……，就越……”。前半句是 The more...（他越……），后半句必须工整对称，也用“the + 比较级”开头。表示“越少、越不”要用 little 的比较级 less，前面绝对不能漏掉定冠词 the。\n【选项逐个排雷】A. less 漏掉了必须带的定冠词 the，不符合对称句型，错；B. lesser 意思是“较小的、次要的”，一般只放在名词前作定语，不能用来表示程度“越少”，而且还缺 the，错；C. the less 是“the + little 的比较级”，工整对应前半句的 The more，表示“越不领情”，正确；D. the lesser 用词错误，不能用 lesser 替代 less 表示程度变化，错。",
+    "cheatTip": "“越……就越……”固定套路the+比较级，the+比较级；little变less，前别忘加the。"
+  },
+  {
+    "id": "eng_2010_q33",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The information technology has greatly affected people’s life. 信息技术极大地影响了人们的生活。\n【白话点拨】这道题考词性与形近词辨析，重点区分 affect 和 effect！先看空前面有助动词 has 和副词 greatly，说明这里必须填一个“动词的过去分词”，和 has 一起构成现在完成时“已经影响了”。记住顺口溜：a 打头（affect）是动词“影响”，e 打头（effect）常见是名词“影响、效果”。\n【选项逐个排雷】A. affected 是动词 affect（影响）的过去分词，与前面的 has 构成现在完成时，语义和词性都对，正确；B. effect 主要是名词“效果、影响”，即使在极少数情况下作动词也意为“使生效、实现”，且这里没变过去分词，错；C. impact 作动词也是“影响”，但前面有 has，要用过去分词 impacted，原形放进去语法错误，错；D. infected 是动词 infect（传染、感染）的过去分词，虽然词形相似，但“传染生活”意思完全不对，错。",
+    "cheatTip": "affect是动词“影响”，effect多为名词“效果”，has后需接动词过去分词affected。"
+  },
+  {
+    "id": "eng_2010_q34",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Having a good command of English is by no means an easy thing. 精通英语绝不是一件容易的事。\n【白话点拨】这道题考“by + 名词 + means”系列短语辨析，结合生活常识就能轻松拿分。主语说的是“精通英语（Having a good command of English）”，后面是“一件容易的事（an easy thing）”。按常理都知道学好英语肯定不容易，所以中间需要一个表示全面否定的词组：by no means（绝不、一点也不）。\n【选项逐个排雷】A. by all means 意思是“当然可以、务必、用一切办法”，代入变成“精通英语当然是件容易的事”，与常理和真题考查习惯不符，错；B. by any means 意思是“无论如何、用任何方式”，通常必须跟否定词 not 一起用（如 not... by any means 才等于绝不），这里句中没有 not，错；C. by every means 意思是“用尽一切手段”，意思不通，错；D. by no means 意思是“绝不、决非”，自带否定含义，代入通顺合理，正确。",
+    "cheatTip": "by no means决不、绝非，by all means当然可以，根据“学好英语绝非易事”选前者。"
+  },
+  {
+    "id": "eng_2010_q35",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】My mobile phone isn’t working. It needs repairing. 我的手机坏了（不工作了），它需要修理。\n【白话点拨】这道题考动词 need 表示“需要被……”时的特殊用法。当主语是“物”（这里 It 指代手机）时，手机自己是不会修东西的，只能“被修”。英语里表示“某物需要被做某事”，动词 need / want / require 后面有两种正确写法：1. need doing（用动名词主动形式直接表被动，最简洁）；2. need to be done（不定式被动形式）。本题选项里只有第一种写法。\n【选项逐个排雷】A. needs being repaired 错误，need 后接动名词表被动时不能写成 being done，直接用 repairing 即可，错；B. needs repairing 符合“物 + need + doing”主动表被动的固定规则，等价于 needs to be repaired，正确；C. needs to repair 意思是“手机需要去修（别的东西）”，主被动关系颠倒了，错；D. needs repaired 语法错误，need 后面不能直接接过去分词，错。",
+    "cheatTip": "物作主语加need后，直接用doing主动形式表被动，等于need to be done。"
+  },
+  {
+    "id": "eng_2010_q36",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】That was so serious a matter that I had no choice but to call in the police. 那件事太严重了，我别无选择，只好报警（叫警察来）。\n【白话点拨】这道题考固定搭配“别无选择只能做某事”：have no choice but to do sth.。重点是记住 but 后面到底带不带 to！教你一句通杀口诀：“前有 do，后无 to；前无 do，后有 to”。你看题干里 but 前面是 had no choice，里面没有出现实义动词 do（do / does / did），所以 but 后面必须带上 to，选 to call in（call in 意为召来、请来）。\n【选项逐个排雷】A. called in 是过去式，跟在介词 but 后作结构成分不通，错；B. calling in 是动名词，此固定句型搭配不定式而不搭配 doing，错；C. call in 省掉了 to，只有当 but 前面有实义动词 do（例如 do nothing but...）时才能省去 to，这里前面是 had no choice，不能省，错；D. to call in 符合 have no choice but to do sth. 固定搭配，正确。",
+    "cheatTip": "have no choice but后接to do，记住“前有实义do省to，前无实义do必须带to”。"
+  },
+  {
+    "id": "eng_2010_q37",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】He never yielded to his customers in his business except occasionally for some special reasons. This time he cut the price by half, which really shocked me. 他在生意上从不对顾客让步，除非偶尔因为一些特殊原因。这次他把价格砍了一半，这着实让我震惊。\n【白话点拨】这道题考动词词义辨析和介词搭配。读完第二句就能懂语境：“这次他把价格砍半（让利这么多），真的吓到我了”，反推他平时做生意是非常强硬、绝不松口的。看空后面有介词 to，结合选项词义，yield to sb. 意为“向某人让步、屈服”，最符合做生意讲价不让步的语境。\n【选项逐个排雷】A. leaked 意为“泄漏（秘密、水等）”，不表示“对顾客让步”，错；B. drew 意为“画、拉、吸引”，和 to his customers 搭配说不通，错；C. quoted 意为“引用、报价”，虽然跟生意有关，但报价一般说 quote a price to sb.，空格后缺宾语直接接 to sb. 意思不通，错；D. yielded 与 to 搭配构成 yield to sb.（向某人让步），完全贴合后文砍价半折的对比，正确。",
+    "cheatTip": "yield to sb.向某人让步屈服，结合后文“价格砍半让人震惊”选yielded最贴切。"
+  },
+  {
+    "id": "eng_2010_q38",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】It is useful to be able to predict the extent to which a price change will influence supply and demand. 能够预测价格变化将在多大程度上影响供求关系是很有用的。\n【白话点拨】这道题考“固定介词搭配 + 定语从句”。看到 extent（程度）和后面的 which，不要发懵，只要把先行词 extent 放回常见短语里想一想：英语中表示“在……程度上 / 到……程度”怎么说？永远是 to an extent 或 to some extent，用的是介词 to！把介词提前放到关系代词 which 前面，就组成了高频短语 the extent to which（到何种程度）。\n【选项逐个排雷】A. from 不与 extent 搭配表示程度，错；B. with 不与 extent 搭配，错；C. to 与 extent 构成固定搭配 to... extent，前置后形成 the extent to which，正确；D. for 不与 extent 搭配，错。",
+    "cheatTip": "固定搭配to...extent表示“到……程度”，介词提前放到which前构成to which。"
+  },
+  {
+    "id": "eng_2010_q39",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Undergraduate students have access to the rare books in the school library. 本科生有权查阅（使用）学校图书馆里的珍本图书。\n【白话点拨】这道题考专升本核心高频词组：have access to sth.，意思是“有机会接触、有权使用或进入某物”。注意两点就能秒杀：第一，动词固定用 have（不用 keep）；第二，access 后面的介词永远是 to（不是 for、in 或 on），可以记成“通往（to）资源的入口（access）”。\n【选项逐个排雷】A. 介词错用成了 for，应该是 to，错；B. 动词错用成 keep，介词也错用成 in，错；C. 动词 keep 和介词 on 全都不对，错；D. have access to 动词和介词完全符合固定搭配，正确。",
+    "cheatTip": "“有权使用、有机会接触”固定用have access to，动词配have、介词锁定to。"
+  },
+  {
+    "id": "eng_2010_q40",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】No sooner had he sat down than the phone rang. 他刚一坐下，电话就响了。\n【白话点拨】这道题考倒装句里的黄金句型：No sooner... than...（一……就……）。记住两大铁律就能百分百做对：第一，否定词组 No sooner 放句首，后面必须“部分倒装”，也就是把过去完成时的助动词 had 提前到主语 he 的前面（had he sat down）；第二，配对连词绝不能混！sooner 是比较级，比较级只能配 than（比……），不能配 when（只有 hardly / scarcely 才配 when）。\n【选项逐个排雷】A. had he 完成了部分倒装，且后面准确搭配了 than，两处全对，正确；B. No sooner he had 没有把 had 提前倒装，错；C. 倒装对了，但后面的连词错配成了 when，应该是 than，错；D. 既没有倒装，连词也配错了，错得最彻底，错。",
+    "cheatTip": "否定词No sooner放句首，后面要倒装把had提前，且sooner比较级固定只搭than。"
+  }
+]

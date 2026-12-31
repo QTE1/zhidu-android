@@ -1,0 +1,20 @@
+.msg-images{display:flex;flex-wrap:wrap;gap:7px;margin:2px 0 8px;max-width:100%}
+.msg-images:first-child{margin-top:0}
+.msg-thumb-btn{padding:0;border:1px solid rgba(255,255,255,.16);border-radius:12px;overflow:hidden;background:rgba(255,255,255,.06);width:112px;height:112px;cursor:zoom-in;transition:transform .15s ease}
+.msg-thumb-btn:active{transform:scale(.97)}
+.msg-thumb-btn img{width:100%;height:100%;object-fit:cover;display:block}
+.msg-legacy-img{display:flex;align-items:center;gap:8px;padding:11px 14px;border-radius:14px;border:1px dashed rgba(140,155,190,.45);background:rgba(120,140,185,.1);color:inherit;font-size:12.5px;line-height:1.4;text-align:left}
+.msg-legacy-img:disabled{opacity:.6}
+.msg-legacy-static{padding:8px 11px;border-radius:10px;border:1px dashed rgba(140,155,190,.3);font-size:12px;opacity:.7}
+.img-viewer{position:fixed;inset:0;z-index:9999;background:rgba(10,11,14,.97);display:flex;flex-direction:column;justify-content:space-between;color:#f5f7fb;user-select:none;touch-action:pan-y}
+.img-viewer-top{display:flex;align-items:center;justify-content:space-between;padding:calc(14px + env(safe-area-inset-top,0px)) 18px 12px;font-size:14px;color:rgba(245,247,251,.85)}
+.img-viewer-top-actions{display:flex;align-items:center;gap:8px}
+.img-viewer-top-actions button{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.1);color:#fff;border:0}
+.img-viewer-stage{position:relative;flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:12px}
+.img-viewer-stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:6px;transition:transform .2s ease;cursor:zoom-in}
+.img-viewer-nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.14);color:#fff;border:0;z-index:2}
+.img-viewer-nav.prev{left:10px}
+.img-viewer-nav.next{right:10px}
+.img-viewer-bottom{padding:14px 18px calc(22px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;align-items:center;gap:10px}
+.img-viewer-bottom p{margin:0;font-size:13px;color:#9ee6c0}
+.img-viewer-bottom button{display:inline-flex;align-items:center;gap:8px;padding:10px 22px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.16);font-size:14px}

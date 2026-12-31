@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2012_q66",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问的是“文章中提到的过街天桥（overhead bridges）有什么优点？”。正确选项 C 的大白话意思是：对行人来说更安全，同时还能保持车辆通行顺畅。\n【原文定位】第二段原句：“The purpose of these bridges is to enable pedestrians to cross roads safely.”（建天桥的目的是让行人安全过马路）以及“This is why the government has built many overhead bridges to help pedestrians and to keep traffic moving at the same time.”（这就是政府建天桥的原因：既帮助行人过马路，又同时让交通保持畅通）。选项 C 把这两句合二为一，用 safer（更安全）对应 safely（安全地），原封不动保留了 keep traffic moving at the same time，属于标准的同义整合。\n【选项排雷与依据】\nA. 更高的卡车能从下面开过去——无中生有，全文压根没提卡车高度；\nB. 行人可以爬上去看城市风景——无中生有，爬楼梯是为了过马路不是看风景；\nC. 对行人更安全且能同时保持交通畅通——完全贴合第二段中心句，正确；\nD. 对行人来说更容易、更方便——与原文相反，第二段明确写了“although less convenient（虽然没那么方便）”，因为老人爬楼梯很费劲。",
+    "cheatTip": "优点题回原文找目的和好处，原文说不方便就排除convenient，同义拼句直接秒选！"
+  },
+  {
+    "id": "eng_2012_q67",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问的是“北京为什么要建过街天桥？”。正确选项 A 的大白话意思是：因为天桥能防止交通被堵住。\n【原文定位】第二段原句：“When pedestrians use an overhead bridge, they do not hold up traffic. However, when they cross a busy road using a zebra crossing, traffic is held up. This is why the government has built many overhead bridges to help pedestrians and to keep traffic moving at the same time.”（行人走天桥时不会阻碍交通，而走斑马线会堵住车流。这就是政府建很多天桥来帮行人并同时保持交通流动的原因）。这里把原文的 do not hold up traffic（不阻碍交通）和 keep traffic moving（保持通行），同义替换成了选项 A 的 prevent traffic from being held up（防止交通受阻）。\n【选项排雷与依据】\nA. 防止交通受阻——精准同义替换原文“不耽搁交通”，正确；\nB. 给司机过马路提供方便——偷换对象，天桥是给行人（pedestrians）过马路用的，不是给司机（drivers）；\nC. 为政府省钱——与原文相反，第三段第一句就说政府花了大笔钱（spent a large amount of money）；\nD. 为行人省时间——无中生有，原文还提到行人需要爬一长段楼梯，并没有说省时间。",
+    "cheatTip": "因果题盯紧This is why，原文do not hold up换脸成prevent being held up就是答案！"
+  },
+  {
+    "id": "eng_2012_q68",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问的是“根据文章，下面哪句话是对的？”。正确选项 D 的大白话意思是：过街天桥建在车流量很大的地方。\n【原文定位】第一段第一句：“Overhead bridges are found in many parts of Beijing, especially in places where traffic is very heavy and crossing the road is dangerous.”（北京很多地方都有过街天桥，尤其是车流非常大、过马路很危险的地方）。选项 D 几乎照搬了原句的“found in places where traffic is heavy”，去掉了修饰词 very，意思完全一致。\n【选项排雷与依据】\nA. 北京的“每一个”地方都有天桥——绝对化陷阱，原文是 many parts（很多地方），选项偷偷改成了 every part（每个地方）；\nB. 天桥“只”建在北京市中心——绝对化兼无中生有，原文没提市中心（centre），还加了绝对词 only；\nC. 中国各大城市的很多地方都有天桥——偷换范围，原文只说了 Beijing，没提中国其他大城市（big cities in China）；\nD. 建在交通繁忙的地方——与第一段原句完全吻合，正确。",
+    "cheatTip": "正误题看到every、only先亮红灯，范围从北京放大到全国直接踢掉，原句重现最稳！"
+  },
+  {
+    "id": "eng_2012_q69",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】问的是“划线词组 a zebra crossing 最可能是什么意思？”。正确选项 A 的大白话意思是：马路上供行人安全走过马路的通道（也就是斑马线）。\n【原文定位】第二段原句：“Overhead bridges are used in very much the same way as zebra crossings.”（过街天桥的用法和 zebra crossings 非常相似）以及“However, when they cross a busy road using a zebra crossing, traffic is held up.”（然而，当行人用 zebra crossing 过繁忙马路时，车流就会被堵住）。从上下文功能能直接推出来，它就是和天桥功能一样的“人行横道/斑马线”。\n【选项排雷与依据】\nA. 马路上供行人步行过马路的安全区域——完全符合上下文的过街功能，正确；\nB. 来自非洲、身上有黑白条纹像马一样的野生动物——这是 zebra（斑马）的字面意思，属于望文生义陷阱；\nC. 给“斑马”过马路的安全通道——同样是望文生义，原文明明说是 pedestrians（行人）在用；\nD. 给孩子们玩游戏的安全地方——无中生有，马路上哪能玩游戏。",
+    "cheatTip": "猜词题千万别望文生义翻成动物斑马，回到前后句看谁在用它过马路，功能就是答案！"
+  },
+  {
+    "id": "eng_2012_q70",
+    "routineId": "eng_reading_attitude",
+    "analysis": "【题干翻译】问的是“作者对过街天桥是什么态度？”。正确选项 B 的大白话意思是：虽然上下台阶可能有点费劲，但对行人来说要安全得多。\n【原文定位】第三段原句：“Old people, however, may find it a little difficult climbing up and down the steps, but it is still much safer than walking across the road with all the danger of moving traffic.”（不过老人可能会觉得上下台阶有点困难，但这仍然比冒着车流危险横穿马路安全得多），加上第四段“Overhead bridges serve a very useful purpose.”（天桥非常有用）。选项 B 完整保留了作者“承认有点小麻烦，但整体大力肯定其安全性”的态度。\n【选项排雷与依据】\nA. 对老人来说走过马路很不方便——以偏概全且偏离重点，作者只是顺带提了一句老人爬梯不便，后面用 but 转折强调“安全得多”才是真实态度；\nB. 虽上下台阶有点难，但对行人安全得多——全面还原了作者客观且赞同的态度，正确；\nC. 天桥比斑马线更漂亮——无中生有，全文没比较颜值；\nD. 修天桥是政府的事——答非所问，这不是作者对天桥本身的评价态度。",
+    "cheatTip": "态度题抓but转折后的核心评价，只提缺点不提安全叫以偏概全，正反兼顾才是正解！"
+  },
+  {
+    "id": "eng_2012_q71",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问的是“如今，当一位女士登上拥挤的公交或火车时，一位男士很可能会怎么做？”。正确选项 D 的大白话意思是：不会站起来给她让座。\n【原文定位】第一段原句：“Today a gentleman will probably look out of the window or if he feels a bit shy, hide behind his newspaper. Either way, the lady will have to stand until someone else gets off.”（如今男士可能会看窗外，或者害羞的话就躲在报纸后面。不管哪种方式，女士都得站着，直到别人下车）。后一句“不管怎样女士都得站着”，直接点明了男士不会起身让座。\n【选项排雷与依据】\nA. 站起来给她让座——时态错位，这是“过去（There was a time）”的做法，不是“今天（Today）”的做法；\nB. 看他的报纸——以偏概全，原文说的是“如果有点害羞，就躲在报纸后面”，而且只是两种表现之一，不能代表全部情况；\nC. 看向窗外——同样以偏概全，和 B 一样只是两种做法里的其中一种，把两个并列小细节拆成单选都不完整；\nD. 不站起来给她让座——直接概括了第一段最后一句“Either way”之后的共同结果，正确。",
+    "cheatTip": "二选一并行动作（A or B）不要单拎一个选，直接选它们背后的共同结果“不让座”！"
+  },
+  {
+    "id": "eng_2012_q72",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问的是“如今男人在拥挤的公交或火车上对女人的做法是怎样的？”。正确选项 C 的大白话意思是：并不完全算错。\n【原文定位】第二段第一句：“You can't entirely blame men for this change in manners, though.”（不过，你不能因为这种礼仪上的变化就完全责怪男人）。原文中的“can't entirely blame men（不能完全怪男人）”，在选项 C 里被精准同义替换成了“not entirely wrong（不完全是错的）”。\n【选项排雷与依据】\nA. 真的很糟糕——与作者立场相反，作者接下来一整段都在替男人解释为什么会这样；\nB. 挺奇怪的——无中生有，原文没说这种行为奇怪；\nC. 不完全算错——精准对应第二段首句“不能完全怪男人”，正确；\nD. 完全错了——与原文“not entirely”意思正好相反，绝对化错误。",
+    "cheatTip": "看到选项C和D长得像反义词，答案多半在其中；原文can't entirely blame对应not entirely wrong！"
+  },
+  {
+    "id": "eng_2012_q73",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问的是“新一代的女性希望被怎样对待？”。正确选项 A 的大白话意思是：不被当成弱势性别（弱者）来对待。\n【原文定位】第二段原句：“Gone are the days when women could be referred to as weaker without causing trouble. A whole generation of women has grown up demanding equality with men...”以及第三段原句：“so that men can see women as equal human beings, rather than as weakers...”（这样男人就能把女人看作平等的人，而不是弱者）。选项 A 中的“not as the weaker sex”就是对“rather than as weakers（而不是作为弱者）”的同义改写。\n【选项排雷与依据】\nA. 不被当成弱势性别对待——完全符合第二、三段女性追求平等、拒绝被当弱者的意思，正确；\nB. 被当成弱势性别对待——与原文意思完全相反；\nC. 在公交和火车上受到照顾——与原文相反，现在让座或太客气反而容易被当成看不起女性；\nD. 受到比以前更好的优待——偷换概念，新一代女性要的是“平等（equality）”，而不是因为弱势才得到的“优待”。",
+    "cheatTip": "新一代女性核心诉求是equality平等、不做weakers弱者，选“不被当弱者”一眼锁定！"
+  },
+  {
+    "id": "eng_2012_q74",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问的是“根据文章，下面哪一项是‘不正确’的？”（注意题干问的是 not correct，要挑错句！）。正确选项 B 的大白话意思是：女孩们根本不想让你付饭钱。\n【原文定位】第二段原句：“Take a girl out for meal and she'll probably insist on paying her share of the bill.”（带女孩出去吃顿饭，她很可能会坚持付她自己那一份账单）。注意原文是“her share of the bill（她自己那一份，也就是 AA 制）”，并不是“根本不要你付整顿饭的钱（pay for meal at all）”，所以 B 项偷换概念且用了绝对词 at all，是错句，正好选它！\n【选项排雷与依据】\nA. 如果你给有些女人开门，她们可能会生气——原文第二段原句“Hold a door open for some women and you are likely to get an angry lecture”，说法正确，排除；\nB. 女孩们根本不想让你付饭钱——偷换“付自己那一份”为“全都不让付”，还加上了绝对化词 at all，与原文不符，本题选错误项，故 B 正确；\nC. 如果你对有些女人太客气，她们可能会批评你——对应原文开门被怒斥讲道理（angry lecture），说法正确，排除；\nD. 如果你坚持帮女孩付她那份钱，她可能会不高兴——女孩本来坚持 AA 付自己那份，你硬抢着全付就会让她觉得被小看，符合原文逻辑，排除。",
+    "cheatTip": "选非题盯紧绝对词at all，原文AA制只付her share（自己那份），改成全不让付直接当错项选！"
+  },
+  {
+    "id": "eng_2012_q75",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】问的是“从文章中我们可以知道什么？”。正确选项 A 的大白话意思是：女性需要别人真正去体谅她们的需求和感受。\n【原文定位】第三段核心句：“On the other hand, the man's active politeness is perhaps slowly being replaced by true consideration for the needs and feelings of women, so that men can see women as equal human beings...”（另一方面，男人主动的表面客套或许正慢慢被对女性需求和感受的真正体谅所取代，从而把女性看作平等的人）。选项 A 几乎原封不动提取了“true consideration of their needs and feelings”，点出了全篇最核心的转变方向。\n【选项排雷与依据】\nA. 女性需要别人对她们需求和感受的真正体谅——精准呼应第三段主旨结论，正确；\nB. 男人已经放弃了过去对女人表现出的部分礼貌——原文说的是“given up some ways of politeness（放弃了某些表礼貌的方式）”，并非“放弃了部分礼貌本身”，偷换了概念且并非作者想强调的主旨结论；\nC. 如果你对女人有礼貌，她们经常会生气——范围扩大兼绝对化，原文只说“对部分女人(some women)”过度殷勤可能会挨训，不是“经常(often)”；\nD. 女人应该在公交或火车上站着——曲解末句，最后一段只是俏皮地说“也许女性站一站也是值得的”，并不是规定女人“应该（should）”站着。",
+    "cheatTip": "推理结论题优先选紧扣末段中心主旨的句子，偷换掉ways of或乱加should、often的选项直接砍！"
+  },
+  {
+    "id": "eng_2012_q76",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】问的是“作者说‘Family is of course an elastic word’是什么意思？”。正确选项 B 的大白话意思是：这个词可以给出不同的定义（含义可宽可窄）。\n【原文定位】第一段第一、二句：“‘Family’ is of course an elastic word. But when British people say that their society is based on family life, they are thinking of ‘family’ in its narrow, peculiarly European sense of mother, father and children living together alone...”（“家庭”当然是个弹性很大的词。不过英国人说社会建立在家庭生活之上时，他们心里想的是狭义上特有的欧洲式“小家庭”，即父母和孩子单独住在一起）。这里用 narrow（狭义的）和 elastic（有弹性的）形成对比，说明 family 一词定义可宽可窄，不止一种说法。\n【选项排雷与依据】\nA. 不同的家庭有不同的生活方式——偷换主语，句子在说“family 这个词（word）”，没在说“生活方式”；\nB. 可以给这个词下不同的定义——elastic 正对应“可伸缩、有多种定义”，与后文 narrow sense 完美呼应，正确；\nC. 不同的国家有不同的家庭——偷换概念，原文讲的是词义宽窄，不是比较各国实际家庭数量或类型；\nD. 不同的时代造就不同的家庭——无中生有，第一段没按时代对比家庭定义。",
+    "cheatTip": "生词elastic先看后文narrow sense（狭义），词义有宽有窄不就是“定义不同”嘛！"
+  },
+  {
+    "id": "eng_2012_q77",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问的是“对于一个英国家庭来说，丈夫的职责是什么？”。正确选项 C 的大白话意思是：负责赚钱养家（经济方面），而妻子负责操持新家。\n【原文定位】第二段原句：“He will be entirely responsible for her financial support, and she for the running of the new home.”（他将全权负责妻子的经济供养，而妻子负责操持新家）。选项 C 把原句的“responsible for her financial support”精简成了“financial”，把“for the running of the new home”保留为“running the home”，中间用 while（而）连接双方分工，完全对应。\n【选项排雷与依据】\nA. 丈夫养家而妻子负责经济——把夫妻俩的职责搞混乱了，financial（经济）明明是丈夫的职责；\nB. 丈夫保卫家庭而妻子操持家务——偷换词汇，原文说的是经济支持（financial support），不是“保卫（defending）”；\nC. 负责经济供养，而妻子负责操持家务——与第二段原句分工完全一致，正确；\nD. 丈夫独立而妻子依赖——无中生有/偏离重点，第二段强调的是小家庭整体独立于双方父母，并非比较丈夫独立、妻子依附。",
+    "cheatTip": "定位husband's duty抓financial support和running the home，防住张冠李戴把夫妻分工写反！"
+  },
+  {
+    "id": "eng_2012_q78",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问的是“在一个家庭里，所有事情是由谁决定的？”。正确选项 A 的大白话意思是：由夫妻俩自己决定。\n【原文定位】第二段最后两句：“Their children will be their common responsibility and theirs alone. Neither the wife's parents nor the husband's, nor their brothers or sisters, aunts or uncles, have any right to interfere with them---they are their own masters.”（孩子是他们俩共同的且唯一的责任。不管是妻子的父母还是丈夫的父母，还是兄弟姐妹、叔叔阿姨，都没有权利干涉他们——他们是自己的主人）。“they are their own masters（自己做主）”同义替换成了选项 A 的“by the couple（由夫妻俩）”。\n【选项排雷与依据】\nA. 由夫妻俩决定——精准对应“自己做主、外人无权干涉”，正确；\nB. 在双方父母的帮助下——与原文相反，原文明确说双方父母都无权干涉（have any right to interfere）；\nC. 由兄弟姐妹决定——与原文相反，兄弟姐妹同样无权干涉；\nD. 在叔叔阿姨的帮助下——与原文相反，叔叔阿姨同样无权干涉。",
+    "cheatTip": "原文出现Neither...nor...no right to interfere全是否定，直接反向锁定唯一没被否定的the couple！"
+  },
+  {
+    "id": "eng_2012_q79",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】问的是“关于《傲慢与偏见》这本书，下面哪一项是真的？”（题干里的 TEUE 是原卷印刷笔误，实际就是 TRUE）。正确选项 C 的大白话意思是：它让读者对过去英国的社会生活有了相当多的了解。\n【原文定位】第三段第一句：“Readers of novels like Jane Austen's Pride and Prejudice will know that in former times marriage among wealthy families were arranged by the girl's parents...”（读过简·奥斯汀《傲慢与偏见》这类小说的读者都会知道，过去富裕人家的婚姻是由女方父母包办的……）。作者引用这本小说，正是为了借它反映“过去英国社会（in former times）”的婚姻与生活风貌，这和 C 项“gives quite some idea of English social life in the past”正好吻合。\n【选项排雷与依据】\nA. 它是关于婚姻的“最好”的书——最高级绝对化兼无中生有，原文没评价它是不是最好的；\nB. 它是一本“婚姻手册”——偷换体裁，原文明确写了它是 novels（小说），不是指导结婚的 handbook（手册）；\nC. 它让人们颇为了解到过去英国的社会生活——符合原文借该小说展示过去英国婚姻生活风俗的意图，正确；\nD. 它提供了“大量”关于过去富裕家庭的信息——程度夸大，原文只借它提到过去富裕家庭婚姻包办与嫁妆这一侧面，远谈不上提供了“a lot of information（大量信息）”。",
+    "cheatTip": "遇最高级best或夸张词a lot of先剔除，小说不是手册，它反映的是过去的英国社会生活！"
+  },
+  {
+    "id": "eng_2012_q80",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问的是“关于英国的婚姻，现在的女孩和过去的女孩在哪个方面有所不同？”。正确选项 C 的大白话意思是：在挑选丈夫这件事上不同。\n【原文定位】第三段原句：“...in former times marriage among wealthy families were arranged by the girl's parents... It is very different today... This has had two results. A girl chooses her own husband, and she gets no dowry.”（过去女孩的婚姻由父母安排……如今大不相同了……这带来了两个结果：女孩自己选丈夫，而且没有嫁妆）。以前父母包办，现在自己选丈夫，变化最直接的就是“choosing husbands”。\n【选项排雷与依据】\nA. 结婚的权利——无中生有，过去女孩一样能结婚，区别在于谁来选人；\nB. 更多的父母支持——与原文相反，过去父母操办还给一笔嫁妆（dowry），现在经济独立自己选，反而没嫁妆了；\nC. 挑选丈夫——精准对应最后一句“A girl chooses her own husband”，正确；\nD. 社会地位——无中生有，本段没有对比女性社会地位的高低变化。",
+    "cheatTip": "古今对比题抓very different today后的results，原文直接给出chooses her own husband秒选C！"
+  },
+  {
+    "id": "eng_2012_q81",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：你相处得好吗（Are you getting along well...）；介词短语作伴随对象：和你的同学们（with your classmates，注意原卷官方参考译文将 your 印成了 you，备考时记住标准拼写是 your）。\n【必背词组与句型】\n1. 核心短语：get along well with sb.（与某人相处得好），也可以用 get on well with sb.。\n2. 时态与语序：表达当前这段时间的相处状态，用现在进行时“be + getting along”，变成一般疑问句时把 Are 提前到主语 you 前面。\n3. 参考译文：Are you getting along well with you classmates?（标准拼写建议写作 your classmates）\n【避坑对比】\n✗ You get along good with your classmates?（语序没把助动词/be 动词提前变成疑问句，且修饰动词要用副词 well，不能用形容词 good）\n✓ Are you getting along well with your classmates?（be 动词提前构成疑问，副词 well 修饰相处状态）",
+    "cheatTip": "“相处得好”固定背get along well with，修饰动词用副词well别用good，疑问句别忘把Are提前！"
+  },
+  {
+    "id": "eng_2012_q82",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】句首情感状语：使我们失望的是（To our disappointment）；主干（谁干啥）：他没能恪守诺言（he failed to keep his promise）。\n【必背词组与句型】\n1. 高频短语：“to + 形容词性物主代词 + 情感名词”表示“令某人……的是”，例如 to our disappointment（使我们失望的是）、to my surprise（令我惊讶的是）。\n2. 核心搭配：fail to do sth.（未能做成某事/没有做某事）；keep one's promise（信守诺言/恪守诺言）。\n3. 时态要求：“没有恪守”说明这件事已经发生过了，主句动词 fail 用一般过去时 failed。\n4. 参考译文：To our disappointment, he failed to keep his promise.\n【避坑对比】\n✗ Make us disappointed, he didn't keep his promise.（中式流水账，“使我们失望的是”直接用动词 Make 放句首会造成缺少主语且两个句子硬拼的语法错误）\n✓ To our disappointment, he failed to keep his promise.（用“To + 物主代词 + 名词”做状语，主句完整用一般过去时）",
+    "cheatTip": "“令某人失望的是”直接套To one's disappointment，后接一般过去时failed to keep his promise！"
+  },
+  {
+    "id": "eng_2012_q83",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】时间状语：前天（The day before yesterday）；主干（谁干啥）：我收到了一封信（I received a letter）；后置定语修饰“信”：用法语写的（written in French）。\n【必背词组与句型】\n1. 核心短语：the day before yesterday（前天）；in French（用法语，注意表示“用某种语言”介词固定用 in，且语言名词首字母大写）。\n2. 核心语法：过去分词短语作后置定语。中文说“用法语写的信”，因为“信（a letter）”和“写（write）”之间是被动关系（信是被写的），所以不能用 writing，必须用过去分词 written 放在 letter 后面做定语。\n3. 时态要求：“前天”是明确的过去时间，谓语动词 receive 用一般过去时 received。\n4. 参考译文：The day before yesterday, I received a letter written in French.\n【避坑对比】\n✗ Yesterday before yesterday, I received a wrote by French letter.（错在把时间词硬拼，且定语太长不能放名词前面，同时“用语言”不用 by）\n✓ The day before yesterday, I received a letter written in French.（时间放句首或句尾，被动定语 written in French 放名词后）",
+    "cheatTip": "“被……写的信”用过去分词written后置，“用某种语言”介词死记in，时间“前天”用一般过去时！"
+  },
+  {
+    "id": "eng_2012_q84",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】让步状语从句（虽然……）：他年纪轻轻（Young as he is）；主干（谁干啥）：他已经成为最杰出的艺术家之一（he has become one of the most outstanding artists）；地点范围状语：在世界上（in the world）。\n【必背词组与句型】\n1. 黄金倒装句型：“形容词 + as + 主语 + be动词”，表示“尽管/虽然……”，把形容词 young 提到最前面加强语气，等于 Although he is young。\n2. 必考最高级结构：“one of the + 形容词最高级 + 可数名词复数”，意为“最……的……之一”，这里 outstanding 是多音节词，最高级加 the most，后面的 artist 千万别忘了加 s 变成 artists！\n3. 时态要求：“已经成为了”强调从过去到现在的结果，用现在完成时 has become。\n4. 参考译文：Young as he is, he has become one of the most outstanding artists in the world.\n【避坑对比】\n✗ Young as he is, he has become one of the most outstanding artist in the world.（漏掉了名词复数 s，one of 后面一定要接复数名词）\n✓ Young as he is, he has become one of the most outstanding artists in the world.（倒装表让步，one of 后接最高级加复数 artists）",
+    "cheatTip": "“尽管年轻”用Young as he is倒装，one of the+最高级后名词必加s变复数，看到“已经”用完成时！"
+  },
+  {
+    "id": "eng_2012_q85",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】强调句框架：就是在那个电影院……（It was at that cinema that...）；被强调部分（地点状语）：在那个电影院（at that cinema）；主干内容：我们第一次相遇（we met each other for the first time）。\n【必背词组与句型】\n1. 万能强调句型：“It is/was + 被强调部分 + that/who + 句子其余部分”。中文里出现“就是……”，专升本翻译九成考强调句！因为“第一次相遇”发生在过去，所以 be 动词用 was。\n2. 核心短语：meet each other（互相遇见/相遇）；for the first time（第一次，作时间状语）。\n3. 介词搭配：“在电影院里”用介词 at，连同 that cinema 一起放进强调框架里。\n4. 参考译文：It was at that cinema that we met each other for the first time.\n【避坑对比】\n✗ It was that cinema where we met each other the first time.（把强调句和定语从句混在一起，漏掉了地点介词 at，且错误用了 where 代替强调句固定的 that）\n✓ It was at that cinema that we met each other for the first time.（强调句只认 that，被强调的地点状语要保留介词 at）",
+    "cheatTip": "看到“就是……”秒套It was+被强调部分+that，强调地点别丢介词at，后面千万别错用where！"
+  },
+  {
+    "id": "eng_2012_q86",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：他十有八九会谈到你（He talks about you nine times out of ten）；时间状语从句（什么时候）：当我们闲聊的时候（when we have a chat）。翻译成中文时，习惯把时间状语放在前面：“每次我们闲聊，他十有八九都会谈到你。”\n【必背词组与句型】\n1. 高频习惯表达：nine times out of ten（十次里有九次，也就是汉语地道说法“十有八九”）。\n2. 核心短语：talk about sb.（谈论某人）；have a chat（聊天、闲聊）。\n3. 语序调整：英语常把主句放前、when 时间从句放后；翻译成中文时要“倒装调整”，先把时间条件放前面，读起来才顺口。\n4. 参考译文：每次我们闲聊，他十有八九都会谈到你。\n【避坑对比】\n✗ 他谈论你十次有九次当我们聊天的时候。（硬按英文语序直译，且把习语译得生硬别扭）\n✓ 每次我们闲聊，他十有八九都会谈到你。（时间状语前置，习语译成“十有八九”地道自然）",
+    "cheatTip": "英译汉遇到when从句往前提，习语nine times out of ten直接译作“十有八九”最地道！"
+  },
+  {
+    "id": "eng_2012_q87",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：这是最后一件事（This is the last thing）；省略引导词 that 的定语从句（修饰 thing）：我曾想要做的（I would ever want to do）。合起来“这是我最不可能/最排斥去做的最后一件事情”，地道中文就是“这是我最不愿意做的事情”。\n【必背词组与句型】\n1. 经典否定意味句型：“the last + 名词 + 定语从句”，字面是“最后一个……”，英语里真正想表达的是“最不愿意、最不可能的……”。比如 He is the last man I want to see（他是我最不想见的人）。\n2. 定语从句识别：thing 和 I 之间省略了关系代词 that，看到“名词 + 主语 + 动词”紧挨着，就要反应过来后面是在修饰前面的名词。\n3. 参考译文：这是我最不愿意做的事情。\n【避坑对比】\n✗ 这是我永远想要做的最后一件事。（望文生义！把 the last thing 死译成“最后一件”，把本来强烈拒绝的意思完全翻反了）\n✓ 这是我最不愿意做的事情。（精准译出 the last thing 隐含的“最不想、绝对不”这层否定意味）",
+    "cheatTip": "英语里the last thing/person不翻“最后”，专门表达“最不愿意、最不可能”，千万别翻反了！"
+  },
+  {
+    "id": "eng_2012_q88",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：并非所有的新药都经过了充分测试（Not all the new drugs have been sufficiently tested）；目的/方面状语：为了安全/安全方面（for safety）。\n【必背词组与句型】\n1. 高频部分否定：“Not all + 名词”或“All ... not ...”表示部分否定，一定要翻译成“并非所有的……都……”，千万不能译成“所有都不”。\n2. 动词时态语态：have been tested 是现在完成时的被动语态，表示药物“已经被测试过”；副词 sufficiently 修饰 tested，意为“充分地、足够地”。\n3. 核心名词：new drugs（新药）；for safety（在安全性方面/安全检测）。\n4. 参考译文：并非所有的新药都经过了充分的安全监测。\n【避坑对比】\n✗ 所有的新药都没有经过充分的安全测试。（把“部分否定”误翻成了“全部否定”，意思严重走偏）\n✓ 并非所有的新药都经过了充分的安全监测。（牢记 Not all 翻作“并非所有”，保留部分否定含义）",
+    "cheatTip": "见到Not all、Not every记住是部分否定，统一译作“并非所有/并非每个”，切忌翻成“全部不”！"
+  },
+  {
+    "id": "eng_2012_q89",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主句（谁干啥）：我们将无法取得更大的进步（We will not make greater progress）；条件状语从句（除非……）：除非我们勇敢面对任何困难（unless we face up any difficulties bravely）。按中文因果顺承习惯，可以反过来译为：“我们应该勇敢地面对遇到的任何困难，否则就无法取得更大的进步。”\n【必背词组与句型】\n1. 连词逻辑：unless = if ... not（除非……，如果不……），在英译汉里既可以译成“除非我们……，否则不会……”，也可以顺着译成“我们应该/必须……，否则就无法……”。\n2. 核心短语：make greater progress（取得更大的进步，progress 是不可数名词没有复数）；face up (to) difficulties（勇敢面对困难，原句略去了介词 to）。\n3. 参考译文：我们应该勇敢地面对遇到的任何困难，否则就无法取得更大的进步。\n【避坑对比】\n✗ 我们不会取得更大进步，如果面对困难勇敢地。（漏掉了 unless 里自带的“否定/否则”逻辑，语序也非常生硬）\n✓ 我们应该勇敢地面对遇到的任何困难，否则就无法取得更大的进步。（把 unless 拆解成“正向做法 + 否则不会……”逻辑通顺）",
+    "cheatTip": "unless自带“如果不/否则不”的否定逻辑，英译汉先说怎么做再接“否则就无法……”最顺畅！"
+  },
+  {
+    "id": "eng_2012_q90",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：我们习惯于认为（We are used to thinking）；that 引导的宾语从句（认为的具体内容）：女人比男人更喜欢购物（women enjoy shopping more than men）。\n【必背词组与句型】\n1. 黄金易混短语辨析：be used to doing sth.（习惯于做某事，这里的 to 是介词，所以后面接 thinking），注意和 used to do sth.（过去常常做某事）区分开！\n2. 动词搭配：enjoy doing sth.（喜欢做某事），所以后面接 shopping。\n3. 比较句型：more than（比……更……），这里表示喜爱程度更高。\n4. 参考译文：我们习惯地认为女人比男人更爱购物。\n【避坑对比】\n✗ 我们过去常常认为女人比男人更享受买东西。（把 be used to doing 错看成了 used to do“过去常常”，时态和词义全弄错了）\n✓ 我们习惯地认为女人比男人更爱购物。（看到 be 动词 + used to + doing 稳稳译成“习惯于……”）",
+    "cheatTip": "有be动词的be used to doing译“习惯于做”，没be的used to do才译“过去常做”，一字之差别认混！"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2025_q46",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：It reminded me of...（这让我想起了……）；宾语从句：how, in school, he kept trying despite all Odds（他在学校时尽管困难重重依然坚持努力的情形），其中 despite all Odds 是让步状语。\n【选项排雷与依据】A 项完整且准确译出主干与从句逻辑，despite all Odds 为“尽管困难重重”，kept trying 为“坚持努力/奋斗”，完全匹配；B 项将 all Odds 错译为“机会多多”，且将 kept trying 反译为“停止奋斗”；C 项把 despite（尽管）错译为因果关系“因为”，且把 kept trying 错译为“停止奋斗”；D 项同时把 despite 错译为“因为”、all Odds 错译为“机会多多”，且把过去时态误译为将来“会”。",
+    "cheatTip": "despite 表尽管不表因为，all odds 指重重困难非机会，keep trying 是坚持非停止。"
+  },
+  {
+    "id": "eng_2025_q47",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：Experts gathered together to share their experiences（专家们聚在一起分享他们的经历）；后置定语修饰 Experts：from all walks of life（来自社会各界的）；目的状语：to share their experiences（去分享他们的经历）。\n【选项排雷与依据】C 项精准对应各部分词义，all walks of life 意为“各行各业/社会各界”，experiences 作可数名词复数意为“经历”，符合题意；A 项错把复数 experiences 译为不可数义“经验”；B 项错把 all walks of life 望文生义成“散步后”；D 项同时犯了“散步后”与“经验”两处错译。",
+    "cheatTip": "all walks of life 是各行各业别看成散步；experience 加 s 变经历，不加 s 才是经验。"
+  },
+  {
+    "id": "eng_2025_q48",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：The newly built stadium is four times the size of the previous one（这个新建的体育馆是以前那个的四倍大）；定语修饰：newly built（新建的）修饰 stadium（体育馆），previous one 指代之前的体育馆。\n【选项排雷与依据】B 项准确译出 stadium（体育馆）和倍数句型“A is four times the size of B”（A 是 B 的四倍大）；A 项两处出错，既把 stadium 错译为“健身房”，又把“是……的四倍大”错译成“比以前大四倍”（净大三倍才对）；C 项错把 stadium 译成“健身房”；D 项错把“是四倍大”译成“比之前的大四倍”。",
+    "cheatTip": "stadium 是体育馆非健身房；A is N times the size of B 译为“是……的 N 倍大”。"
+  },
+  {
+    "id": "eng_2025_q49",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：The apartment was not in great condition（这套公寓的状况不太好）；结果状语（现在分词短语）：prompting the couple to undertake comprehensive changes（促使这对夫妻对它进行全面改造）。\n【选项排雷与依据】C 项准确对应 condition（状况/条件）与 comprehensive changes（全面改造），句意贴合；A 项将 condition 错译为“设施”，且将 comprehensive changes 译为“整体升级”不够贴切；B 项将 condition 错译为“摆设”，changes 错译为“重新布置”；D 项将 condition 无中生有译为“空调”，changes 错译为“彻底更换”。",
+    "cheatTip": "condition 指整体状况非设施或空调，comprehensive changes 指全面改造非重新布置。"
+  },
+  {
+    "id": "eng_2025_q50",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】前半句主干：My literary journey began smoothly（我的文学之旅开始得很顺利）；转折连词：but（但是）；后半句主干：soon life become full of twists and turns（不久我的生活就充满了波折）。\n【选项排雷与依据】D 项精准对应 literary journey（文学之旅）和 twists and turns（曲折/波折），句意最忠实原文；A 项两处出错，把 literary 错译为“求学”，把 twists and turns 错译为积极义的“转机”；B 项错把 twists and turns 译成“转机”；C 项错把 literary 译成“求学”，且漏译了 full of（充满）。",
+    "cheatTip": "literary 是文学非求学，twists and turns 指波折坎坷非转机，抓准词义秒排前三项。"
+  },
+  {
+    "id": "eng_2025_q51",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境：These patterns [51] Miao people's reverence for nature as well as their [52] harmony. 对应中文原文：“这些图案展现了苗族对自然的敬畏以及他们对和谐的向往。”\n【选词思路】① 空格前是复数主语 These patterns，后面是宾语 Miao people's reverence，句子缺少谓语动词，且主语为复数、全文是一般现在时，故需填入动词原形或复数动词形式；② 对照中文“展现”，锁定动词 G. reveal（揭示、展现）。候选库中词性相近的动词 A. review 意为“复习、回顾、审视”，不符合“图案展现敬畏之情”的句意，故排除。",
+    "cheatTip": "复数主语 patterns 缺谓语动词原形，对应中文“展现”直接锁定 reveal，排除意思为回顾的 review。"
+  },
+  {
+    "id": "eng_2025_q52",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境：These patterns [51] Miao people's reverence for nature as well as their [52] harmony. 对应中文原文：“这些图案展现了苗族对自然的敬畏以及他们对和谐的向往。”\n【选词思路】① 空格前是形容词性物主代词 their，空格后是名词 harmony，因此这里需要填入“名词/动名词 + 介词”构成的短语来连接 their 和 harmony，表达“他们对……的某种情感或状态”；② 对照中文“对和谐的向往”，锁定 B. longing for（对……的渴望/向往）。候选库中结构相似的 D. standing for 意为“代表、象征”，带入后意思为“他们代表和谐”，逻辑与中文“对和谐的向往”不符，故排除。",
+    "cheatTip": "their 后接名词或动名词短语，对应中文“对……的向往”锁定 longing for，别和代表混淆。"
+  },
+  {
+    "id": "eng_2025_q53",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境：Taking the \"Yin and Yang fish\" as an example, the fish is a symbol of [53] and good fortune in Chinese culture. 对应中文原文：“以‘阴阳鱼’为例。在中国文化中，鱼是繁荣和吉祥如意的象征。”\n【选词思路】① 空格前是介词 of，且后面由 and 连接了名词短语 good fortune，说明空格必须填入一个不可数名词或抽象名词，与“吉祥如意”构成并列象征；② 严格依据本题给定标准答案，锁定 J. property（名词，财产/财富/丰足之物，此处在语境中引申对应“富足繁荣”之意，与 good fortune 并列）。备考中候选词 C. prosperity 本义确为“繁荣、兴旺”，两词拼写与词性极易混淆，但本题官方给定答案明确为 J，作答时需按真题标准答案选 J。",
+    "cheatTip": "介词 of 后接名词与 good fortune 并列，依本题参考答案选 property，作答注意区分形近词。"
+  },
+  {
+    "id": "eng_2025_q54",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境：However, the two fish symbolizing male and female in Miao embroidery denote wishes for a happy marriage [54] this pattern often appears on Miao wedding dress... 对应中文原文：“然而，在苗族刺绣中，两条鱼分别象征着男性和女性，表示对婚姻幸福的祝愿。因此这种图案经常出现在苗族的婚纱上……”\n【选词思路】① 空格前后都是完整的主谓宾句子（前句讲“双鱼祝愿婚姻幸福”，后句讲“该图案常出现在婚纱上”），空格处于新句句首位置，需要填入一个表逻辑衔接的副词；② 前后句构成明确的“因果关系”（因为象征婚姻幸福，所以常出现在婚纱上），对照中文“因此”，锁定 I. Therefore（因此）。候选库中同类句首衔接副词 F. Moreover 意为“此外、而且”，表递进而非因果，不符合中文句意，故排除。",
+    "cheatTip": "前后句是前因后果关系，对应中文“因此”选表示结果的副词 Therefore，排除表递进的 Moreover。"
+  },
+  {
+    "id": "eng_2025_q55",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境：...this pattern often appears on Miao wedding dress, and is usually embroidered by the [55] 对应中文原文：“因此这种图案经常出现在苗族的婚纱上，通常是由新娘刺绣的。”\n【选词思路】① 空格前是“by the（被这个……）”，说明空格需要填入一个表示人的可数名词单数，充当被动语态动作的执行者；② 对照中文“通常是由新娘刺绣的”，锁定 E. bride（新娘）。候选库中词性、主题最接近的干扰词 H. bridegroom 意为“新郎”，与中文“新娘”相反，直接排除。",
+    "cheatTip": "介词 by the 后需填表示人的单数名词，对应中文“新娘”直接选 bride，排除表示新郎的 bridegroom。"
+  },
+  {
+    "id": "eng_2025_q56",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：你们都将有机会（You all will have the opportunity）；后置定语修饰“机会”：参加这次活动（to take part in this activity）。\n【必背词组与句型】核心词组：① 有机会做某事：have the opportunity/chance to do sth.；② 参加（活动）：take part in / join in / attend（此处“活动”activity 最常搭 take part in）。时态要求：“都将”用一般将来时 will + 动词原形。参考译文：You all will have the opportunity to take part in this activity.\n【避坑对比】✗ You all will have opportunity join this activity.（漏了定冠词 the，且两个动词 have 和 join 连用没加不定式 to 及介词 in） → ✓ You all will have the opportunity to take part in this activity.",
+    "cheatTip": "“有机会做某事”背死 have the opportunity to do，“参加活动”用 take part in 最稳妥。"
+  },
+  {
+    "id": "eng_2025_q57",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】由比较句型“越……，越……”连接两部分：前半句状语部分“你饮食越均衡”（The more balanced your diet is）；后半句主句部分“你就越健康”（the healthier your body will be）。\n【必背词组与句型】经典句型：The + 形容词/副词比较级 + 主语 + 谓语, the + 形容词/副词比较级 + 主语 + 谓语。核心词汇：均衡的 balanced（比较级加 more，即 more balanced）；饮食 diet；健康的 healthy（比较级 healthier）。时态要求：“越……越……”句型中前面条件部分常用一般现在时表将来（is），后面结果部分常用一般将来时（will be）。参考译文：The more balanced your diet is, the healthier your body will be.\n【避坑对比】✗ More balanced your diet is, healthier you will be.（漏掉比较级句型最核心的两个定冠词 The ... the ...） → ✓ The more balanced your diet is, the healthier your body will be.",
+    "cheatTip": "“越……越……”套用 The + 比较级 + 主谓, the + 比较级 + 主谓，从句用一般现在表将来。"
+  },
+  {
+    "id": "eng_2025_q58",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】条件状语从句：如果我是汤姆（If I were Tom）；主句：我就会接受这份工作（I would accept the job）。\n【必背词组与句型】核心语法句型：与现在事实相反的虚拟语气条件句——从句用“If + 主语 + 动词过去式（be 动词一律用 were）”，主句用“主语 + would/could/might + 动词原形”。核心词汇：接受这份工作 accept the job（注意 accept 表示主观接受，receive 只是客观收到）。参考译文：If I were Tom, I would accept the job.\n【避坑对比】✗ If I am Tom, I will accept the job.（没识别出“如果我是别人”属于不可能实现的假设，误用了一般现在时和 will） → ✓ If I were Tom, I would accept the job.",
+    "cheatTip": "“如果我是……”是与现在相反的虚拟条件句，be 动词一律用 were，主句配合 would + 动词原形。"
+  },
+  {
+    "id": "eng_2025_q59",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：这本书被认为很重要（The book is thought to be important）；介词短语作状语说明“在哪方面重要”：对研究当地社会和家庭传统（for researching local society and family tradition）。\n【必背词组与句型】核心得分句型与短语：① ……被认为是……：sb./sth. be thought/believed/considered to be...；② 对……很重要：be important for (doing) sth.；③ 当地社会和家庭传统：local society and family tradition。时态要求：描述客观评价用一般现在时的被动语态（is thought）。参考译文：The book is thought to be important for researching local society and family tradition.\n【避坑对比】✗ The book thinks to be important for research local society and family tradition.（误用主动语态 thinks，且介词 for 后直接用了动词原形 research 而没用动名词 researching） → ✓ The book is thought to be important for researching local society and family tradition.",
+    "cheatTip": "“被认为……”套用 be thought to be，“对……很重要”用 be important for + 动名词。"
+  },
+  {
+    "id": "eng_2025_q60",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主句主干：她非常喜欢旅行（She likes travelling）；原因状语从句（由 because 引导放在主句后）：因为每次旅行都能使她开阔眼界（because every trip can broaden her horizons）。\n【必背词组与句型】核心词组：① 喜欢做某事（习惯性爱好）：like doing sth.（like travelling）；② 每次旅行：every trip；③ 开阔某人的眼界：broaden one's horizons（写作翻译最高频加分短语）。时态要求：陈述个人常态爱好与客观作用，用一般现在时。参考译文：She likes travelling because every trip can broaden her horizons.\n【避坑对比】✗ She likes travel because every trip can open her eyes wide.（like 后直接用动词原形，且“开阔眼界”硬翻成 open eyes“睁大眼睛”不地道） → ✓ She likes travelling because every trip can broaden her horizons.",
+    "cheatTip": "like 后常接 doing 表习惯喜欢；“开阔眼界”高频词组 broaden one's horizons 必背。"
+  },
+  {
+    "id": "eng_2025_q61",
+    "routineId": "eng_ec_conj_parallel",
+    "analysis": "【整句翻译】不要熬夜太晚，否则第二天你会很累。\n【错因拆解】(X) and -> or。这里考的是固定句型“祈使句 + and/or + 陈述句（常用一般将来时）”。前面的祈使句 Don't stay up late（别熬夜）是一个提醒，后面的结果是“会累”（不好的后果）。如果用 and，意思是“那么/就会”（前后顺承，通常表示“照做就会有好结果”）；而这里表示“如果不听劝就会出现坏后果”，必须用表示“否则、要不然”的连词 or。\n【同类搭配与口诀】对比：Work hard, and you will succeed.（努力吧，那么你就会成功。） vs Hurry up, or you will miss the bus.（快点，否则你要错过公交了。）记忆口诀：祈使句后接结果，好事用 and 坏事 or。",
+    "cheatTip": "“祈使句 + and/or + 陈述句”看结果好坏：好结果用 and 那么，坏后果/警告必须用 or 否则！"
+  },
+  {
+    "id": "eng_2025_q62",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】它是少数几个车辆靠左行驶的国家之一。\n【错因拆解】(X) which -> where。which 和 where 都可以引导定语从句，但用法完全不同：先看先行词 countries（国家，表示地点），再看后面的从句 people drive on the left（人们靠左行驶）。从句里有主语 people、不及物动词谓语 drive 和状语 on the left，主谓结构完整，不缺主语也不缺宾语，只缺少地点状语（即“在这些国家里” = in the countries）。关系代词 which 在从句中必须充当主语或宾语，因此不能用 which，必须改用关系副词 where（相当于 in which）。\n【同类搭配与口诀】对比：This is the house that/which I bought.（缺宾语“房子”，用 which/that） vs This is the house where I live.（不缺主宾，表“住在房子里”，用 where）。记忆口诀：定语从句先查缺，缺主缺宾用 which，不缺成分缺地点直接上 where。",
+    "cheatTip": "定语从句先看从句缺不缺主宾：主谓宾齐全缺地点状语，先行词是地方就用 where，别直接上 which。"
+  },
+  {
+    "id": "eng_2025_q63",
+    "routineId": "eng_ec_conj_parallel",
+    "analysis": "【整句翻译】无论这项任务多么困难，我们都将全力以赴完成它。\n【错因拆解】(X) Whatever -> However。这句话引导的是让步状语从句，意思是“无论多么……”。注意看空格后面紧跟着的词是形容词 difficult（困难的），语序为“引导词 + 形容词 + 主语 + 谓语”。However 相当于 no matter how，专门用来修饰形容词或副词（多么困难 = how difficult）；而 Whatever 相当于 no matter what，只能修饰名词或单独作主语/宾语（无论什么）。因为 difficult 是形容词，所以不能用 Whatever，必须改为 However。\n【同类搭配与口诀】对比：Whatever difficulties we meet, we won't give up.（修饰名词 difficulties 用 Whatever） vs However difficult it is, we won't give up.（修饰形容词 difficult 用 However）。记忆口诀：形副前面用 However，名词前面用 Whatever。",
+    "cheatTip": "空后紧跟形容词或副词引导让步状语从句，必用 However（= no matter how），不用 Whatever。"
+  },
+  {
+    "id": "eng_2025_q64",
+    "routineId": "eng_ec_tense_voice",
+    "analysis": "【整句翻译】到明年年底时，她在目前的职业上就已经干满十年了。\n【错因拆解】(X) will be -> will have been。看到句首的时间状语 By the end of next year（到明年年底为止，属于“by + 将来时间”），同时句尾还有持续时间段 for ten years（长达十年）。英文规定，动作或状态从过去或现在一直持续到“将来的某个时间点”，表示“到将来那时为止已经持续了多久”，必须使用将来完成时（will have + 过去分词），而不能用普通的一般将来时 will be。be 动词的过去分词是 been，故改为 will have been。\n【同类搭配与口诀】对照：① by + 过去时间 → 过去完成时（had done）；② by + 将来时间 → 将来完成时（will have done）。记忆口诀：见到 by 加将来时，十有八九考将来完成 will have done。",
+    "cheatTip": "见到“by + 将来时间”搭配“for + 一段时间”，谓语直接上将来完成时 will have done。"
+  },
+  {
+    "id": "eng_2025_q65",
+    "routineId": "eng_ec_pronoun_noun",
+    "analysis": "【整句翻译】这种新药在帮助医生治愈该疾病方面具有极其重要的意义。\n【错因拆解】(X) significant -> significance。句子前半部分是“is of great [significant]”，这里考的是高频固定结构“be of + 抽象名词”，用来等价于“be + 对应的形容词”（即 be of great significance = be very significant，很有意义的）。介词 of 后面只能接名词或名词短语，而这里的 great 是形容词，用来修饰后面的名词；原词 significant 是形容词，不能直接跟在 great 后面当中心词，必须改成它的名词形式 significance。\n【同类搭配与口诀】同类高频替换：be of great importance = be very important（非常重要）；be of great help = be very helpful（很有帮助）；be of great value = be very valuable（很有价值）。记忆口诀：be of 后面跟名词，great 修饰不可数。",
+    "cheatTip": "“be of + 抽象名词”等价于“be + 形容词”，看到 of great 后必须跟名词 significance。"
+  },
+  {
+    "id": "eng_2025_q66",
+    "routineId": "eng_ec_pronoun_noun",
+    "analysis": "【整句翻译】这些设备的安装需要如此多的专家，以至于我们无法独自完成。\n【错因拆解】(X) equipments -> equipment。这是专升本改错最爱考的“不可数名词误加 s”陷阱。equipment 意为“设备、装备”，属于集合性不可数名词，在英语里既没有复数形式（不能加 s），也不能直接用 a/an 修饰。要表示“一台设备”只能说 a piece of equipment，表示“许多设备”则是 much equipment。因此必须把多余的 s 去掉，改为原形 equipment。\n【同类搭配与口诀】考场常见“绝对不能加 s”的不可数名词全家桶：equipment（设备）、information（信息）、advice（建议）、furniture（家具）、news（消息）、progress（进步）、luggage/baggage（行李）。记忆口诀：设备家具建议信息，统统不可数，加 s 就报错。",
+    "cheatTip": "equipment（设备）、information、advice 等都是不可数名词，绝对不能加 s！"
+  },
+  {
+    "id": "eng_2025_q67",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】为了改变这一现状，他一直在努力建设一个标准化的工业基地。\n【错因拆解】(X) Change -> To change。整个句子用逗号隔开，逗号后面已经有完整的主句 he has been working...（主谓齐全），所以逗号前面只能作状语，而不能是一个单独的谓语动词原形（祈使句后面若要接完整句子，中间必须有 and/or 等连词，这里没有连词）。句首表达的是“为了改变这一现状”，在英语中，表示目的的状语位于句首时，必须使用动词不定式 To do（即 To change）。\n【同类搭配与口诀】对比：To pass the exam, she studies hard.（为了通过考试，她努力学习——无连词，用不定式作目的状语） vs Study hard, and you will pass the exam.（有连词 and，前半句才是祈使句动词原形）。记忆口诀：句首动词逗号断，后面若没连词连，表目的就用 To do 填。",
+    "cheatTip": "句首逗号隔开表“为了做某事”，不能用动词原形当祈使句，必须用不定式 To do 作目的状语。"
+  },
+  {
+    "id": "eng_2025_q68",
+    "routineId": "eng_ec_conj_parallel",
+    "analysis": "【整句翻译】不管我们是否支持他，他都坚持从6月1日起开始实施这项政策。\n【错因拆解】(X) if -> whether。虽然 if 和 whether 都有“是否”的意思，但在“……or not”直接出现在句中（尤其是引导让步状语从句表示“不管是否……”，或与 or not 连用）时，只能用 whether，绝对不能用 if。另外，作介词宾语或位于句首时也只能用 whether。这里句尾有明显的标志词 or not，一眼锁定将 if 改为 whether。\n【同类搭配与口诀】只能用 whether 不能用 if 的四大铁律：① 与 or not 连用（whether...or not / whether or not）；② 引导主语从句放句首；③ 作介词宾语；④ 后面直接接不定式（whether to do）。记忆口诀：见到 or not 紧相随，果断弃 if 选 whether。",
+    "cheatTip": "只要句尾出现 or not 连用表示“不管/是否”，前面连词只能选 whether，不能用 if。"
+  },
+  {
+    "id": "eng_2025_q69",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】委员会最好采纳这项提议，即大坝应在两个月内建成。\n【错因拆解】(X) built -> (should)be built。首先看结构，the very proposal that... 是同位语从句，解释 proposal（提议、建议）的具体内容。在英语中，表示“建议、要求、命令”的名词（如 proposal, suggestion, advice, order）后面的同位语从句或表语从句，都要使用虚拟语气，谓语形式为“(should) + 动词原形”（should 可以省略）。其次看主被动：从句主语是 dam（大坝），大坝不能自己建自己，只能“被建造”，所以必须用被动语态的动词原形，即 (should) be built，而不能直接用过去分词 built 充当谓语。\n【同类搭配与口诀】常见后接“(should) + 动词原形”虚拟的名词（一坚持二命令三建议四要求）：insist; order, command; advise/advice, suggest/suggestion, propose/proposal; demand, require, request, desire。记忆口诀：建议命令名词后，从句虚拟 should 原形，再看主被动把 be 补全。",
+    "cheatTip": "proposal（建议）后的同位语从句要用“(should) + 动词原形”虚拟，再查主被动得 be built。"
+  },
+  {
+    "id": "eng_2025_q70",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】三年在一个人的一生中只是短暂的时光，但对高中生来说却是一段重要的时期。\n【错因拆解】(X) are -> is。虽然 Three years（三年）看起来有复数名词 years，但这里并不是在数“一年、两年、三年”三个独立个体，而是把“三年”当作“一段时光（a short time）”这个整体概念来看待。英语主谓一致铁律规定：表示时间、金钱、距离、重量、数量的复数名词短语作主语，且表达一个整体概念时，谓语动词一律用单数形式，所以要将 are 改为 is。\n【同类搭配与口诀】同类真题例句：Ten dollars is enough for lunch.（十美元吃午饭够了）；Five miles is a long way to walk.（步行五英里是很长一段路）。记忆口诀：时间金钱距离重量做主语，表整体时谓语只用单数 is。",
+    "cheatTip": "时间、金钱、距离、重量作主语表一个整体概念时，谓语动词一律用单数 is，别被复数名词骗了。"
+  }
+]

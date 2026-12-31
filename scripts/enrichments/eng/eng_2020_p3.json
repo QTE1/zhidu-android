@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2020_q41",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】But people now live longer than they used to. 但是现在人们比过去活得更久了。\n【白话点拨】这道题考固定搭配“used to + 动词原形”，意思是“过去常常/曾经……”。前面刚出现过实义动词 live（生活、活着），英语为了不啰嗦，than 后面的 used to 把重复的 live 省略掉了，原本完整写法是 than they used to live。千万别多此一举加个 be，变成 used to be 就只能接名词或形容词了。\n【选项逐个排雷】A. used to 表示“过去常常”，后面省略了与前面相同的动词 live，语法和意思完全正确；B. used to be 意思是“过去曾经是”，后面不能省略实义动词 live，如果选 B 就变成“比过去曾经是活得久”，句子缺成分且啰嗦；C. be used to 放在 they 后面连人称变位都没有（没写成 are），而且 be used to doing 表示“习惯于……”，不符合“比过去”的对比；D. had 是助动词“已经”或实义动词“有”，如果接在 than they 后，表示“过去有”，和前面 live 搭配不上。",
+    "cheatTip": "见到 than 前有实义动词 live，后面选 used to 就够了，多余的 be 千万别加。"
+  },
+  {
+    "id": "eng_2020_q42",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Yet, all living things still show the effect of aging, which will eventually result in death. 然而，所有生物仍然会表现出衰老的影响（迹象），这最终会导致死亡。\n【白话点拨】先看空格位置：前面是冠词 the，后面是介词 of，典型的“the + 名词 + of”结构，所以这里必须填名词。再看句意，讲的是“衰老带来的直接变化或结果”，用 effect 最合适。注意区分拼写很像的 affect 和 effect，一个是动词一个是名词，专升本最爱考这组！\n【选项逐个排雷】A. function 作名词意思是“功能、作用”，一般说器官有什么功能，不说“衰老的功能”，搭配不对；B. effect 是名词，意思是“效应、影响、结果”，侧重直接、看得见的效果，符合“表现出衰老的迹象/影响”；C. influence 作名词也叫“影响”，但多指思想、性格上看不见的潜移默化影响，不适合形容身体衰老；D. affect 是动词“影响”，前面有定冠词 the，不能填动词。",
+    "cheatTip": "affect 是动词，effect 是名词；show the 后面缺名词，直接锁定 effect。"
+  },
+  {
+    "id": "eng_2020_q43",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Yet, all living things still show the effect of aging, which will eventually result in death. 然而，所有生物仍然会表现出衰老的影响（迹象），这最终会导致死亡。\n【白话点拨】这道题考专升本高频动词短语 result in 和 result from 的辨析。前面说的是“衰老（原因）”，后面是“死亡（结果）”，由因推果，意思是“导致、造成”，所以选 result in。记住这两个词组的方向千万别搞反。\n【选项逐个排雷】A. from 与 result 组成 result from，意思是“起因于、由……引起”，如果选它意思就反了，变成“衰老是由死亡引起的”；B. for 一般不和 result 直接搭配表示因果；C. by 也不和 result 构成固定因果短语；D. in 与 result 组成 result in，意思是“导致、造成”，后面跟结果（death），完全贴合句意。",
+    "cheatTip": "result in 导致坏结果，result from 起因于过去；记“in 出结果，from 表原因”。"
+  },
+  {
+    "id": "eng_2020_q44",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】Aging is not a disease, but as a person passes maturity, the cells of the body and the organs they form do not function as well as they did in childhood and adolescence. 衰老不是一种疾病，但当一个人过了成熟期后，身体里的细胞以及它们组成的器官，就不像童年和青春期时运转得那么好了。\n【白话点拨】做完形填空一定要上下看联系！本句后面说“它们组成的器官（the organs they form）”，结合常识和紧接着的第二段反复出现的 cells（brain cells、muscle cells、body cells），能“组成器官”的最小单位就是细胞（cells），属于标准的上下文复现和常识呼应。\n【选项逐个排雷】A. skin 意思是“皮肤”，皮肤本身就是一种器官，不会说皮肤组成各种器官；B. cells 意思是“细胞”，细胞构成组织和器官，而且下文通篇都在讲细胞，完全吻合；C. blood 意思是“血液”，血液在器官中流动，并不是组成器官的单位；D. bones 意思是“骨头”，骨头也不能组成身体里的所有器官。",
+    "cheatTip": "器官是细胞组成的，后面又大谈 cell，前后呼应直接把 cells 选出来。"
+  },
+  {
+    "id": "eng_2020_q45",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Aging is not a disease, but as a person passes maturity, the cells of the body and the organs they form do not function as well as they did in childhood and adolescence. 衰老不是一种疾病，但当一个人过了成熟期后，身体里的细胞以及它们组成的器官，就不像童年和青春期时运转得那么好了。\n【白话点拨】这里 they form 是个省略了关系代词 that/which 的定语从句，用来修饰前面的 the organs（器官）。they 指代前面刚提到的细胞（the cells），意思就是“细胞们所组成的器官”。所以空格要选一个能表达“组成、构成”的动词。\n【选项逐个排雷】A. shape 意思是“塑造、使成为……形状”，比如把泥巴捏成某个样子，不表示“由部分组成整体”；B. carry 意思是“搬运、携带”，细胞不能“搬运”器官；C. have 意思是“拥有”，细胞“拥有”器官，逻辑颠倒了（应该是器官有细胞）；D. form 作动词意思是“形成、组成、构成”，细胞构成器官，最贴切。",
+    "cheatTip": "细胞“组成”器官用 form，carry 是扛、shape 是塑形，认准“形成组成”用 form。"
+  },
+  {
+    "id": "eng_2020_q46",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】The body provides less strength against disease and is more prone to accident. 身体抵抗疾病的力量变弱了，也更容易发生意外。\n【白话点拨】这道题考介词的固定方向感。前面说“身体提供的力量更少”，后面接“疾病（disease）”。身体和疾病之间是“对抗、抵御”的关系，英语里表示“抵抗、反对、防备”某事物，最常用的介词就是 against。\n【选项逐个排雷】A. against 表示“反对、抵御、对抗”，strength against disease 就是“抵抗疾病的力量”，完全正确；B. for 表示“为了、给”，放进去变成“给疾病提供力量”，意思刚好说反；C. with 表示“和……一起、带有”，不能体现“对抗”的意思；D. by 表示“通过、在……旁边”，这里也搭不上。",
+    "cheatTip": "遇到疾病、压力要“抵抗”，介词就找 against，记住“fight/strength against 对抗它”。"
+  },
+  {
+    "id": "eng_2020_q47",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】The body provides less strength against disease and is more prone to accident. 身体抵抗疾病的力量变弱了，也更容易发生意外。\n【白话点拨】先记住固定短语 be prone to，意思是“易于……、容易遭受……（通常指不好的事）”。前半句刚说完老年人身体抵抗疾病的能力变弱，and 并列后半句顺理成章讲“更容易遭遇意外事故”，四个选项里找一个表示“意外、事故”的词即可。\n【选项逐个排雷】A. action 意思是“行动、行为”，不说“更容易遭受行动”；B. activity 意思是“活动”，老年人身体弱不会因此“更倾向于参加活动”；C. accident 意思是“意外事故、不测事件”，和前面的 disease（疾病）并列，说老年人抵抗力差且容易出意外，非常顺畅；D. actuality 意思是“真实、现实”，语境完全不符。",
+    "cheatTip": "be prone to 意为“容易遭遇……”，搭配疾病后常接“意外 accident”。"
+  },
+  {
+    "id": "eng_2020_q48",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】A number of related causes may contribute to aging. 许多相关的原因都可能导致衰老。\n【白话点拨】第二段开头总起一句：有很多原因会“导致/促成”衰老。空格后面有个介词 to，我们要找一个“动词 + to”能表示“促成、导致”的短语。contribute to 除了“给……捐款”，在议论文和科普文里最常考的意思就是“促成、是……的原因之一”。\n【选项逐个排雷】A. concern 意思是“涉及、让……担忧”，它是及物动词，后面直接加宾语就行，不能加 to；B. contribute to 是固定搭配，意为“导致、促成、有助于”，主语是原因 causes，宾语是结果 aging，完全吻合；C. happen to 意思是“发生在……身上”（比如 sth. happened to me），不能说“原因发生在衰老身上”；D. bring to 常见用法是 bring A to B“把 A 带给 B”，中间通常要有宾语，不直接说 causes bring to aging。",
+    "cheatTip": "见到“导致、促成”就找 contribute to，concern 直接接宾语不加 to。"
+  },
+  {
+    "id": "eng_2020_q49",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】Some cells of the body have a fairly long life, but they are not replaced when they die. 身体里的一些细胞寿命相当长，但它们死后并不会被（新细胞）替换掉。\n【白话点拨】这道题是典型的“原词复现”送分题！往后看两句，同一段里紧接着就写了 Other body cells die and are replaced by new cells（其他体细胞死后会被新细胞替换）。前一句讲“有些细胞死了不被替换”，后一句讲“其他细胞死了会被替换”，直接把后面的 replaced 拿过来用就行。\n【选项逐个排雷】A. replaced 意思是“被替换、被取代”，与下文 are replaced by new cells 形成完美对比与原词复现；B. reborn 意思是“再生、重生”，和后面的语境衔接不如 replace 准确；C. recovered 意思是“恢复健康、康复”，细胞死了不可能再“康复”；D. produced 意思是“生产、制造”，细胞死了不会说“不被生产”，语意不通。",
+    "cheatTip": "完形填空别硬猜，下文紧跟 replaced by new cells，原词复现直接抄答案！"
+  },
+  {
+    "id": "eng_2020_q50",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】As a person ages, the number of brain cells and muscle cells decreases. 随着一个人变老，脑细胞和肌肉细胞的数量会减少。\n【白话点拨】这道题表面考词义，其实送了你一个超级明显的语法线索——看句尾的谓语动词 decreases（加了三单 s）！the number of 表示“……的数量”，中心词是“数量（单数概念）”，所以后面的动词必须用单数形式 decreases；而如果表达“许多”，动词就要用复数。\n【选项逐个排雷】A. the number（与后面的 of 连成 the number of）意思是“……的数量”，作主语时谓语动词用单数（decreases），且意思“脑细胞数量减少”完全正确；B. a number（a number of）意思是“许多、大量的”，作主语时谓语动词要用复数（decrease，不能加 s），而且“许多细胞减少”意思别扭；C. many（many of）意思是“……中的许多”，谓语动词也要用复数；D. most（most of）接复数名词 brain cells 作主语时，谓语同样要用复数。",
+    "cheatTip": "the number of 接单数谓语表示“数量”，a number of 接复数表示“许多”。"
+  },
+  {
+    "id": "eng_2020_q51",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】In an aging person the new cells may not be so capable of growth as those of a young person. 在正在衰老的人体内，新细胞可能不像年轻人的新细胞那样有生长能力。\n【白话点拨】先看上一句说了什么：“其他细胞死了，会被新细胞（new cells）替换”。紧接着本句出现带定冠词 the 的“the ____ cells”，说明就是特指前面刚提到过的“新细胞”。所以这里不是靠猜，而是顺着前文的意思直接锁定 new。\n【选项逐个排雷】A. old 意思是“老的、旧的”，上文说的是老细胞死了被“新细胞”替换，再拿老年人的新细胞和年轻人的新细胞对比，不是老细胞；B. all 意思是“所有的”，前面有定冠词 the，英语一般不说 the all cells（要说 all the cells）；C. new 意思是“新的”，精准呼应上一句的 new cells，构成老少对比；D. other 意思是“其他的”，前面刚用过 Other body cells，这句已经缩窄到谈新生成的细胞，选 new 更准确。",
+    "cheatTip": "前句刚说被新细胞替换，下句接着聊这批“新细胞”，顺着上下文秒选 new。"
+  },
+  {
+    "id": "eng_2020_q52",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】In an aging person the new cells may not be so capable of growth as those of a young person. 在正在衰老的人体内，新细胞可能不像年轻人的新细胞那样有生长能力。\n【白话点拨】这是一道纯粹的固定搭配题，根本不用多想！只要看到形容词 capable，后面固定搭配介词 of，构成 be capable of (doing) sth.，意思是“有能力做某事”。这里 growth 是名词“生长”，所以 be capable of growth 就是“有生长的能力”。\n【选项逐个排雷】A. to 不与 capable 搭配；B. for 不与 capable 搭配（容易和 be fit for 混，但 capable 只能配 of）；C. of 与 capable 构成固定短语 be capable of“有能力……”，百分百正确；D. with 不与 capable 搭配。",
+    "cheatTip": "看到 capable 别犹豫，固定搭配 be capable of“有能力做某事”秒选 of！"
+  },
+  {
+    "id": "eng_2020_q53",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】In an aging person the new cells may not be so capable of growth as those of a young person. 在正在衰老的人体内，新细胞可能不像年轻人的新细胞那样有生长能力。\n【白话点拨】比较级句型“as ... as”两边必须是对等的事物在比！前面比较的是“老年人的新细胞（the new cells）”，后面写“年轻人的……”，为了不重复写一遍 new cells，需要找一个代词来替掉这个复数名词。记住口诀：同类比较代替前面出现过的单数或不可数名词用 that，代替复数名词就用 those！\n【选项逐个排雷】A. this 指“这个”，通常指代单数且一般指下文要说的内容，不能在比较句里回头代替复数名词；B. that 用来代替前面出现过的单数可数名词或不可数名词，而这里要代替的 cells 是复数，所以不能用 that；C. these 指“这些”，表示近指或下文内容，比较结构里回头指代复数名词也不用 these；D. those 专门用来替代上文已经提到过的复数名词（the new cells），完全符合比较句型规则。",
+    "cheatTip": "同类比较搞指代，单数用 that，复数用 those；cells 带 s 果断选 those！"
+  },
+  {
+    "id": "eng_2020_q54",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】Another factor in aging may be changes within the cells themselves. 衰老的另一个因素可能是细胞自身内部的变化。\n【白话点拨】理清文章脉络就能轻松做对：第二段开头讲“A number of related causes（几个相关的原因）可能导致衰老”，接着介绍了一种（细胞替换问题）。来到第三段第一句“Another ____ in aging（衰老的另一个____）”，显然是在列举第二个导致衰老的“因素”。注意看空格后面的介词是 in，这能帮你把最容易混淆的干扰项踢掉。\n【选项逐个排雷】A. factor 意思是“因素、要素”，常和介词 in 搭配，a factor in aging 就是“衰老中的一个因素”，完美契合；B. effect 意思是“影响、结果”，这里说的是造成衰老的原因/因素，不是衰老带来的结果；C. reason 意思是“原因”，但它习惯和介词 for 搭配（reason for），很少说 reason in；D. element 意思是“元素、基本组成部分”，多指化学元素或构成成分，不如 factor 贴合“导致衰老的原因”。",
+    "cheatTip": "上段说 causes，下段换词用 factor 表“因素”；reason 常配 for 不配 in。"
+  },
+  {
+    "id": "eng_2020_q55",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Some of the protein chemicals in cells are known to change with aging and become less elastic. 人们知道（众所周知），细胞中的一些蛋白质化学物质会随着衰老而发生变化，并变得缺乏弹性。\n【白话点拨】这里考的是固定结构 be known to do sth.，意思是“被人们知道会做某事 / 已知会……”。因为句子主语是“蛋白质化学物质（chemicals）”，只能“被人类知晓”会发生改变，所以用被动语态 are known to change。\n【选项逐个排雷】A. called（be called to do）意思是“被叫去/被号召做某事”，蛋白质不能“被叫去变化”；B. named（be named）意思是“被命名为……”，后面一般跟名字，不接 to change；C. listed（be listed）意思是“被列在表上”，也不跟 to change 连用；D. known（be known to do）意思是“已知会……、人们知道它会……”，语义和搭配都完全正确。",
+    "cheatTip": "表达“众所周知/已知某物会怎样”，固定搭配 be known to do 直接秒杀！"
+  },
+  {
+    "id": "eng_2020_q56",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】This is why the skin of old people wrinkles and hangs loose. 这就是为什么老年人的皮肤会起皱纹并且松弛下垂。\n【白话点拨】先把前后两句话的逻辑顺一遍：前一句（原因）说“细胞里的蛋白质失去弹性”，这一句（结果）说“老人皮肤长皱纹、松弛下垂”。前因后果，放在“This is ____ ...”这个经典表语从句里，意思就是“这就是为什么……”，所以选 why。顺便记住：This is why + 结果；This is because + 原因。\n【选项逐个排雷】A. what 意思是“……的事情”，在从句里必须充当主语或宾语，但后面从句主谓宾完整，不缺成分，放 what 语法不通；B. why 意思是“为什么”，在表语从句中作原因状语，连接前因后果，构成“This is why...”固定句型；C. how 意思是“如何、怎样”，表示方式，这里强调的是因果而不是方式；D. whether 意思是“是否”，放在肯定陈述的科普文里语意不对。",
+    "cheatTip": "前面讲原因、后面出结果，句型就用 This is why（这就是为什么……）。"
+  },
+  {
+    "id": "eng_2020_q57",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】This is why the skin of old people wrinkles and hangs loose. 这就是为什么老年人的皮肤会起皱纹并且松弛下垂。\n【白话点拨】hang 在这里的意思是“垂下、下垂”，带有半系动词的性质（类似于 stand still 站着不动、lie flat 平躺着），后面可以直接接形容词表示主语所处的状态，“hangs loose”就是“松弛地垂挂着”。从选项词性上看，只有 loose 是形容词，其他三个都是动词的变形，放在 hangs 后面完全说不通。（注：若试卷给全副词 loosely 修饰动作也可，但本题四个选项中仅 loose 可接在 hangs 后作表语/补语。）\n【选项逐个排雷】A. loose 作形容词意思是“松的、松弛的”，放在半系动词 hangs 后面说明皮肤“松弛地垂着”，是四个选项中唯一正确的；B. loosen 是动词原形，意思是“（使）变松”，一个单句里前面已经有了谓语动词 hangs，不能再直接跟动词原形；C. loosed 是动词 loose（释放/松开）的过去式或过去分词，语法和搭配都不对；D. loosing 是动词 loose 的现在分词，不能用来形容“皮肤松弛”。",
+    "cheatTip": "loose 是形容词“松弛的”，loosen 是动词“变松”；hang 作系动词接形容词 loose！"
+  },
+  {
+    "id": "eng_2020_q58",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】This is also the reason old people shrink in height. 这也是老年人身高会缩水（变矮）的原因。\n【白话点拨】常识也能帮你做对！人老了以后，身板会一点点“缩水、变矮”。这四个选项长得差不多，都带点长短大小的变化，但英语里专门形容物体或身高“收缩、变矮、缩水”的地道用词就是 shrink（比如衣服洗后缩水也用 shrink）。\n【选项逐个排雷】A. shorten 意思是“（使）变短”，常用来指时间缩短、文章删短、把绳子剪短，不常直接说人身高 shorten；B. shrink 意思是“缩小、收缩、萎缩”，shrink in height 是地道搭配，表示“身高变矮/缩水”；C. lengthen 意思是“变长”，老人身高不会越老越长，意思完全相反；D. decrease 意思是“减少、降低”，一般用来形容数字、数量、温度等减少，不和人的身高 height 搭配。",
+    "cheatTip": "形容人老了身高“缩水、变矮”，不用减数 decrease，专挑“收缩”shrink！"
+  },
+  {
+    "id": "eng_2020_q59",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Some complex cell chemicals, such as DNA and RNA, store and pass on information that the cells need. 一些复杂的细胞化学物质，例如 DNA 和 RNA，负责储存并传递细胞所需的信息。\n【白话点拨】学过生物或看科普都知道，DNA 和 RNA 的工作是把遗传信息“保存下来，然后一代代传下去”。动词 pass 本身有“通过、传递”的意思，加上副词 on，构成固定短语 pass on，意思是“继续传递、传给下一代”。这里句子后面直接跟宾语 information，不需要再加多余的介词。\n【选项逐个排雷】A. to 与 pass 组成 pass to，意思是“转移给、把财产遗留给某人”，一般后面直接跟接收的人，不直接说 pass to information；B. on to 组成 pass ... on to sb.，意思是“把……转交给某人”，但句子后面只接了“信息”，并没有出现“给谁”，所以不能留着孤零零的 to；C. from 组成 pass from，意思是“从……转变/消失”，意思不符；D. on 与 pass 组成 pass on，后面直接接传递的内容 information，非常完整。",
+    "cheatTip": "传递信息、经验就用 pass on，“on”有“继续往下传”的画面感！"
+  },
+  {
+    "id": "eng_2020_q60",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】Aging may affect this process and change the information. 衰老可能会影响这个过程，并改变其中的信息。\n【白话点拨】看到指示代词 this，一定要往上一句找它指代什么！上一句刚讲完 DNA 和 RNA“储存（store）并且传递（pass on）信息”。这一连串“储存再传递”的动作合起来，就是一个“过程（process）”。所以衰老影响的就是这个运作过程。\n【选项逐个排雷】A. method 意思是“方法、办法”，DNA 储传信息是自然运作机制，不是人为发明的“方法”；B. measure 意思是“措施、手段”，多指政府或人采取的应对措施；C. process 意思是“过程、进程”，刚好概括前一句“储存并传递信息”这一整个生物运作过程；D. development 意思是“发展、发育”，侧重由小变大或进步，不符合语境。",
+    "cheatTip": "前文讲储存再传递一整套流程，后文指代这一“过程”，锁定 process！"
+  },
+  {
+    "id": "eng_2020_q61",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问的是：这位男士没有打算去旅游的原因是什么？正确选项 C 的大白话意思是：他自以为已经了解其他地方的人了。\n【原文定位】回到第一段找他说的话：“People are the same everywhere. They have the same feelings... This is why I do not want to travel. I can learn everything here.”（到处的人都一样，有着同样的情感……这就是我不想去旅游的原因，我在这里就能学到一切。）原文里他觉得“世界各地的人都一样，不用出门就全懂了”，对应选项 C 里的同义替换“he thought he knew about people in other places（他觉得自己了解别处的人）”。\n【选项排雷与依据】A. 他太老了走不动了（无中生有，全文没提这个男人的年龄）；B. 他更喜欢待在家里享受清闲时光（无中生有，原文他没说想宅家享清福，而是说没必要出门）；C. 他以为自己了解其他地方的人（正确，由“到处的人都一样、这里能学到一切”合理推断得出）；D. 他因为耳朵聋了听不懂外国人的话（无中生有，原文根本没提耳聋）。",
+    "cheatTip": "推理原因找原话，男主说“各地人一样”，同义改写成“自认了解别人”就选对！"
+  },
+  {
+    "id": "eng_2020_q62",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问的是：第一段里的单词 security 可能是什么意思？正确选项 A（safety）的意思是“安全、平安”。\n【原文定位】回到第一段定位带有 security 的原句：“They feel love and hate, happiness and sadness, security and fear.”（他们都会感受到爱与恨、幸福与悲伤、____与恐惧。）注意观察句式结构，前面两组用 and 连起来的词——love（爱）和 hate（恨）、happiness（幸福）和 sadness（悲伤）——全是一正一反的反义词！那么第三组 security 和 fear（害怕、恐惧）也必然是一对反义词，“恐惧”的反义词就是“安全感/安全”，也就是 A 项的 safety。\n【选项排雷与依据】A. safety 意思是“安全”，与 fear（恐惧）构成完美反义词对，而且与前面两组结构一致，正确；B. care 意思是“关心、照料”，不是 fear 的反义词；C. danger 意思是“危险”，跟 fear（害怕）属于同方向词，而不是反义词；D. freedom 意思是“自由”，它的反义词应该是束缚或监禁，不是恐惧。",
+    "cheatTip": "遇生词别慌，看旁边 and 连接的词：love/hate、happy/sad 全是反义词，fear 反义即安全！"
+  },
+  {
+    "id": "eng_2020_q63",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问的是：下面哪一句话是“不对的”（NOT true，注意有大写 NOT，一定要选错的那一项）？正确选项 D 的意思是：在不同文化中，产生相同情感的原因也是相同的。\n【原文定位】逐句回第二段核对原句：“Also, while all people have the same feelings, the causes of these feelings are different.”（另外，虽然所有人都有相同的情感，但引发这些情感的原因是不同的。）原文清清楚楚写了 causes are different（原因不同），而选项 D 却硬说原因也是相同的（also the same），属于典型的正话反说/偷换概念。\n【选项排雷与依据】A. 人们对同样的情况反应不同（原文第二段末句“A situation that may bring happiness in one place may not bring happiness in another place”一个地方让人开心的事在另一个地方未必开心，A 项符合原文，排除）；B. 全世界的人既相同又不同（原文第二段第三句“People are the same, but people are also different”原话重现，B 项符合原文，排除）；C. 不同的文化里，人生不同阶段体现出不同的价值观（原文第二段第四、五句说人生阶段相同，但“these stages of life have different values in different cultures”，C 项符合原文，排除）；D. 不同文化里产生相同情感的原因也相同（与原文“the causes of these feelings are different”完全相反，正话反说陷阱，符合题干“选出不对的”，当选）。",
+    "cheatTip": "做 NOT true 题要逐项回原文比对，看到原文写 different 选项改成 same 直接抓假！"
+  },
+  {
+    "id": "eng_2020_q64",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问的是：在韩国，人们怎么看待老年阶段？正确选项 C（are longing for old age）的大白话意思是：渴望、盼望着变老（老年时光）。\n【原文定位】直接拿题干里的关键词 Korea 去第三段定位原句：“In Korea, old people are honored and respected... Everyone looks forward to this time.”（在韩国，老年人受到尊敬和爱戴……每个人都盼望着这个时刻的到来。）这里的“this time”指代的就是前面说的变老（六十一岁大寿），原文的 looks forward to（期待、盼望）在选项 C 里同义替换成了 are longing for（渴望、期盼）。\n【选项排雷与依据】A. 最看重青春年少（偷换概念，原文写的是第四段北美人想保持年轻，不是韩国人）；B. 害怕变老（正话反说，韩国人很尊敬老人，大家都盼着老，并不害怕）；C. 盼望着老年时光（正确，原文 looks forward to 同义替换为 longing for）；D. 认为年轻和变老是一样的（无中生有，文章没说过韩国人觉得老少没区别）。",
+    "cheatTip": "细节题先圈定位词 Korea，回原文找对应句，look forward to 就是 longing for！"
+  },
+  {
+    "id": "eng_2020_q65",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问的是：和美国的老年人相比，韩国的老年人怎么样？正确选项 B 的大白话意思是：能够过上受人尊敬和敬仰的生活。\n【原文定位】这道题要把第三段（韩国）和第四段（美国）放一起对比。第三段第二句写：“In Korea, old people are honored and respected.”（在韩国，老年人受到尊崇和敬重。）第四段写美国老年人不跟孩子住，美国人不想变老，原句是：“They do not like to grow old because they will not get honor or respect or attention.”（他们不喜欢变老，因为变老后得不到尊崇、敬重和关注。）两段一对比就能看出来，韩国老人比美国老人活得更有尊严、更受敬重。\n【选项排雷与依据】A. 可以表现得像年轻人一样（张冠李戴，第四段说的是北美人 try to act like young people，不是韩国老人）；B. 能过上受尊敬和敬重的生活（正确，直接对应第三段“old people are honored and respected”）；C. 喜欢独居并且自己养活自己（无中生有且张冠李戴，美国老人才大多不跟子女住，而且原文也没说“喜欢独居”）；D. 不受尊敬，也得不到应有的关注（张冠李戴，这是第四段美国老人的处境，不是韩国老人）。",
+    "cheatTip": "对比两段抓核心态度：韩国老人 honored and respected，美国老人却相反，秒选 B！"
+  }
+]

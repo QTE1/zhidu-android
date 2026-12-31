@@ -1,0 +1,68 @@
+[
+  {
+    "id": "eng_2015_q91",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】像往常一样，当他父母不喜欢他的穿着时，就会开始唠叨他。\n【错因拆解】(A) usually -> usual。句首想表达“像往常一样”，英文里有现成的固定短语叫 as usual。虽然通常情况下副词才能修饰动作，但 as usual 是约定俗成的固定搭配，后面必须接形容词 usual，不能自作主张换成副词 usually。\n【同类搭配与口诀】同类易混搭配：as usual（像往常一样）vs. than usual（比平时……，如 earlier than usual 比平时早）；口诀：as 后接 usual 才顺口，千万别多手加 ly。",
+    "cheatTip": "记住固定搭配 as usual，表示“像往常一样”，中间只能用形容词 usual，绝对不能加 ly！"
+  },
+  {
+    "id": "eng_2015_q92",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】他是一位经验丰富的商人；他从事外贸已经好几年了。\n【错因拆解】(B) engaging -> engaged。分号后面有时间状语 for a few years（好几年了），前面的助动词 has 提示这里要用“现在完成时”，也就是“has + 动词过去分词”。engaging 是现在分词（-ing），不能直接跟在 has 后面构成完成时，必须把 engaging 改成过去分词 engaged（engage in 表示“从事、参与”）。\n【同类搭配与口诀】同类易混表达：has engaged in（主动表示“已经从事某事”，完成时态）vs. be engaged in（表示“忙于/从事于某事”，状态表达）；口诀：完成时态看 has/have，后面动词必须变过去分词。",
+    "cheatTip": "看到 has 或 have 构成现在完成时，后面动词必须用过去分词，engage 后面要加 d 才正确！"
+  },
+  {
+    "id": "eng_2015_q93",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】这是一段如此漫长的旅程，以至于我们到达时感到非常疲惫。\n【错因拆解】(B) so -> such。句中想表达“如此……以至于……”，英文有两个结构：such... that 和 so... that，区别全看后面紧跟的词序。本句空格后面是“a long journey”（冠词 a + 形容词 + 单数名词），中心词是名词 journey，且冠词 a 在最前面，所以前面只能用修饰名词的 such（such a long journey）；只有当形容词放在最前面（so long a journey）时，才能用副词 so。\n【同类搭配与口诀】易混对比：such + a/an + 形容词 + 单数名词 + that（如 such a good book that...）vs. so + 形容词 + a/an + 单数名词 + that（如 so good a book that...）。口诀：名在前用 such，形在前用 so，看到 a/an 紧跟优先找 such。",
+    "cheatTip": "名词前有 a/an 紧跟，前面引导词用 such；形容词紧跟在后面，前面才用 so！"
+  },
+  {
+    "id": "eng_2015_q94",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】珍妮是一名大学生，而且她是一个诚实的女孩。\n【错因拆解】(A) an -> a。很多同学背口诀只记“元音字母 a, e, i, o, u 前用 an”，看到 university 以 u 开头就错选了 an。其实英文用 a 还是 an 看的是“音标发音”而不是字母拼写！university 的开头音标是 /juː/，是一个辅音发音（类似汉语“优”的音），所以前面要用 a；而后面的 honest 虽然以辅音字母 h 开头，但 h 不发音，实际以元音 /ɒ/ 开头，所以用 an honest girl 是正确的。\n【同类搭配与口诀】常见“披着元音字母外衣的辅音词”：a university（一所大学）、a useful book（一本有用的书）、a European country（一个欧洲国家）；常见“不发音的 h 开头词”：an hour（一小时）、an honest boy（一个诚实的男孩）。口诀：a/an 判断看读音，不看字母只听声。",
+    "cheatTip": "用 a 还是 an 不看字母看发音！university 发音以辅音 /j/ 开头，所以前面必须用 a！"
+  },
+  {
+    "id": "eng_2015_q95",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】她花了十五分钟才意识到她把我的名字拼错了。\n【错因拆解】(B) realize -> to realize。这是一个专升本最高频的固定句型：“It takes/took + 时间 + for sb. + to do sth.”（做某事花费某人多长时间）。在这个句型里，开头的 It 是形式主语，真正的主语是后面的动词不定式“to do sth.”。原句只写了动词原形 realize，漏掉了不定式符号 to，所以必须改为 to realize。\n【同类搭配与口诀】同类句型对比：It takes sb. some time to do sth.（花费时间做某事，用 to do）vs. sb. spend some time (in) doing sth.（人作主语“花费时间做某事”，用 doing）。口诀：It 作主语来花钱花时间，后面动作必须带个 to。",
+    "cheatTip": "It takes 时间 (for sb.) to do sth. 是铁律，记住后面做某事必须带 to！"
+  },
+  {
+    "id": "eng_2015_q96",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】咱们搭把手帮帮这位病人吧。车正在学校外面等我们呢。\n【错因拆解】(B) the -> a。英语中表示“帮某人一把、搭把手”是一个固定的习惯用语，必须说“give sb. a hand”，中间用的是不定冠词 a，不能随便换成特指的定冠词 the。如果说成 the hand，字面就会变成“把那只手递给病人”，意思完全跑偏了。\n【同类搭配与口诀】同类必背带 a 固定搭配：give sb. a hand（帮某人一把）、have a good time（玩得开心）、make a living（谋生）、take a walk（散步）。口诀：搭把手是 give a hand，固定短语冠词不能乱换。",
+    "cheatTip": "“帮某人一把”固定搭配叫 give sb. a hand，中间只能是不定冠词 a，不能用 the！"
+  },
+  {
+    "id": "eng_2015_q97",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】每一种方法都试过了，但没有取得多大成功。\n【错因拆解】(A) have -> has。这道题专门坑只看字母 s 的同学！means（方法、手段）是一个“单复数同形”的名词，长着 s 尾巴不代表它一定是复数。看它前面的修饰词 Every（每一个），就能确定这里指的是“每一种方法”，属于单数概念。既然主语是单数，后面的现在完成时被动语态助动词就不能用复数 have，必须改成第三人称单数 has。\n【同类搭配与口诀】同类主谓一致高频词：every / each + 单数名词，谓语一律用单数；常见单复数同形词还有 sheep（绵羊）、deer（鹿）、species（物种）、series（系列）。口诀：means 单复长一样，看到 every 变单数，谓语立刻换成 has。",
+    "cheatTip": "means 单复数同形，前面看到 every、each 就当单数看，后面谓语动词一定要选单数 has！"
+  },
+  {
+    "id": "eng_2015_q98",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】他刚一进房间，电话铃就响了。\n【错因拆解】(B) he had -> had he。“No sooner... than...”是一对固定搭配，意思是“一……就……”。英语里有一条铁律：像 no sooner、hardly、never、seldom 这类带有否定含义的词放在句子最开头时，后面的主句要发生“部分倒装”，也就是要把助动词（这里的 had）提前放到主语（he）的前面。原句写成正常语序 he had，违背了倒装规则，必须改成 had he。\n【同类搭配与口诀】同类必背“一……就……”倒装结构：No sooner + had + 主语 + done ... than + 一般过去时；Hardly + had + 主语 + done ... when + 一般过去时。口诀：否定词放句首，主句要半倒装，had 跑到主语前，no sooner 固定牵手 than。",
+    "cheatTip": "No sooner 放句首，后面主句要半倒装，把助动词 had 提前放到主语 he 前面，搭配 than！"
+  },
+  {
+    "id": "eng_2015_q99",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】昨天我们就是在教室里开的班会。\n【错因拆解】(C) which -> that。很多同学一看到前面有个地点名词 classroom，就条件反射想用 which 或 where，结果掉进了“强调句”的陷阱！判断是不是强调句有一个万能检验法：把 It was 和引导词一起删掉，看剩下的部分能不能组成一个完整通顺的句子。去掉之后变成“in the classroom we had class meeting yesterday”（昨天我们在教室里开班会），句子完全成立，所以这是标准的强调句型“It is/was + 被强调部分 + that + 其他”。强调句的引导词只能用 that（强调人时还可以用 who），绝对不能用 which。\n【同类搭配与口诀】强调句 vs. 定语从句检验法：去掉 It is/was 和连接词，句意完整通顺就是强调句，连接词认准 that；如果去掉后缺成分或不通顺，才是定语从句。口诀：It is/was 开头别瞎猜，删掉骨架若完整，连接词只认 that 来。",
+    "cheatTip": "It is/was + 被强调部分 + that，去掉骨架句子仍完整就是强调句，连接词只能用 that！"
+  },
+  {
+    "id": "eng_2015_q100",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】没有人知道这个实验是否会成功。\n【错因拆解】(C) that -> whether。看句尾的“or not”（是否），就能反推出前面宾语从句要表达的意思是“是否会成功”。在英语中，that 引导宾语从句时只起连接作用，本身没有任何“是否”的意思，而且绝对不能和 or not 搭配；只有 whether（是否）才能和 or not 直接连用，构成“whether ... or not”结构，所以要把 that 改成 whether。\n【同类搭配与口诀】whether vs. if 易混点：虽然 whether 和 if 都能表“是否”，但后面直接跟 or not，或者用在介词后面、句首作主语时，只能用 whether，不能用 if，更不能用 that。口诀：宾语从句表“是否”，句尾看见 or not，二话不说选 whether。",
+    "cheatTip": "句尾看到 or not 表“是否”，前面宾语从句引导词秒选 whether，不能用 that 代替！"
+  },
+  {
+    "id": "eng_2015_q101",
+    "routineId": "eng_writing_argument",
+    "analysis": "【审题拆解】原卷写作未附参考范文，以下按专升本阅卷标准编写保底示范范文。本题要求写一篇不少于 120 词的英文短文，题目为“我心中的幸福”（The Happiness in My Mind），属于典型的观点/感悟类议论文。最稳妥的写法是“总—分—总”三段式结构：第一段开门见山点出大家对幸福看法不同，亮明自己心中的幸福是什么（例如内心的平静与日常小确幸）；第二段分两点或三点展开论述幸福的具体来源（如家人陪伴、追求目标的成就感、帮助他人），并适当举例；第三段总结全文，呼吁大家珍惜身边人、用心感受生活，自然点题升华。\n\n【保底高分模板句】\n1. 开头引出话题句：People hold different views on what true happiness is. While some believe it comes from wealth and fame, happiness in my mind lies in simple daily moments and inner peace.（人们对什么是真正的幸福持有不同看法。虽然有些人认为它来自财富和名声，但在我心中，幸福在于简单的日常点滴和内心的平静。）\n2. 中间递进过渡句：To begin with, ... Furthermore, ... In addition, ...（首先……此外……另外……，用好逻辑连接词能让阅卷老师一眼看清层次。）\n3. 结尾点题升华句：In conclusion, true happiness does not depend on how much money we own, but on how we appreciate life.（总之，真正的幸福不在于我们拥有多少钱，而在于我们如何去欣赏和珍惜生活。）\n\n【参考范文与白话译文】\nThe Happiness in My Mind\n\nPeople hold different views on what true happiness is. While some believe it comes from wealth and fame, happiness in my mind lies in simple daily moments and inner peace.\n\nTo begin with, spending quality time with family and friends always warms my heart. A sincere talk or a shared meal can easily drive away stress and loneliness. Furthermore, making steady progress toward my goals brings me a deep sense of achievement. For example, mastering a difficult English grammar rule or finishing a challenging task makes me feel proud and hopeful about the future. In addition, helping others in need gives my life greater meaning and joy.\n\nIn conclusion, true happiness does not depend on how much money we own, but on how we appreciate life. By cherishing our loved ones and pursuing our dreams, we can find lasting happiness every day.\n\n白话译文：\n人们对什么是真正的幸福有着不同的看法。虽然有些人认为幸福来自财富和名望，但在我心中，幸福存在于简单的日常瞬间和内心的平静之中。\n首先，与家人和朋友共度美好时光总能温暖我的心。一次真诚的交谈或一顿共同享用的饭菜，就能轻松驱散压力和孤独。此外，朝着自己的目标稳步前进会给我带来深深的成就感。例如，掌握一条困难的英语语法规则或完成一项有挑战性的任务，都会让我感到自豪并对未来充满希望。另外，帮助有需要的人也给我的生活带来了更大的意义和快乐。\n总之，真正的幸福并不取决于我们拥有多少金钱，而在于我们如何去品味生活。通过珍惜我们所爱的人并勇敢追逐梦想，我们每天都能找到持久的幸福。\n\n亮点句子注解：\n1. “spending quality time with family and friends always warms my heart”：用动名词短语“spending...”作主语，句型高级又地道，而且不易写错谓语单复数（动名词作主语，谓语动词用单数 warms）。\n2. “does not depend on..., but on...”：用到了“not... but...”（不是……而是……）这一经典并列对照结构，把金钱与生活态度形成鲜明对比，让结尾更有哲理感，非常受专升本阅卷老师青睐。",
+    "cheatTip": "抽象主题作文用“总-分-总”三段式：开头亮观点，中间列两条具体事例，结尾升华点题！"
+  }
+]

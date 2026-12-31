@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2023_q46",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：I can still picture my primary school（我还能在脑海里回想起我的小学）；从句/定语/状语修饰：I studied in 是省略了关系词 that/which 的定语从句，修饰先行词 my primary school（我就读的）。\n【选项排雷与依据】A 错把 still（仍然）当成“平静地”（still 作形容词才有“静止的”意思，作副词放动词前表“仍然”），且把 picture 误译为“画出”；B 错把动词 picture（想象、回忆起）当成名词“照片”，还凭空多出“有”；C 准确译出 still（还能）、picture（回忆起/脑中浮现）和定语从句“我就读的”，完全贴合原句；D 同样把副词 still 错译成“平静地”，丢了“仍然”的含义。",
+    "cheatTip": "picture作动词不指画画，表脑海浮现或回忆；still放动词前多译作仍然。"
+  },
+  {
+    "id": "eng_2023_q47",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：Quite a few people are interested in the novels（许多人对这些小说感兴趣）；从句/定语/状语修饰：that he translated from foreign languages 是 that 引导的定语从句，修饰 the novels（他从外语翻译过来的）。\n【选项排雷与依据】A、C 把核心短语 quite a few（相当多、许多）错看成 a few（几个、少数），数量直接搞反；C、D 把动词 translate（翻译）错译为“创作”，属于偷换动词词义；B 准确把握了 quite a few（许多人）、be interested in（对……感兴趣）以及定语从句“他翻译的外国小说”，唯一正确。",
+    "cheatTip": "few表几乎没有，a few表少数几个，quite a few反而是相当多！"
+  },
+  {
+    "id": "eng_2023_q48",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：It is too hot（天太热了）；从句/定语/状语修饰：to go out 是不定式作结果状语，与前面的 too 构成高频固定句型 too...to...（太……而不能……）。\n【选项排雷与依据】A 没认出 too...to... 自带否定含义，反译成了“适合外出”；B、C 把指代天气的 It 和表示“炎热的” hot，瞎猜成了人“发烧/发热”，属于主语和词义双重误判；D 精准识别出“It 指天气 + too...to...（太……而不能……）”，译文最地道。",
+    "cheatTip": "看见too加形副再加to do，记住它自带否定：太……而不能……！"
+  },
+  {
+    "id": "eng_2023_q49",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：If only she'd remembered...（要是她当时记得……就好了）；从句/定语/状语修饰：she'd = she had，与过去分词 remembered 构成与过去事实相反的虚拟语气；to send that letter 作宾语，then 作时间状语（当时）。\n【选项排雷与依据】B、D 把 remember（记得）翻反成了“忘记”，且 D 把表示感叹愿望的 If only（要是……就好了）错译成普通的条件词“假如”；C 把 If only 拆开错看成 only she（只有她一个人），丢掉了虚拟语气“要是……就好了”的语气；A 准确译出 If only（要是……就好了）、remember to do（记得去做）和 then（当时）。",
+    "cheatTip": "If only开头加虚拟，翻译必带要是……就好了，千万别拆成只有她。"
+  },
+  {
+    "id": "eng_2023_q50",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：The suggestion has been rejected（这个建议已经被拒绝了）；从句/定语/状语修饰：put forward by Li Ming 是过去分词短语作后置定语，修饰主语 The suggestion（李明提出的）。\n【选项排雷与依据】A、D 把动词 reject（拒绝）错看成 accept（接受），核心动词意思完全相反；C 把修饰“建议”的定语和主语搞混了，变成了“李明被拒绝了”，属于修饰对象错位；B 精准抓住被动语态 has been rejected（被拒绝了）以及过去分词短语 put forward by Li Ming（李明提出的），意思完全一致。",
+    "cheatTip": "先找谓语动词定主干，主语后的过去分词短语是定语，reject表拒绝非接受。"
+  },
+  {
+    "id": "eng_2023_q51",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境：In Northwest China, the [51] of civil residence is cave or Yaodong. 对应左侧中文原文：“在中国西北方，窑洞是居民住宅的代表。”\n【选词思路】① 先看词性：空格夹在定冠词 the 和介词 of 中间，且后面谓语是 is（单数），所以必须填一个单数名词；② 对照左侧中文“代表”，锁定名词 D. representative（代表，也可作形容词）。候选词中 C. represent 是动词“代表”，不能放在 the ... of 中间；E. stile 意为“（翻越围栏的）梯级”，意思完全无关，果断排除。",
+    "cheatTip": "the后面跟of前面，空格必填名词；represent是动词，representative才是代表。"
+  },
+  {
+    "id": "eng_2023_q52",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境：The reason why people [52] live in such caves is that... 对应左侧中文原文：“人们至今仍然住在这种窑洞里，因为……”\n【选词思路】① 先看词性：句子主语是 people，谓语动词是 live，主谓完整不缺成分，中间需要一个副词来修饰动词 live；② 对照左侧中文“至今仍然”，锁定副词 B. still（仍然、至今）。候选词中其他词多为名词或形容词（如 A. cold 冷的、I. cool 凉爽的），均无法在主语和动词之间作状语表示“仍然”。",
+    "cheatTip": "主语和动词之间不缺成分，优先考虑副词；见“仍然”直接秒选still。"
+  },
+  {
+    "id": "eng_2023_q53",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境：...is that the depth of the [53] of Loess Plateau is more than 100 meters... 对应左侧中文原文：“因为黄土高原的土层有100多米厚……”\n【选词思路】① 先看词性：空格在定冠词 the 和介词 of 之间，需要填一个名词或名词短语，表示“黄土高原的……的深度”；② 对照左侧中文“土层”，锁定名词短语 F. soil layer（soil 土壤 + layer 层 = 土层）。候选库里的干扰项 G. soil appearance 意为“土壤外观”，不符合中文“土层”及后文“100多米厚（depth）”的描述，直接排除。",
+    "cheatTip": "the和of之间找名词，对照中文“土层”选soil layer，别被appearance外观迷惑。"
+  },
+  {
+    "id": "eng_2023_q54",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境：The people make full use of the local [54] (climate) and soil conditions to develop this kind of folk house. 对应左侧中文原文：“于是人们充分利用当地的气候和土壤条件建造出此类民居。”（注：原卷英文此处在空格后误多印了一个 climate，做题时按空格对应中文“气候”作答即可。）\n【选词思路】① 先看词性：空格在形容词 local（当地的）后面，与后面的 soil conditions 并列，需要填一个名词表示“气候”；② 对照左侧中文“当地的气候和土壤条件”，锁定 J. climate（气候）。候选词里的强干扰项是 H. weather（天气），但 weather 指短期的阴晴雨雪，而一个地区长期的地理自然条件要用 climate（气候），所以选 J 不选 H。",
+    "cheatTip": "短期阴晴用weather，长期自然条件用climate；对照“气候”稳选climate。"
+  },
+  {
+    "id": "eng_2023_q55",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境：...for example, saving energy, environment friendly, warm in winter and [55] in summer. 对应左侧中文原文：“比如节约能源绿色环保，冬暖夏凉。”\n【选词思路】① 先看词性：由并列连词 and 连接，与前面的形容词 warm（温暖的）对称，这里必须填一个形容词来搭配 in summer（在夏天）；② 对照左侧中文“冬暖夏凉”，锁定 I. cool（凉爽的）。候选库中的干扰词 A. cold 意思是“寒冷的”，夏天“凉爽”是优点，夏天“寒冷”就不合常理了，所以选 cool 不选 cold。",
+    "cheatTip": "and前后词性对称，warm对cool；夏凉是cool，cold太冷不合适。"
+  },
+  {
+    "id": "eng_2023_q56",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：三个家庭正在爬泰山（three families are climbing Mount Tai）；状语/定语从句放哪：方式状语“一起（together）”放在句末。\n【必背词组与句型】核心词组：family 复数变 y 为 i 加 es（families）；爬泰山：climb Mount Tai（专有名词首字母要大写）；时态要求：“正在……”用现在进行时 be + doing，主语是复数，be 动词用 are。参考译文：(The) three families are climbing Mount Tai together.\n【避坑对比】✗ Three family is climb Mount Tai together.（漏了复数变化、漏了 be 动词和 -ing，且专有名词未大写） ✓ Three families are climbing Mount Tai together.",
+    "cheatTip": "看见“正在”用be+doing，family变复数改y为ies，泰山Mount Tai首字母大写。"
+  },
+  {
+    "id": "eng_2023_q57",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：我们看了一场非常有趣的电影（we saw/watched a very interesting film/movie）；状语/定语从句放哪：时间状语“昨天（Yesterday）”可以放在句首（加逗号）或句末。\n【必背词组与句型】核心词组：看电影：see/watch a film/movie；非常有趣的：very interesting（修饰物用 -ing 结尾的 interesting，不用 interested）。时态要求：有明确过去时间“昨天（Yesterday）”，谓语动词必须用一般过去时（saw 或 watched）。参考译文：Yesterday, we saw/watched a very interesting film/movie.\n【避坑对比】✗ Yesterday we look a very interested movie.（“看电影”误用 look，时间有“昨天”却忘变过去时，且修饰电影误用 interested） ✓ Yesterday, we saw/watched a very interesting film/movie.",
+    "cheatTip": "有Yesterday动词必用过去时；看电影用see或watch，修饰物用interesting。"
+  },
+  {
+    "id": "eng_2023_q58",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：中国文化已经传播到了很多国家（Chinese culture has spread to many countries）；状语/定语从句放哪：地点范围修饰“世界上（in the world）”放在 many countries 后面作后置定语。\n【必背词组与句型】核心词组：中国文化：Chinese culture（不可数名词，谓语用单数）；传播到：spread to（spread 的过去式和过去分词都是 spread，千万别加 ed）；世界上很多国家：many countries in the world。时态要求：“已经……”强调对现在的影响，用现在完成时 has + 过去分词。参考译文：Chinese culture has spread to many countries in the world.\n【避坑对比】✗ China culture have spreaded to many country in the world.（误把 Chinese 写成 China、用复数 have、把 spread 错加 ed、country 忘变复数） ✓ Chinese culture has spread to many countries in the world.",
+    "cheatTip": "“已经”用现在完成时has/have+done，spread三态同形千万别加ed！"
+  },
+  {
+    "id": "eng_2023_q59",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：当地政府将建造一个大型的现代化医院（The local government will build a big modern hospital）；状语/定语从句放哪：地点状语“在市中心（in the city center / downtown）”放在句末。\n【必背词组与句型】核心词组：当地政府：the local government；大型的现代化医院：a big/large modern hospital；在市中心：in the city center 或 downtown（注意 downtown 前不加 in）。时态要求：“将……”表示将来动作，用一般将来时 will + 动词原形 build。参考译文：The local government will build a big modern hospital in the city center/downtown.\n【避坑对比】✗ Local government will build in the city center a big modern hospital.（中式语序，把地点状语硬塞到了动词和宾语中间） ✓ The local government will build a big modern hospital in the city center/downtown.",
+    "cheatTip": "英语翻译“谁干啥”放最前，地点“在市中心”放句尾；“将”用will加动词原形。"
+  },
+  {
+    "id": "eng_2023_q60",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：就是这个年轻的士兵救了那个小女孩（it was this young soldier that/who saved that little girl）；状语/定语从句放哪：时间状语“上周六（Last Saturday）”放句首，地点状语“从河里（from the river）”放句末。\n【必背词组与句型】核心句型：强调句型 It is/was + 被强调部分 + that/who + 其他部分（本句发生在上周六，故用 It was，被强调部分是人“这个年轻的士兵”，连接词用 that 或 who 都可以）；核心短语：从……救出……：save...from...。时态要求：有明确过去时间“上周六（Last Saturday）”，强调句的 be 动词用 was，后面从句谓语动词也用过去式 saved。参考译文：Last Saturday, it was this young soldier that/who saved that little girl from the river.\n【避坑对比】✗ Last Saturday, just this young soldier saved that little girl in the river.（按字面把“就是”硬译成 just，且“从河里救”误用 in 而不是 from） ✓ Last Saturday, it was this young soldier that/who saved that little girl from the river.",
+    "cheatTip": "看见“就是……”优先套强调句It was+被强调人+that/who；从河里救用save...from。"
+  },
+  {
+    "id": "eng_2023_q61",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】自2004年以来，居住在那里的人口数量已经从200人增长到了8000人。\n【错因拆解】(A) a -> the。先看后面的谓语动词是单数形式 has grown（已经增长），而且句意说的是“数量从200涨到8000”，而不是“许多人长大了”。英语里 a number of 表示“许多”，后面的谓语动词要用复数（have）；而 the number of 表示“……的数量”，中心词是“数量（number）”，谓语动词必须用单数（has）。既然这里谓语是单数 has，就必须把前面的 a 改成 the。\n【同类搭配与口诀】必考对比：a number of + 复数名词 + 复数谓语（许多……）；the number of + 复数名词 + 单数谓语（……的数量）。口诀：有 a 表“许多”配复数，有 the 表“数量”配单数。",
+    "cheatTip": "a number of表许多谓语用复数，the number of表数量谓语用单数。"
+  },
+  {
+    "id": "eng_2023_q62",
+    "routineId": "eng_ec_tense_voice",
+    "analysis": "【整句翻译】自从我大学毕业以来，已经有30多年了。\n【错因拆解】(A) was -> is/has been。英语里有个专升本必考固定句型：It is / has been + 一段时间 + since + 一般过去时（表示“自从过去某件事发生以来，到现在已经多久了”）。原句从句用了过去时 graduated（大学毕业），主句问的是“到现在为止已经过了30多年”，应该用一般现在时 is 或现在完成时 has been，而不能用表示纯过去的 was。\n【同类搭配与口诀】必考对比：It is / has been + 时间段 + since + 过去式（自从……已经多久了）；对比 It was + 时间段 + before + 过去式（过了多久才……）。口诀：since 后面跟过去，前面主句用 is 或 has been。",
+    "cheatTip": "固定句型It is或has been+时间段+since+过去式，主句不用was。"
+  },
+  {
+    "id": "eng_2023_q63",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】我们很惊讶她跳舞跳得如此优美，简直就像她是一只蝴蝶一样。\n【错因拆解】(D) is -> were。人不可能真的变成一只蝴蝶，所以 as if（好像、仿佛）引导的是一个“与现在事实相反”的虚拟语气从句。在虚拟语气中，不管主语是 I、he、she 还是 it，只要表示与现在事实相反，be 动词一律要变成过去式 were，而不能用真实情况下的 is。\n【同类搭配与口诀】必考对比：as if / as though + 从句，如果是假想/不可能的事（如她像蝴蝶），be 动词用 were；如果是很可能会发生的事（如天看起来要下雨了），则用正常陈述语气。口诀：as if 吹牛是虚拟，不管谁是主语，be 动词全用 were。",
+    "cheatTip": "as if表假想虚拟时，与现在事实相反，be动词不管单复数全用were。"
+  },
+  {
+    "id": "eng_2023_q64",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】玛丽可以指望他在她不在的时候照顾处理各种问题。\n【错因拆解】(C) from -> of。“照顾、照料、处理”的固定动词短语是 take care of，介词必须用 of，而不能用 from。顺便记住，B 处的 count on sb. to do sth.（指望某人做某事）和 D 处的 in one's absence（在某人不在的时候）都是完全正确的固定搭配。\n【同类搭配与口诀】必考对比：take care of（照顾/照料）= look after；take care（当心/保重，后面不接宾语）。口诀：照料处理用 take care of，介词 of 永远不换家。",
+    "cheatTip": "照顾处理固定搭take care of，介词必须用of，绝不能换成from。"
+  },
+  {
+    "id": "eng_2023_q65",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】我妈妈告诉我放轻松/休息一段时间。\n【错因拆解】(C) ease -> easy。英语中表达“放轻松、别紧张、慢慢来”的高频固定习语是 take it easy，这里必须用形容词 easy 作宾语补足语，而 ease 是名词或动词，不能用于这个固定搭配中，所以要把 ease 改为 easy。\n【同类搭配与口诀】必考对比：take it easy（放轻松，别着急）；with ease（轻松地，毫不费力地，这里介词 with 后面才接名词 ease）。口诀：take it 配 easy（放轻松），with 后面才配 ease（轻松地）。",
+    "cheatTip": "固定习语take it easy表放轻松，easy是形容词别误写成名词ease。"
+  },
+  {
+    "id": "eng_2023_q66",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】多年来，我们对那个贫困村里的生活是什么样子几乎一无所知。\n【错因拆解】(D) that -> what。先看介词 of 后面接的是一个宾语从句，从句内容是“...life was like（生活像……）”。注意介词 like（像）后面缺了一个宾语（像“什么”），所以这个从句不完整！that 引导名词性从句时不充当任何成分，只起连接作用；而 what 既能引导从句，又能作 like 的宾语，表示“……的样子/什么”，而且介词后面通常也不能直接用 that 引导宾语从句，因此必须把 that 改为 what。\n【同类搭配与口诀】必考对比：what...be like（……是什么样子），如 what the weather is like（天气如何）；对比 how...be（……怎么样，后面不能有 like）。口诀：从句缺主缺宾就用 what，句尾看见 like 更是必选 what。",
+    "cheatTip": "从句里面缺宾语（like缺宾语）必选what；介词后面通常不接that从句。"
+  },
+  {
+    "id": "eng_2023_q67",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】没有什么能阻止他站出来发声反对不公正现象。\n【错因拆解】(B) for -> from。“阻止某人做某事”的固定结构是 prevent sb. (from) doing sth.，介词必须用 from，绝对不能用 for。原句前面是 prevent him，后面是动名词 speaking，中间误用了 for，改成 from 才符合固定搭配。\n【同类搭配与口诀】必考对比：阻止某人做某事“三大金刚”——prevent / stop / keep + sb. + from doing sth.（注意 prevent 和 stop 中的 from 在主动语态里可省，keep 中的 from 绝对不能省）。口诀：阻止做某事，三词都配 from，看到 for 直接改。",
+    "cheatTip": "“阻止某人做某事”prevent/stop/keep都搭from doing，见for改from。"
+  },
+  {
+    "id": "eng_2023_q68",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】尽管她有时候很烦人（令人恼火），但我仍然喜欢她。\n【错因拆解】(B) annoyed -> annoying。这里考的是 -ed 形容词化分词与 -ing 形容词化分词的区别。annoyed 表示“（某人自己）感到生气的、恼怒的”；而 annoying 表示“（某人或某事的性格/行为）令人讨厌的、烦人的”。后半句说“尽管如此，我还是喜欢她”，说明前半句是说“她有时候很招人烦”，描述的是她带给别人的性质，而不是她自己正在生气，所以必须用 annoying。\n【同类搭配与口诀】必考对比：-ed 类表“人的感受”（感到……的，如 bored 感到无聊的、interested 感兴趣的）；-ing 类表“人或物的性质”（令人……的，如 boring 令人无聊的、interesting 有趣的）。口诀：别看主语是人就选 ed，表示“令人烦”同样要用 ing！",
+    "cheatTip": "不是主语是人就一定用ed！“令人讨厌/烦人的”表性质，人作主语也要用annoying。"
+  },
+  {
+    "id": "eng_2023_q69",
+    "routineId": "eng_ec_pronoun_noun",
+    "analysis": "【整句翻译】教授告诉我们，我们应该为了我们自己的利益去做这件事。\n【错因拆解】(C) us -> our。这里考查固定短语 for one's own good（为了某人自己好/为了某人的利益），中间必须使用形容词性物主代词（如 my、your、our、his、their）来修饰后面的 own good。原句中的 us 是人称代词宾格，不能放在 own 前面作定语，必须改成形容词性物主代词 our。\n【同类搭配与口诀】必考对比：for one's own good（为了某人自己好）；on one's own（独自地、靠某人自己），这两个短语里的 one's 都必须用 my/our/his 等形容词性物主代词。口诀：own 前面不用宾格，只用形物代（my/our/his/their）。",
+    "cheatTip": "own前面必须用形物代（如our），不能用宾格us；固定搭for our own good。"
+  },
+  {
+    "id": "eng_2023_q70",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】她曾有机会得到一份好工作。\n【错因拆解】(C) get -> getting。英语铁律之一：介词后面如果接动词，不能直接用动词原形，必须把动词变成动名词（-ing 形式）作介词宾语。原句中 of 是介词，后面的动词 get 必须双写 t 再加 ing，变成 getting。\n【同类搭配与口诀】必考对比：the chance of doing sth. = the chance to do sth.（做某事的机会）。注意这里如果把 of 保留，后面只能用 getting；如果是 the chance + 不定式，才能用 to get。口诀：介词后面接动词，动名词（-ing）准没错，get 别忘双写 t！",
+    "cheatTip": "介词of后接动词必用动名词ing，不能用原形；get变getting要双写t。"
+  }
+]

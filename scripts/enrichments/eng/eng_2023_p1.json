@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2023_q01",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】在美索不达米亚，肥皂最初的用途是什么？正确选项 C 的大白话意思是：用来洗羊毛。\n【原文定位】定位到第一段第 4 句：“The oldest soap dates back to 3,000 BC, when people in Mesopotamia used it for cleaning the wool.”（最早的肥皂可以追溯到公元前 3000 年，当时美索不达米亚人用它来清洗羊毛。）题干中的 original purpose（最初用途）与原文的 oldest、used it for 对应，选项 C 的 To clean the wool 与原文 cleaning the wool 实现原词复现替换。\n【选项排雷与依据】\nA. 洗脸：属于无中生有，原文该段后面还提到当时肥皂被用来清洗除了人体以外的所有东西，排除；\nB. 洗碗：属于无中生有，原文完全没有提到洗碗，排除；\nC. 清洗羊毛：与原文“cleaning the wool”完全一致，为正确答案；\nD. 清洗木头：属于偷换概念（形近词干扰），把羊毛 wool 偷换成了长相很像的木头 wood，排除。",
+    "cheatTip": "回文抓“年代+地名”定位词，注意 wool 羊毛和 wood 木头的形近词陷阱。"
+  },
+  {
+    "id": "eng_2023_q02",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】肥皂是在什么时候变得让大多数人都能用上的？正确选项 D 的大白话意思是：在十九世纪。\n【原文定位】定位到第二段第 4 句：“In the nineteenth century, the soap became available to most people.”（在十九世纪，大多数人都能买到/用上肥皂了。）题干几乎是原文的直接提问，available to most people 与原文原词对应。\n【选项排雷与依据】\nA. 在二世纪：属于张冠李戴/偷换概念，原文二世纪是希腊医生盖伦写到用肥皂清洁身体，当时并未普及，排除；\nB. 在三世纪：属于无中生有，原文并未提及三世纪，排除；\nC. 在十七世纪：属于以偏概全/偷换概念，原文说十七世纪欧洲只有富人（only the wealthy）才买得起肥皂，并不是大多数人，排除；\nD. 在十九世纪：与原文“In the nineteenth century”完全一致，为正确答案。",
+    "cheatTip": "时间题先圈题干核心事件，再回原文对比每个世纪对应的人群，谨防张冠李戴。"
+  },
+  {
+    "id": "eng_2023_q03",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】肥皂在使用前需要多久才能变硬到足够使用的程度？正确选项 D 的大白话意思是：两到三周。\n【原文定位】定位到第三段最后两句：“After 24 hours, it's ready to cut into pieces. But you'll need to be patient. That's because the soap still needs around two to three weeks to become hard enough before you can use it.”（24 小时后就可以切块了，但你得有耐心，因为肥皂还需要大约两到三周才能变得足够硬，然后才能使用。）原文英文数字 two to three weeks 同义替换为选项中的阿拉伯数字 2~3 weeks。\n【选项排雷与依据】\nA. 1~2 天：属于偷换概念，原文只说 24 小时（即 1 天）后可以切块，并非可以使用，排除；\nB. 3~4 天：属于无中生有，原文未出现该时长，排除；\nC. 1~2 周：属于偷换数字，与原文 two to three weeks 不符，排除；\nD. 2~3 周：与原文“around two to three weeks to become hard enough before you can use it”完全对应，为正确答案。",
+    "cheatTip": "数字时长题先分清动作节点，“切块”是1天，“可用”才对应2到3周。"
+  },
+  {
+    "id": "eng_2023_q04",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章，以下哪一项是不正确的？正确选项 A 的大白话意思是：制作肥皂非常困难。（注意题干问的是 NOT true，要选错误的一项！）\n【原文定位】定位到第三段第 1 句：“One reason that soap has been so common throughout history is that it isn't hard to make.”（肥皂在历史上如此普遍的一个原因是它不难制作。）以及第四段第 1 句：“Being easy to make, soap has helped humans stay clean all the way to the modern age.”（因为制作简单，肥皂一直帮助人类保持清洁直到现代。）原文的 isn't hard to make 和 easy to make 恰好与选项 A 的 very difficult 反义对立。\n【选项排雷与依据】\nA. 制作肥皂很难：与原文“不难做、很容易做”正反颠倒，符合题干“选出错误项”的要求，为正确答案；\nB. 肥皂是一项重要发明：对应第四段最后一句“one of the most important inventions in human history”，表述正确，排除；\nC. 肥皂在生活中非常有用：对应第一、二、四段关于肥皂清洗羊毛、清洁身体、提升卫生标准的描述，表述正确，排除；\nD. 肥皂在人们生活中起着重要作用：对应第四段肥皂帮助人类保持清洁的重要地位，表述正确，排除。",
+    "cheatTip": "看到 NOT true 先圈出 NOT，再找与原文“相反”的选项，反义词往往就是答案。"
+  },
+  {
+    "id": "eng_2023_q05",
+    "routineId": "eng_reading_attitude",
+    "analysis": "【题干翻译】这篇文章最有可能出自哪里？正确选项 B 的大白话意思是：一本健康杂志。\n【原文定位】通读全文，第一、二段重点讲肥皂的历史、用于洗浴以及“As a result, cleanliness standards improved in many places.”（结果，许多地方的清洁卫生标准都提高了），第四段总结“soap has helped humans stay clean all the way to the modern age.”（肥皂一直帮助人类保持清洁直到现代）。这些“清洁、洗浴、卫生标准”都与日常生活健康常识密切相关，属于健康科普类话题，对应健康杂志（health magazine）。\n【选项排雷与依据】\nA. 食谱书：属于以偏概全，第三段虽然说了怎么把碱和油脂混在一起做肥皂，但这不是教做菜的食谱，排除；\nB. 健康杂志：全文围绕肥皂的清洁卫生价值与日常制作科普展开，最符合健康生活类杂志的定位，为正确答案；\nC. 科幻小说：属于无中生有，文章介绍的是真实历史和常识，不是科幻故事，排除；\nD. 政治报告：属于无中生有，文中没有任何政治议题或官方报告口吻，排除。",
+    "cheatTip": "文章出处题看核心主题词，清洁卫生与生活科普多半对应健康生活类杂志。"
+  },
+  {
+    "id": "eng_2023_q06",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章，作者的妈妈喜欢做什么？正确选项 C 的大白话意思是：她非常喜欢在微信朋友圈发照片。\n【原文定位】定位到第一段第 1 句：“My mum's a big fan of posting pictures on her WeChat moments...” （我妈妈超级喜欢在微信朋友圈发照片……）原文的 a big fan of（……的忠实粉丝/非常喜欢）同义替换为题干和选项中的 like。\n【选项排雷与依据】\nA. 她非常喜欢唱歌跳舞：属于无中生有，原文根本没提唱歌跳舞，排除；\nB. 她非常喜欢去全国各地旅游：属于偷换概念/以偏概全，文中只提到假期在社区附近的公园露营，没说喜欢全国各地旅游，排除；\nC. 她喜欢在微信朋友圈发照片：与原文“posting pictures on her WeChat moments”完全一致，为正确答案；\nD. 她喜欢在微信朋友圈发评论：属于偷换概念，把“发照片（posting pictures）”偷换成了“发表评论（making comments）”，排除。",
+    "cheatTip": "a big fan of 就是“非常喜欢”，回原文核对动词宾语是发照片还是发评论。"
+  },
+  {
+    "id": "eng_2023_q07",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】关于妈妈家乡的现状，以下哪一项不是真的？（注意题干问的是 NOT the present condition，要选出与现状不符的那一项！）\n【原文定位】定位到第三段第 1、2 句：“With the mines closed, the environment has improved tremendously and the local people have found new ways to live. Many of our relatives there are now engaged in businesses such as selling tea and running a hostel, and one third of the local population lives on tourism-related services.”（随着矿井关闭，环境极大改善，当地人找到了新的谋生方式。我们那里的许多亲戚现在从事卖茶、开旅馆等生意，三分之一的当地人口靠旅游相关服务谋生。）原文是 one third（三分之一），选项 B 改成了 Half（一半）。\n【选项排雷与依据】\nA. 矿井已经关闭了：对应原文“With the mines closed”，符合现状，排除；\nB. 一半的当地人口靠旅游相关服务生活：属于偷换概念/偷换比例，把原文的“one third（三分之一）”改成了“Half（一半）”，与原文不符，为正确答案；\nC. 当地人找到了新的谋生方式：对应原文“the local people have found new ways to live”，符合现状，排除；\nD. 作者的许多亲戚现在都在做生意：对应原文“Many of our relatives there are now engaged in businesses”，符合现状，排除。",
+    "cheatTip": "占比数字一定要盯紧英文分数词，one third 是三分之一，half 是一半，别看混。"
+  },
+  {
+    "id": "eng_2023_q08",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】第四段中的“momentous”一词在文章中是什么意思？正确选项 D 的大白话意思是：非常重要的（重大的）。\n【原文定位】定位到第四段第 1 句：“The past decade has witnessed a momentous shift in China's development strategies, and we've undertaken the path toward green development and a more beautiful China.”（过去十年见证了中国发展战略的……转变，我们走上了绿色发展和建设更美丽中国的道路。）后文还举例北京冬奥会“set an example for the globe”（为全球树立了榜样），可见这种发展战略转变是积极且非常重大的，因此 momentous 同义替换为 Very important。\n【选项排雷与依据】\nA. 必要的：词义程度与上下文“绿色转型并成为全球榜样”的重大历史意义不贴合，排除；\nB. 不重要的：感情色彩与重要性完全和语境相反，排除；\nC. 马马虎虎的/一般的：与后文盛赞绿色发展和奥运贡献的积极语境矛盾，排除；\nD. 非常重要的：结合上下文“十年战略转变”和“为世界树立榜样”的语境，表示重大且意义深远，为正确答案。",
+    "cheatTip": "词义猜测看上下文例子，后文说“绿色发展、全球榜样”，自然说明转变“很重要”。"
+  },
+  {
+    "id": "eng_2023_q09",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】妈妈对自然风景和绿色环境有什么感受？正确选项 A 的大白话意思是：妈妈非常热爱自然风景和绿色环境。\n【原文定位】定位到第二段第 1 句：“My mom especially cherishes natural scenery and green environment, because she comes from a small, poor village where people's livelihoods depended on mining.”（我妈妈尤其珍惜自然风景和绿色环境，因为她来自一个过去靠采矿谋生的小穷村子。）原文的 especially cherishes（尤其珍惜/爱护）与选项 A 中的 loves（热爱）实现同义替换。\n【选项排雷与依据】\nA. 妈妈喜爱自然风景和绿色环境：由原文“especially cherishes”直接同义改写而来，为正确答案；\nB. 妈妈不喜欢自然风景和绿色环境：与原文完全正反颠倒，排除；\nC. 妈妈对自然风景和绿色环境漠不关心：属于无中生有/正反颠倒，原文说“尤其珍惜”而不是冷漠（indifferent），排除；\nD. 妈妈认为过去和现在没有区别：与第二、三段讲过去煤炭污染严重、如今绿水青山形成鲜明对比的内容完全相反，排除。",
+    "cheatTip": "cherish 表示“珍惜、珍爱”，直接对应选项中的 love，态度类细节题先找情感动词。"
+  },
+  {
+    "id": "eng_2023_q10",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章，以下哪一项陈述是正确的？正确选项 C 的大白话意思是：作者一家在这个暑假（假期）去一个公园里露营了。\n【原文定位】定位到第一段第 1 句：“...these were what our family enjoyed when camping in a park near our community in this holiday.”（……这些都是我们一家在这个假期去社区附近公园露营时欣赏到的美景。）选项 C 对应了原文一家人在今年假期到公园露营的事实（注：原文写的是 in this holiday，选项具体化为 during this summer holiday，其余三项均与原文明显矛盾，故 C 为唯一正确项）。\n【选项排雷与依据】\nA. 妈妈来自一个小城市：属于偷换概念，第二段原文是“a small, poor village（小穷村）”，不是小城市，排除；\nB. 中国的发展战略没有太大改变：属于正反颠倒，第四段明确说发展战略发生了重大转变（momentous shift），排除；\nC. 作者一家这个假期在公园里露营：与第一段核心事实一致，为正确答案；\nD. 妈妈年轻时家乡空气没有被污染：属于正反颠倒，第二段说“the air there was so polluted（空气污染非常严重）”，排除。",
+    "cheatTip": "细节正误题最怕“反义词替换”和“城乡偷换”，先把明显与原文唱反调的排除掉。"
+  },
+  {
+    "id": "eng_2023_q11",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】幸运俱乐部（Lucky Club）是什么时候开业的？正确选项 C 的大白话意思是：在 2019 年 6 月。\n【原文定位】定位到第二段第 1、2 句：“The League for People with Disabilities was founded in June. 2016. The club opened exactly three years later...” （残疾人联合会成立于 2016 年 6 月。这家俱乐部恰好在三年后开业……）用 2016 年 6 月加上 exactly three years later（整整三年后），算出来就是 2019 年 6 月（In June, 2019）。\n【选项排雷与依据】\nA. 2016 年 6 月：属于张冠李戴，这是残疾人联合会成立的时间，不是俱乐部开业的时间，排除；\nB. 2016 年 7 月：月份（July）和年份都错了，属于偷换信息，排除；\nC. 2019 年 6 月：由 2016 年 6 月加 3 年准确推算得出，为正确答案；\nD. 2019 年 7 月：月份出错，把 June（六月）混成了 July（七月），排除。",
+    "cheatTip": "遇到年份计算别慌，先分清“前一个机构成立”和“俱乐部开业”，June 是6月别看成7月。"
+  },
+  {
+    "id": "eng_2023_q12",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】残疾人去幸运俱乐部是因为什么？正确选项 B 的大白话意思是：他们在那里不会觉得自己被人评头论足（受歧视）。\n【原文定位】定位到第一段倒数第 2、3 句：“Lucky Club attracts all of them because it has the sense of safety. It has the feeling that no one is judging them.”（幸运俱乐部吸引他们所有人，因为它有安全感。它让人感觉没有人在评判/指点他们。）原文的 no one is judging them（没人在评判他们）同义替换为选项 B 的 they do not feel being judged there（他们不觉得在那里受人评判）。\n【选项排雷与依据】\nA. 有些人在俱乐部里恋爱失败了：属于偷换因果，第四段只客观提到有些感情会失败，但这绝不是他们去俱乐部的原因，排除；\nB. 他们在那里不觉得被人评判：与原文“no one is judging them”完美对应，为正确答案；\nC. 那里可以解决一些医疗问题：属于无中生有，全文没说俱乐部能看病治病，排除；\nD. 这个有吸引力的活动每月举办一次：属于张冠李戴，第三段说每月一次是俱乐部脱颖而出（stands out）的原因，不是第一段正面回答吸引残疾人前来的直接心理原因，排除。",
+    "cheatTip": "因果题优先找第一段里带 because 的句子，“no one is judging”直接对应“不被评判”。"
+  },
+  {
+    "id": "eng_2023_q13",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章，莎莉·斯泰姆（Sally Stem）去幸运俱乐部最重要的原因是什么？正确选项 C 的大白话意思是：她在那里能感受到爱与自由。\n【原文定位】定位到第四段人物直接引语：“Sally Stem, 63, says, Whatever you come looking for, you can find it here.\" ... \"We see a lot of relationships blossom. Some fail. Love is always in the air here at Lucky Club. Everybody feels free here.\"”（63 岁的莎莉说：“无论你来找什么，在这里都能找到。……我们看到很多感情开花结果，也有一些失败。在这里爱意始终弥漫在空气中，每个人在这儿都感到很自由。”）她总结的核心感受就是 Love（爱）和 free（自由），同义替换为选项 C 的 love and freedom。\n【选项排雷与依据】\nA. 她喜欢劲爆的俱乐部音乐：属于张冠李戴，强音乐是第一段背景描写，莎莉自己并未提及，排除；\nB. 她想在那里找到爱情：属于以偏概全/偷换概念，她强调的是整个地方充满爱意且人人自由，并不仅指她自己去相亲找对象，排除；\nC. 她在那里感到爱与自由：直接提炼自她原话的最后两句“Love is always in the air”和“Everybody feels free here”，为正确答案；\nD. 她想应对精神残疾：属于无中生有/偷换概念，第四段明确说她是 1994 年被车撞导致瘫痪（paralyzed）坐轮椅，属于肢体残疾而非精神残疾，排除。",
+    "cheatTip": "问具体人物的原因就只看该人名所在的段落，重点抓人物引号里的总结句。"
+  },
+  {
+    "id": "eng_2023_q14",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】坐轮椅的俱乐部参与者占多大比例？正确选项 B 的大白话意思是：25%。\n【原文定位】定位到最后一段最后一句：“About 1 in 4 uses a wheelchair.”（大约四分之一的人使用轮椅。）原文的 1 in 4 表示“4 个人里有 1 个”，即四分之一（1/4），换算成百分比就是 25%。\n【选项排雷与依据】\nA. 15%：原文提到的另一个比例是“1 in 6（六分之一，约 16.7%）is unable to speak”，均非 15%，属于偷换数字，排除；\nB. 25%：由原文“1 in 4”（四分之一）精准换算得到，为正确答案；\nC. 30%：属于无中生有，排除；\nD. 40%：属于无中生有，排除。",
+    "cheatTip": "英文里“1 in 4”就是四分之一（25%），遇到比例题别忘了做个小学除法换算。"
+  },
+  {
+    "id": "eng_2023_q15",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章，以下哪一项陈述是不正确的？（注意题干问的是 NOT true，要选错误的一项！）\n【原文定位】定位到第三段第 3 句：“Lucky Club. stands out because it is held once a month and draws many people.”（幸运俱乐部之所以突出，是因为它每月举办一次并吸引很多人。）原文明确写的是 once a month（每月一次），而选项 A 改成了 every weekend（每个周末）。\n【选项排雷与依据】\nA. 残疾人每个周末都可以去这个俱乐部：属于偷换时间频率，把原文“每月一次（once a month）”偷换成“每周末（every weekend）”，符合题意要求选错误项，为正确答案；\nB. 有些人在俱乐部里没能成功发展一段恋情：对应第四段“Some fail”，表述正确，排除；\nC. 成年残疾人可以在俱乐部获得社交机会：对应第三段“Adults with disabilities, like Mike, yearn for more opportunities to socialize”，表述正确，排除；\nD. 这家夜总会是由残疾人联合会改造而成的：对应第一段第 2 句“The League for People with Disabilities is transformed into a shining nightclub”，表述正确，排除。",
+    "cheatTip": "时间频率词最爱出题，“once a month”每月一次 vs“every weekend”每周末，一眼就能抓出假选项。"
+  },
+  {
+    "id": "eng_2023_q16",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】科幻小说是什么时候开始流行起来的？正确选项 A 的大白话意思是：在 2000 年之后。\n【原文定位】定位到第一段第 1、2 句：“Science fiction has suddenly become popular since the 21st century. Before the year 2000, Chinese science fiction was known to only a small number of people in China.”（自 21 世纪以来，科幻小说突然变得流行起来。在 2000 年之前，中国科幻小说只有国内少数人知道。）21 世纪是从 2000 年之后开始的，所以 since the 21st century 同义替换为选项 A 的 After the year 2000。\n【选项排雷与依据】\nA. 2000 年之后：准确对应原文“since the 21st century”和前文“2000 年前极少人知道”的对比，为正确答案；\nB. 2014 年之后：属于张冠李戴，2014 年是《三体》英文版出版并大获成功的年份，不是科幻小说开始流行的起点，排除；\nC. 2000 年之前（注：原卷选项拼写笔误写成了 Bore，实际应为 Before）：属于正反颠倒，2000 年前根本不流行，排除；\nD. 2014 年之前：时间范围与原文“自 21 世纪起”不符，排除。",
+    "cheatTip": "记住世纪换算常识：the 21st century（21世纪）就是2000年之后，立刻锁定对应年份。"
+  },
+  {
+    "id": "eng_2023_q17",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】以下哪一项陈述是正确的？正确选项 D 的大白话意思是：刘宇昆翻译的《三体》是第一部（被译成）英文的中国当代科幻小说。\n【原文定位】定位到第一段倒数第 2、3 句：“However, his and the genre's defining moment was Liu Cixin's novel called The Three-Body Problem, a mind-boggling hard science fiction. When Ken Liu translated The Three-Body Problem, it became the first contemporary Chinese science fiction novel in English.”（然而，他和这一题材的决定性时刻是刘慈欣的小说《三体》，这是一部令人震撼的硬科幻小说。当刘宇昆翻译了《三体》后，它成为了第一部英文版的中国当代科幻小说。）原文与选项 D 几乎逐字对应。\n【选项排雷与依据】\nA. 《三体》是第一部中国科幻小说：属于以偏概全/偷换概念，漏掉了“当代”和“英文版（in English）”两个关键限定词，排除；\nB. 《三体》是刘宇昆写的硬科幻小说：属于张冠李戴，作者是刘慈欣（Liu Cixin），刘宇昆（Ken Liu）是译者，排除；\nC. 《三体》是刘慈欣写的软科幻小说：属于正反颠倒/偷换概念，原文明确说是 hard science fiction（硬科幻），而不是 soft（软科幻），排除；\nD. 刘宇昆翻译的《三体》是首部英文版中国当代科幻小说：与原文“the first contemporary Chinese science fiction novel in English”完全一致，为正确答案。",
+    "cheatTip": "抓“第一”和“作者/译者”身份时，必须带齐“当代”“英文版”所有限定词才算数。"
+  },
+  {
+    "id": "eng_2023_q18",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】刘宇昆的译本有什么特点？正确选项 C 的大白话意思是：书中有很多脚注（注释）。\n【原文定位】定位到第二段第 3 句：“In the stories Ken Liu translated, multiple footnotes are used to describe details Western readers may not understand, and they explain why a word or sentence is written in a certain way.”（在刘宇昆翻译的故事里，使用了大量脚注来描述西方读者可能看不懂的细节，并解释为什么某个词或句子会那样写。）选项 C 的 There are multiple footnotes 与原文 multiple footnotes are used 完全同义对应。\n【选项排雷与依据】\nA. 引用的典故很特别：属于张冠李戴，第二段第 2 句说的是中国科幻小说本身的含义和典故很独特（unique），并非他翻译方式的特征，排除；\nB. 它是一部令人惊叹的作品：属于张冠李戴，mind-boggling 是用来形容刘慈欣原著《三体》的，不是专门说译本特点，排除；\nC. 有许多脚注：直接对应原文“multiple footnotes are used”，为正确答案；\nD. 它是一种全新且独特的体裁：属于无中生有/偷换概念，原文说它原本是个亚流派（sub-genre），并没有说译本创造了新体裁，排除。",
+    "cheatTip": "看清题目问“译本特点”还是“原著特点”，回原文找“Ken Liu translated”后面紧跟的名词。"
+  },
+  {
+    "id": "eng_2023_q19",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】为什么在 2000 年之前西方人对中国科幻小说知之甚少？正确选项 B 的大白话意思是：因为当时很少有作品被翻译成英文。\n【原文定位】定位到第一段第 2、3 句：“Before the year 2000, Chinese science fiction was known to only a small number of people in China. Few works were translated. and the Western world had little taste for it.”（在 2000 年之前，中国科幻小说在国内只有少数人知道。很少有作品被翻译，西方世界对它也没什么兴趣。）原文“Few works were translated”与选项 B 直接对应，解释了西方人不了解的原因。\n【选项排雷与依据】\nA. 因为西方读者不喜欢科幻小说：属于以偏概全/偷换概念，原文是西方人对“它（it，指中国科幻小说）”没兴趣，并非讨厌所有科幻小说，排除；\nB. 因为当时很少有作品被翻译成英文：与原文“Few works were translated”完全匹配，为正确答案；\nC. 因为当时《三体》还没有出版：属于无中生有，原文并未把《三体》未出版归结为 2000 年前西方不了解中国科幻的原因，排除；\nD. 因为东西方文化之间存在差异：属于无中生有/因果错位，最后一段提到文化差异是读者读完《三体》后发现的，不是 2000 年前不被知晓的原因，排除。",
+    "cheatTip": "代词 it 只指代前文的“中国科幻”，不要偷换成“所有科幻”；原因直接找邻近同段句。"
+  },
+  {
+    "id": "eng_2023_q20",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章，以下哪一项不是《三体》在西方世界大获成功的原因？（注意题干问的是 NOT the reason，要选出不符合原文的一项！）\n【原文定位】定位到第三段第 1、2 句：“The use of traditional and cultural objects and places in Chinese science fiction makes the genre a cultural and historical analysis of China. This also gives translated works a foreign and distinct feel.”（中国科幻小说中对传统文化物品和地点的运用，使其成为对中国的文化与历史剖析。这也让翻译作品带上了一种陌生而独特的感觉。）同时第二段提到“describe details Western readers may not understand”（解释西方读者可能看不懂的细节）。可见西方读者对中国文化并不熟悉，反而觉得陌生新奇。\n【选项排雷与依据】\nA. 中国的地点特色带给西方人独特感受：对应原文 places 和 distinct feel，是成功原因之一，排除；\nB. 中国文化带给西方人独特感受：对应原文 cultural 和 distinct feel，是成功原因之一，排除；\nC. 中国历史带给西方人独特感受：对应原文 historical analysis 和 distinct feel，是成功原因之一，排除；\nD. 西方读者非常熟悉中国文化：与原文“foreign feel（陌生感）”“Western readers may not understand（可能不懂）”正反颠倒，绝非成功原因，为正确答案。",
+    "cheatTip": "原文说的是“foreign feel（陌生感）”和“看不懂需要脚注”，选项说“非常熟悉”直接正反颠倒。"
+  }
+]

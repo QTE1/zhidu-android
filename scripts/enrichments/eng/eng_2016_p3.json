@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2016_q41",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】Just when an event takes place, newspapers are on the streets to give the details. 一旦（正当）某件事情发生时，报纸就会立刻走上街头报道详情。\n【白话点拨】这道题考的是时间状语连词与语境速度感的匹配。整篇文章开篇都在强调新闻“快”（下文也说 as quickly as possible）。takes place（发生）是一个瞬间动作，选 Just when 表示“正当……的时候/就在……那一刻”，最能体现新闻一发生报纸就立刻跟进的紧迫感。\n【选项逐个排雷】A. Just when（正当……时），可接瞬间动词 takes place，完美贴合新闻的即时性，正确；B. While（当……期间），通常要搭配持续性的动作或状态，不能很好地配瞬间动词“发生”，排除；C. Soon after（在……之后不久），语气比“正当那时”慢了一拍，不如 Just when 突出抢新闻的快，排除；D. Before（在……之前），事情还没发生报纸就先上街报道了，完全违背常识和逻辑，排除。",
+    "cheatTip": "新闻讲求时效，动作发生那一刻选 Just when，瞬间动词不搭 while。"
+  },
+  {
+    "id": "eng_2016_q42",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Just when an event takes place, newspapers are on the streets to give the details. 正当某件事发生时，报纸就会走上街头来发布详情。\n【白话点拨】这道题考的是非谓语动词作目的状语的用法。句子主干已经是完整的“newspapers are on the streets（报纸在街头）”，后面再接动词表示“去干嘛（为了给出细节）”，英语里表示“为了做某事”，最标准的就是用不定式 to do。注意下一句也出现了完全一样的句型：“reports are on the spot to gather the news（在现场去采新闻）”，可以照抄结构。\n【选项逐个排雷】A. to give（不定式，为了给出），表目的，而且是主动发出“发布详情”这个动作，完全正确；B. giving（现在分词），通常表伴随状态，不如不定式明确表达“上街的目的”，排除；C. given（过去分词），表示被动“被给出”，这里主语是报纸，是主动去给出详情，排除；D. being given（正在被给出），既表被动又表进行，逻辑完全不对，排除。",
+    "cheatTip": "be + 地点 + to do 表目的，前面上街干啥用不定式 to give。"
+  },
+  {
+    "id": "eng_2016_q43",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Wherever anything happens in the world, reports are on the spot to gather the news. 无论世界上哪里发生大事，记者（原卷写作 reports）都会在现场采集新闻。\n【白话点拨】这道题考的是动词词义辨析与固定搭配。既然人在事发现场（on the spot），第一步工作肯定是先把新闻消息“收集、采集”起来，英语里“采写/收集新闻”的固定搭配就是 gather the news。\n【选项逐个排雷】A. gather（收集、采集），gather the news 意为“采集新闻”，符合现场记者的首要任务，正确；B. spread（传播、扩散），通常指消息传开，去现场第一件事是采新闻而不是当场扩散，排除；C. carry（携带、搬运，也可指刊载），刊载新闻主语通常是报纸杂志，不用于现场采集，排除；D. bring（带来），和“在现场（on the spot）”动作方向不符，排除。",
+    "cheatTip": "记者去现场是为了采集新闻，gather the news 是固定高频搭配。"
+  },
+  {
+    "id": "eng_2016_q44",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Newspapers have one basic purpose to get the news as quickly as possible from its source, from those who make it to those who want to know it. 报纸有一个基本目的，就是尽可能快地把新闻从源头、从制造新闻的人那里传到想知道新闻的人手中。\n【白话点拨】这道题考的是名词词义辨析。空格后面紧跟着“to get the news as quickly as possible（尽可能快地获取新闻）”，这明显是在说明办报纸的“目的、宗旨”，所以填 purpose。\n【选项逐个排雷】A. reason（原因、理由），常与 for 或 why 连用，说明“为什么发生”，不接不定式表目的，排除；B. cause（起因、原因），通常指引发坏事或结果的根源，不合句意，排除；C. problem（问题、难题），句意不是说报纸遇到了难题，排除；D. purpose（目的、意图），one basic purpose to do sth. 表示“做某事的一个基本目的”，语义和搭配都满分，正确。",
+    "cheatTip": "后接不定式说明宗旨目的，one basic purpose to do 最地道。"
+  },
+  {
+    "id": "eng_2016_q45",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】Newspapers have one basic purpose to get the news as quickly as possible from its source, from those who make it to those who want to know it. 报纸有一个基本目的，就是尽可能快地把新闻从源头、从制造新闻的人那里传到想知道新闻的人手中。\n【白话点拨】这道题考的是上下文对比逻辑。前面说“from those who make it（从制造新闻的人那里）”，后面说“to those who want to ... it（到想要……新闻的人那里）”。这里的 it 指的是前面提到的 the news（新闻）。大众读者看报纸，当然是“想要知道（know）”新闻，与前面的“制造（make）”形成完整的“生产—接收”链条。\n【选项逐个排雷】A. make（制造），前面已经有了 make it，再送到想制造新闻的人手里逻辑不通，排除；B. publish（出版、发表），普通读者不是为了发表新闻，那是报社的事，排除；C. know（知道、了解），读者买报纸就是想知道最新消息，完全符合常识与语境，正确；D. write（写），写新闻是记者的事，不是普通受众的目的，排除。",
+    "cheatTip": "新闻从制造者流向想知道的人，make 对应 know 形成语义闭环。"
+  },
+  {
+    "id": "eng_2016_q46",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Radio, telegraph, television, and other inventions brought competition for newspapers. 广播、电报、电视以及其他发明给报纸带来了竞争。\n【白话点拨】这道题考的是不定代词的语法区别。空格后面跟着复数名词 inventions（发明），表示“其他的发明”，泛指除了前面列举的那三种之外的其余发明，必须用 other + 复数名词。\n【选项逐个排雷】A. another（另一个），后面只能加单数可数名词，而这里是复数 inventions，语法直接出错，排除；B. other（其他的），可以直接修饰复数名词 inventions，表示“其他发明”，完全正确；C. one another（互相），是代词短语，不能放在名词前面作定语修饰名词，排除；D. the other（两者中的另一个；其余的全部），加复数时表示特定范围里剩下的全部，这里前面只是随手举了几个例子，并非穷尽所有发明，不能用特指，排除。",
+    "cheatTip": "other 加复数名词表泛指其他，another 只接单数别用混。"
+  },
+  {
+    "id": "eng_2016_q47",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】However, this competition merely spurred the newspapers on. 然而，这种竞争仅仅是鞭策了报纸继续前进。\n【白话点拨】这道题考的是上下句之间的逻辑关系。上一句讲广播、电视、杂志等新媒体给报纸带来了竞争（按一般人理解，竞争会让报纸日子难过甚至衰退）；但这一句说这种竞争“仅仅激励了报纸前进（spurred the newspapers on）”，意思发生了一百八十度大转弯，而且空格后面紧跟了一个逗号，必须选表示转折的副词 However。\n【选项逐个排雷】A. However（然而），表转折且后面通常加逗号隔开，符合前后逻辑反转，正确；B. And（并且），表顺承并列，且通常不直接放在句首加逗号单独用，逻辑也不对，排除；C. Therefore（因此），表因果，这里显然不是顺理成章的结果，而是转折，排除；D. So（所以），同样表因果且不接逗号，逻辑错误，排除。",
+    "cheatTip": "前说竞争来袭后说反而促进，句意大反转且带逗号，果断选 However。"
+  },
+  {
+    "id": "eng_2016_q48",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】They quickly made use of the newer and faster means of communication to improve the speed and thus the efficiency of their own operations. 他们迅速利用更新、更快的传播手段来提高自身运作的速度，从而提高效率。\n【白话点拨】这道题考的是上下文同义复现。注意看句中的线索词：newer and faster（更新且更快），利用“更快”的工具，直接提高的当然是“速度（speed）”，速度上去了，进而（thus）效率也就提高了，因果严丝合缝。\n【选项逐个排雷】A. value（价值），利用更快的通信手段主要直接提升的不是价值而是速度，排除；B. ratio（比率、比例），和“更快”完全不搭边，排除；C. rate（比率、速率），虽然也有速度的意思，但多指变化率、利率、收费标准，搭配运作的“快慢”用 speed 更自然直接，排除；D. speed（速度），直接呼应前面的 faster，improve the speed 意为“提高速度”，完全正确。",
+    "cheatTip": "前面提到更快传播手段，后面紧扣提高速度 speed 与效率顺理成章。"
+  },
+  {
+    "id": "eng_2016_q49",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Today more newspapers are printed and read than ever before. 如今印刷和被阅读的报纸比以往任何时候都多。\n【白话点拨】这道题考的是动词词义辨析与生活常识。空格和后面的 read（被阅读）是并列关系，都是被动语态（are ... and read）。一张报纸要想被读者阅读，前面必须先经过“印刷（printed）”这道工序，所以选 printed 最贴合报纸的产出流程。\n【选项逐个排雷】A. spread（传播），通常用来搭配消息、疾病、观点等抽象名词，很少说“报纸被传播”，排除；B. passed（传递、通过），报纸不是靠人手传递来算量的，不符合媒体行业语境，排除；C. printed（印刷），more newspapers are printed and read 意为“印得更多、读得也更多”，最地道，正确；D. completed（完成），报纸不能说“被完成”，搭配不当，排除。",
+    "cheatTip": "报纸先印刷 printed 再被阅读 read，按生活常识选并列被动。"
+  },
+  {
+    "id": "eng_2016_q50",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Besides keeping readers informed of the latest news, today's newspapers educate and influence readers about politics and other important and serious matters. 除了让读者随时了解最新消息外，如今的报纸还在政治以及其他重要严肃的事务上教育并影响读者。\n【白话点拨】这道题考的是高频固定搭配和非谓语动词作宾补。句型是 keep + 宾语（readers）+ 宾语补足语。动词 inform 意思是“通知、告知”，读者（readers）是被新闻“告知”的一方，两者之间是被动关系，所以要用过去分词 informed，构成固定搭配 keep sb. informed of sth.（使某人随时了解某事）。\n【选项逐个排雷】A. inform（动词原形），keep 后面不能直接跟动词原形作宾补，且主动语态逻辑也不对，排除；B. be informed（动词原形被动式），keep 后面同样不直接接 be 动词原形，排除；C. to be informed（不定式被动），keep 后面没有 keep sb. to do 这种用法，排除；D. informed（过去分词），构成固定短语 keep readers informed of，表示让读者一直处于“被告知、知情”的状态，正确。",
+    "cheatTip": "固定搭配 keep sb. informed of，让读者被告知，分词用被动。"
+  },
+  {
+    "id": "eng_2016_q51",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】Besides keeping readers informed of the latest news, today's newspapers educate and influence readers about politics and other important and serious matters. 除了让读者随时了解最新消息外，如今的报纸还在政治以及其他重要严肃的事务上教育并影响读者。\n【白话点拨】这道题考的是语境词义辨析。抓紧句尾的关键词“politics and other important and serious matters（政治以及其他重要且严肃的事务）”，既然谈的是严肃大事，还和后面的“influence（影响）”并列，那报纸起到的作用就是“教育、引导（educate）”读者，让读者懂道理、有判断。\n【选项逐个排雷】A. entertain（娱乐、使快乐），和后面的“政治、重要严肃事务”画风完全不搭，排除；B. encourage（鼓励），一般说鼓励某人做某事（encourage sb. to do），很少直接搭配“在严肃事务上鼓励”，排除；C. educate（教育、教导），educate and influence readers（教育并影响读者），贴合严肃话题语境，正确；D. edit（编辑），编辑的对象是稿件、文章，而不是编辑“读者”，排除。",
+    "cheatTip": "看到政治和严肃话题，报纸作用是教育引导 educate 而非娱乐。"
+  },
+  {
+    "id": "eng_2016_q52",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Newspapers influence readers' economic choices through advertising. 报纸通过广告来影响读者的经济（消费）选择。\n【白话点拨】这道题考的是介词的用法与搭配。句子主干是“报纸影响读者的经济选择”，后面的 advertising（广告）是实现这种影响的“方式或手段”。在英语里，表示“通过某种方式、凭借某种媒介/途径”，最常用的介词就是 through。\n【选项逐个排雷】A. on（在……上；关于），不能用来表示“通过……途径”，排除；B. through（通过、借助），through advertising 意为“通过广告”，完美表达方式途径，正确；C. with（用、和……一起），多用来指具体的工具（如 with a pen）或伴随状态，抽象媒介“通过广告”习惯用 through 或 by，不用 with，排除；D. of（……的），表示所属关系，放进句子里意思完全不通，排除。",
+    "cheatTip": "通过某种途径手段去影响，介词固定用 through 最准确。"
+  },
+  {
+    "id": "eng_2016_q53",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】Most newspapers depend on advertising for their very existence. 大多数报纸正是靠广告才得以生存。\n【白话点拨】这道题考的是上下文因果语境。不要孤立看这一句，往后读一句就能秒懂：下一句说“报纸的售价甚至连一小部分生产成本都盖不住，主要收入来源是商业广告”。既然卖报纸本身赔钱，全靠广告赚钱养活自己，那就说明广告决定了报纸的“生死存亡”，所以选 existence（存在、生存）。注意句中的 very 在这里是形容词，加强语气，表示“正是、甚至（连生存本身都靠广告）”。\n【选项逐个排雷】A. forms（形式、表格），报纸形式不靠广告决定，不合后文讲钱的语境，排除；B. existence（存在、生存），depend on advertising for their very existence 表示“靠广告维持生存”，与后文成本收入完美呼应，正确；C. contents（内容），报纸内容是新闻，不是广告，排除；D. purpose（目的），报纸的基本目的前文已说过是传播新闻，不是为了做广告而存在，排除。",
+    "cheatTip": "后文说售价不够成本全靠广告，所以广告关乎报纸生存 existence。"
+  },
+  {
+    "id": "eng_2016_q54",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Newspapers are sold at a price that fails to cover even a small fraction of the cost of production. 报纸的售价甚至连生产成本的一小部分都无法抵消。\n【白话点拨】这道题考的是动词短语搭配与商业常识。前面刚说报纸生存全靠广告，这一句马上解释原因：因为卖报纸的价格太低了，根本赚不回印刷成本。英语里 cover the cost 意思是“够本、抵消成本”，而这里说连一小部分成本（a small fraction of the cost）都“未能”够上，所以用否定含义的 fails to cover（未能覆盖/抵消）。\n【选项逐个排雷】A. tries to cover（试图抵消），只说“试图”，体现不出报纸售价远低于成本的客观亏本事实，排除；B. manages to cover（设法成功抵消），和文意完全相反，如果能抵消成本就不用全靠广告活命了，排除；C. fails to cover（未能抵消、不够支付），准确表达“售价连零头成本都cover不住”，符合语境，正确；D. succeeds in（在……方面成功），后面必须接动名词（doing），不能直接接名词短语，语法结构也不对，排除。",
+    "cheatTip": "连一小部分成本都盖不住，用 fail to cover 表未能抵消。"
+  },
+  {
+    "id": "eng_2016_q55",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】The main source of income for most newspapers is commercial advertising. 对大多数报纸而言，主要的收入来源是商业广告。\n【白话点拨】这道题考的是高频固定搭配和近义名词辨析。“收入来源”在英语中几乎是固定词组 source of income，就像“信息来源”是 source of information（下文第 60 题前面也出现了 a source of information，简直是原卷自己送分）。\n【选项逐个排雷】A. source（来源、源头），构成固定搭配 source of income（收入来源），正确；B. origin（起源、由来、出身），多指历史起源、血统出身（如 the origin of life 生命的起源），不与“收入”搭配，排除；C. course（课程、过程、航线），意思完全不符，排除；D. finance（财政、金融、资金），不能说“收入的财政”，搭配逻辑混乱，排除。",
+    "cheatTip": "固定搭配 source of income 指收入来源，origin 指起源别混。"
+  },
+  {
+    "id": "eng_2016_q56",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】The success in selling advertising depends on a newspaper's value to advertisers. 广告销售能否成功，取决于这份报纸对广告商的价值。\n【白话点拨】这道题考的是名词词义与介词搭配。“……取决于对广告商的价值”，主语应该说在卖广告这件事上能不能“做成功（success）”。注意介词搭配：success in (doing) sth. 表示“在某件事上取得成功”。\n【选项逐个排雷】A. way（方式、方法），通常搭配 the way to do 或 the way of doing，不怎么说 the way in selling，且语义不如“成功取决于价值”顺畅，排除；B. means（方法、手段），同样不与 in selling 搭配表“售卖的成功”，排除；C. chance（机会），多搭配 chance of doing 或 chance to do，不搭介词 in，排除；D. success（成功），the success in selling advertising 意为“销售广告的成功”，介词和句意都契合，正确。",
+    "cheatTip": "干某事的成功用 success in doing，语义搭配和介词双保险。"
+  },
+  {
+    "id": "eng_2016_q57",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】This is measured in terms of circulation. 这种价值是通过发行量来衡量的。\n【白话点拨】这道题考的是动词时态、语态以及固定短语。主语 This 指代上一句说的“报纸对广告商的价值（value）”。价值自己不能去拿尺子量别人，而是“被衡量”，所以必须用被动语态（be + 过去分词）。另外，整篇文章都在客观介绍报纸行业的普遍现状，通篇用的都是一般现在时，所以选一般现在时的被动语态 is measured。固定短语 be measured in terms of 表示“用……来衡量”。\n【选项逐个排雷】A. measures（主动一般现在时），“价值去衡量”主动被动搞反了，排除；B. measured（主动一般过去时），既没有被动结构，时态也不对，排除；C. is measured（一般现在时被动语态），既体现了“被衡量”，又符合全文一般现在时，正确；D. was measured（一般过去时被动语态），文章不是在讲过去的某段历史，用过去时不对，排除。",
+    "cheatTip": "价值是被发行量衡量的，客观事实用一般现在时被动 is measured。"
+  },
+  {
+    "id": "eng_2016_q58",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Circulation depends much on the work of the circulation department and on the services or entertainment offered in a newspaper's pages. 发行量在很大程度上取决于发行部门的工作，以及报纸版面上提供的服务或娱乐内容。\n【白话点拨】这道题考的是副词与动词的程度搭配。前面有 depend on（依靠、取决于），后面紧接着下一句又用“But for the most part, circulation depends on...（但在很大程度上/最主要还是取决于……）”来做对比递进。这说明本句也是在说“很大程度上取决于”，用副词 much 修饰动词 depends，depend much on 表示“很大程度上依赖”。\n【选项逐个排雷】A. somewhat（稍微、有点儿），程度太轻，与发行部门对发行量的重要作用不符，排除；B. little（几乎不、很少），带有否定意味，说“发行量几乎不靠发行部门”，显然不合逻辑，排除；C. much（很大程度上、非常），depend much on 是地道搭配，表示“很大程度上取决于”，正确；D. something（某事、某物），是名词性代词，不能直接用来修饰动词 depends 的程度，排除。",
+    "cheatTip": "depend much on 表很大程度上依赖，记住程度副词 much。"
+  },
+  {
+    "id": "eng_2016_q59",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Circulation depends much on the work of the circulation department and on the services or entertainment offered in a newspaper's pages. 发行量在很大程度上取决于发行部门的工作，以及报纸版面上提供的服务或娱乐内容。\n【白话点拨】这道题考的是非谓语动词作后置定语。句子的主干和介词结构已经齐全，空格后面要修饰前面的名词短语 the services or entertainment（服务或娱乐内容）。这些服务和娱乐不是自己去提供别人，而是“在报纸版面上被提供给读者的”，名词与 offer（提供）之间是被动关系，所以直接用过去分词 offered 作后置定语。\n【选项逐个排雷】A. offering（现在分词），表示主动“正在提供”，服务和娱乐是被提供的，不能主动去提供，排除；B. offered（过去分词），表示被动“被提供的”，作后置定语修饰前面的名词，简洁准确，正确；C. which offered（定语从句主动式），如果要用定语从句，也应该是被动语态 which are offered，这里少了 be 动词变成主动了，错，排除；D. to be offered（不定式被动），表示“将要被提供的（还没提供）”，而报纸说的是日常版面上已经提供的内容，排除。",
+    "cheatTip": "服务娱乐是被版面提供的，名词后表被动直接选过去分词 offered。"
+  },
+  {
+    "id": "eng_2016_q60",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】But for the most part, circulation depends on a newspaper's value to readers as a source of information about the community, city, country, state, nation, and world---and even outer space. 但在很大程度上，发行量取决于报纸作为信息来源对读者的价值——它能提供关于社区、城市、县/乡、州、国家、世界乃至外太空的信息。\n【白话点拨】这道题考的是名词与介词的固定搭配。前面的名词是 information（信息），后面列举了一大堆地方（社区、城市、国家、世界、太空），意思都是“关于这些地方的信息”。表示“关于……的信息”，英语最固定的搭配就是 information about sth.。\n【选项逐个排雷】A. by（被、通过），不能说“被世界的信息”，意思不通，排除；B. with（带有、和），information 不与 with 搭配表示“关于……的信息”，排除；C. at（在某处），这里说的是报纸报道“有关”世界和太空的内容，不是人在太空里，排除；D. about（关于），information about ... 意为“关于……的信息”，最自然地道，正确。",
+    "cheatTip": "关于某方面的信息，名词 information 后固定搭配介词 about。"
+  },
+  {
+    "id": "eng_2016_q61",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】很多 80 后夫妻不能去看电影、逛街或参加聚会，是因为 ______。正确选项 A 的意思：他们必须照顾自己的孩子。\n【原文定位】定位第一段第一句：“Many post-80s couples are complaining that going to the movies, shopping or attending parties have become impossible since their kids were born.”（许多 80 后夫妻都在抱怨，自从他们的孩子出生后，去看电影、逛街或参加聚会就变得不可能了。）原文用“自从孩子出生后（since their kids were born）”，结合下一句说没有自己的周末、没时间拜访朋友，以及第二段提到的“照顾孩子（take care of the kids）”，同义替换成了选项 A 的“他们得照顾自己的孩子（they have to look after their kids）”。\n【选项排雷与依据】A. 符合第一段因果细节与第二段语境，正确；B. 原文第二段说的是请年迈父母帮忙带娃，而不是 80 后夫妻得去照顾父母，属于“颠倒关系/偷换概念”，排除；C. 原文第一段末尾说的是因为带娃甚至没机会在工作上晋升（not even a chance of promotion in their jobs），并没有说不能娱乐是因为工作太忙，属于“偷换概念”，排除；D. 文中压根没提没钱，属于典型的“无中生有”，排除。",
+    "cheatTip": "细节题直接找因果连词 since，定位生娃后没时间即锁定照顾孩子。"
+  },
+  {
+    "id": "eng_2016_q62",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】在第二段中，“a way out”的意思是 ______。正确选项 B 的意思：一个解决办法（出路）。\n【原文定位】定位第二段开头：“Asking help from their parents might be a way out, but problems are that...” （向他们的父母求助或许是一条出路/办法，但问题在于……），另外第三段开头紧接着说：“Then, here comes a solution: ...”（于是，这里有了一个解决办法：……）。从字面看 way out 是“出去的路”，在这里也就是解决带娃困境的“出路、解决办法”，刚好和下一段的 a solution 形成同义替换。\n【选项排雷与依据】A. out of date（过时的），和语境毫无关系，属于望文生义干扰项，排除；B. a solution（一个解决办法），与下文引出的 solution 呼应，意思完全贴合，正确；C. without question（毫无疑问），词性和词义均不匹配（原词前面有不定冠词 a，说明这里需要一个名词短语），排除；D. a complaint（一个抱怨），第一段用过 complaining（抱怨），但第二段讲的是解决抱怨的办法，不是抱怨本身，属于“偷换概念”，排除。",
+    "cheatTip": "猜词看转折与下文呼应，前说 way out 后说 solution 秒选。"
+  },
+  {
+    "id": "eng_2016_q63",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据最后一段，解决 80 后夫妻问题的办法是 ______。正确选项 A 的意思：有孩子的家庭组成一个小组。\n【原文定位】定位最后一段第一句：“Then, here comes a solution: families with kids can form a small group, and parents of each family can take turns to look after all the kids in this group on weekends.”（于是，这里有一个解决办法：有孩子的家庭可以组成一个小组，每个家庭的父母周末轮流照看这个小组里的所有孩子。）题干问 solution 是什么，原文冒号后面直接给出了原词“families with kids can form a small group”，几乎一字不差地对应选项 A。\n【选项排雷与依据】A. 原文直接重现，精准无误，正确；B. 向年迈的父母求助是第二段提到的旧办法，而且第二段已经指出这个办法行不通（父母身体不够强壮、孩子容易被宠坏），不是最后一段的新方案，属于“张冠李戴”，排除；C. 原文从未提到要他们辞去工作，属于“无中生有”，排除；D. 原文说的是父母轮流周末看娃，让其他父母能自由去办自己的事，而不是无论去哪都把娃带着，属于“无中生有”，排除。",
+    "cheatTip": "题干问最后一段解决方案，原词重现 solution 后面的整句话直接选。"
+  },
+  {
+    "id": "eng_2016_q64",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】“拼娃（baby-pooling）”的优势是什么？正确选项 D 的意思：以上全部都是。\n【原文定位】定位最后一段第二、三句：“Thus, other parents can have some quiet time and feel free to do something they've been planning for a long time. At the same time, the kids can make new friends and won't be hanging around their parents all day long.”（这样一来，其他父母就能拥有一些清静的时间，自由自在地去做他们计划已久的事。与此同时，孩子们可以交到新朋友，也不会整天缠着父母。）这句话一口气列出了三个好处，分别被原封不动地同义替换成了 A、B、C 三个选项。\n【选项排雷与依据】A. 父母能有更多自由时间，对应“have some quiet time and feel free to do something”，正确；B. 孩子能交新朋友，对应“the kids can make new friends”，原词重现，正确；C. 孩子不会整天粘着父母，对应“won't be hanging around their parents all day long”，原词重现，正确；D. 以上全对（All of the above），既然 A、B、C 三条在原文中一条不落地全出现了，单选任何一条都会“以偏概全”，必须选 D，正确。",
+    "cheatTip": "看到 All of the above 先逐项回原文核对，全对才闭眼选 D。"
+  },
+  {
+    "id": "eng_2016_q65",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】这篇文章主要讨论的是 ______。正确选项 B 的意思：80 后夫妻与“拼娃”互助带娃模式。\n【原文定位】通读全篇结构：第一段开头点出核心人物“Many post-80s couples”（许多 80 后夫妻）生娃后的困境；第二段讨论找老人带娃行不通；第三段引出解决核心概念“This is baby-pooling.”（这就是拼娃）。把文章第一段的“主人公”和最后一段落脚的“核心新事物”拼在一起，就是全文主旨——80 后夫妻和拼娃。\n【选项排雷与依据】A. 80 后夫妻和他们的朋友，朋友只在第一段提了一句没时间去拜访，属于“以偏概全”，排除；B. 精准概括了文章的讨论对象（80 后夫妻）和核心解决办法（拼娃 baby-pooling），正确；C. 80 后夫妻和他们的父母，这只是第二段作为反面过渡的局部内容，不是全文主题，属于“以偏概全”，排除；D. 孩子和他们的祖父母，同样只局限于第二段的一个小细节，连 80 后夫妻这个主角都丢了，排除。",
+    "cheatTip": "主旨题抓高频核心词与末段点题，全文主角就是 80后夫妻和拼娃。"
+  }
+]

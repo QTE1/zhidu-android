@@ -1,0 +1,202 @@
+/* These names are scoped to app chrome. Keep the call's paper, ink,
+   controls, canvas and animation independent of the glass palette. */
+:root {
+  --lg-base:#e8eefb;
+  --lg-pane:rgba(255,255,255,.3);
+  --lg-shine:rgba(255,255,255,.62);
+  --lg-edge:rgba(255,255,255,.72);
+  --lg-shadow:inset 1px 1px 0 rgba(255,255,255,.95),inset 0 0 16px rgba(255,255,255,.14),0 10px 28px rgba(10,20,60,.14);
+  --lg-text:#101e39; --lg-muted:#314463; --lg-blue:#113e92;
+  --lg-solid:#fbfcff; --lg-popup:rgba(246,249,255,.82); --lg-spot:#ffffff9e;
+  --lg-glint:#fff; --lg-dim:#bed4ff15; --lg-reflection:#ffffffad;
+  --lg-icon-fill:#ffffff61; --lg-lens:#ffffffc9;
+  --lg-ease:cubic-bezier(.34,1.8,.64,1);
+  --lg-blur:blur(14px) saturate(180%);
+}
+:root[data-theme=dark] {
+  --lg-base:#0a0f22;
+  --lg-pane:rgba(34,44,82,.3);
+  --lg-shine:rgba(178,207,255,.13);
+  --lg-edge:rgba(214,231,255,.16);
+  --lg-shadow:inset 1px 1px 0 #ebf5ff1a,inset 0 0 16px #bccbff0a,0 8px 24px #01061d40;
+  --lg-text:#f7faff; --lg-muted:#d7e2fa; --lg-blue:#d7ebff;
+  --lg-solid:#161f37; --lg-popup:rgba(15,23,47,.87); --lg-spot:#bfdbff20;
+  --lg-glint:#f3faff99; --lg-dim:#9fbfff02; --lg-reflection:#d9efff65;
+  --lg-icon-fill:#d9eaff24; --lg-lens:#123c7e9c;
+}
+:root[data-opaque] {
+  --lg-pane:var(--lg-solid); --lg-popup:var(--lg-solid); --lg-shine:transparent;
+  --lg-blur:none; --lg-shadow:inset 0 1px 0 var(--lg-edge),0 4px 16px #051e4512;
+}
+:root .ambient-glass-bg {
+  display:block;position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;
+  background:var(--lg-base);contain:strict;
+}
+.ambient-glass-bg i {
+  position:absolute;width:min(115vw,880px);height:min(71vh,780px);
+  background:radial-gradient(ellipse,var(--hue),transparent 70%);opacity:.49;
+  animation:glass-float 21s ease-in-out infinite alternate;
+}
+.ambient-glass-bg i:nth-child(1){--hue:#4f8cff;left:-48%;top:-25%;animation-delay:-5s}
+.ambient-glass-bg i:nth-child(2){--hue:#8b7bff;right:-46%;top:4%;animation-delay:-16s;animation-duration:28s}
+.ambient-glass-bg i:nth-child(3){--hue:#2fd3d9;left:-46%;bottom:-14%;animation-delay:-12s;animation-duration:31s}
+.ambient-glass-bg i:nth-child(4){--hue:#ffb27a;right:-48%;bottom:-18%;animation-delay:-7s;animation-duration:24s}
+@keyframes glass-float{from{transform:translate3d(-6%,-5%,0)}to{transform:translate3d(8%,10%,0)}}
+@media(min-width:800px){
+  .ambient-glass-bg i:nth-child(odd){left:calc(50% - 710px)}
+  .ambient-glass-bg i:nth-child(even){right:calc(50% - 710px)}
+}
+[data-theme=dark] .ambient-glass-bg i{opacity:.4}
+[data-theme=dark] .ambient-glass-bg i:nth-child(4){opacity:.24}
+[data-opaque] .ambient-glass-bg i,body:has(.voice-room) .ambient-glass-bg{display:none}
+/* Avoid an extra compositing layer below the call, even for text rendering. */
+body:has(.voice-room) #root{--lg-blur:none}
+
+/* Material only. All dimensions, gaps, hit rectangles and font sizes come
+   from the original layout. A painted rim never consumes layout space. */
+:root :is(.study-top,.study-routes>button,.home-wordpack-card,.study-composer,
+ .coach-chat.companion .chat-write,.study-results,.tool-menu,.study-drawer,.study-picker,
+ .glass-sheet,dialog.z-sheet,.coach-screen>header,.home-plan .phase-link,.backup-tip,
+ .daily-share-dialog,[data-testid=note-editor-modal],[data-testid=routine-overview-modal]) {
+  background:radial-gradient(circle at var(--mx,22%) var(--my,0%),var(--lg-shine),transparent 58%),var(--lg-pane)!important;
+  -webkit-backdrop-filter:var(--lg-blur);backdrop-filter:var(--lg-blur);
+  border-color:var(--lg-edge)!important;
+  box-shadow:var(--lg-shadow)!important;
+  color:var(--lg-text);
+}
+:root :is(.study-top,.study-composer,.coach-chat.companion .chat-write,.tool-menu,.study-drawer,
+ .study-picker,.study-results,.glass-sheet,dialog.z-sheet,.coach-screen>header,.daily-share-dialog,
+ [data-testid=note-editor-modal],[data-testid=routine-overview-modal]){
+  background-color:var(--lg-popup)!important;
+}
+:root :is(.study-top,.study-home.mobile-desk,.study-drawer,.study-picker,.study-results,
+ .tool-menu,dialog.z-sheet,.glass-sheet,.daily-share-dialog){
+  --text-primary:var(--lg-text);--text-secondary:var(--lg-muted);--text-muted:var(--lg-muted);
+  --quiet:var(--lg-muted);--ink:var(--lg-text);color:var(--lg-text)
+}
+:root .study-top{border-radius:0 0 22px 22px}
+:root .mobile-desk .z-shortcuts button{
+  background:linear-gradient(146deg,var(--lg-spot),transparent 80%),var(--lg-pane);
+  color:var(--lg-text);border-radius:999px;
+  box-shadow:inset 0 1px 1px var(--lg-glint),inset 0 -1px 1px var(--lg-edge),0 4px 9px #06173610;
+}
+:root .mobile-desk .home-plan :is(.daily-task-link,.home-subline),:root .mobile-desk .progress-summary{color:var(--lg-muted)}
+:root .mobile-desk .home-task{
+  position:relative;background:linear-gradient(152deg,#1974ee 0%,#0858cf 47%,#034eae 100%);color:white;
+  box-shadow:inset 0 2px 5px #ffffff59,inset 0 -3px 6px #0a43a82b,0 6px 18px #075cca43;
+}
+:root[data-theme=dark] .mobile-desk .home-task{background:linear-gradient(148deg,#106be8,#024bbc)}
+:root .mobile-desk :is(.home-wordpack-card,.phase-link){position:relative}
+:root body .mobile-desk.study-home .study-routes>button{
+  --lg-icon-center:22.5px;
+  border-radius:999px;border-color:transparent!important;isolation:isolate;
+  color:var(--lg-text);
+}
+/* The round seat is centered on the original 17px SVG without wrapping it. */
+:root body .mobile-desk.study-home .study-routes>button::before{
+  content:"";display:block;position:absolute;top:50%;left:var(--lg-icon-center);
+  transform:translate(-50%,-50%);width:33px;height:33px;border-radius:50%;
+  z-index:-1;pointer-events:none;
+  background:linear-gradient(155deg,var(--lg-spot),transparent 68%),var(--lg-icon-fill);
+  box-shadow:inset 0 1px 1px var(--lg-edge),inset 0 -1px 1px #21427112;
+}
+:root body .mobile-desk.study-home .study-routes>button>svg:first-child{
+  stroke-width:1.9;color:var(--lg-blue)
+}
+@media(max-width:360px){
+  :root body .mobile-desk.study-home .study-routes>button{--lg-icon-center:19.5px}
+  :root body .mobile-desk.study-home .study-routes>button::before{width:30px;height:30px}
+}
+:root :is(.study-top>.study-icon,.coach-screen>header>button,.study-composer>button:first-child,
+ .study-composer .composer-send:disabled,.companion .chat-write button.attach-toggle) {
+  border-radius:50%;background:linear-gradient(145deg,var(--lg-spot),transparent 65%),var(--lg-icon-fill);
+  color:var(--lg-text);box-shadow:inset 0 1px 1px var(--lg-glint),inset 0 -1px 1px #0a25661a,0 2px 8px #11204914
+}
+:root .study-top>.study-icon[aria-expanded=true],:root .study-composer .composer-send:enabled{
+  color:white;background:linear-gradient(135deg,#2089ff,#0754c9)
+}
+:root :is(.study-results,.tool-menu,.study-picker,.study-drawer,.glass-sheet,dialog.z-sheet) :is(.drawer-head,header){background:transparent}
+:root .coach-screen:is([data-page=options],[data-page=appearance],[data-page=backup],[data-page=models],[data-page=updates],[data-page=prep]){
+  background:radial-gradient(ellipse at 4% 0%,#4f8cff28,transparent 64%),
+    radial-gradient(ellipse at 100% 62%,#8b7bff24,transparent 65%),var(--lg-base);
+  --ink:var(--lg-text);--text-primary:var(--lg-text);--quiet:var(--lg-muted);--text-muted:var(--lg-muted)
+}
+:root .coach-screen>header{border-radius:0 0 22px 22px}
+:root .settings-detail .preferences .space-y-2\.5>.rounded-xl:not(:has(details)){
+  border-color:var(--lg-edge); background:var(--lg-pane);box-shadow:inset 0 1px 1px var(--lg-edge),0 5px 16px #07143c0a
+}
+:root .settings-hub .settings-choice{color:var(--lg-text)}
+:root .study-home :is(.study-grid,.study-details:not([inert])),
+:root main[data-view]:not([data-view=dashboard]),
+:root :is(.item-sheet,.analysis-box,[data-testid=formula-drawer]){background-color:var(--bg-app)}
+:root .study-composer :is(input,textarea)::placeholder,:root .companion .chat-write textarea::placeholder{color:var(--lg-muted);opacity:1}
+
+/* Specular highlights on opposite edges, fading away at the sides. */
+:root :is(.study-routes>button,.home-wordpack-card,.study-composer,.companion .chat-write,.home-task,.home-plan .phase-link,.study-top)::after {
+  content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;
+  padding:1.3px;z-index:1;
+  background:linear-gradient(135deg,var(--lg-glint),var(--lg-edge) 18%,var(--lg-dim) 46%,var(--lg-dim) 64%,var(--lg-reflection));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;
+}
+:root[data-low-gpu] .study-home :is(.study-routes>button,.home-wordpack-card,.phase-link){
+  -webkit-backdrop-filter:none;backdrop-filter:none
+}
+
+/* The fixed footer shields text scrolling beneath it. Paint the rail in
+   the existing 7px bottom padding, leaving all four targets in place. */
+:root .mobile-desk .study-bottom{background:none;isolation:isolate}
+.mobile-desk .study-bottom::before{
+  content:"";position:absolute;inset:-9px 0 0;z-index:-1;pointer-events:none;
+  background:linear-gradient(transparent,var(--lg-pane) 30%,var(--lg-pane));
+  -webkit-backdrop-filter:var(--lg-blur);backdrop-filter:var(--lg-blur);
+  -webkit-mask-image:linear-gradient(transparent,#000 15%);mask-image:linear-gradient(transparent,#000 15%);
+}
+:root .mobile-desk .study-chips{
+  isolation:isolate;position:relative;touch-action:pan-y;user-select:none;
+}
+.study-chips::after,.study-chips::before{
+  content:"";position:absolute;pointer-events:none;border-radius:999px;
+}
+.study-chips::after{
+  inset:0 0 7px;z-index:-2;
+  background:radial-gradient(circle at var(--mx,22%) var(--my,0%),var(--lg-shine),transparent 58%),var(--lg-pane);
+  box-shadow:inset 0 1px 1px var(--lg-glint),inset 0 -1px 2px var(--lg-edge),0 2px 6px #1e2f620f;
+  -webkit-backdrop-filter:var(--lg-blur);backdrop-filter:var(--lg-blur);
+}
+.study-chips::before{
+  z-index:-1;top:1px;left:0;height:calc(var(--lens-h,38px) - 2px);width:var(--lens-w,0);
+  transform:translate3d(var(--lens-x,0px),0,0);
+  background:linear-gradient(146deg,var(--lg-lens),var(--lg-icon-fill) 87%),var(--lg-lens);
+  box-shadow:inset 0 1px 1px var(--lg-glint),inset 0 -1px 1px var(--lg-edge),0 3px 11px #0b204933;
+}
+.study-chips[data-dragging]::before{transform:translate3d(var(--lens-x),0,0) scale(1.04,1.02)}
+:root .mobile-desk .study-chips>button{background:transparent;color:var(--lg-muted)}
+:root .mobile-desk .study-chips[data-index="0"]>button:nth-child(1),
+:root .mobile-desk .study-chips[data-index="1"]>button:nth-child(2),
+:root .mobile-desk .study-chips[data-index="2"]>button:nth-child(3),
+:root .mobile-desk .study-chips[data-index="3"]>button:nth-child(4){color:var(--lg-blue);touch-action:pan-y}
+:root .mobile-desk .study-chips[data-scrollable]{touch-action:auto}
+@media(prefers-reduced-motion:no-preference){
+  :root :is(.study-top,.study-routes,.study-chips,.study-composer,.z-shortcuts,.tool-menu,.study-drawer,
+    .study-picker,.glass-sheet,.z-sheet,.chat-write,.home-plan,.settings-hub,.coach-screen>header) button{
+    transition:scale .36s var(--lg-ease);
+  }
+  :root :is(.study-top,.study-routes,.study-chips,.study-composer,.z-shortcuts,.tool-menu,.study-drawer,
+    .study-picker,.glass-sheet,.z-sheet,.chat-write,.home-plan,.settings-hub,.coach-screen>header) button:not(:disabled):active{
+    scale:.93;transition-duration:.13s;
+  }
+  .study-chips:not([data-dragging])::before{transition:transform .39s var(--lg-ease),width .32s var(--lg-ease)}
+}
+@media(prefers-reduced-motion:reduce){
+  .ambient-glass-bg i{animation:none}
+  .study-chips[data-dragging]::before{transform:translateX(var(--lens-x))}
+}
+@media(prefers-reduced-transparency:reduce){
+  :root{--lg-pane:var(--lg-solid);--lg-popup:var(--lg-solid);--lg-shine:transparent;--lg-blur:none}
+  :root .ambient-glass-bg i{display:none}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  :root{--lg-pane:var(--lg-solid);--lg-popup:var(--lg-solid)}
+}

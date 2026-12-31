@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2011_q21",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】This hall can seat 1000 people. You can be seated where you like. 这个大厅能容纳1000人。你可以随便找地方坐下。\n【白话点拨】这道题考动词 seat 的两个高频用法：第一，seat 作及物动词，直接接人时表示“能坐下多少人/使……就座”，用主动语态（can seat 1000 people）；第二，表示“某人自己坐下”时，英文习惯说 seat oneself 或者用被动形式 be seated（相当于 sit down）。情态动词 can 后面必须跟动词原形，所以第二空要填 be seated。\n【选项逐个排雷】A. 第一空 hold 也可以表示“容纳”，但第二空情态动词 can 后面不能直接用不及物形式 seat（必须用 be seated 或 seat yourself），故错；B. 第一空大厅“能容纳”人不需要用被动 be seated，第二空 can 后缺少动词原形 be，直接接过去分词 seated 语法错误；C. 第一空 can seat 表示“能容纳1000人”，第二空 can be seated 表示“可以就座”，语法与句意完全正确；D. 第一空 hold 虽对，但第二空 can 后面不能直接跟动名词/现在分词 seating，故错。",
+    "cheatTip": "seat表示容纳人用主动，表示人坐下用被动be seated。"
+  },
+  {
+    "id": "eng_2011_q22",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】I like English and I spent every minute I can studying English. 我喜欢英语，我把我能利用的每一分钟都花在学习英语上了。\n【白话点拨】这道题是个经典的“断句陷阱”！核心搭配是 spend + 时间 + (in) doing sth.（花费时间做某事），所以空格必须填动名词 studying。为什么很多同学会误选 D. study？因为出题人故意在 every minute 后面塞了一个省略关系代词 that 的定语从句 I can (spend)，让你只盯着紧挨着空格的 can，误以为 can 后面要加动词原形。记住：这里的 can 后面其实省略了 spend，真正决定空格形式的动词是前面的 spent！\n【选项逐个排雷】A. to study 是不定式，spend 后面表示“花时间做某事”不用 to do；B. studying 是动名词，符合 spend time (in) doing sth. 的固定搭配，正确；C. studied 是过去式/过去分词，不符合 spend 后的搭配结构；D. study 是动词原形，不能受前面定语从句里的情态动词 can 影响而选原形，故排除。",
+    "cheatTip": "spend时间后接doing，中间插个定语从句别被can骗了。"
+  },
+  {
+    "id": "eng_2011_q23",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】Not having been informed of his name, we had a lot of trouble in finding the patient. 因为没有被告知他的名字，我们在找那位病人时遇到了很大麻烦。\n【白话点拨】逗号前面作原因状语，逻辑主语是主句的 we（我们）。解题分三步走：① 主被动判断：“我们”和“告知名字（inform sb. of sth.）”是被动关系，即“我们没被告知”，所以必须包含被动结构 been informed；② 先后顺序判断：“没被告知”发生在主句“找病人遇到麻烦（had）”之前，所以非谓语要用完成式 having been informed；③ 否定词位置：非谓语动词变否定时，not 必须放在整个非谓语的最前面，合起来就是 Not having been informed。\n【选项逐个排雷】A. Not informed 虽表被动，但不如完成被动式能清晰体现“在此之前就没被告知”的先后关系，在专升本考题中更偏向选 C；B. Not having informed 是主动语态，意思是“我们没有去通知别人”，与句意相反；C. Not having been informed 兼顾了否定词前置、动作先于主句发生（完成式）以及被动关系（被告知），完全正确；D. Having not informed 不仅语态是主动，而且否定词 not 放错了位置（不能插在 having 后面）。",
+    "cheatTip": "非谓语否定词not放最前，动作先于主句且被动用having been done。"
+  },
+  {
+    "id": "eng_2011_q24",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】No matter how hard I searched my bag, my new pen was nowhere to be found. 无论我多努力地翻找我的书包，我的新钢笔就是找不到。\n【白话点拨】这道题考查专升本高频固定表达：be nowhere to be found（到处都找不到/无处可寻）。记住两个要点：第一，副词 nowhere 要放在不定式 to be found 的前面；第二，主语是 my new pen（钢笔），钢笔是“被找到”，所以不定式要用被动形式 to be found，且后面不能再多加宾语 it。\n【选项逐个排雷】A. nowhere to find it 既把主动被动搞反了（钢笔是被找），又多出了一个多余的代词 it（与主语 my new pen 重复）；B. nowhere to be found 语序正确，且用了被动不定式，完美符合固定搭配，正确；C. to be found nowhere 把 nowhere 放到了最后，不符合英语“nowhere + to be found”的固定语序；D. to be found any where 意思变成了“随处可见”，与前面拼命翻书包没找到的语境完全相反，且 anywhere 应合写。",
+    "cheatTip": "东西找不着固定用nowhere to be found，位置和被动缺一不可。"
+  },
+  {
+    "id": "eng_2011_q25",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】Rather than take the bus, he ran all the way home. 他没有坐公交车，而是一路跑回了家。\n【白话点拨】这道题考 rather than 的固定句型。rather than 放在句首，表示“与其……不如……”或“没有做A，反而做了B”时，后面必须直接跟不带 to 的动词原形（do sth.）。记住：只要看到句首是 Rather than ______...，后面果断选动词原形！\n【选项逐个排雷】A. take 是动词原形，符合 Rather than 置于句首接动词原形的规则，正确；B. to take 带了不定式符号 to，rather than 位于句首时不接带 to 的不定式；C. taken 是过去分词，语法不匹配；D. took 是过去式，rather than 后不跟过去式作谓语动词（除非前面有并列过去式，且句首位置通常只用原形）。",
+    "cheatTip": "rather than放句首，后面直接跟动词原形最地道。"
+  },
+  {
+    "id": "eng_2011_q26",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】When compared with the book I bought yesterday, the one borrowed from the library doesn’t seem interesting. 和我昨天买的那本书相比，从图书馆借来的这本似乎没那么有趣。\n【白话点拨】两空都是非谓语动词，抓准一个核心原则就能秒杀：找准逻辑主语，判断主动还是被动！整句话的主语是 the one（指代“从图书馆借来的那本书”）。第一空：“书”和“比较（compare）”是被动关系（被拿来比较），所以用过去分词 compared（前面保留了连词 When，完整形式是 When it is compared）；第二空：“书”和“借（borrow）”也是被动关系（书是被借来的），所以用过去分词 borrowed 作后置定语。两空都是被动，全选过去分词！\n【选项逐个排雷】A. When compared…borrowed 两空均用过去分词表示被动，符合“书被比较”和“书被借阅”的逻辑，正确；B. While comparing 用了现在分词，意思是“书主动去比较”，主被动逻辑错误；C. Compare 是动词原形祈使句，主语不一致，且 borrowing 表示主动“正在借”，错；D. Comparing 和 borrowing 全部误用了表主动的现在分词，完全搞反了主被动关系。",
+    "cheatTip": "逻辑主语是书，被比较、被借来都表被动，两空全选过去分词。"
+  },
+  {
+    "id": "eng_2011_q27",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】If you can't see the words written on the blackboard very well, maybe you need to have your eyes examined. 如果你看不清黑板上写的字，也许你需要去检查一下眼睛了。\n【白话点拨】这道题结合了两个高频考点：第一，人作主语时，表示“需要做某事”用 need to do sth.（而物作主语才用 need doing 表被动）；第二，找专业人员（如医生、理发师等）帮忙做某事，要用固定使役结构 have + 宾语 + 过去分词（have sth. done）。眼睛自己不会检查自己，而是“让别人检查你的眼睛”，也就是 your eyes 和 examine 是被动关系，所以用 to have your eyes examined。\n【选项逐个排雷】A. examining 直接接动名词时，通常要求主语是“需要被检查的物”（如 Your eyes need examining），而本题主语是人 you，故错；B. to have your eyes examined 既满足了人作主语接 need to do，又正确使用了 have sth. done 表示“请人检查眼睛”，正确；C. to have examined your eyes 是不定式完成式，意思是“已经自己检查过眼睛了”，语态和逻辑全错；D. to be examined your eyes 语法结构混乱，被动语态后面不能再直接带宾语 your eyes。",
+    "cheatTip": "找别人修东西查眼睛，固定用have sth. done结构。"
+  },
+  {
+    "id": "eng_2011_q28",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】She must be looking forward as much to hearing from him as he himself is to hearing from her. 她一定非常盼望收到他的来信，就像他本人也非常盼望收到她的来信一样。\n【白话点拨】这道题考专升本“头号介词陷阱”短语：look forward to doing sth.（期待/盼望做某事）。千万记住：这里的 to 不是不定式符号，而是货真价实的介词！介词后面如果跟动词，必须变成动名词（-ing形式）。句子后半截 as he himself is to ______ 其实是省略了重复的 looking forward（完整为 as he himself is looking forward to hearing from her），所以前后两个 to 都是同一个介词，两空都要填 hearing！\n【选项逐个排雷】A. 第一空用了动词原形 hear，忽略了 look forward to 中的 to 是介词，错；B. 第二空用了动词原形 hear，没有看出后半句是平行省略的 look forward to，错；C. 第一空用了不定式完成式 have heard，同样把介词 to 当成了不定式符号，错；D. hearing…hearing 两空都紧跟在介词 to 之后，正确使用动名词，完全符合语法，正确。",
+    "cheatTip": "look forward to里的to是介词，后面老老实实接doing。"
+  },
+  {
+    "id": "eng_2011_q29",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】I sent invitations to 20 people, of whom only 10 came. 我给20个人发了请帖，其中只有10个人来了。\n【白话点拨】先看标点符号：前半句“我发了请帖”和后半句“只有10人来了”中间只有一个逗号，没有连词 and 或 but。在英语里，两个完整句子不能只靠逗号连接，必须用从句引导词！这里后半句是对前面 20 people 的补充说明，属于“介词 + 关系代词”引导的非限制性定语从句，指人作介词 of 的宾语要用 whom，即 of whom only 10 came（这20个人中只有10个来了）。\n【选项逐个排雷】A. of whom only 10 of these 语义重复，whom 本身就已经指代“这20个人”了，后面不能再加 of these；B. only 10 of these who 缺少把前后两句连起来的从句引导词（who 放在 10 of these 后面只能引导修饰 10 of these 的从句，导致整句结构残缺且缺少连接主从句的成分，若要成立需去掉 who 或前加 and）；C. of whom only 10 是标准的“介词 + whom”定语从句，指代前文的 20 people，连接前后两个分句，正确；D. only 10 who 同样存在结构问题：如果 who 作主语，前面 only 10 没有连词与主句相连，属于病句。",
+    "cheatTip": "逗号隔开两句话没连词，用介词of+whom引导非限定语从句。"
+  },
+  {
+    "id": "eng_2011_q30",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Two fifths of the land in that district is covered with trees and grass. 那个地区五分之二的土地被树木和青草覆盖着。\n【白话点拨】这道题一箭双雕，考两个必背基础规则：① 英文分数怎么写？口诀是“分子基数词，分母序数词；分子大于一，分母要加s”。“五分之二”分子是 2（two，大于1），分母“第五”是 fifth，要加 s 变成 Two fifths。② 分数作主语时谓语动词用单数还是复数？口诀是“看 of 后面的名词”！这里 of 后面是 the land（土地），land 是不可数名词，所以谓语动词必须用单数 is。\n【选项逐个排雷】A. Two fifth 分母漏掉了复数 s，错误；B. 谓语动词用了复数 are，但 land 是不可数名词，不能用复数谓语，错误；C. Two fifth 漏了 s，且谓语 are 单复数也错了，全错；D. Two fifths 分数写法正确，搭配不可数名词 land 用单数谓语 is，完全正确。",
+    "cheatTip": "分数分子大于一分母加s，主谓单复数看of后名词是否可数。"
+  },
+  {
+    "id": "eng_2011_q31",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】Free tickets will be given to whoever phones us first. 免费门票将送给最先给我们打电话的人。\n【白话点拨】很多同学看到介词 to 后面就习惯性选宾格 whomever，这正是出题人设下的最大陷阱！你要先把介词 to 后面的整个部分框起来：[______ phones us first]，这是一个完整的宾语从句，作介词 to 的宾语。选 who 还是 whom、whoever 还是 whomever，不能看它前面的介词 to，而要看它在从句内部充当什么成分！在从句 ______ phones us first 中，空格紧挨着动词 phones，缺少的是主语，所以必须用主格形式；又因为句意表示“无论谁（任何人）”，所以选 whoever（相当于 anyone who）。\n【选项逐个排雷】A. that 引导宾语从句时只起连接作用、不作成分，不能在从句中作主语且不能直接跟在介词 to 后面；B. whoever 在从句中作主语，意为“无论谁/任何……的人”，语义和语法完全正确；C. whomever 是宾格，只能在从句中作宾语，不能作 phones 的主语；D. who 表示疑问“谁”，而本题句意强调“任何最先打电话的人”，需要用泛指的 whoever 才通顺。",
+    "cheatTip": "介词to后接从句且缺主语，指任何一个人果断选whoever。"
+  },
+  {
+    "id": "eng_2011_q32",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】Such being his words, there were no grounds to justify his complaints. 既然他这样说，那就没有任何理由能证明他的抱怨是有道理的。\n【白话点拨】先看标点：逗号前后没有连词（如 and/so/because），所以前半部分绝对不能是一个包含谓语动词（如 were）的完整句子，只能用非谓语形式或独立主格结构！这里的逻辑主语是 his words（他的话），原本的句子是 His words were such（他的话就是这样），去掉连词变成独立主格时，be 动词要变成现在分词 being，并且为了突出表语 such，习惯把 such 放到 being 的前面，构成固定表达 Such being + 名词（既然情况/话语如此……）。\n【选项逐个排雷】A. Such being 是正确的独立主格结构，表语 such 前置，没有谓语冲突，正确；B. Such were 含有谓语动词 were，导致两个完整句子只用逗号隔开而没有连词，语法错误；C. Were such 同样含有谓语动词 were，且倒装成疑问语序更不符合此处逻辑；D. Being such 语序不对，在表示“既然……如此”的独立主格中，such 必须置于 being 之前，且后面直接跟 his words 会造成搭配断裂。",
+    "cheatTip": "两句之间无连词只能用独立主格，such提前接being表示既然这样。"
+  },
+  {
+    "id": "eng_2011_q33",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】It was ten o’clock when he came back. 他回来的时候已经是十点了。\n【白话点拨】这是专升本最爱考的“真假强调句”辨析！一秒验真假的方法是：把句首的 It was 和空格连词一起遮住，看剩下的词能不能拼成一句通顺完整的话。把 It was 和空格遮掉后，剩下 ten o'clock he came back——不对啊！“十点钟”前面缺了一个介词 at（应该是 at ten o'clock），句子残缺了，这就说明它不是强调句（如果原题有 at，即 It was at ten o'clock，才选 that）。既然不是强调句，这里就是普通的时间表达句型：It was + 时间点 + when...（当……的时候是几点钟），所以选 when。\n【选项逐个排雷】A. that 用于强调句中，但去掉 It was 和 that 后原句缺少介词 at，无法还原成完整句子，因此不能选 that；B. when 引导时间状语从句，It was ten o'clock 指时间，“当他回来时是十点”，语法和句意都完美，正确；C. so 表示“所以”，代入后语义不通且不构成该时间句型；D. which 不能用来引导这种表示时间背景的状语从句，且前面没有被修饰的先行词。",
+    "cheatTip": "去掉It was和that句子若残缺，就不是强调句，时间点选when。"
+  },
+  {
+    "id": "eng_2011_q34",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】Whatever difficulties we may come across, we will help one another to get over them. 无论我们遇到什么困难，我们都会互相帮助去克服它们。\n【白话点拨】这道题考让步状语从句引导词辨析，只要看空格紧挨着什么词就能秒选！空格后面紧跟着复数名词 difficulties（困难）。能直接修饰名词、表示“无论什么样的……”的词只有 whatever（或有限范围内选 whichever）。而考生最容易错选的 however，后面只能接形容词或副词（如 however difficult），绝对不能直接修饰名词！\n【选项逐个排雷】A. Whatever 可直接作定语修饰名词 difficulties，意为“无论什么困难”，引导让步状语从句，正确；B. Whichever 强调“在已经划定的有限几个当中，无论哪一个”，题干没有给出具体范围，不合语境；C. However 后面只能跟形容词或副词，不能直接跟名词 difficulties；D. What 不能引导让步状语从句，无法表达“无论……”的含义。",
+    "cheatTip": "无论什么+名词用whatever，however后只能跟形副。"
+  },
+  {
+    "id": "eng_2011_q35",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】Transforming raw materials into useful products is called manufacturing. 把原材料加工成有用的产品被称为制造业。\n【白话点拨】分析一下句子主干：谓语动词是 is called（被称为），后面是 manufacturing（制造业），说明前面整个长长的部分一起作整句话的主语。记住零基础铁律：英语里动词原形（Transform）不能直接当主语，必须变成动名词（-ing形式）或不定式才能作主语！而且这里后面直接跟着宾语 raw materials（原材料），说明是“主动把原材料转化”，所以用主动形式的动名词 Transforming。\n【选项逐个排雷】A. Transform 是动词原形，不能直接放在句首充当主语；B. Transforming 是动名词，且为主动语态，能顺畅带宾语 raw materials 并作整个句子的主语，正确；C. Being transformed 是动名词的被动式（意为“被转化”），如果用被动，后面就不能再直接接宾语 raw materials；D. When transforming 是时间状语，放上去会让整句话变成“当转化……时，被称为制造业”，导致整句彻底没有主语。",
+    "cheatTip": "句子缺主语且主动带宾语，动词原形变doing动名词作主语。"
+  },
+  {
+    "id": "eng_2011_q36",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Smoking should be banned in all public places like theatres, cinemas and restaurants. 在剧院、电影院和餐馆等所有公共场所都应该禁止吸烟。\n【白话点拨】这是一道纯词汇语义辨析题。主语是 Smoking（吸烟），地点是 all public places（所有公共场所，如剧院、电影院、餐馆），而且用了情态动词的被动语态 should be + 过去分词（应该被……）。按常识和语境，在公共场所吸烟当然应该是“被禁止”，四个选项里只有 ban 表示“禁止、取缔”。\n【选项逐个排雷】A. banned（ban 的过去分词）意为“禁止”，Smoking should be banned 表示“吸烟应该被禁止”，贴合语境，正确；B. specified 意为“具体说明、指定”，公共场所不会“指定”吸烟，语义不通；C. passed 意为“通过、传递”，不符合禁止吸烟的句意；D. preserved 意为“保护、保存”，放进去变成“吸烟应该被保护”，与常识完全相反。",
+    "cheatTip": "公共场所吸烟要被禁止，牢记ban作动词表示禁止、取缔。"
+  },
+  {
+    "id": "eng_2011_q37",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】Had it not been for your help, we wouldn't have succeeded. 要不是因为你的帮助，我们当初就不可能成功。\n【白话点拨】先看主句谓语 wouldn't have succeeded（would + have + 过去分词），这是典型的“对过去事实的虚拟语气”标志！所以从句原本完整的写法是：If it had not been for your help（如果当时没有你的帮助）。在虚拟条件句中，如果把连词 if 省略掉，就要把助动词 had 提到主语 it 的前面形成部分倒装，同时特别注意一个死规定：否定词 not 绝对不能和 had 缩写成 Hadn't 一起提前，not 必须乖乖留在主语 it 的后面！合起来就是 Had it not been...。\n【选项逐个排雷】A. Hadn't it been 把 not 缩写提前了，违反了虚拟倒装“not 不能提前”的铁律，必错；B. Had it not been 正确省略了 if 并将 had 提前，not 留在 it 后面，符合过去虚拟倒装规则，正确；C. If it had been 少了否定词 not，意思变成了“如果有你的帮助，我们就不会成功”，逻辑反了；D. If it were 是对现在情况的虚拟，时态与主句的对过去虚拟（wouldn't have succeeded）不匹配，且同样少了否定词。",
+    "cheatTip": "虚拟语气省if把had提前，否定词not老实留在主语后面。"
+  },
+  {
+    "id": "eng_2011_q38",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】All the students were inspired by the inspiring speech given by the headmaster. 所有的学生都被校长发表的那场鼓舞人心的演讲所激励。\n【白话点拨】专升本每年必考的“情感类分词形容词”辨析：记住万能口诀“人用 -ed，物用 -ing”！以 -ed 结尾的形容词（如 inspired）表示“人感到……的/受到……的”；以 -ing 结尾的形容词（如 inspiring）表示“事物或活动令人……的”。第一空前面主语是 All the students（学生们，人），而且后面还有被动标志 by，表示“学生们被鼓舞”，填 inspired；第二空修饰后面的 speech（演讲，物），表示“一场令人鼓舞的演讲”，填 inspiring。\n【选项逐个排雷】A. 第二空修饰物 speech 用了 inspired，错；B. 第一空主语是人 students 却用了 inspiring，意思是“学生去鼓舞演讲”，主被动和人/物用法全反；C. inspired; inspiring 完美符合“人用 -ed（被鼓舞）、物用 -ing（令人鼓舞）”，正确；D. 两空全部填反，既不符合词义也不符合被动结构 were inspired by。",
+    "cheatTip": "人感到受鼓舞用-ed，演讲令人鼓舞用-ing，人ed物ing。"
+  },
+  {
+    "id": "eng_2011_q39",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】He knows little of maths, and much less of chemistry. 他对数学几乎一窍不通，更不用说化学了。\n【白话点拨】这道题考固定短语辨析，关键看前半句是肯定还是否定！前半句里的 little 表示“几乎没有”（否定含义），意思是“他几乎不懂数学”，那么顺理成章后半句就是“化学就更不懂了 / 更不用说化学了”。记住专升本必背对比：否定句后面接“更不用说”，必须用 much less（或 still less）；而肯定句后面接“更不用说/更加”，才用 much more 或 still more。\n【选项逐个排雷】A. much less 意为“更不用说、更少”，专门承接前面的否定含义（knows little），逻辑完美，正确；B. much more 意为“更不用说（程度更深）”，通常用于肯定句之后，放进否定句语义矛盾；C. even more 意为“甚至更多”，不符合前文“不懂数学”的否定逻辑；D. still more 同样只能承接肯定句，意为“尤其、更加”，与 little 冲突。",
+    "cheatTip": "前句否定说几乎不懂，后句更不用说必须选much less。"
+  },
+  {
+    "id": "eng_2011_q40",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】John is twice the age of Mary. 约翰的年龄是玛丽的两倍。\n【白话点拨】这道题考英语经典的“倍数比较句型”，直接套固定公式：A + be + 倍数 + the + 特征名词（如 age 年龄 / size 大小 / length 长度 / weight 重量）+ of + B，意思是“A 的……是 B 的几倍”。本题空格后面紧跟着 the age of Mary，正好缺的就是表示倍数的词，twice（两倍）可以直接放在“the + 名词”前面构成该固定句式。\n【选项逐个排雷】A. old 是形容词，不能直接接 the age of Mary，句子结构不通；B. twice 意为“两倍”，完美套入“倍数 + the + 名词 + of”的倍数句型，正确；C. double 虽有“双倍”之意，但在“倍数 + the + 特征名词 + of”这一专升本标准倍数句型中，习惯且规范的搭配是 twice / three times，double 作限定词通常直接接名词且很少用于该固定对比结构中（故此处选 twice）；D. as old as 是同级比较，后面应该直接跟人名 Mary（即 as old as Mary），加上 the age of 就会语法重复出错。",
+    "cheatTip": "倍数比较套公式：A + be + 倍数twice + the + 名词 + of + B。"
+  }
+]

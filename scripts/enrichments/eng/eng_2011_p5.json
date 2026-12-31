@@ -1,0 +1,68 @@
+[
+  {
+    "id": "eng_2011_q91",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】人类优于动物，而且人类使用语言来表达自己的思想。\n【错因拆解】(X) [than] -> [to]。很多同学一看到比较概念就条件反射写 than，但英语里有一批以 -ior 结尾、本身就自带“比……更……”含义的词，它们后面绝对不能用 than，必须固定搭配介词 to。这里 superior（更好的、优于）就属于这一类，所以必须把 than 改成 to，构成 be superior to（优于、比……高级）。\n【同类搭配与口诀】常见同类词有：be superior to（优于）、be inferior to（劣于）、be senior to（比……年长/资历深）、be junior to（比……年轻/资历浅）、prior to（在……之前）。口诀：后缀 i-o-r，比较不加 more，后面只配 to，见了 than 就错。",
+    "cheatTip": "自带比较含义的ior词（如superior），后面固定配to不配than！"
+  },
+  {
+    "id": "eng_2011_q92",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】正是糟糕的天气毁掉了他们的计划。\n【错因拆解】(X) [which] -> [that]。这句不是定语从句，而是专升本必考的强调句型：It is/was + 被强调部分 + that/who + 句子其余部分。教你一个零基础秒判法：把句首的 It was 和后面的连接词去掉，看看剩下的部分能不能拼成一句完整的话——The bad weather ruined their plan（糟糕的天气毁了他们的计划），完全通顺！这就证明它是强调句。强调句哪怕被强调的是“事物”（bad weather），连接词也只能用 that（强调人时可用 who 或 that），绝对不能用 which。\n【同类搭配与口诀】容易混淆对比：It was the bad weather that ruined their plan.（强调句，去掉 It was 和 that 后句子仍完整）；It was a nice plan which/that was ruined by bad weather.（定语从句，which 指代 plan 并在从句中作主语）。口诀：去头去尾若完整，就是强调句无疑，指物也只用 that！",
+    "cheatTip": "去掉It was和连接词若句子仍完整，就是强调句，指物也只能用that！"
+  },
+  {
+    "id": "eng_2011_q93",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】他买了很多书，但这些书他一本也没读过。\n【错因拆解】(X) [them] -> [which]。看标点符号：前面 He bought a lot of books 是一个完整句子，中间只有一个逗号，没有 and、but 这样的并列连词，后面又来一个主谓结构 he has ever read。英语里逗号不能直接连接两个完整简单句！如果用人称代词 them，前后就成了两个孤立的句子硬用逗号拼在一起，属于病句。把 them 改成关系代词 which，变成 none of which he has ever read，整个后半句就成了非限制性定语从句，由 which 指代前面的 books 并顺利把两句话连起来。\n【同类搭配与口诀】常见同类结构：some/many/most/all/none of + which（指物）或 + whom（指人）。如果题干中间有并列连词 and（如 ..., and none of them...），那就必须用 them；如果没有连词只有逗号，就只能用 which/whom。口诀：中间有连词用 them/him，只见逗号无连词用 which/whom。",
+    "cheatTip": "逗号隔开两句且无连词，介词后指物用which指人用whom，不能用them！"
+  },
+  {
+    "id": "eng_2011_q94",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】因为上周三没有会议，他回家看望父母去了。\n【错因拆解】(X) [was] -> [being]。同样先看句中连接词：逗号后面 he went home to see his parents 是一个完整的主句，而逗号前面和后面之间没有任何连词（没有 because，也没有 so）。如果前面写成 There was no meeting...，就等于用逗号硬生生拼了两个完整的句子，违背英语“一句一主谓（无连词不可双谓语）”的原则。为了保留前面“没有会议”的意思又不犯双谓语错误，需要把 There be 句型改成非谓语的独立主格结构，也就是把谓语动词 was 变成现在分词 being（There being no meeting... 相当于 Because there was no meeting...）。\n【同类搭配与口诀】常见独立主格：There being + 名词（因为有/没有……）；Time permitting（如果时间允许）；Weather permitting（如果天气允许）。口诀：两句只靠逗号连，前面没词（连词）就变非谓语，There be 改 There being。",
+    "cheatTip": "两句间仅逗号无连词，There be变独立主格，be动词直接改成being！"
+  },
+  {
+    "id": "eng_2011_q95",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】如果做得仔细的话，这些实验将会成功的。\n【错因拆解】(X) [doing,] -> [done]。连词 If 后面没有出现主语和 be 动词，直接跟了动词，这是状语从句的省略用法（完整形式是 If the experiments are carefully done）。省略后到底用 doing 还是 done，要看主句的主语是谁：主句主语是 the experiments（实验）。实验自己不会“做”，只能是“被做”，所以实验和动作 do 之间是被动关系，必须用过去分词 done（注意保留后面的逗号，即 done,），不能用表示主动的现在分词 doing。\n【同类搭配与口诀】同类高频考法：When asked（当被问到时）、Once seen（一旦被看到）、If given more time（如果被给更多时间）。判断方法就是找主句主语，看它是“主动做”还是“被做”。口诀：连词直连非谓语，去找主句主语比；人主动用 doing，物被动用 done。",
+    "cheatTip": "连词后直接跟动词无主语，看主句主语判主被动：主动doing，被动done！"
+  },
+  {
+    "id": "eng_2011_q96",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】这本书如此有趣，以至于我的儿子和女儿都爱不释手。\n【错因拆解】(X) [such] -> [so]。“如此……以至于……”既可以用 so...that...，也可以用 such...that...，但它们后面接词的顺序不一样：so 是副词，专门直接修饰形容词或副词；such 是形容词，修饰的是名词词组。看本题空格后面是 interesting a book，打头的是形容词 interesting，而不是冠词 a，所以只能用副词 so 来修饰 interesting（构成 so + 形容词 + a/an + 单数名词）。如果原句写成 an interesting book，那前面才用 such。\n【同类搭配与口诀】核心对比：so interesting a book = such an interesting book（如此有趣的一本书）。另外记住“多多少少”用 so：many/much/few/little（表“少”）前只能用 so（如 so many books），但 little 表“小”时（如 such a little boy）仍用 such。口诀：so 形 a 名，such a 形名；名字打头用 such，形副打头直接 so。",
+    "cheatTip": "记住“so形a名，such a形名”，看到形容词打头直接把such改so！"
+  },
+  {
+    "id": "eng_2011_q97",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】直到她到达教室时，她才发现自己忘记带书了。\n【错因拆解】(X) [she found] -> [did she find]。这是一个非常经典的倒装陷阱。当“Not until + 时间状语/从句”被提到句子最开头时，后面的主句必须用部分倒装（就像变成一般疑问句的语序一样）。注意“前从不倒后主倒”：Not until 紧跟的从句 she got to the classroom 语序不变；后面的主句 she found... 原本是一般过去时，部分倒装需要把助动词 did 提到主语 she 前面，同时后面的实义动词 found 必须还原成原形 find，所以要改成 did she find。\n【同类搭配与口诀】同类句首否定词引起的部分倒装还有：Never/Seldom/Hardly/Little/Only + 状语放在句首时，主句都要把情态动词、be 动词或助动词（do/does/did）提到主语前面。口诀：Not until 站排头，前从稳住不倒装，主句赶快把助动词往前放，动词记得变原形。",
+    "cheatTip": "Not until放句首，前从不倒后主倒；过去时借did提前，动词变原形！"
+  },
+  {
+    "id": "eng_2011_q98",
+    "routineId": "eng_ec_pronoun_noun",
+    "analysis": "【整句翻译】汤姆觉得这么快就适应他将要定居之地的气候简直难以置信。\n【错因拆解】(X) [that] -> [it]。先看句子结构：Tom（主语）found（谓语）+ 宾语 + incredible（宾语补足语）+ to adapt to the climate so soon（真正的长宾语）。英语不喜欢把很长的动词不定式直接塞在形容词前面作宾语，所以习惯先用“形式宾语”在动词后面占个座位，把真正的宾语 to do 放到最后。在英语语法里，能充当形式主语和形式宾语的代词只有 it，绝对不能用 that 或 this。\n【同类搭配与口诀】常考形式宾语句型动词（6123 结构中的“六大动词”）：think / find / feel / make / consider / believe + it + 形容词/名词 + to do sth.（或 that 从句）。口诀：前有主谓后有 adj + to do，中间只认形式宾语 it，见到 that 直接划掉！",
+    "cheatTip": "find后接形容词再接to do，中间形式宾语固定用it，绝不用that！"
+  },
+  {
+    "id": "eng_2011_q99",
+    "routineId": "eng_ec_tense_voice",
+    "analysis": "【整句翻译】在西方国家，青少年接触到了更多的毒品教育，但吸毒率仍在上升。\n【错因拆解】(X) [exposed] -> [are exposed]。看 but 前面的前半句：主语是 teenagers（青少年），后面直接跟了一个 exposed。首先，“使……接触/暴露于”固定表达是 expose sb. to sth.，如果主语是青少年自己，应该是“被暴露于/接触到”，要用被动语态 be exposed to；其次，单写一个过去分词 exposed 不能独自在句中充当谓语动词，前面必须补上 be 动词。再看后半句 but drug use is still on the rise 使用的是一般现在时，描述客观现状，所以主语 teenagers（复数）对应的 be 动词要用一般现在时的复数形式 are，改成 are exposed。\n【同类搭配与口诀】常见“缺 be 动词”的固定被动短语：be exposed to（接触/暴露于）、be faced with（面临）、be devoted to（致力于）、be absorbed in（专心于）。做改错题看到主语后直接孤零零挂着一个 -ed 词且后面没有宾语，十有八九是缺 be 动词。",
+    "cheatTip": "“接触/暴露于”用be exposed to，单靠exposed作谓语缺be动词！"
+  },
+  {
+    "id": "eng_2011_q100",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】他无话可说，只能照吩咐去做。\n【错因拆解】(X) [do] -> [to do]。考场上很多同学背过“but 前有 do，后面省 to”，但没看清这里 but 前面到底是不是 do！看原句：He has nothing to say but...，but 前面是 to say（说），并不是实义动词 do（做）的任何形式；而且“无话可说（to say）”和“只能去做（to do）”之间由 but 连接，属于前后对称的不定式结构。根据规则，只有当 but/except 前面出现实义动词 do（do/did/done）时，后面的不定式才省略 to；前面不是 do 时，后面必须保留完整的 to do。\n【同类搭配与口诀】对比记忆：He can do nothing but wait.（前面有 do，后面省 to，直接用 wait）；He has nothing to say but to wait.（前面是 say 不是 do，后面必须写 to wait）。口诀：前有实义 do，后省小尾巴 to；前若是别词，to 字不能丢。",
+    "cheatTip": "but前无实义动词do时，后面的不定式必须乖乖保留to，不能省！"
+  },
+  {
+    "id": "eng_2011_q101",
+    "routineId": "eng_writing_argument",
+    "analysis": "【审题拆解】原卷写作未附参考范文，以下按专升本阅卷标准编写保底示范范文。本题属于经典的“社会现象＋利弊分析＋个人观点”三段式议论文，题目给出三个清晰提纲：第一段客观描述“城乡人口互流现象”（农村人口进城务工、部分城市人口去农村发展或居住）；第二段用对比连接词客观分析这一现象的“利与弊”（好处：增加收入、缓解城市用工缺口、为农村带来技术；坏处：加大城市交通住房压力、农村青壮年劳动力减少）；第三段亮明“自己的观点”（积极看待并提出政府完善基建与管理的建议）。\n\n【保底高分模板句】\n1. 现象引入句：In recent years, ... has become an increasingly common phenomenon in China. （近年来，……在中国已成为一个日益普遍的现象。）\n2. 利弊过渡句：This trend brings both advantages and disadvantages. On the one hand, ... On the other hand, ... （这一趋势既带来了好处也带来了弊端。一方面……另一方面……）\n3. 结尾建议句：In my opinion, the government should improve ... so that both ... and ... can benefit from this flow. （在我看来，政府应该改善……以便……和……都能从这一流动中受益。）\n\n【参考范文与白话译文】\nMovement of Population\n\nIn recent years, the movement of population between urban and rural areas has become an increasingly common phenomenon in China. More and more rural residents are moving to cities for work, while some city dwellers choose to settle in the countryside.\n\nThis trend brings both advantages and disadvantages. On the one hand, farmers moving into cities can earn higher incomes and relieve the labor shortage in urban industries. Meanwhile, city people moving to villages bring advanced technology and fresh ideas, boosting local economic growth. On the other hand, rapid population inflow puts pressure on urban traffic and housing. Besides, many villages face the problem of having fewer young laborers.\n\nIn my opinion, the movement of population is a natural result of social development. The government should improve rural infrastructure and urban management so that both cities and villages can benefit from this flow.\n\n【白话译文】\n人口流动\n近年来，城乡之间的人口流动在中国已成为一种越来越普遍的现象。越来越多的农村居民进城工作，而一些城市居民则选择在农村定居。\n这一趋势既有利也有弊。一方面，农民进城能够赚取更高的收入，并缓解城市产业的劳动力短缺；同时，去到农村的城市居民带来了先进技术和新想法，促进了当地经济增长。另一方面，快速的人口涌入给城市交通和住房带来了压力；此外，许多村庄面临着年轻劳动力减少的问题。\n在我看来，人口流动是社会发展的自然结果。政府应当完善农村基础设施并加强城市管理，让城市和乡村都能从这种流动中受益。\n\n【亮点句子注解】\n1. “More and more rural residents are moving to cities for work, while some city dwellers choose to settle in the countryside.”：用 while（而）连接“农村人进城”和“城里人下乡”两个方向，完美扣住题干“互流”二字，比单独写两句更高级。\n2. “...bring advanced technology and fresh ideas, boosting local economic growth.”：句尾使用现在分词短语 boosting... 作结果状语，比简单用 and it boosts... 更地道，是专升本作文最稳妥的加分语法点。",
+    "cheatTip": "现象利弊观点题写三段：首段点现象，中段正反对比，尾段亮态度提建议！"
+  }
+]

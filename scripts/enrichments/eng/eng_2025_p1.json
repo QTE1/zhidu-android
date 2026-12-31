@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2025_q01",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问“越来越多的公司在哪个领域注意到了巨大的商业潜力？”，正确选项 C 的意思是“AI 陪伴领域（人工智能陪伴板块）”。\n【原文定位】直接定位第一段第一句：“With China's rapid development in artificial intelligence(AI)technologies, more companies have noted the huge business potential in AI companionship sectors...”译为：“随着中国人工智能技术的快速发展，越来越多公司注意到了 AI 陪伴领域的巨大商业潜力……”题干用被动语态 has been noticed by more companies 同义替换了原文的主动语态 more companies have noted，空格处直接对应介词 in 后面的 AI companionship sectors。\n【选项排雷与依据】A 项“好评（positive feedback）”出自后文淘宝商品页面的评价数据，属于张冠李戴；B 项“真宠物如猫或狗（real pets like dogs or cats）”在倒数第二段用来与 AI 宠物作对比，并非商业潜力所在领域，属于偷换概念；C 项与原文 in AI companionship sectors 完全吻合，为正确答案；D 项“在消费者中受欢迎（popularity among consumers）”是第一段后半句提到的现象，放在此处答非所问、偷换概念。",
+    "cheatTip": "细节题抓题干关键词回原文定位，注意主动变被动的语态改写，介词 in 后直接对应原词秒选。"
+  },
+  {
+    "id": "eng_2025_q02",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问“王丽是什么时候了解到仿真 AI 宠物的？”，正确选项 A 的意思是“在她做与专业相关的调查期间”。\n【原文定位】直接定位第四段王丽原话：“\"I first learned about the product during a major assignment investigation and remembered it.\" said Wang Li.”译为：“王丽说：‘我最初是在一次专业作业调查中了解到这款产品并记住了它。’”选项 A 用 her survey related to her major（与她专业相关的调查）对原文 a major assignment investigation（一次专业作业调查）进行了精准同义替换。\n【选项排雷与依据】A 项准确同义替换原文，为正确答案；B 项“在参观 Genmoor 科技公司期间”和 C 项“在艾媒咨询研究院工作期间”原文均未提及（Genmoor 是开发商，张毅是艾媒 CEO），属于无中生有与张冠李戴；D 项“在浏览电商平台淘宝期间”，淘宝只是原文介绍产品售卖的平台，并非王丽初次得知该产品的时间，属于张冠李戴。",
+    "cheatTip": "时间细节题先定位人名与首次了解，认出专业作业调查的同义替换，避开其他无关机构。"
+  },
+  {
+    "id": "eng_2025_q03",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问“王丽决定买 Boo Boo 是出于以下原因，除了哪一项（EXCEPT）？”，正确选项 D 的意思是“它的情感支持”。\n【原文定位】直接定位第五段王丽原话：“\"I decided to buy it out of curiosity, but especially because of its adorable fluffy appearance and the color of its fur, which is just like my dog's\", Wang Li added.”译为：“王丽补充道：‘我决定买它是出于好奇，但尤其是因为它可爱毛茸茸的外表，以及它毛发的颜色，和我家狗一模一样。’”而“情感支持（emotional support）”出现在第二段，是张毅分析整体市场潜力的观点，并不是王丽自己下单的原因。\n【选项排雷与依据】本题要求选 EXCEPT（排除项）：A 项“她的好奇心”对应原文 out of curiosity；B 项“它毛发的颜色”对应原文 the color of its fur；C 项“它可爱的外表”用 lovely 同义替换了原文 adorable（可爱的），以上三项原文均有明确提及；D 项“它的情感支持”是张毅总结的大众需求，并非王丽个人购买原因，属于张冠李戴，因此选 D。",
+    "cheatTip": "看到 EXCEPT 反向选，原文逐一划掉已出现的三个原因，剩下张冠李戴的那个就是正确答案。"
+  },
+  {
+    "id": "eng_2025_q04",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问“养一只 AI 宠物的缺点是什么？”，正确选项 B 的意思是“它缺乏互动灵活性和真正的陪伴”。\n【原文定位】直接定位倒数第二段：“Wang Li stated that the advantage of having an AI pet is that it doesn't require extra spending on food or time for walks every day, while noting that it still lacks interaction flexibility and real companionship when compared with real dogs or cats.”译为：“王丽表示，养 AI 宠物的优点是不需要额外花钱买食物，也不用每天花时间遛狗，但同时她也指出，与真正的猫狗相比，它仍然缺乏互动的灵活性和真正的陪伴。”题干 disadvantage（缺点）直接对应原文转折词 while 之后的内容。\n【选项排雷与依据】A 项“它需要精心维护和充电”在原文中根本没提，属于无中生有；B 项与原文 lacks interaction flexibility and real companionship 一字不差吻合，为正确答案；C 项“能检测用户潜在的身心健康问题”是最后一段张毅预测的未来功能，属于正面应用而非缺点；D 项“不需要额外买食物或每天遛弯的时间”是原文明确写的 advantage（优点），属于正反颠倒。",
+    "cheatTip": "问缺点题紧盯原文 while 转折词，正面优点全排除，转折后的不足之处才是正确答案。"
+  },
+  {
+    "id": "eng_2025_q05",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问“这篇文章主要讲了什么？”，正确选项 A 的意思是“仿真 AI 宠物具有巨大的商业潜力”。\n【原文定位】定位首段首句与第二段：“With China's rapid development in artificial intelligence(AI)technologies, more companies have noted the huge business potential in AI companionship sectors...”及第二段“...offered this type of products greater business potential.”译为：“随着中国人工智能技术的快速发展，越来越多公司注意到 AI 陪伴领域的巨大商业潜力……为这类产品提供了更大的商业潜力。”中间段用王丽购买 Boo Boo 举例，末段展望未来应用，全文核心就是 AI 仿真宠物的商业潜力。\n【选项排雷与依据】A 项准确概括首尾段主旨，为正确答案；B 项“AI 宠物应用于生活的方方面面（every aspect）”属于绝对化夸大（原文仅谈及情感陪伴与健康检测）；C 项“仿真宠物将畅销且频繁补货”只是第六段关于 Boo Boo 的一个销售细节，属于以偏概全；D 项“Boo Boo 是完美的没有任何缺点（without any disadvantages）”不仅绝对化，还与倒数第二段明确指出的缺点直接矛盾。",
+    "cheatTip": "主旨大意题首尾段找高频词，排除只有某个例子的小细节和 every/without any 绝对词。"
+  },
+  {
+    "id": "eng_2025_q06",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问“‘国潮’之所以兴起，是因为什么？”，正确选项 D 的意思是“年轻一代对文化遗产感兴趣，并渴望将其融入日常生活”。\n【原文定位】直接定位第一段第二句：“In recent years, it has experienced a rise because of a growing interest among younger generations in their cultural heritage and a desire to integrate it into their daily lives.”译为：“近年来，由于年轻一代对自身文化遗产的兴趣日益浓厚，以及渴望将其融入日常生活，国潮迎来了兴起。”选项 D 用 are interested in 替换了 a growing interest... in，用 eager to 替换了 a desire to。\n【选项排雷与依据】A 项“年轻一代喜欢买旅游纪念品”、B 项“年轻一代春节期间疯狂喜欢红包”、C 项“年轻一代沉迷于网游《黑神话：悟空》”均是第二、三段提到的局部例子，并非首段明确交代的国潮兴起原因，属于以偏概全与因果错位；D 项与原文 because of 后的因果说明完美同义替换，为正确答案。",
+    "cheatTip": "因果细节题看到 because 直接回原文找 because of，把例子当原因的选项全是以偏概全陷阱。"
+  },
+  {
+    "id": "eng_2025_q07",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问“第一段中划线词 appealing 是什么意思？”，正确选项 C 的意思是“有吸引力的”。\n【原文定位】直接定位第一段最后一句：“Many platforms now show traditional crafts, fashion and art, making them more accessible and appealing.”译为：“许多平台现在展示传统工艺、时尚和艺术，使它们更容易接触，也更具吸引力。”前文刚提到年轻人对传统文化兴趣浓厚，这里 accessible（易接触的）与 appealing 用 and 并列修饰传统工艺和艺术，且第二段还出现了同根相关词 attraction（吸引力），由此推知 appealing 为褒义词“有吸引力的”，对应 attractive。\n【选项排雷与依据】A 项 supportive 意为“支持的”；B 项 protective 意为“保护的”；C 项 attractive 意为“有吸引力的、迷人的”，与 appealing 语义完全一致，为正确答案；D 项 detective 意为“侦探的”（形近干扰词），与语境无关。",
+    "cheatTip": "词义猜测看并列词，appealing 与“易接触”并列夸赞文化，直接锁定近义词 attractive。"
+  },
+  {
+    "id": "eng_2025_q08",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问“根据文章，对中国‘红包’的恰当描述是哪一项？”，正确选项 C 的意思是“它是一个装满钱、送给年轻人作为好运象征的红信封”。\n【原文定位】直接定位第二段第一句：“...such as hongbao, the red envelope that older generations fill with money and give to young people as a symbol of good fortune.”译为：“……比如红包，即长辈在里面装上钱、送给晚辈作为好运象征的红色信封。”选项 C 将原文的定语从句改写为过去分词短语作后置定语（filled with money and given to the young），意思完全不变。\n【选项排雷与依据】A 项把原文的 money 偷换成了 notes（纸条/便条），还把 good fortune 改成了 good wish；B 项把 money 偷换成了 gifts（礼物）；C 项精准对应原文的 money 和 good fortune，为正确答案；D 项把 money 和 good fortune 分别偷换成了 objects（物品）和 good souvenir（好纪念品），A、B、D 均属细节偷换概念。",
+    "cheatTip": "长相相似的细节选项，逐词比对核心名词，原文写 money 与 good fortune 绝不选替换词。"
+  },
+  {
+    "id": "eng_2025_q09",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问“关于‘国潮’产品，哪一项是不正确的（not true）？”，正确选项 A 的意思是“它们全都有蛇的主题”。\n【原文定位】定位第二段第一句及末句：“For example, with the arrival of the year of the snake, the image of the snake is integrated into various products such as hongbao... Guochao products combine traditional cultural elements with modern design.”译为：“例如，随着蛇年的到来，蛇的形象被融入红包等各种产品中……国潮产品将传统文化元素与现代设计结合在一起。”可见蛇只是“蛇年”的其中一个例子，第三段还有山西古建冰箱贴，并非所有国潮产品都是蛇主题。\n【选项排雷与依据】本题选不正确的（not true）：A 项使用了绝对化词汇 all（全部），把举例扩大成全体特征，属于以偏概全与绝对化陷阱，正因说法错误所以选 A；B 项“具有现代设计理念”和 C 项“包含传统文化元素”均直接对应第二段末句；D 项“满足消费者对时尚的追求”对应第一段 traditional crafts, fashion and art 及年轻人将其融入日常的需求，B、C、D 均符合文意。",
+    "cheatTip": "遇到 not true 选错项，优先盯紧带 all/only/never 等绝对化字眼的选项，十有八九就是它。"
+  },
+  {
+    "id": "eng_2025_q10",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问“从最后一段可以推断出什么？”，正确选项 B 的意思是“山西文化旅游的走红归功于网络游戏《黑神话：悟空》”。\n【原文定位】直接定位最后一段第一句：“Shanxi's cultural tourism has rapidly gained popularity because Of the global hit online game Black Myth:Wukong.”译为：“由于全球热门网络游戏《黑神话：悟空》，山西的文化旅游迅速走红。”选项 B 用 is due to（归因于、由于）精准同义替换了原文的 because of（因为）。\n【选项排雷与依据】A 项“归功于媒体上的商业广告（commercials on media）”原文只字未提，属于无中生有；B 项精准对应首句因果关系，为正确答案；C 项“主要归因于当地人的热情好客（hospitality of local people）”属于无中生有；D 项“依赖其古代建筑和雕塑”，原文说明是游戏先基于古建制作，旅游走红的直接原因句明确写的是 because of the global hit online game，D 项偷换了直接归因。",
+    "cheatTip": "推理题看到首句原话改写直接选！把 because of 换成 due to 是最常考的同义替换。"
+  },
+  {
+    "id": "eng_2025_q11",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问“弗朗西斯科·洛佩兹游览了以下所有城市，除了哪一个（except）？”，正确选项 C 的意思是“张家界”。\n【原文定位】直接定位第二段第一句：“Francisco Lopez, a tourist from Spain, shared his experiences with the Global Times on Sunday, highlighting the ease of his trip, he visited Beijing, Xian, Guilin, Shanghai.”译为：“周日，来自西班牙的游客弗朗西斯科·洛佩兹向《环球时报》分享了他的经历，强调了此行的便利——他游览了北京、西安、桂林和上海。”而“张家界（Zhangjiajie）”出现在第三、四段，是媒体报道中另一处展示免签成效的景区，并不是洛佩兹去过的城市。\n【选项排雷与依据】本题要求选 except（未游览的城市）：A 项北京、B 项西安、D 项桂林均明确出现在洛佩兹的行程列表中；C 项张家界属于第三段景区案例，强加给洛佩兹属于张冠李戴，因此选 C。",
+    "cheatTip": "人名加地点排除题，直接回原文人名所在句圈出城市清单，不在清单里的张家界就是答案。"
+  },
+  {
+    "id": "eng_2025_q12",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问“为什么弗朗西斯科·洛佩兹在中国旅行期间没有兑换任何现金？”，正确选项 C 的意思是“因为中国的电子支付系统对所有人都可用（非常普及便利）”。\n【原文定位】直接定位第二段后半部分：“During the trip, Lopez also experienced the convenience Of China's e-payment system. \"We didn't have cash and did't exchange any money. We used Alipay everywhere, and worked perfectly,\" he added.”译为：“旅途中，洛佩兹还体验了中国电子支付系统的便利。他补充道：‘我们没有现金，也没换钱。我们到处都用支付宝，用起来非常顺畅。’”选项 C 用 e-pay system is available everyone 概括了电子支付（支付宝）随处可用的便利性。\n【选项排雷与依据】A 项“因为他没有现金”，原文“没现金”和“没换钱”是并列描述的旅行状态，不能倒过来当“不换钱的原因”，属于逻辑强加；B 项“因为他所有东西都免费”属于无中生有；C 项点明中国电子支付系统随处可用，是不用换钱的根本原因，正确；D 项“因为中国的免签政策促进了人员交流”答非所问，免签解决的是入境便利而非支付换钱。",
+    "cheatTip": "问原因别被并列事实骗了！没带现金也是结果，往前找 e-payment 便利才是真正原因。"
+  },
+  {
+    "id": "eng_2025_q13",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问“第三段中划线词 notable 是什么意思？”，正确选项 B 的意思是“显著的、引人注目的”。\n【原文定位】直接定位第三段第二句：“...the visa-free policy has significantly boosted the tourism market, with increase in the number of foreign visitors.”（说明：当前短文文本中此处省略了修饰 increase 的 a notable，原句语义为“免签政策显著推动了旅游市场，外国游客数量出现显著增长”）。结合前文动词短语 significantly boosted（显著推动）的积极语境，再看词根 note（注意）加形容词后缀 -able，可推知 notable 意为“值得注意的、显著的”。\n【选项排雷与依据】A 项 reliable 意为“可靠的”；B 项 remarkable 意为“显著的、非凡的”，与 notable 词义完全吻合，为正确答案；C 项 variable 意为“可变的”；D 项 terrible 意为“糟糕的、可怕的”，感情色彩与原文“显著推动增长”完全相反。",
+    "cheatTip": "词义题拆词根加语境：notable 表值得注意的，呼应前文显著推动，秒选 remarkable。"
+  },
+  {
+    "id": "eng_2025_q14",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问“从这篇文章中可以推断出什么？”，正确选项 D 的意思是“免签政策带来了入境游客的增长”。\n【原文定位】定位第三段：“...the visa-free policy has significantly boosted the tourism market, with increase in the number of foreign visitors... with more coming from southeast Asia and Europe thanks to the implementations of visa-free policies”以及第四段张家界入境游客同比增长 255.41% 的官方数据。译为：“……免签政策显著推动了旅游市场，外国游客数量增加……由于免签政策的实施，越来越多游客来自东南亚和欧洲。”选项 D 的 brought about the growth of inbound tourists（带来了入境游客增长）准确呼应了上述内容。\n【选项排雷与依据】A 项“免签政策会导致大城市交通拥堵”、B 项“免签政策影响了中国人的生活”在文中均无依据，属于无中生有；C 项“免签政策让国内游客（domestic tourist）开心”，原文讲的是 foreign visitors 和 inbound tourists（入境外国游客），把入境外国游客偷换成了国内游客，属于偷换概念；D 项符合全文主旨与数据事实，正确。",
+    "cheatTip": "分清入境游客 inbound 与国内游客 domestic，推理题紧咬免签带来的增长因果线。"
+  },
+  {
+    "id": "eng_2025_q15",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问“这篇文章的主旨大意是什么？”，正确选项 D 的意思是“免签政策显著推动了旅游市场”。\n【原文定位】定位首段首句和第三段核心句：“As China's visa-free policy continues to expand and facilitate easier exchanges between people, the attraction of \"China Travel\" becomes stronger.”以及第三段“...the visa-free policy has significantly boosted the tourism market...”译为：“随着中国免签政策不断扩大并促进人员往来便利化，‘中国游’的吸引力越来越强……免签政策显著推动了旅游市场……”第二段西班牙游客案例和第四段张家界增长数据都在围绕免签政策推动旅游业展开。\n【选项排雷与依据】A 项“中国旅游目的地提升旅游体验”只是第三段首句的局部配合措施；B 项“更多入境游客来自东南亚和欧洲”只是第三段员工口中的一个客源变化细节；C 项“一名西班牙游客分享中国电子支付体验”只是第二段的个人事例片段，A、B、C 均属于以偏概全；D 项直接概括全文主旨且与原文原句一致，为正确答案。",
+    "cheatTip": "主旨题把只提某个国家、某个人或支付方式的局部例子全划掉，留下涵盖首尾的核心句。"
+  },
+  {
+    "id": "eng_2025_q16",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问“在最近发布的‘一带一路’白皮书中，哪一项没有被提及（not mentioned）？”，正确选项 B 的意思是“‘一带一路’优先考虑国与国之间的共赢合作”。\n【原文定位】直接定位第一段第二句：“As the recent BRI white paper released by China's State Council points out, the BRI embraces the global trend of green and low-carbon development , emphasizes respect for and protection of nature, and respects the right of all parties to pursue sustainable and eco-friendly growth.”译为：“正如中国国务院近期发布的‘一带一路’白皮书所指出的，‘一带一路’顺应绿色低碳发展的全球趋势，强调尊重和保护自然，并尊重各方追求可持续和生态友好型增长的权利。”\n【选项排雷与依据】本题选未提及项：A 项对应原文 emphasizes respect for and protection of nature；C 项用 accepts（接受/顺应）同义替换了原文 embraces；D 项用 seek（寻求）同义替换了原文 pursue，A、C、D 三项在白皮书这句中全部有直接对应；唯有 B 项提到的“优先考虑国与国之间的共赢合作（win-win cooperation）”在该句乃至全文中均未出现，属于无中生有，因此选 B。",
+    "cheatTip": "选“白皮书未提及项”，回到 white paper 那句做连连看，原文三个并列动作划掉，剩下的就是答案。"
+  },
+  {
+    "id": "eng_2025_q17",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问“中国企业在海外开展业务时强调什么？”，正确选项 D 的意思是“环境保护措施”。\n【原文定位】直接定位第二段第一句：“It became evident that Chinese enterprises put environmental conservation measures in the first place when conducting operations abroad.”译为：“很明显，中国企业在海外开展业务时，将环境保护措施放在首位。”题干用动词 emphasize（强调、重视）同义替换了原文的 put... in the first place（把……放在第一位），D 项直接照抄原文核心名词短语 environmental conservation measures。\n【选项排雷与依据】A 项“营销策略（Marketing strategies）”、B 项“利润增长（The increase in profits）”、C 项“企业形象（The image of enterprise）”在文中均未出现，属于无中生有；D 项与原文一字不差吻合，为正确答案。",
+    "cheatTip": "定位海外业务原词重现，记住“放第一位”就是题干 emphasize 的同义替换，拒绝无中生有。"
+  },
+  {
+    "id": "eng_2025_q18",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问“根据这篇文章，可再生资源包括什么？”，正确选项 D 的意思是“风能和太阳能”。\n【原文定位】直接定位第二段第二句：“Meanwhile,there is an increasing use of Chinese energy products in Belt and Road countries transported by rail and air, effectively using renewable resources like wind and solar energy.”译为：“与此同时，通过铁路和空运运往‘一带一路’国家的中国能源产品使用量不断增加，有效利用了风能和太阳能等可再生资源。”题干用 include（包括）同义替换了原文的介词 like（例如、像）。\n【选项排雷与依据】A 项“天然气（gas）”、B 项“核能（nuclear energy）”、C 项“化石燃料（fossil fuel）”在文中均未提及，属于无中生有；D 项与原文 like wind and solar energy 完全一致，为正确答案。",
+    "cheatTip": "看到 include 直接回原文找 like 或 such as，这种原词照抄题一秒锁定风能和太阳能。"
+  },
+  {
+    "id": "eng_2025_q19",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问“中国与斐济合作是为了做什么？”，正确选项 A 的意思是“应对气候变化”。\n【原文定位】直接定位第二段第三句：“Taking the cooperation between China and Fiji as an example, in 2014, China and Fiji established the South-South cooperation to address climate change.”译为：“以中国和斐济的合作为例，2014 年，中斐建立了南南合作以应对气候变化。”紧接着下一句大使周剑也提到中斐是“应对气候变化的伙伴（partners in addressing climate change）”。\n【选项排雷与依据】A 项与原文目的状语 to address climate change 完全重合，且与题干的 to 完美接续成不定式表目的，为正确答案；B 项“建立‘一带一路’”并非中斐双边合作的目的，属于偷换概念；C 项“生态和谐（ecological harmony）”在原文未出现且为名词短语，接在 to 后语法不通；D 项“签署环境友好协议”出现在第三段，说的是中国与 30 多个国家和国际组织签署协议，而非专门针对斐济的描述，属于张冠李戴。",
+    "cheatTip": "定位 Fiji 所在句，紧盯不定式 to 后的目的状语，直接锁定应对气候变化，语法句意双匹配。"
+  },
+  {
+    "id": "eng_2025_q20",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问“这篇文章的主旨大意是什么？”，正确选项 A 的意思是“中国积极推动绿色低碳发展”。\n【原文定位】定位第一段首尾句及末段：“In the face of an increasing climate change threat, the Belt and Road Initiative(BRI)actively pursues the spirit of green and low-carbon development... China actively promotes BRI cooperation in green development.”及末段“...China launched the Initiative for Belt and Road Partnership on green development.”译为：“面对日益加剧的气候变化威胁，‘一带一路’倡议积极践行绿色低碳发展精神……中国积极推动‘一带一路’绿色发展合作……中国发起了‘一带一路’绿色发展伙伴关系倡议。”全文均围绕中国推动绿色低碳发展展开。\n【选项排雷与依据】A 项高度概括全文核心，与原文高频词 green and low-carbon development 及 China actively promotes 一致，为正确答案；B 项“中斐在使用可再生资源方面取得巨大成功”只是第二段中部的局部例证，属于以偏概全；C 项“越来越多南半球国家将响应‘一带一路’”原文未曾提及，属于无中生有；D 项“斐济将在经济发展方面加强与中国的合作”把中斐合作的绿色气候主题偷换成了“经济发展（economic development）”，同时又属于以偏概全。",
+    "cheatTip": "主旨题把只提斐济的局部细节选项全砍掉，紧抓全文高频核心词“中国”与“绿色低碳发展”。"
+  }
+]

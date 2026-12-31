@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2020_q66",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】这篇文章的一个好标题是 ________。正确选项 C（Human Blood Types）的大白话意思是“人类的血型”。\n【原文定位】全篇首尾呼应：第一段通过车祸输血引出血型不能随便混输；第二段第一句“There are four basic types of blood: A, B, AB and O.”（血有四种基本类型：A、B、AB和O）；第三段讲“the four groups must be transfused carefully”（四种血型的输血规则）；第四段讲“There is a relationship between your blood type and your nationality.”（血型与民族国籍的关系）。全文通篇都在围绕“血型（blood type）”展开同义概括。\n【选项排雷与依据】\nA. 获取血液与液体（只对应第三段提到的输盐水或血浆，属于局部细节、以偏概全）；\nB. 特殊的血液颜色（原文只在第二段顺带比喻血型像发色一样遗传，并未讲“血液颜色”，属于偷换概念/无中生有）；\nC. 人类的血型（精准涵盖全文四大段落核心，完美匹配主旨）；\nD. 医院的血库（blood bank 只在第三段结尾出现一次，属于局部细节、以偏概全）。",
+    "cheatTip": "标题题看每段首句串联，高频复现词就是文章核心，范围太窄的细节选项直接排掉！"
+  },
+  {
+    "id": "eng_2020_q67",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】A型血的人可以接受来自 ________ 型血捐赠者的血液。正确选项 C（O）的大白话意思是“O型血”。\n【原文定位】定位第三段第二至四句：“Basically, A and B cannot be mixed. A and B cannot receive AB, but AB may receive A or B. O can give to any other group; hence, it is often called the universal donor.”（基本来说，A型和B型不能混合。A型和B型不能接受AB型，但AB型可以接受A型或B型。O型可以输给其他任何血型，因此它常被称为“万能供血者”。）原文中的“give to any other group（给任何其他血型）”直接对应题干中的“A型血可以接受（receive）”。\n【选项排雷与依据】\nA. AB（原文明确说“A and B cannot receive AB”，与原文完全相反，直接排除）；\nB. B（原文明确说“A and B cannot be mixed”，A和B不能混合，与原文相反）；\nC. O（O型可以输给任何其他血型，自然也包括A型，完全符合原文）；\nD. 以上都不对（因为C项O型正确，所以D错）。",
+    "cheatTip": "输血匹配题直接定位血型规则句，记住万能供血O型谁都能给，排除互斥血型即可。"
+  },
+  {
+    "id": "eng_2020_q68",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】第三段中的单词 hence 很可能意思是 ________。正确选项 C（therefore）的大白话意思是“因此、所以”。\n【原文定位】定位第三段第四句：“O can give to any other group; hence, it is often called the universal donor.”（O型可以输给其他任何血型；______，它常被称为万能供血者。）前半句说“O型谁都能给”，后半句说“被称为万能供血者”，明显是“因为……所以……”的因果关系，therefore 与 hence 实现同义替换。\n【选项排雷与依据】\nA. always（总是、一直，表示频率，放进去不符合因果逻辑）；\nB. nevertheless（然而、尽管如此，表示转折，但前后句不是转折关系）；\nC. therefore（因此、所以，精准体现前因后果逻辑，与 hence 意思完全一致）；\nD. seldom（很少、不常，表示否定频率，逻辑不通）。",
+    "cheatTip": "词义猜测看分号前后的逻辑关系，前因后果直接锁死表“因此”的therefore或so。"
+  },
+  {
+    "id": "eng_2020_q69",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】如果你需要输血，对你来说最好且最安全的血是 ________。正确选项 B（exactly the same type as yours）的大白话意思是“和你完全相同的血型”。\n【原文定位】定位第三段最后两句：“However, because so many reactions can occur in transfusions, patients usually receive only salt or plasma (liquid) until their blood can be matched as exactly as possible in the blood bank of a hospital. In this way, it is possible to avoid any bad reactions to the transfusion.”（然而，由于输血可能会发生许多不良反应，病人通常只先输盐水或血浆，直到在医院血库里尽可能完全匹配上他们的血型。这样就能避免任何输血不良反应。）原文中的“matched as exactly as possible”和“avoid any bad reactions”同义替换了题干的“the best and safest”和选项 B 的“exactly the same type as yours”。\n【选项排雷与依据】\nA. AB型血（原文说A和B都不能接受AB型，明显不是对所有人最安全的）；\nB. 和你完全相同的血型（完全匹配才能避免不良反应，最安全，符合文意）；\nC. A型血（A型血不能给B型人输，以偏概全）；\nD. 盐水、血浆和O型血的混合物（原文只是说在匹配血型之前“先输盐水或血浆”，并没有说把三者混合起来输，属于偷换概念）。",
+    "cheatTip": "看到“最好最安全”去原文找“避免不良反应”，matched as exactly对应完全相同血型。"
+  },
+  {
+    "id": "eng_2020_q70",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】从文章中我们可以推断，欧洲人及欧洲血统人群中第三常见的血型是 ________。正确选项 B（B）的大白话意思是“B型血”。\n【原文定位】结合第二段第一句“There are four basic types of blood: A, B, AB and O.”（总共有A、B、AB、O四种血型）和第四段第二、三句“Among Europeans and people of European origin, about 42 percent have type A while 45 percent have type O. The rarest is type AB.”（在欧洲人及欧洲后裔中，约42%是A型，45%是O型。最罕见的是AB型。）把已知排序列出来：第一是O型（45%），第二是A型（42%），最少（第四）是AB型，剩下排第三的就只能是B型。\n【选项排雷与依据】\nA. A型（占42%，是第二常见，不是第三）；\nB. B型（四种里排除了第一O、第二A、最罕见AB，顺推唯一剩下的第三常见就是B型）；\nC. AB型（原文明确说“The rarest”，最罕见即第四名）；\nD. O型（占45%，是第一常见，不是第三）。",
+    "cheatTip": "排序推断先列全四种血型，把第一(O)、第二(A)和最少(AB)划掉，剩下的B就是第三！"
+  },
+  {
+    "id": "eng_2020_q71",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】最近关于儿童阅读的研究表明他们 ________。正确选项 D（had formed their reading tastes by the time they were seven）的大白话意思是“到七岁时就已经形成了自己的阅读品味”。\n【原文定位】定位第一段第二句：“A recent report shows that even seven-year-old boys and girls have clear views about what they want to read.”（最近的一份报告显示，甚至七岁的男孩和女孩就已经对自己想读什么书有了明确看法。）原文的“recent report”对应题干“Recent research”，“seven-year-old... have clear views about what they want to read”同义替换为选项 D 的“had formed their reading tastes by the time they were seven”。\n【选项排雷与依据】\nA. 在很小的年纪就开始阅读（原文第一句说的是在很小年纪就开始“表达对特定书籍的偏好”，而不是“开始阅读”，属于偷换概念）；\nB. 在小学就能看懂书（原文未提“primary school 小学”，属于无中生有）；\nC. 详细检查他们在学校读的内容（原文未提“examine in detail”和“at school”，无中生有）；\nD. 到七岁时就已经形成了阅读品味（完美同义替换原文“七岁就有明确阅读偏好”）。",
+    "cheatTip": "定位“recent report”，把“七岁就有明确看法”同义替换为“七岁已形成阅读品味”。"
+  },
+  {
+    "id": "eng_2020_q72",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】对男孩和女孩阅读习惯的仔细研究表明 ________。正确选项 D（girls are more interested in fiction than boys）的大白话意思是“女孩比男孩对小说更感兴趣”。\n【原文定位】定位第二段第二句：“Clearly girls read more in general, but more fiction in particular.”（显然女孩总体上读得更多，尤其是小说读得更多。）同时第一段也提到“far more girls than boys prefer reading stories”（喜欢读故事的女孩远多于男孩）。原文“read... more fiction in particular”同义替换为选项 D 的“more interested in fiction than boys”。\n【选项排雷与依据】\nA. 学校给女孩的鼓励比男孩多（原文第二段只说杂志鼓励青少年女孩读小说，没提“schools 学校”，属于偷换主体/无中生有）；\nB. 杂志对男孩的吸引力大于女孩（原文只是分别提到男女青少年的杂志偏好，并未对比杂志对谁吸引力更大，无中生有）；\nC. 图画故事对女孩的吸引力大于男孩（原文第一段最后一句明确说“Boys are showing a taste for stories with more pictures”，爱看图画故事的是男孩，张冠李戴）；\nD. 女孩比男孩对小说更感兴趣（精准对应第二段“女孩尤其读更多小说”）。",
+    "cheatTip": "男女阅读对比题抓比较级和in particular，女孩“尤其多读小说”即更感兴趣。"
+  },
+  {
+    "id": "eng_2020_q73",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】关于成年人阅读习惯的研究表明 ________。正确选项 A（the majority of men do not read much）的大白话意思是“绝大多数男性阅读量不多（不怎么读书）”。\n【原文定位】定位第三段最后一句：“Apparently, only 38 percent of men read anything, but 50 percent of what they read is fiction in the form of action-packed stories of space or gunmen.”（显然，只有38%的男性会阅读点什么，但他们读的内容中50%都是太空或枪手类动作小说。）既然只有 38% 的男性阅读，就反推出剩下超过一半（62%）、即“绝大多数（the majority）男性不怎么阅读”，完美契合 A 项。\n【选项排雷与依据】\nA. 大多数男性不怎么读书（由“only 38 percent read anything”合理反推得出，正确）；\nB. 女性不读关于自己爱好的书（原文只说大多女性想要爱情故事，并未否定她们读爱好类书籍，属于无中生有）；\nC. 38%的男性阅读有困难（原文是“38%的男性会读书”，不是“阅读有困难”，偷换概念）；\nD. 男性更喜欢读爱情故事（原文说“majority of women still want love stories”，爱看爱情故事的是女性，张冠李戴）。",
+    "cheatTip": "看到“only+小百分比(38%)”，马上反推“绝大多数人(the majority)并非如此”。"
+  },
+  {
+    "id": "eng_2020_q74",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】这篇文章的写作目的是 ________。正确选项 C（show the different reading patterns of people）的大白话意思是“展示人们不同的阅读模式”。\n【原文定位】定位文章开篇第一句：“A good deal of fascinating research has been done about the reading patterns of young people...”（关于年轻人的阅读模式已经做了很多有趣的研究……），随后第二段写青少年男女的阅读差异，第三段写成年男女的阅读偏好。开篇核心词“reading patterns”直接复现在选项 C 中，全篇结构就是展示不同性别与年龄段人群的阅读模式。\n【选项排雷与依据】\nA. 说服孩子们从小开始阅读（原文是客观介绍调研结果，并没有劝说或建议，属于无中生有）；\nB. 展示人们不同的阅读方法（把原文的“patterns 模式/习惯”偷换成了“methods 方法”，典型偷换概念陷阱）；\nC. 展示人们不同的阅读模式（紧扣首句关键词 reading patterns 并概括全文，正确）；\nD. 证明男孩和女孩读得不一样（文章不仅写了男孩女孩，第三段还写了成年男女，只说男孩女孩属于以偏概全）。",
+    "cheatTip": "写作目的题找开篇核心词reading patterns，谨防把“阅读模式”偷换成“阅读方法”。"
+  },
+  {
+    "id": "eng_2020_q75",
+    "routineId": "eng_reading_attitude",
+    "analysis": "【题干翻译】这篇文章最有可能出现在 ________。正确选项 D（a psychology book about reading）的大白话意思是“一本关于阅读的心理学书籍”。\n【原文定位】通读全篇：第一段引出“research... about the reading patterns”（关于阅读模式的研究）和“preferences for particular kinds of books”（对特定书籍的偏好）；第二段分析青少年男女阅读偏好；第三段分析成年人“read for pleasure”（为了消遣而阅读）和“reading tastes”（阅读品味）的调研统计。探讨不同年龄与性别群体的心理偏好和阅读行为规律，最符合“阅读心理学书籍”的定位。\n【选项排雷与依据】\nA. 一本儿童教科书（文章用词和分析口吻是面向成年人介绍调研报告，绝非给小孩学的课本）；\nB. 一本成人历史书（全文讨论的是现代男女老少的阅读习惯调查，完全没有讲历史事件）；\nC. 一本语言学习书（文章不教单词、语法或听说读写技巧，不属于语言学习教材）；\nD. 一本关于阅读的心理学书籍（聚焦阅读兴趣、偏好差异与行为调研，逻辑最契合）。",
+    "cheatTip": "判断文章出处看全篇研究对象：分析男女老少阅读偏好规律，最配“阅读心理学”书。"
+  },
+  {
+    "id": "eng_2020_q76",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】在老的好莱坞电影里，印第安人的形象是什么样的？正确选项 D（They had weapons and were aggressive.）的大白话意思是“他们拿着武器且很好斗（具有攻击性）”。\n【原文定位】定位第一段第一、二句：“In old Hollywood movies, \"Indians\" were silent and serious-faced. They had feathers in their hair and weapons in their hands, ready to fight.”（在老的好莱坞电影中，“印第安人”沉默寡言、表情严肃。他们头上插着羽毛，手里拿着武器，随时准备战斗。）原文中的“weapons in their hands”对应“had weapons”，“ready to fight（准备战斗）”同义替换为“aggressive（好斗的/有攻击性的）”。\n【选项排雷与依据】\nA. 他们很健谈（原文说“silent 沉默的”，与“talkative 健谈的”完全相反）；\nB. 他们过着和平的生活（原文第一段第四、五句说“Not all were soldiers. Many lived peacefully.”是真实历史，不是老电影里的形象，属于张冠李戴）；\nC. 他们用羽毛做衣服（原文是“feathers in their hair 头上插羽毛”，不是做衣服，偷换概念）；\nD. 他们手持武器且具有攻击性（精准对应“weapons in their hands, ready to fight”）。",
+    "cheatTip": "抓题干定位词old Hollywood movies，原文ready to fight直接对应aggressive。"
+  },
+  {
+    "id": "eng_2020_q77",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】关于美洲印第安人的起源，以下哪一项是【不正确】的？正确选项 A（Their ancestors were from India.）的大白话意思是“他们的祖先来自印度”。\n【原文定位】定位第三段第一至三句：“No one knows the exact origin of the American Indians. Many believe they arrived in North America thousands of years ago. They may have come from northeast Asia, crossing the Bering Strait (白令海峡) into North America.”（没有人知道美洲印第安人的确切起源。许多人认为他们几千年前来到北美。他们可能来自东北亚，穿过白令海峡进入北美。）原文只猜可能来自东北亚，完全没说过来自印度（India），A 项明显错误（注意本题选 NOT true，所以选 A）。\n【选项排雷与依据】\nA. 他们的祖先来自印度（原文根本未提 India，属于常见常识误导与无中生有，符合“不正确”要求，当选）；\nB. 我们仍不确定他们的起源（对应原文“No one knows the exact origin”，说法正确，排除）；\nC. 他们的祖先可能来自亚洲（对应原文“may have come from northeast Asia”，说法正确，排除）；\nD. 他们几千年前迁徙到美洲（对应原文“arrived in North America thousands of years ago”，说法正确，排除）。",
+    "cheatTip": "选NOT true题逐项回原文核对，印第安人不是印度人，文章从未提过India直接选！"
+  },
+  {
+    "id": "eng_2020_q78",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】当欧洲人在17和18世纪刚到达时，美洲印第安人 ________。正确选项 B（saved some of their lives）的大白话意思是“救了一些欧洲人的命”。\n【原文定位】定位第四段第一、二句：“Thousands of Europeans came to America in the 17th and 18th centuries. The American Indians saved many white newcomers' lives.”（17和18世纪成千上万的欧洲人来到美洲。美洲印第安人救了许多白人新来者的性命。）原文的“many white newcomers' lives”直接对应选项 B 的“some of their lives”，属于原词+代词同义替换。\n【选项排雷与依据】\nA. 非常敌对（原文第四段说印第安人救人并教他们生存技能，与“hostile 敌对的”完全相反）；\nB. 救了他们中一些人的性命（完全符合原文“saved many white newcomers' lives”）；\nC. 帮欧洲人建造房屋（原文第三句只提到教他们打猎、种食物和与自然和谐相处，没提盖房子，无中生有）；\nD. 要求欧洲人为他们打猎和种食物（原文是印第安人“教（taught）”欧洲人怎么打猎种食物，选项改成“要求欧洲人为自己干活”，颠倒主被动关系）。",
+    "cheatTip": "题干带具体世纪年代直接回原文找数字定位，saved many lives轻松锁定答案B。"
+  },
+  {
+    "id": "eng_2020_q79",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】什么可能导致了美洲印第安人和白人之间的冲突？正确选项 C（American Indians were forced to leave their lands.）的大白话意思是“美洲印第安人被迫离开自己的土地”。\n【原文定位】定位第六段第一至三句：“As the white population grew, the settlers began taking land from the American Indians. They forced them to give up their homes, languages and customs. The American Indians fought back.”（随着白人人口增长，定居者开始从印第安人手里抢夺土地。他们强迫印第安人放弃家园、语言和习俗。印第安人进行了反击。）“taking land... forced them to give up their homes”直接对应选项 C“被迫离开土地”，这就是印第安人反击（爆发冲突）的原因。\n【选项排雷与依据】\nA. 他们住在不同的地方（如果住不同地方就不会抢同一块地，原文并未以此作为冲突原因，无中生有）；\nB. 他们说不同的语言（原文只是说白人强迫印第安人放弃原有语言，并非因为语言不同产生冲突，偷换因果）；\nC. 美洲印第安人被迫离开自己的土地（精准对应第六段白人抢地赶人引发反击，正确）；\nD. 白人在人数上超过了美洲印第安人（原文最后一句“But soon white people outnumbered the American Indians”是冲突发生之后的结果/结局，不是最初引发冲突的原因，因果倒置）。",
+    "cheatTip": "问冲突原因直接定位fought back前一句，“抢夺土地并赶走原住民”就是导火索。"
+  },
+  {
+    "id": "eng_2020_q80",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章，以下哪一项是正确的？正确选项 C（The American Indians' culture has influenced the American culture in some ways.）的大白话意思是“美洲印第安人的文化在某些方面影响了美国文化”。\n【原文定位】定位第二段第二、三句：“Two million American Indians live in the U. S. today. And their influence can be found all over the country.”（如今美国生活着两百万美洲印第安人。他们的影响力在全国随处可见。）第一句也提到“American society still includes many of these tribes and their cultures”（美国社会仍然包含许多印第安部落及其文化），这直接同义替换为选项 C。\n【选项排雷与依据】\nA. 美洲印第安人的人口增加了（原文第三段只估计欧洲人来时有200万到1000万，第二段说如今有200万，实际上不仅没增加还减少了，与文意不符）；\nB. 美洲印第安人把自然看作使用和占有的东西（定位第五段：“American Indians thought of nature as something to use, enjoy and protect. Europeans saw nature as something to own...”，把自然当成“占有（own）”之物的是欧洲人，不是印第安人，张冠李戴）；\nC. 美洲印第安人的文化在某些方面影响了美国文化（精准对应第二段“美国社会包含其文化，影响遍布全国”，正确）；\nD. 美洲印第安人和白人定居者一直和平和谐地生活在一起（第六段明确讲了双方后来抢地、反击、流血冲突，选项中的“always 一直”属于绝对化错误）。",
+    "cheatTip": "找TRUE题逐个排雷，原文说influence到处可见，对应“影响了美国文化”秒杀！"
+  },
+  {
+    "id": "eng_2020_q81",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：I will not give up this plan（我不会放弃这个计划）；状语从句放哪：No matter what/Whatever you say（无论你说什么），作让步状语从句放在句首。\n【必背词组与句型】\n1. 无论什么：no matter what / whatever（注意这里 say 是及物动词，缺宾语，所以中文里的“怎么说”其实指“说什么内容”，必须用 what）；\n2. 放弃：give up；\n3. 时态搭配：状语从句用一般现在时（you say）表将来，主句用一般将来时（will not give up），即“主将从现”。\n参考译文：No matter what/Whatever you say, I will not give up this plan.\n【避坑对比】\n✗ 中式硬译：No matter how you say, I don't give up this plan.（错把“怎么说”直译成 how，且漏了主句将来时 will）\n✓ 正确改写：No matter what/Whatever you say, I will not give up this plan.",
+    "cheatTip": "“无论说什么”say缺宾语必须用what不用how，No matter what放句首，主句将来时！"
+  },
+  {
+    "id": "eng_2020_q82",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：The house is too far away from the company（房子离公司太远了）；定语从句放哪：(that/which) we live in now（我们现在住的），紧跟在先行词 The house 后面作定语修饰它。\n【必背词组与句型】\n1. 定语从句修饰“房子”：the house (that/which) we live in now（关系代词在从句中作介词 in 的宾语，可以省略）；\n2. 居住：live in（live 是不及物动词，后面跟房子必须带介词 in）；\n3. 离……太远：too far away from...（前面要有 be 动词 is 构成系表结构）。\n参考译文：The house (that/which) we live in now is too far away from the company.\n【避坑对比】\n✗ 中式硬译：We now live the house too far away from company.（按中文语序硬拼，没用定语从句，live 漏了 in，主干也漏了系动词 is）\n✓ 正确改写：The house (that/which) we live in now is too far away from the company.",
+    "cheatTip": "“……的房子”先译房子再跟定语从句，live是不及物动词，千万别漏掉介词in！"
+  },
+  {
+    "id": "eng_2020_q83",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：a large number/quantity of students choose to do part-time jobs（大量的学生选择做兼职工作）；状语放哪：During the summer vacation/holidays（在暑假期间），作时间状语放在句首并用逗号隔开。\n【必背词组与句型】\n1. 在暑假期间：during the summer vacation/holidays；\n2. 大量的（修饰可数名词复数）：a large number of / a large quantity of（后接复数 students，谓语用复数原形 choose）；\n3. 选择做某事：choose to do sth.；\n4. 兼职工作：part-time jobs（注意加复数）。\n参考译文：During the summer vacation/holidays, a large number/quantity of students choose to do part-time jobs.\n【避坑对比】\n✗ 中式硬译：In summer holiday, many student choose do part-time job.（漏了 during 习惯搭配，student 忘加复数，choose 后直接加了动词原形 do）\n✓ 正确改写：During the summer vacation/holidays, a large number/quantity of students choose to do part-time jobs.",
+    "cheatTip": "“大量的”修饰复数学生用a large number of，choose后必须接to do不定式！"
+  },
+  {
+    "id": "eng_2020_q84",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：Failure after failure can make people lose interest in their work（接二连三的失败会让人对工作失去兴趣）。这是一个“主语+情态动词+谓语+宾语+宾补”的简单句，无需额外拆分从句。\n【必背词组与句型】\n1. 接二连三的失败：failure after failure（记住固定结构：单数名词 + after + 同一单数名词，表“一个接一个”）；\n2. 使某人做某事：make sb. do sth.（使役动词 make 后接不带 to 的动词原形）；\n3. 对……失去兴趣：lose interest in...（interest 为不可数名词，不能写成 interesting）。\n参考译文：Failure after failure can make people lose interest in their work.\n【避坑对比】\n✗ 中式硬译：One failure by one failure can make people to lose interesting in work.（硬造词组，make 后错加了 to，且把名词 interest 错用成形容词 interesting）\n✓ 正确改写：Failure after failure can make people lose interest in their work.",
+    "cheatTip": "“接二连三”记“名词+after+同名词”，make人干嘛后用动词原形，千万别加to！"
+  },
+  {
+    "id": "eng_2020_q85",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：College students need to equip themselves with independent study skills（大学生需要具备独立学习的技能）。这是一个简单句，按照“主语 + need to + 动词短语”顺排即可。\n【必背词组与句型】\n1. 大学生：college students（表示泛指一类人时用复数）；\n2. 需要做某事：need to do sth.；\n3. 使自己具备……：equip oneself with...（高频加分短语，主语是复数 students，反身代词对应 themselves）；\n4. 独立学习的技能：independent study skills。\n参考译文：College students need to equip themselves with independent study skills.\n【避坑对比】\n✗ 中式硬译：College student need have independent learn skill.（主语没变复数，need 后漏了 to，用平庸的 have 硬凑且 learn 未加修饰转换）\n✓ 正确改写：College students need to equip themselves with independent study skills.",
+    "cheatTip": "“某人具备某技能”用黄金短语equip oneself with，记住动词need后接to do。"
+  },
+  {
+    "id": "eng_2020_q86",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：people wear masks（人们戴口罩）；状语/从句放哪：句首时间状语 Nowadays（如今）；目的状语 against the novel coronavirus（以防新冠病毒）紧跟 masks；句尾 when outside in public places 是由 when 引导的时间状语从句（完整形式是 when they are outside in public places，省略了主语和 be 动词），译成中文时要把时间状语提到主干动词之前。\n【必背词组与句型】\n1. 戴口罩：wear masks；\n2. 预防/抵御：against（在此不译“反对”，而译“以防、抵御”）；\n3. 新冠病毒：the novel coronavirus；\n4. 在公共场所：in public places；\n5. 状语从句省略结构：when + 副词/介词短语。\n参考译文：如今人们在外面公共场所时都戴上口罩以防新冠病毒。\n【避坑对比】\n✗ 生硬错译：如今人们戴口罩反对新冠病毒当在外面公共场所。（把 against 死译成“反对”，且直接按英文顺序把 when 从句甩在最后，读起来极不通顺）\n✓ 地道顺译：如今人们在外面公共场所时都戴上口罩以防新冠病毒。",
+    "cheatTip": "英译汉遇到when+介词短语，脑补省略的“主语+be”，并把时间状语提前才顺口！"
+  },
+  {
+    "id": "eng_2020_q87",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：We soon grew weary of her constant complaints（我们很快对她没完没了的抱怨感到厌烦）。这是一个典型简单句，按照英语从左到右的顺序顺译即可，核心在于把定语 her constant 修饰到名词 complaints 前面。\n【必背词组与句型】\n1. 系动词 grow + 形容词：grew weary of...（这里的 grow 不是“生长”，而是系动词“变得/逐渐感到”，过去式为 grew）；\n2. 对……感到厌烦：be/grow weary of...；\n3. 没完没了的抱怨：constant complaints（constant 意为“持续不断的、没完没了的”）。\n参考译文：我们很快对她没完没了的抱怨感到厌烦。\n【避坑对比】\n✗ 生硬错译：我们很快长累了她的常数抱怨。（把系动词 grew 错译成“生长”，把 constant 错当数学里的“常数”）\n✓ 地道顺译：我们很快对她没完没了的抱怨感到厌烦。",
+    "cheatTip": "看到grow+形容词(weary)别译成“生长”，它是系动词“变得/感到”，配of表厌烦！"
+  },
+  {
+    "id": "eng_2020_q88",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：本句是 so 连接的两个并列分句。前半句主干为形式主语结构 It is said that...（据说……），真正主语是 that 从句 oil price may be on the rise this month（这个月油价可能会上涨）；后半句主干为 we decide to go to work by subway（我们决定乘地铁去上班）。两句顺译即可。\n【必背词组与句型】\n1. 形式主语高频句型：It is said that...（固定译为“据说……”，形式主语 It 不要译成“它”）；\n2. 在上涨中：on the rise；\n3. 决定做某事：decide to do sth.；\n4. 乘地铁上班：go to work by subway。\n参考译文：据说这个月油价可能会上涨，因此我们决定乘地铁去上班。\n【避坑对比】\n✗ 生硬错译：它被说油价可能是在上升这个月，所以我们决定去工作通过地铁。（把形式主语 It 硬译成了“它”，且把时间状语 this month 位置放得别扭）\n✓ 地道顺译：据说这个月油价可能会上涨，因此我们决定乘地铁去上班。",
+    "cheatTip": "句首It is said that直接译成“据说”，It不译出来；on the rise记住是“在上涨”。"
+  },
+  {
+    "id": "eng_2020_q89",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：本句采用强调句型 It was + 被强调部分（the aid from a stranger）+ that + 剩余部分（enabled him to complete his college studies）。去掉 It was 和 that 后原句主干就是“来自一个陌生人的帮助让他完成了他的大学学业”，中文翻译时补出“正是……才……”体现强调语气，并将后置定语 from a stranger 放在“帮助”前面。\n【必背词组与句型】\n1. 强调句型：It is/was + 被强调部分 + that/who + 其他（翻译时顺译并加上“正是……才……”）；\n2. 来自陌生人的帮助：the aid from a stranger（aid 意为“帮助、援助”）；\n3. 使某人能够做某事：enable sb. to do sth.；\n4. 完成大学学业：complete his college studies。\n参考译文：正是来自一个陌生人的帮助才让他完成了他的大学学业。\n【避坑对比】\n✗ 生硬错译：那是帮助来自一个陌生人，那个使他完成大学学习。（没认出强调句，把 It was 死译成“那是”，把 that 误当成指示代词“那个”）\n✓ 地道顺译：正是来自一个陌生人的帮助才让他完成了他的大学学业。",
+    "cheatTip": "去掉It was和that句子仍完整就是强调句，翻译加“正是……才”，enable译为“使能够”。"
+  },
+  {
+    "id": "eng_2020_q90",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：The taxi driver often reminds passengers to take their belongings（出租车司机经常提醒乘客带上他们的所有物）；状语从句放哪：句尾 when they leave the car（当他们下车时）是时间状语从句，翻译成中文时需要把“下车时”提前到“带上所有物”前面，才符合中文先时间后动作的表达习惯。\n【必背词组与句型】\n1. 提醒某人做某事：remind sb. to do sth.；\n2. 随身物品/所有物：belongings（常用复数名词，不要错译成“归属感”）；\n3. 下车：leave the car（对出租车/小汽车而言，“离开车”地道译法就是“下车”）。\n参考译文：出租车司机经常提醒乘客下车时带上他们的所有物。\n【避坑对比】\n✗ 生硬错译：出租车司机经常提醒乘客带走他们的归属当他们离开小车。（既没把时间状语提前，又把 belongings 误译成“归属”）\n✓ 地道顺译：出租车司机经常提醒乘客下车时带上他们的所有物。",
+    "cheatTip": "遇到when时间状语从句放在句尾时，译成中文要提前到动作前；remind sb. to do是提醒！"
+  }
+]

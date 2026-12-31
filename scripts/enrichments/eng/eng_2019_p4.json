@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2019_q66",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】以下哪一项“不是”阿梅莉亚·埃尔哈特从北美飞往英国途中遇到的困难？正确选项 D 的大白话意思是：她迷失了方向。\n【原文定位】第一段与第二段依次提到了她遇到的困难：“she ran into bad weather（遇到恶劣天气）”、“At night, and in a storm（在夜晚的暴风雨中）”、“her altimeter failed and she didn't know how high she was flying（高度计失灵，不知道自己飞多高）”以及“Amelia noticed flames coming from the engine（引擎起火冒出火苗）”。这里 failed 同义替换为 went out of order（出故障），flames coming from the engine 同义替换为 engine went wrong（引擎出问题）。\n【选项排雷与依据】A. 她遭遇了暴风雨（对应原文 in a storm，排除）；B. 高度计出了故障（对应原文 altimeter failed，排除）；C. 她的引擎出毛病了（对应原文引擎起火，排除）；D. 她迷失了方向（属于“无中生有”，原文只说她不知道飞得有多高，没说迷失方向，本题选 NOT，故 D 正确）。",
+    "cheatTip": "遇到选NOT的题，先标出三个原文有对应词的选项逐一划掉，剩下无中生有项就是答案。"
+  },
+  {
+    "id": "eng_2019_q67",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】当阿梅莉亚·埃尔哈特看到引擎冒出火苗时，她做了什么？正确选项 C 的大白话意思是：她继续往前飞。\n【原文定位】定位到第二段原句：“Amelia noticed flames coming from the engine. Would she be able to reach land? There was nothing to do except to keep going and to hope.（阿梅莉亚发现引擎冒出了火焰。她能到达陆地吗？除了继续往前飞并心存希望之外，别无他法。）”其中 keep going 同义替换为选项中的 continued flying（继续飞行）。\n【选项排雷与依据】A. 她什么也没做只是为自己祈祷（属于“偷换概念/无中生有”，原文是继续前行并抱有希望，并非祈祷）；B. 她改变方向并降落在爱尔兰（属于“无中生有”，原文只说最终到达爱尔兰，没说改变航向）；C. 她继续飞行（与 keep going 意思完全一致，正确）；D. 她失去了到达陆地的希望（属于“正话反说”，原文说 to hope 怀着希望，而非失去希望）。",
+    "cheatTip": "题干问看到某事后怎么办，紧盯后面动作词；keep going常同义替换为continue flying。"
+  },
+  {
+    "id": "eng_2019_q68",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章内容，阿梅莉亚·埃尔哈特进行这些飞行的原因是什么？正确选项 C 的大白话意思是：为了证明航空不只是男人的事。\n【原文定位】定位到文章最后一句：“Amelia Earhart made these flights to show that women had a place in aviation and that air travel was useful.（阿梅莉亚·埃尔哈特进行这些飞行，是为了证明女性在航空领域也有一席之地，且航空旅行是有用的。）”其中 women had a place in aviation（女性在航空业有一席之地）正话反说、同义替换为选项 C 的 aviation was not just for men（航空不只是属于男人的）。\n【选项排雷与依据】A. 为了创造新的飞行时间纪录（属于“因果倒置”，破纪录是飞行带来的结果，不是目的）；B. 为了成为第一位环球飞行的女性（属于“偷换概念/无中生有”，原文是飞越大西洋和横跨美国，没提环球飞行）；C. 为了证明航空不只是男人的事（与“女性在航空业有一席之地”完美同义替换，正确）；D. 为了在世界上出名（属于“无中生有/因果倒置”，出名是她成功后的结果，不是起飞原因）。",
+    "cheatTip": "问目的或原因时优先找to do不定式表目的，警惕把结果当目的的倒置陷阱。"
+  },
+  {
+    "id": "eng_2019_q69",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】以下哪一项陈述在文中“没有”被提到？正确选项 D 的大白话意思是：她制定了环球飞行的计划。\n【原文定位】逐项回原文核对：第三段提到“Amelia Earhart was the first woman to fly the Atlantic Ocean alone（她是第一位独自飞越大西洋的女性）”；又提到“for the courage she had shown（因她展现出的巨大勇气）”；还提到“she was warmly welcomed in England and Europe. When she returned to the United States, she was honored by President Hoover...（她在英国和欧洲受到热烈欢迎，回美国后受到胡佛总统的款待礼遇）”。\n【选项排雷与依据】A. 她是第一位成功独自飞越大西洋的女性（原文第三段明确提到，排除）；B. 她在飞行中克服困难展现巨大勇气（原文明确提到 courage，选项中的 light 应为 flight 印刷笔误，意思在文中出现，排除）；C. 她在英国、欧洲和美国受到热烈欢迎或礼遇（原文第三段提到，排除）；D. 她制定了环球飞行计划（属于“无中生有”，通篇未提 around the world，选 NOT mentioned 故 D 正确）。",
+    "cheatTip": "做未提及题就是找茬，把原文出现过的人物、地点、事件一一划掉，多出来的就是正确答案。"
+  },
+  {
+    "id": "eng_2019_q70",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】以下哪一个选项最适合作为本文的标题？正确选项 D 的大白话意思是：一次从北美到英国的危险飞行。\n【原文定位】文章开篇直接切入核心事件：“Amelia Earhart was flying alone from North America to England in a small single-engined plane.（阿梅莉亚·埃尔哈特独自驾驶一架小型单引擎飞机从北美飞往英国。）”随后第一、二段大篇幅详细描写了途中的暴风雨、高度计失灵、险些坠海、引擎起火等重重危机，第三段交代她最终化险为夷抵达欧洲并由此成名，全文重心围绕这次惊险的跨大西洋飞行展开。\n【选项排雷与依据】A. 阿梅莉亚·埃尔哈特——首位飞越大西洋的人（属于“偷换概念/以偏概全”，漏掉了“女性”这一关键限定，历史上男性早有人飞越过）；B. 阿梅莉亚·埃尔哈特——女性航空先驱（只在末尾一句点题，前三大段篇幅主要写这一次惊险航程的具体经过，概括范围偏离文章主体故事）；C. 飞行时间的新纪录（属于“以偏概全”，仅是第三、四段的次要细节）；D. 一次从北美到英国的危险飞行（精准呼应首段开篇路线及前两段惊险遭遇，符合命题人给定的标题核心，正确）。",
+    "cheatTip": "选文章标题先看首段开篇点出什么核心事件，再看占篇幅最多的段落到底在讲什么。"
+  },
+  {
+    "id": "eng_2019_q71",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】“白色奥运会”和“冬季奥运会”是____。正确选项 A 的大白话意思是：同一回事。\n【原文定位】定位到第一段第一句：“The Winter Olympics are also called the White Olympics.（冬季奥运会也被称为白色奥运会。）”其中 are also called（也叫作）直接说明两者是同一个事物的不同叫法，同义替换为 the same thing。\n【选项排雷与依据】A. 同一回事（与“也被称为”完全吻合，正确）；B. 不同的比赛（属于“正话反说”，明显违背原文首句）；C. 不在冬天举办（属于“无中生有/违背常识”，Winter Olympics 就是冬奥会）；D. 在夏天举办（属于“偷换概念”，夏季的是夏季奥运会）。",
+    "cheatTip": "看到A is also called B句型直接秒选同一事物，送分题千万别想复杂。"
+  },
+  {
+    "id": "eng_2019_q72",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】全世界把发行邮票来纪念奥运会定为一项惯例（规则）是在____。正确选项 B 的大白话意思是：在第 3 届白色奥运会之后。\n【原文定位】定位到第一段最后两句：“The first stamps marking the opening came out on January 25, 1932 in the United States for the 3rd White Olympics. From then on, publishing stamps during the White Olympics became a rule.（第一套纪念开幕的邮票于 1932 年 1 月 25 日在美国为第 3 届白色奥运会发行。从那时起，在白色奥运会期间发行邮票就成了一项惯例。）”这里 From then on（从那时起）指的就是 1932 年第 3 届白色奥运会之后，对应选项中的 after the 3rd White Olympics。\n【选项排雷与依据】A. 1936 年之后（属于“偷换时间”，1936 年是第 4 届德国冬奥会首次出现五环图案，不是成为惯例的时间）；B. 第 3 届白色奥运会之后（与 From then on 对应 1932 年第 3 届完全一致，正确）；C. 第 3 届白色奥运会之前（属于“正话反说”，把“从那时起/之后”颠倒成了“之前”）；D. 1932 年之前（同 C，时间先后颠倒）。",
+    "cheatTip": "时间题紧盯From then on或since then，先搞清then指代哪一届哪一年再选前后。"
+  },
+  {
+    "id": "eng_2019_q73",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】冬季奥运会每____年举办一次。正确选项 C 的大白话意思是：四年。\n【原文定位】原文没有直接写出“四年一次”的字样，但给出了两届的具体年份对比——第一段：“on January 25, 1932 in the United States for the 3rd White Olympics（1932 年第 3 届白色奥运会）”；第二段：“During the 4th Winter Olympic Games a group of stamps were published in Germany in November 1936（1936 年第 4 届冬奥会）”。用 1936 减去 1932 即可推算出两届间隔为 4 年。\n【选项排雷与依据】A. 两年（年份相减不符，排除）；B. 三年（年份相减不符，排除）；C. 四年（1936-1932=4，且符合冬奥会每四年一届的客观事实，正确）；D. 五年（年份相减不符，排除）。",
+    "cheatTip": "遇到年份数字别跳过，相邻两届年份直接相减就能算出举办周期，不用死背。"
+  },
+  {
+    "id": "eng_2019_q74",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】以下哪一项陈述是正确的？正确选项 C 的大白话意思是：所有国家都可以发行邮票来纪念这些赛事。\n【原文定位】定位到第三段第二、三句：“When the White Olympics came, the host countries as well as the non-host countries published stamps to mark those Games. China also published four stamps in February 1980...（当白色奥运会来临时，主办国以及非主办国都会发行邮票来纪念这些赛事。中国也在 1980 年 2 月发行了四枚邮票……）”世界上所有的国家要么是主办国，要么是非主办国，两者相加等于所有国家，即同义替换为 All the countries。\n【选项排雷与依据】A. 只有主办国才能发行纪念邮票（属于“only 绝对化/以偏概全”，漏掉了非主办国）；B. 只有非主办国才能发行纪念邮票（属于“only 绝对化/以偏概全”，漏掉了主办国）；C. 所有国家都能发行纪念邮票（“主办国加上非主办国”合起来就是全部国家，正确）；D. 中国从未发行过纪念这些赛事的邮票（属于“never 绝对化/正话反说”，原文明确说中国 1980 年发了四枚）。",
+    "cheatTip": "选项里出现only和never十有八九是坑；看到A as well as B合起来囊括全部时选all。"
+  },
+  {
+    "id": "eng_2019_q75",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】白色奥运会的邮票上最可能出现什么内容？正确选项 D 的大白话意思是：滑冰。\n【原文定位】定位到第一段第一句：“The Winter Olympics are also called the White Olympics.（冬奥会也叫白色奥运会。）”以及第四段第一句：“Different kinds of sports were drawn on these small stamps.（这些小邮票上画着各种各样的运动项目。）”既然是“冬季奥运会”的运动项目，邮票上画的必然是冰雪类冬季项目。\n【选项排雷与依据】A. 篮球（属于夏季室内球类运动，不符合冬奥会属性，排除）；B. 乒乓球（属于夏季室内球类运动，排除）；C. 足球（属于夏季草地运动，排除）；D. 滑冰（唯一属于冰雪类的冬季奥运会项目，推理合理，正确）。",
+    "cheatTip": "跨段推理先抓核心身份：白色奥运等于冬奥会，选项里谁是冰雪项目就选谁。"
+  },
+  {
+    "id": "eng_2019_q76",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】在以下哪种情况下，一个人是在说“半真半假的话（half-truth）”？正确选项 D 的大白话意思是：当某人故意漏掉重要信息的时候。\n【原文定位】定位到第一段与第四段原句：“When someone tells you something that is true, but leaves out important information that should be included, he can create a false impression.（当有人告诉你真实的事情，却漏掉本该包含的重要信息时，他就能制造虚假印象。）”以及“He didn't say anything that was false, but he deliberately omitted important information. That's called a half-truth.（他没说假话，但故意省去了重要信息。这就叫半真半假的话。）”其中 deliberately omitted 同义替换为选项中的 intentionally leaving out（故意遗漏）。\n【选项排雷与依据】A. 当某人在说善意的谎言时（属于“偷换概念”，善意谎言 white lie 是说假话，而 half-truth 说的全是真话只是漏掉关键部分）；B. 当某人在编造信息时（属于“偷换概念”，making up 是无中生有编假话）；C. 当某人在说错误内容时（属于“正话反说”，原文明确说没说假话）；D. 当某人故意遗漏重要信息时（与 deliberately omitted important information 完美对应，正确）。",
+    "cheatTip": "下定义题先回原文找called后面的原话，deliberately omit对应intentionally leave out。"
+  },
+  {
+    "id": "eng_2019_q77",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】从文章中可以推断出____。正确选项 B 的大白话意思是：广告可能会因为只提供部分信息而误导人。\n【原文定位】定位到倒数第二段：“Advertisers will sometimes use half-truths. It’s against the law to make false claims so they try to mislead you with the truth.（广告商有时会使用半真半假的话。做虚假宣传是违法的，所以他们试图用真话来误导你。）”结合后文“只问了 10 个医生且其中 9 个在自家公司工作”的例子可知，广告是靠隐瞒部分真相来误导消费者。\n【选项排雷与依据】A. 广告商总是做虚假宣传（属于“always 绝对化”且违背原文，原文说有时用半真半假的话，且明确指出虚假宣传违法）；B. 广告会因片面信息而具有误导性（对应 sometimes use half-truths 和 mislead you，正确）；C. Yucky 药丸治疗鼻痘很有效（属于“混淆是非”，把广告商自夸的幌子当成了客观事实）；D. Yucky 公司因药物而声名狼藉（属于“无中生有”，原文只是拿这家虚构名字的公司举例子，没提它的声誉）。",
+    "cheatTip": "推断题看到always直接先排除；广告题要分清文中举例是在揭露套路还是认可效果。"
+  },
+  {
+    "id": "eng_2019_q78",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】第 7 段中带下划线的单词“deception”在意思上最接近____。正确选项 A 的大白话意思是：不诚实（欺骗）。\n【原文定位】首先回看词根与开头原句：“Beware of those who use the truth to deceive.（提防那些利用真话去欺骗别人的人。）”其中动词 deceive（欺骗）就是名词 deception 的同源词。同时第四段指出：“Half-truths are not technically lies, but they are just as dishonest.（半真半假的话严格说不是谎言，但也同样不诚实。）”最后一段接道：“This kind of deception happens too often.（这种欺骗行为发生得太频繁了。）”\n【选项排雷与依据】A. dishonesty（不诚实、欺骗，与上文的 deceive 和 dishonest 词义一致，正确）；B. suggestion（建议，词义不符，排除）；C. situation（情况、处境，词义不符，排除）；D. failure（失败，词义不符，排除）。",
+    "cheatTip": "猜词先看有没有同源词和上下文复现，deceive变名词就是deception，直接对应不诚实。"
+  },
+  {
+    "id": "eng_2019_q79",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】作者显然希望人们____。正确选项 A 的大白话意思是：仔细思考他们所读到和听到的内容。\n【原文定位】结合首尾呼应句：“Beware of those who use the truth to deceive.（提防那些用真话来欺骗的人。）”以及结尾：“It's a sad fact of life: Lies are lies, and sometimes the truth can lie as well.（这是生活中令人遗憾的事实：谎言就是谎言，有时候真话也会撒谎。）”全文通过买彩票、竞选广告、药品宣传三个生活常见例子，告诫大家不要轻信表面真话，要擦亮眼睛仔细辨别信息背后的猫腻。\n【选项排雷与依据】A. 仔细审视/思考自己看到和听到的信息（精准体现作者“提防真话里的谎言”的写作意图，正确）；B. 坚定支持某位政治候选人（属于“以偏概全/无中生有”，竞选只是用来说明半真半假套路的例子）；C. 永远不要相信彩票中奖者（属于“never 绝对化/以偏概全”，彩票只是开头的一个例子）；D. 在政治竞选中投票给女性候选人（属于“无中生有”，文中虽然提到了女州长 Smith，但只是举例说明对手如何抹黑她，并非号召投给她）。",
+    "cheatTip": "问作者意图别盯着某一个具体例子选，跳出来看首尾主旨：提防套路就是多动脑甄别。"
+  },
+  {
+    "id": "eng_2019_q80",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】这篇文章一个合适的标题应该是____。正确选项 C 的大白话意思是：用真话撒谎。\n【原文定位】文章第一句提出核心论点：“Beware of those who use the truth to deceive.（提防那些利用真话来欺骗的人。）”最后一句再次总结点题：“Lies are lies, and sometimes the truth can lie as well.（谎言就是谎言，有时候真话也能撒谎。）”全文所有篇幅都在围绕“表面说真话、实质误导人”这一现象展开。\n【选项排雷与依据】A. 诚实终有回报（属于“无中生有/偏离主旨”，本文讲的是警惕半真半假的欺骗，而非歌颂诚实的回报）；B. 人人都在撒谎（属于“绝对化/偷换概念”，太宽泛且原文没说人人撒谎）；C. 用真话撒谎（高度凝练了全文核心主旨“use the truth to deceive / truth can lie”，正确）；D. 广告中的一个重要策略（属于“以偏概全”，广告只是倒数第二段的一个例子，盖不住彩票和竞选的篇幅）。",
+    "cheatTip": "标题题盯紧文章首尾两句的重复关键词，truth和lie同时出现直接锁定矛盾修辞标题。"
+  },
+  {
+    "id": "eng_2019_q81",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：这本书是……一本（This book is the most interesting book）；定语从句放哪：我曾经读过的（that I have ever read）紧跟在名词 book 后面作后置定语，说明是“哪一本书”。\n【必背词组与句型】① 形容词最高级：`the most interesting`（多音节词前面加 `the most`，前面不能忘加定冠词 `the`）；② “曾经做过某事”用现在完成时 `have/has ever + 过去分词`（read 的过去分词拼写不变仍为 `read`）；③ 当先行词被最高级修饰时，关系代词通常用 `that`（作宾语时可省略）。参考译文：This book is the most interesting book (that) I have ever read.\n【避坑对比】✗ This book is the most interesting one I read before.（错在用一般过去时代替“至今为止读过的”现在完成时）；✓ This book is the most interesting book (that) I have ever read.",
+    "cheatTip": "“……过最……的”是黄金搭档：前面最高级the most，后面定语从句直接上have ever done。"
+  },
+  {
+    "id": "eng_2019_q82",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：他带他的学生去工厂（He took his students to the factory）；目的状语放哪：去参观（for a visit）放在句尾表示目的，也可以写成 `to visit the factory`。\n【必背词组与句型】① 固定搭配 `take sb. to + 地点`（带某人去某地），注意“带走”是过去时，要用过去式 `took`；② 高频短语 `for a visit`（去参观，visit 在这里作名词用）或 `pay a visit to...`。参考译文：He took his students to the factory for a visit.\n【避坑对比】✗ He brings his students go to visit factory.（中式流水账硬译：动词 bring/take 混用、两个动词 go 与 visit 连用且漏了冠词 the）；✓ He took his students to the factory for a visit.",
+    "cheatTip": "“带某人去某地参观”套公式：take sb. to地点 for a visit，动词千万别两个连着堆。"
+  },
+  {
+    "id": "eng_2019_q83",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：我也能做好（I can do it well too）；条件状语放哪：给我足够的时间（Given enough time）放在句首，相当于省略的条件状语从句 `If I am given enough time`。\n【必背词组与句型】① 过去分词作状语：`Given + 名词`（考虑到/如果给予……），因为主语 `I` 和 `give` 之间是被动关系（“我被给予时间”），所以用过去分词 `Given` 放句首；② `do it well`（做好它），修饰动词 `do` 要用副词 `well`，不能用形容词 `good`。参考译文：Given enough time, I can do it well too.\n【避坑对比】✗ Give me enough time, I can do it good too.（错在用祈使句动词原形开头拼凑逗号句，且误用形容词 good 修饰动词）；✓ Given enough time, I can do it well too.",
+    "cheatTip": "“给我……时间/条件”别写Give me，记住被动逻辑“被给予”，直接用Given放句首最拿分。"
+  },
+  {
+    "id": "eng_2019_q84",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：谢谢你（Thank you）；原因状语放哪：因为给我们帮了这么多忙（for giving us so much help）跟在 `Thank you` 后面，用介词 `for` 引出感谢的原因。\n【必背词组与句型】① 必背句型 `Thank you for doing sth.`（因做某事而感谢你），介词 `for` 后面动词必须加 `-ing`；② 高频搭配 `give sb. help`（给某人帮助），注意 `help` 作“帮助”讲时是不可数名词，表示“这么多”必须用 `so much`，绝不能用 `so many`。参考译文：Thank you for giving us so much help.\n【避坑对比】✗ Thank you to give us so many helps.（错用不定式 to give、误用 many 且给不可数名词 help 加了复数 s）；✓ Thank you for giving us so much help.",
+    "cheatTip": "感谢别人套用Thank you for doing；help作帮助不可数，前面只能配so much。"
+  },
+  {
+    "id": "eng_2019_q85",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：我昨天在街上遇见了他（I met him in the street yesterday）；强调句结构放哪：中文里突出“是在街道上”，英文套用强调句框架 `It was + 被强调部分（in the street）+ that + 句子其余部分（I met him yesterday）`。\n【必背词组与句型】① 强调句型：`It is/was + 被强调部分 + that/who + 其余成分`。因为事件发生在“昨天（yesterday）”，所以 `be` 动词用过去式 `was`，动词“遇见”用过去式 `met`；② 被强调的是地点状语 `in the street`（不是某个人），后面连接词只能用 `that`，不能用 `where`。参考译文：It was in the street that I met him yesterday.\n【避坑对比】✗ Yesterday I was in the street met him. 或 It was in the street where I met him yesterday.（前者中式语序双谓语，后者把强调句连接词 that 误写成 where）；✓ It was in the street that I met him yesterday.",
+    "cheatTip": "看到“是……（时间/地点）才……”就上强调句：It was+被强调部分+that，地点也只用that。"
+  },
+  {
+    "id": "eng_2019_q86",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：光跑得/传播得比声音快（light runs faster than sound）；修饰/从句结构：句首 `As is known to us all` 是 `as` 引导的非限制性定语从句，作“正如大家所知/众所周知”讲，用来修饰后面整个主句。\n【必背词组与句型】① 黄金固定句型 `As is known to us all`（众所周知，其中 `be known to sb.` 表示“为某人所知”）；② 比较级句型 `A + 动词 + 形容词/副词比较级 + than + B`（`faster than` 比……快）；③ 此处描述客观科学真理，全句使用一般现在时。参考译文：众所周知，光速比声速快。\n【避坑对比】✗ 正如它对我们都知道的，光比声音跑得快。（生硬直译 `as it` 和 `run` 导致语病）；✓ 众所周知，光速比声速快。",
+    "cheatTip": "As is known to us all就是“众所周知”的固定套话，后面比速度把runs顺成“传播/速度”。"
+  },
+  {
+    "id": "eng_2019_q87",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：他觉得这是一项职责（He feels it his duty）；修饰/从句结构：句中的 `it` 是形式宾语，真正的宾语是放到句尾的不定式短语 `to help others`（帮助别人），`his duty` 是宾语补足语。\n【必背词组与句型】① 核心句型：`feel/think/make/find + it + 名词/形容词 + to do sth.`（觉得/认为做某事是……）；② 固定短语 `feel it one's duty to do sth.`（觉得做某事是某人的责任）。参考译文：他觉得帮助别人是他的责任。\n【避坑对比】✗ 他觉得它他的责任去帮助别人。（把形式宾语 it 傻傻地翻成了“它”，且把语序照搬）；✓ 他觉得帮助别人是他的责任。",
+    "cheatTip": "feel it名词to do是形式宾语套路，it本身不翻译，直接把后面的to do塞到“是……”前面。"
+  },
+  {
+    "id": "eng_2019_q88",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：什么事也没有发生（Nothing has happened）；修饰/从句结构：`since we parted` 是 `since` 引导的时间状语从句，放在主句之后，说明时间起点是“自从我们分开以后”。\n【必背词组与句型】① 黄金时态搭配：`主句（现在完成时 has/have done）+ since + 从句（一般过去时 did）`，表示“自从过去某时起一直到现在……”；② 不定代词 `Nothing` 作主语，谓语动词用单数 `has`，且本身自带否定含义，翻译为“没有事情/什么也没……”；③ 动词 `part`（分别，离别）。参考译文：自我们分别后没发生什么事情。\n【避坑对比】✗ 没有东西发生了自从我们一部分。（把名词 part 意思误认为“部分”，忽略动词“分别”义及语序调整）；✓ 自我们分别后没发生什么事情。",
+    "cheatTip": "主句现在完成时配since一般过去时，译时把since从句前置；part作动词记住是“分别”。"
+  },
+  {
+    "id": "eng_2019_q89",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：他不能被做手术（He cannot be operated upon）；修饰/从句结构：`as he is very weak` 是 `as` 引导的原因状语从句，说明不能动手术的原因是“因为他身体非常虚弱”。\n【必背词组与句型】① 被动固定短语：`operate on/upon sb.`（给某人动手术），注意 `operate` 是不及物动词，变成被动语态 `be operated upon` 时后面的介词 `upon` 绝对不能丢，译成中文习惯转为“主动表达”即“（他）不能动手术”；② 连词 `as` 在此相当于 `because`，意为“因为、由于”。参考译文：他身体虚弱，不能动手术。\n【避坑对比】✗ 他不能在……上面被操作因为他是很虚弱的。（死抠字面意思，把 operate on 拆开直译成“在上面操作”）；✓ 他身体虚弱，不能动手术。",
+    "cheatTip": "operate upon sb是“给某人动手术”，被动保留介词upon，译成顺滑中文直接说“动手术”。"
+  },
+  {
+    "id": "eng_2019_q90",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：这件事应该被理解（It should be understood）；修饰/从句结构：句首 `It` 是形式主语，真正的主语是后面的 `that` 主语从句 `that to err is human`（犯错是人之常情）。\n【必背词组与句型】① 经典被动句型：`It should be understood that...`（应该理解…… / 人们应当明白……）；② 英语谚语/名言：`to err is human`（人非圣贤，孰能无过 / 犯错是人之常情），其中 `to err`（犯错）是不定式作主语，`human` 在此表示“人的本性、人之常情”。参考译文：应该理解犯错是人之常情。\n【避坑对比】✗ 它应该被理解去犯错误是人类。（把形式主语 It 硬翻成“它”，且不懂谚语 to err is human）；✓ 应该理解犯错是人之常情。",
+    "cheatTip": "It should be done that是形式主语，it不译直接翻“应当……”；to err is human背成“人难免犯错”。"
+  }
+]

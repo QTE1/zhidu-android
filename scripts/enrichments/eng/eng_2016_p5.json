@@ -1,0 +1,68 @@
+[
+  {
+    "id": "eng_2016_q91",
+    "routineId": "eng_ec_pronoun_noun",
+    "analysis": "【整句翻译】布莱克先生是我的一个好朋友，他喜欢画马。\n【错因拆解】错在 (B) me -> mine。这里考英语里的“双重所有格”结构：“a/an/two + 名词 + of + 名词性物主代词（或名词所有格）”，意思是“……中的一个/几个”。of 后面不能直接放人称代词宾格 me，必须换成名词性物主代词 mine（相当于 my friends）。a good friend of mine 翻译成“我的（众多好朋友中的）一个好朋友”。其余部分：A 处 a good friend 修饰 Mr. Black 作同位语没错；C 处主语是单数 Mr. Black，谓语用三单 likes 正确；D 处 like doing sth. 固定搭配正确。\n【同类搭配与口诀】易混对比：a photo of mine（我拥有的一张照片，照片里未必是我） vs a photo of me（拍我本人的照片）；a friend of Tom's（汤姆的一个朋友）。记忆口诀：名词 + of 表“我的……之一”，of 后要用名词性物主代词 mine，千万别用 me。",
+    "cheatTip": "看到“名词+of+代词”表双重所有格，of后必用名词性物主代词mine，不能用宾格me！"
+  },
+  {
+    "id": "eng_2016_q92",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】别待在家里，你最好出去散散步。\n【错因拆解】错在 (C) to go out -> go out。这里的 had better 相当于一个情态动词，意思是“最好（做某事）”，它后面必须直接跟动词原形（即不带 to 的不定式），绝对不能加 to！所以要把 to go out 改成动词原形 go out；它的否定式也很简单，直接在后面加 not，变成 had better not do sth.（最好别做某事）。其余部分：A 处 stay at home“待在家里”正确；B 处 had better 用法正确；D 处 go out for a walk“出去散步”固定搭配正确。\n【同类搭配与口诀】同样后面只能直接跟动词原形（省 to 不定式）的高频结构：would rather do（宁愿做）、why not do（为什么不做）、let/make sb. do（让某人做）。记忆口诀：had better 真霸道，后面动词原形跑不掉，千万别把 to 加上。",
+    "cheatTip": "had better和would rather后面必须直接跟动词原形do，看见to do直接改原形！"
+  },
+  {
+    "id": "eng_2016_q93",
+    "routineId": "eng_ec_pronoun_noun",
+    "analysis": "【整句翻译】在女子 100 米赛跑中，来自一班的莉莉跑得非常快。\n【错因拆解】错在 (A) the girls’100-metre -> the girls'（注：原卷第 93 题印刷时把选项 A 印作了连排的 the girls’100-metre，参考答案指向把此处的名词所有格规范写作 the girls'，完整表达应为 the girls' 100-metre race）。这里的核心考点是复数名词的所有格：“女子百米赛跑”是所有女生共同参加的比赛，不是某一个女生的，所以“女生的”要用复数 girls 的所有格；以 s 结尾的复数名词变所有格时，直接在词尾加撇号 ' 写成 girls'，不能写成单数 girl's 或重复加 s。后面的 100-metre 由连字符连成复合形容词修饰 race，计量词 metre 必须用单数不加 s。\n【同类搭配与口诀】高频同类对比：Teachers' Day（教师节，多位老师，s 后直接加 '）、boys' 400-metre relay（男子 400 米接力），对比 Children's Day（儿童节，不规则复数 children 不以 s 结尾，加 's）。记忆口诀：复数 s 结尾所有格，只加撇号不加 s；连字符作定语，计量单位用单数。",
+    "cheatTip": "表示女子或男子集体赛事要用复数所有格girls’/boys’，以s结尾直接加撇号不加s！"
+  },
+  {
+    "id": "eng_2016_q94",
+    "routineId": "eng_ec_pronoun_noun",
+    "analysis": "【整句翻译】房间里有一个人，但没人知道是谁。\n【错因拆解】错在 (B) people -> a person（提示：因原句已有 a，答题卡/改错时按答案将 B 处配合改为单数概念 a person，避免重复冠词 a）。很多零基础同学一想到“人”就只记得 people，但 people 天生是个复数名词，意思是“人们、好几个人”，作主语时 be 动词要用 are，前面绝对不能加不定冠词 a（只有在表示“一个民族”时才用 a people）。本句开头用 There is（单数），后半句用 who it is 指代单个人，清楚说明房间里只有“一个人”，所以必须用可数名词单数 a person。\n【同类搭配与口诀】易混对比：person（单个人，单数 a person，复数 two persons/people） vs people（人们，自带复数属性，如 many people are...）；a people 仅作“一个民族”讲（如 the Chinese people）。记忆口诀：单个人用 person，好几个人用 people；看见 There is，单数 person 跑不了。",
+    "cheatTip": "people表“人们”自带复数属性，前面绝不能加a；表示“一个人”必须用a person！"
+  },
+  {
+    "id": "eng_2016_q95",
+    "routineId": "eng_ec_tense_voice",
+    "analysis": "【整句翻译】如果下周一不下雨，我们将举办一场运动会。\n【错因拆解】错在 (D) won’t -> doesn't。这是专升本必考的“主将从现”原则！主句 We will hold... 用了一般将来时（will），而 if 引导的是条件状语从句（如果……）。英语规定：即使句子里出现了下周一（next Monday）这样的将来时间，在 if 条件从句和 when/as soon as 等时间从句里，也不能用将来时 will 或 won't，必须用“一般现在时”来代替将来时！从句主语是 it（第三人称单数），后面的 rain 是实义动词原形，所以一般现在时的否定助动词只能用 doesn't，即 if it doesn't rain。\n【同类搭配与口诀】同样适用“主将从现”的高频连词：when（当……时）、as soon as（一……就）、unless（除非）、until（直到）。例句：I will tell him as soon as he comes back. 记忆口诀：主句用将来，if/when 从句用现在（主将从现），三单否定别忘 doesn't。",
+    "cheatTip": "牢记“主将从现”：主句用will将来时，if/when条件时间从句必须改用一般现在时！"
+  },
+  {
+    "id": "eng_2016_q96",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】那个叫汤姆的男孩出生于 1990 年 5 月 2 日的早上。\n【错因拆解】错在 (C) in -> on。很多同学一看到 the morning 就条件反射用 in（in the morning 在早上），结果掉进坑里！要注意后面还有 of May 2nd, 1990（1990 年 5 月 2 日的）。英语时间介词规定：泛指“在早上/下午/晚上”用 in；但只要这个早上、下午或晚上被具体限定到了“某一天”（比如 5 月 2 日的早上、星期天的晚上、一个寒冷的清晨），介词就必须立刻从 in 换成 on！其余部分：A 处 called Tom 过去分词短语作后置定语“名叫汤姆的”正确；B 处 was born“出生”用一般过去时被动正确。\n【同类搭配与口诀】时间介词对比：in 管年月季节和泛指早中晚（in 1990 / in May / in the morning）；on 管具体某一天及这一天的早中晚（on May 2nd / on Sunday / on a rainy morning）；at 管具体时刻点（at 7:30 / at noon）。记忆口诀：泛指早晚用 in，具体到某天早晚全换 on！",
+    "cheatTip": "泛指早中晚用in，一旦具体到某一天的早中晚（如of+日期），介词必须换用on！"
+  },
+  {
+    "id": "eng_2016_q97",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】妈妈问我布莱克一家是不是很快就要搬到这里来了。\n【错因拆解】错在 (D) long before -> before long。这是一对词序颠倒、意思完全相反的高频易混短语：long before 意思是“很久以前”（强调过去很早的时间，常与一般过去时或过去完成时搭配）；而 before long 意思是“不久以后、很快”（相当于 soon，常与将来时或过去将来时搭配）。本句中主句 asked 是过去时，从句里 were going to move 表示“过去将来就要搬来”，明显是在问“是不是不久以后就要搬来”，所以必须把 long before 改成 before long。其余部分：A 处 if 引导宾语从句表“是否”正确；B 处 the Blacks 表“布莱克一家人”正确；C 处主语 the Blacks 表一家人作复数，配 were 正确。\n【同类搭配与口诀】高频对比：before long = soon（不久以后，配将来/过去将来时）；long before = long ago（很久以前，配过去/过去完成时，后面还能接名词或句子，如 long before I arrived）。记忆口诀：before 在前（before long）是“不久以后”，long 在前（long before）是“很久以前”。",
+    "cheatTip": "before long表“不久以后”配将来时，long before表“很久以前”配过去时！"
+  },
+  {
+    "id": "eng_2016_q98",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】今天是九月十日。祝您教师节快乐。谢谢您把我们教得这么好。\n【错因拆解】错在 (C) teach -> teaching。在 Thank you for...（感谢你……）这个固定句型里，for 是介词。英语中有一条铁律：介词后面如果直接跟动词，绝对不能用动词原形，必须把动词变成动名词（doing 形式）来充当介词的宾语！所以 for teach 必须改为 for teaching。其余部分：A 处 September the tenth“九月十日”，日期读法中序数词前加 the 正确；B 处 Teachers' Day“教师节”复数名词所有格正确；D 处副词 well 修饰动词 teach，表示“教得好”，用 so well 正确。\n【同类搭配与口诀】常见“介词 + doing”陷阱搭配：look forward to doing（期待做，这里的 to 是介词）、be used to doing（习惯于做）、be good at doing（擅长做）、instead of doing（而不是做）。记忆口诀：介词后面跟动词，原形通通不能留，一律变成 doing 走。",
+    "cheatTip": "Thank you for后面接动词，因for是介词，介词后动词一律变doing形式！"
+  },
+  {
+    "id": "eng_2016_q99",
+    "routineId": "eng_ec_pronoun_noun",
+    "analysis": "【整句翻译】吉姆比三年级其他任何一个学生都聪明得多，但他学习不努力。\n【错因拆解】错在 (B) any other students -> any other student。这是一个用“比较级”来表达“最高级”含义的经典句型：主语 + be/动词 + 比较级 + than + any other + 单数可数名词（意思是“比同一范围内的其他任何一个都……”）。因为吉姆自己也是三年级的学生，为了把自己排除在外，“其他任何一个学生”在逻辑上是单数概念，所以 any other 后面的可数名词必须用单数 student，不能加 s！其余部分：A 处 much 修饰比较级 cleverer“聪明得多”正确；C 处主语 he 配助动词 doesn't 正确；D 处 work hard“努力学习”固定搭配正确（注意不能写成 hardly，hardly 是“几乎不”）。\n【同类搭配与口诀】范围对比：同一范围内比较（需要把自己排除）用 any other + 单数名词（如 Jim is taller than any other boy in his class）；不同范围内比较（本来就不在里面）直接用 any + 单数名词（如 China is larger than any country in Africa）。记忆口诀：比较级碰上 any other，后面可数名词必用单数！",
+    "cheatTip": "“比较级+than+any other+单数名词”表最高级，any other后名词必用单数！"
+  },
+  {
+    "id": "eng_2016_q100",
+    "routineId": "eng_ec_pronoun_noun",
+    "analysis": "【整句翻译】看！两百名学生正在操场上看足球比赛。\n【错因拆解】错在 (A) hundreds -> hundred。英语里的百（hundred）、千（thousand）、百万（million）、十亿（billion）这些大数词，单复数用法非常死板：“前面有具体数字时，词尾绝不加 s，后面也不加 of；只有前面没有具体数字、用来虚指‘成百上千/成千上万’时，才同时加 s 又加 of”。这道题前面明确写了具体数字 Two（两），所以只能写成 Two hundred students，不能给 hundred 加 s。其余部分：B 处主语 Two hundred students 是复数，配合 Look! 用现在进行时 are watching（B、C）正确；D 处 on the playground“在操场上”正确。\n【同类搭配与口诀】对比记忆：three thousand workers（三千名工人，有数无 s 无 of） vs thousands of workers（成千上万名工人，无数有 s 有 of）；five million people vs millions of people。记忆口诀：前有数字不加 s 也不加 of；前无数字加 s 又加 of。",
+    "cheatTip": "hundred/thousand前有具体数字时用原形不加s；表“成百上千”才用hundreds of！"
+  },
+  {
+    "id": "eng_2016_q101",
+    "routineId": "eng_writing_argument",
+    "analysis": "【审题拆解】本题为观点阐述型议论文，要求围绕“对待危机的态度（The Attitude Toward Crisis）”写一篇不少于 120 词的短文。零基础/薄弱同学最稳妥的写法是套用“三段式”万能结构：\n1. 第一段（引出话题）：用热门话题过渡句引出“面对危机的态度”，点明它对个人和社会影响重大；\n2. 第二段（分点论证）：用 First of all / What's more / In the end 三个逻辑词串起 3 个层次的观点——危机虽会带来麻烦、令人丧失信心，但只要勇敢面对就能锻炼勇气、提升解决问题的能力；\n3. 第三段（总结升华）：收束观点，呼吁用正确积极的态度对待危机，并用“Only in this way + 部分倒装”句型拔高结尾档次。\n\n【保底高分模板句】\n1. 开头万能句：When it comes to ..., most people will show their great concern, as it has a great influence on our society and life.（当谈到……时，大多数人都会高度关注，因为它对我们的社会和生活影响巨大。）\n2. 论证万能句：There is no denying that ... can increase our courage if we face it bravely.（不可否认，如果我们勇敢面对，……能够增强我们的勇气。）\n3. 结尾倒装句：Only in this way can our society benefit from it and our life become much more beautiful.（只有这样，我们的社会才能从中受益，我们的生活也才会变得更加美好。）\n\n【参考范文与白话译文】\nThe Attitude Toward Crisis\n\nWhen it comes to the attitude toward crisis, most people will show their great concern and interest, as it has a great influence on our society and life.\n\nWhat does crisis mean? Everyone has his own understanding in mind. My points are as follows. First of all, it is obvious that crisis can bring us a lot of trouble, which may make us lose confidence in life. What's more, there is no denying that crisis can increase our courage if we face it bravely. In the end, it goes without saying that crisis can improve our ability if we learn to handle it successfully.\n\nThis is my understanding of crisis. Of course, it cannot be the only answer. All our views should be based on a right attitude and position. Only in this way can our society benefit from it and our life become much more beautiful because of it.\n\n白话译文：\n《对待危机的态度》\n当谈到对待危机的态度时，大多数人都会表现出极大的关注和兴趣，因为它对我们的社会和生活有着巨大的影响。\n危机意味着什么？每个人心中都有自己的理解。我的观点如下：首先，显而易见的是，危机能给我们带来很多麻烦，这可能会让我们失去对生活的信心。其次，不可否认的是，如果我们勇敢面对它，危机能够增强我们的勇气。最后，毫无疑问，如果我们学会成功应对它，危机能够提升我们的能力。\n这就是我对危机的理解。当然，这不可能是唯一的答案。我们所有的观点都应当建立在正确的态度和立场上。只有这样，我们的社会才能从中受益，我们的生活也才会因此变得更加美好。\n\n亮点句子注解：\n1. 非限制性定语从句加分：..., which may make us lose confidence in life. 用逗号加 which 指代前面整句话“危机带来麻烦”这件事，轻松避免流水账，让句式更有层次感。\n2. 结尾 Only 倒装句压轴：Only in this way can our society benefit from it... 当“Only + 介词短语/状语”放在句首强调时，主句要用部分倒装（把情态动词 can 提到主语 our society 前面），是专升本作文最受阅卷老师青睐的高分结尾句。",
+    "cheatTip": "观点议论文用三段式：开头引出话题，中间分点亮出看法，结尾用Only倒装句升华点题！"
+  }
+]

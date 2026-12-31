@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2010_q01",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The fire must have broken out after the shop was closed.（这场火灾肯定是在商店关门后突然爆发的。）\n【白话点拨】这道题考的是动词 break 搭配不同小副词构成的固定短语辨析。看到主语是 The fire（火灾），句子说的是“火灾在关门后发生/爆发”，要选能表示“（火灾、战争、疾病等）突然爆发”的短语。\n【选项逐个排雷】A. broken out 意为“爆发、突然发生”，专门搭配火灾、战争、疫情等，符合句意，正确；B. broken down 意为“（机器、车辆）出故障、抛锚”或“精神崩溃”，不能用来形容火灾发生，错误；C. broken in 意为“强行闯入、破门而入”或“插嘴”，通常主语是人或小偷，错误；D. broken through 意为“突破、冲破（障碍、防线）”，语义不符，错误。",
+    "cheatTip": "火灾战争爆发用break out，机器故障崩溃用break down，破门插嘴用in。"
+  },
+  {
+    "id": "eng_2010_q02",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】He is too young to join the army.（他年纪太小了，不能参军。）\n【白话点拨】这道题考经典句型“too + 形容词 + to do sth.”（太……而不能……）以及副词 enough 的语序规则。参军有年龄限制，结合常识，年纪小应该是“太小以至于不能参军”，所以必须满足语义合理且语序正确。\n【选项逐个排雷】A. too young to 符合“too + 形容词 + to + 动词原形”结构，表示“太年轻而不能……”，语义和语法都对，正确；B. enough young to 语序错了，enough 修饰形容词或副词时必须放在它们后面（即 young enough），不能放前面，错误；C. very young to 没有“very + 形容词 + to do”表示“太……而不能”的固定搭配，错误；D. young enough to 语序虽然对，但意思是“足够年轻可以去参军”，和生活常识与出题意图正好相反，错误。",
+    "cheatTip": "too后加形再加to，表示太…而不能；enough位置要后置，放形后面才算对。"
+  },
+  {
+    "id": "eng_2010_q03",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Finally he got time for a glance at this report.（他终于抽出时间扫了一眼这份报告。）\n【白话点拨】这道题考固定介词搭配。英文里无论是动词 glance 还是名词 a glance，表示“匆匆看一眼、扫一眼某物”时，后面固定接介词 at，类似于 look at 的用法。\n【选项逐个排雷】A. off 与 glance 搭配不能表示“看某物”，错误；B. round 意为“围绕、四处”，没有 glance round this report 这种表达“看一眼报告”的固定用法，错误；C. on 不能与 a glance 构成“看一眼”的搭配，错误；D. at 与 a glance 构成固定搭配 a glance at sth.（看一眼某物），正确。",
+    "cheatTip": "“看一眼”不管是动词glance还是名词a glance，后面介词都死盯at。"
+  },
+  {
+    "id": "eng_2010_q04",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Your idea seems to be good but it isn’t practical.（你的主意听起来不错，但并不切实际。）\n【白话点拨】这道题考形近形容词的词义辨析。注意句中转折词 but：前半句说“主意看着挺好（good）”，but 后面就要说它缺点所在——“好听不好用，不切实际/不可行”。\n【选项逐个排雷】A. practical 意为“实际的、切实可行的”，与前面的“看起来好”形成完美转折，正确；B. possible 意为“可能的”，一般不用来和“好主意”构成“听着好但不可能”的实用性转折，不如 practical 贴切，错误；C. plentiful 意为“丰富的、大量的”，常修饰食物、资源等，不能用来评价一个想法，错误；D. precious 意为“珍贵的、宝贵的”，如果是好主意就不会转折说“它不珍贵”，语义矛盾，错误。",
+    "cheatTip": "四个p词要分清：practical实用可行，possible可能，plentiful丰富，precious珍贵。"
+  },
+  {
+    "id": "eng_2010_q05",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】He enjoys listening to pop music while I prefer classical music.（他喜欢听流行音乐，而我更偏爱古典音乐。）\n【白话点拨】这道题考两个高频点合并：第一，动词 enjoy（喜欢、享受）后面只能接动名词 doing，绝对不能接不定式 to do；第二，listen 是不及物动词，后面要接宾语 pop music 时，中间必须带着介词 to（即 listen to music）。\n【选项逐个排雷】A. to listen to 错在 enjoy 后面用了不定式 to do，错误；B. to listen 既错用了不定式，又漏掉了介词 to，双重错误；C. listening 保留了动名词形式，但漏掉了不及物动词 listen 后面必须带的介词 to，无法直接接宾语 pop music，错误；D. listening to 既符合 enjoy doing 的规则，又补全了 listen to 固定搭配，完全正确。",
+    "cheatTip": "enjoy后面只接doing，遇到不及物动词listen别丢掉小尾巴介词to。"
+  },
+  {
+    "id": "eng_2010_q06",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】When the little girl awoke, she found herself being surrounded by a group of soldiers.（当小女孩醒来时，她发现自己正被一群士兵包围着。）\n【白话点拨】这道题考“find + 宾语 + 宾语补足语”的非谓语动词用法。先判断主被动：小女孩“自己（herself）”和“包围（surround）”是什么关系？后面有个标志词 by a group of soldiers（被一群士兵），说明是被动关系；而且她醒来那一刻正处于被包围的状态中，所以用现在分词的被动形式 being surrounded（表示“正在被……”）。\n【选项逐个排雷】A. surround 是动词原形，find 后不接动词原形来表示被动，错误；B. be surrounded 也是原形形式的被动，不能直接作 find 的宾语补足语，错误；C. being surrounded 是现在分词的被动式，既体现“被士兵包围”，又体现醒来时“正在发生”，完全正确；D. being surrounding 是主动形式，跟后面的 by 矛盾，错误。",
+    "cheatTip": "find宾语接宾补，看到by表被动；正在被做用being done，别用原形或主动。"
+  },
+  {
+    "id": "eng_2010_q07",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The manager lost his temper just because his secretary was ten minutes late.（仅仅因为秘书迟到了十分钟，经理就大发脾气了。）\n【白话点拨】这道题考名词固定搭配。“秘书迟到十分钟，经理就生气发火了”，英文中表达“发脾气、动怒”的固定短语就是 lose one’s temper。\n【选项逐个排雷】A. mood 意为“心情、情绪”，常见搭配是 in a good/bad mood，不与 lose 搭配表发火，错误；B. temper 意为“脾气”，lose one’s temper 是高频固定搭配，意为“发脾气”，正确；C. mind 意为“理智、头脑”，lose one’s mind 意思是“失去理智、发疯”，程度过重且不合语境，错误；D. passion 意为“激情、热情”，不与 lose 搭配表示发脾气，错误。",
+    "cheatTip": "“发脾气”固定搭配lose one’s temper，lose mind是发疯别混淆。"
+  },
+  {
+    "id": "eng_2010_q08",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】There are several characteristics of the textbook worthy of attention.（这本教材有几个值得注意的特点。）\n【白话点拨】这道题考专升本最爱考的“三个值得”辨析：worth、worthy、worthwhile。记住它们的接续区别：be worth 直接加名词或 doing；be worthy 后面如果要接名词，中间必须加介词 of（即 worthy of + 名词）；worthwhile 后面通常接 to do 或 doing，不能直接跟名词。本题空格后面是个名词 attention（注意），所以只能用 worthy of。\n【选项逐个排雷】A. worthwhile 不能直接接名词 attention，错误；B. worth of 是错误搭配，worth 后面直接加名词，不能多加 of，错误；C. worthy 后面直接接名词时缺少了介词 of，语法不通，错误；D. worthy of 符合“worthy of + 名词”结构，在句中作后置定语修饰 characteristics，意为“值得注意的”，正确。",
+    "cheatTip": "worth直接加名词，worthy后面必须加of再接名词，worthwhile后接to do。"
+  },
+  {
+    "id": "eng_2010_q09",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The new building dwarfs all the other buildings in the town.（这座新大楼使镇上所有其他建筑都显得相形见绌。）\n【白话点拨】这道题考“熟词生义”与同首字母动词词义辨析。大家都知道 dwarf 作名词是“矮人、侏儒”，但它作动词时是一个特别地道的词，意思是“使显得矮小、使相形见绌”。新楼特别高大，把镇上其他建筑都衬托得很矮小，正好用 dwarfs。\n【选项逐个排雷】A. dwarfs 意为“使相形见绌、使显得矮小”，完美符合新大楼与其他建筑对比的语境，正确；B. distorts 意为“扭曲、歪曲（事实、声音等）”，语义不符，错误；C. deserts 意为“抛弃、遗弃”，与建筑高低对比无关，错误；D. depresses 意为“使沮丧、使萧条”，不能表达新楼把其他楼比下去的意思，错误。",
+    "cheatTip": "dwarf名词是矮人，作动词记住“使相形见绌”，专升本高频熟词生义必考词。"
+  },
+  {
+    "id": "eng_2010_q10",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】I passed the test. I wouldn’t have passed it without your help.（我通过了考试。要是没有你的帮助，我是不可能通过的。）\n【白话点拨】这道题考含蓄条件句的虚拟语气。先看前一句 I passed the test（一般过去时），说明“考试通过”是发生在过去的真实情况；后面说 without your help（如果没有你的帮助），相当于“如果当时没有你帮忙（与过去事实相反）”。对过去事实进行虚拟时，主句的谓语动词必须用“would/could/might + have + 过去分词”。\n【选项逐个排雷】A. would not pass 是对现在或将来情况的虚拟，时间不对，错误；B. wouldn’t have passed 是“wouldn’t + have + 过去分词”，专门用于表示与过去事实相反的主句假设，正确；C. didn’t pass 是一般过去时的陈述语气，意思变成“我没通过考试”，直接和第一句矛盾，错误；D. had not passed 是过去完成时，通常用在 if 引导的从句里，不能单独作主句谓语，错误。",
+    "cheatTip": "看到without/but for想虚拟，与过去事实相反主句必用would have done。"
+  },
+  {
+    "id": "eng_2010_q11",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The Internet has brought about big changes in the way we work.（互联网给我们的工作方式带来了巨大的变化。）\n【白话点拨】这道题考动词 bring 的短语搭配辨析。句意是“互联网引发/带来了工作方式的巨大变化”，后面接的宾语是 big changes（巨大变化），在四个选项中表示“导致、引起、带来（变化等）”的固定短语是 bring about。\n【选项逐个排雷】A. about 构成 bring about，意为“导致、引起、带来”，常与 changes 搭配，正确；B. out 构成 bring out，意为“出版、使显现、生产”，不符合句意，错误；C. back 构成 bring back，意为“带回、使回忆起”，错误；D. up 构成 bring up，意为“抚养长大、提出（话题）、呕吐”，不符合句意，错误。",
+    "cheatTip": "看到changes就找bring about，表示“带来变化”；bring up记抚养和提出。"
+  },
+  {
+    "id": "eng_2010_q12",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】The father writes in his will that every son and daughter has a share of his property.（父亲在遗嘱中写道，每个儿子和女儿都享有他的一份财产。）\n【白话点拨】这道题考主谓一致中的高频陷阱。很多同学看到主语里有 son and daughter（儿子和女儿），就以为是两个人、用复数，其实大错特错！只要前面有 every 或 each 修饰并列的单数名词（every A and B），强调的是“每一个”，谓语动词一律要用单数形式！而且 that 从句缺的是谓语动词，必须选能作谓语的动词形式。\n【选项逐个排雷】A. has 是第三人称单数谓语动词，符合 every 修饰并列主语用单数的规则，且与主句 writes 时态一致，正确；B. to have 是不定式，不能单独作从句的谓语，错误；C. having 是分词，同样不能单独作从句的谓语，错误；D. have 是复数动词原形，不符合 every 引导的单数主语要求（本句只是客观陈述遗嘱条文，不用虚拟），错误。",
+    "cheatTip": "every修饰and并列单数名词作主语，谓语动词一律用单数，别被and骗成复数。"
+  },
+  {
+    "id": "eng_2010_q13",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】He hurried to the hospital, only to be told his father had just died.（他匆忙赶到医院，结果却被告知他父亲刚刚去世了。）\n【白话点拨】这道题考非谓语动词作结果状语的固定用法。记住：only + to do 专门用来表示“出乎意料、令人失望的结果（结果却……）”；而现在分词 doing 通常表示自然而然的结果。另外还要判断主被动：他是赶到医院去“告诉别人”，还是“被医院的人告知”？显然是“被告知”，所以必须用不定式的被动形式 to be told。\n【选项逐个排雷】A. to tell 是主动形式，意为“去告诉”，逻辑颠倒，错误；B. to be told 既是 only to do 表意外结果的结构，又用了被动语态“被告知”，完全正确；C. telling 是主动且不搭配 only 表意外结果，错误；D. told 虽然是被动，但丢了不定式符号 to，不能构成 only to do 的意外结果句型，错误。",
+    "cheatTip": "only to do表“结果却出乎意料”，若主语是动作承受者，直接变身only to be done。"
+  },
+  {
+    "id": "eng_2010_q14",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】Were he to come tomorrow, he would be able to see the opening ceremony.（要是他明天能来的话，就能看到开幕式了。）\n【白话点拨】这道题考对将来情况的虚拟语气及“省略 if 的倒装句”。先看主句：he would be able to see...（用 would + 动词原形），再看时间词 tomorrow，说明是对将来的假设。正常的虚拟从句写法是 If he were to come tomorrow（或 If he came / If he should come）。当把 if 省略掉时，必须把 were（或 had、should）提到主语 he 的前面形成倒装，也就是 Were he to come。\n【选项逐个排雷】A. Would he come 是错的，if 虚拟条件从句中不能用 would，且只有 were/had/should 这三个词才能省 if 提前倒装，错误；B. If he comes 是一般现在时，属于真实条件句，主句应该用 will 而不是 would，错误；C. Was he coming 错在虚拟语气里 be 动词不管第几人称都只能用 were，不能用 was，错误；D. Were he to come 是 If he were to come 省略 if 后的倒装形式，完全正确。",
+    "cheatTip": "虚拟从句省掉if要倒装，只有were/had/should能提前；对将来虚拟用Were+主+to do。"
+  },
+  {
+    "id": "eng_2010_q15",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】The speaker could hardly find safe ground on which to base his arguments.（这位演讲者几乎找不到可靠的依据来支撑他的论点。）\n【白话点拨】这道题考“介词 + 关系代词 + 不定式（to do）”作后置定语。先看固定搭配：base A on B（把 A 建立在 B 的基础上）。演讲者想“把他的论点（his arguments）建立在可靠依据（safe ground）上”，也就是 to base his arguments on safe ground。把先行词 safe ground 放前面作修饰对象，把介词 on 提到关系代词 which 前面，就浓缩成了 on which to base his arguments。\n【选项逐个排雷】A. on which to base 构成“介词 + which + 不定式”结构修饰 safe ground，还原后就是 base his arguments on safe ground，语法与逻辑全对，正确；B. to base on 如果填进去会变成 to base on his arguments（以他的论点为基础），把 base A on B 的关系彻底搞反了，错误；C. on the base 是普通介词短语，后面不能直接带宾语 his arguments，错误；D. which to base on 语法错误，只有把介词提前到 which 前面才能用“介词 + which + to do”，不能把介词留在后面而前面单放 which，错误。",
+    "cheatTip": "“介词+which+to do”作定语是高频考点，介词提前看搭配，base A on B别搞反对象。"
+  },
+  {
+    "id": "eng_2010_q16",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】He is a man who is always finding fault with other people.（他是个总是对别人吹毛求疵、爱找茬的人。）\n【白话点拨】这道题考固定动词短语搭配。英文里表达“挑某人的毛病、找茬、吹毛求疵”有一个非常固定的短语：find fault with sb.。只要看到后面出现 fault with，前面动词直接闭眼选 find。\n【选项逐个排雷】A. putting 意为“放”，没有 put fault with 这种固定搭配，错误；B. seeking 意为“寻找、寻求”，不与 fault with 搭配使用，错误；C. finding 构成固定短语 find fault with（挑剔、找茬），与 always 连用表示“总是爱挑刺”，正确；D. looking for 意为“寻找”，虽然中文像“找毛病”，但英语里不这样搭配，错误。",
+    "cheatTip": "“找茬、挑毛病”英语固定叫find fault with，记住动词只用find不换别的。"
+  },
+  {
+    "id": "eng_2010_q17",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The factory had to lay off a number of employees because of the economic crisis in the country.（由于国内的经济危机，这家工厂不得不解雇了一批员工。）\n【白话点拨】这道题考动词 lay 构成的短语辨析。句意说到“因为经济危机”，工厂对一批员工（employees）不得不做的动作显然是“裁员、解雇”。英文中专门表示“临时解雇、裁员”的固定短语是 lay off。\n【选项逐个排雷】A. lay out 意为“摆出、布置、设计、花钱”，不能接员工表示裁员，错误；B. lay off 意为“解雇、裁员”，完美契合经济危机下工厂裁员的语境，正确；C. lay aside 意为“把……搁在一边、存钱备用”，语义不符，错误；D. lay down 意为“放下、制定（规则、原则等）”，不表示解雇员工，错误。",
+    "cheatTip": "lay off专指“裁员、解雇”；lay aside放一边存钱，lay out布置，lay down制定。"
+  },
+  {
+    "id": "eng_2010_q18",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Would you spare some time to have a chat with me over a cup of coffee?（你能抽出点时间陪我一边喝杯咖啡一边聊聊天吗？）\n【白话点拨】这道题考介词的熟词僻义和地道搭配。在英语日常交际中，介词 over 用在吃喝的词（比如咖啡、茶、晚饭）前面，专门表示“一边吃/喝着……，一边做某事（聊天、谈生意等）”，非常地道。\n【选项逐个排雷】A. for 表目的或原因，have a chat for a cup of coffee 意思变成了“为了得到一杯咖啡而聊天”，不合常理，错误；B. with 通常表伴随或使用工具，不与 a cup of coffee 搭配表达“边喝边聊”，错误；C. during 表“在……期间”，后面一般接时间段或活动名词（如 during the meeting），不能接实物 a cup of coffee，错误；D. over 用在饮品或餐食前表“边喝/吃边聊”，over a cup of coffee 是地道固定用法，正确。",
+    "cheatTip": "“边喝咖啡边聊天”用over a cup of coffee，over加吃喝表“一边…一边…”。"
+  },
+  {
+    "id": "eng_2010_q19",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Ten days ago the young man informed his boss of his intention to resign.（十天前，这个年轻人把他的辞职意向通知了老板。）\n【白话点拨】这道题考及物动词 inform 的固定介词搭配。英文中有很多表示“通知、提醒、警告某人某事”的动词，结构都是“动词 + sb. + of + sth.”，记住 inform sb. of sth.（通知/告知某人某事），后面必须用介词 of。\n【选项逐个排雷】A. informed … of 符合固定搭配 inform sb. of sth.（通知某人某事），正确；B. informed … on 没有这种“通知某人某事”的用法，错误；C. informed … in 介词搭配错误，错误；D. informed … to 介词搭配错误，inform 后面不接 to sth.，错误。",
+    "cheatTip": "“通知某人某事”固定用inform sb. of sth.，记住“通知提醒警告”常带of。"
+  },
+  {
+    "id": "eng_2010_q20",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】It is necessary that he fulfill the task by the end of next week.（他有必要在下周末之前完成这项任务。）\n【白话点拨】这道题考主语从句中的虚拟语气。在“It is necessary / important / strange / natural / a pity + that 从句”这类表示“有必要、重要、奇怪”的句型里，that 从句中的谓语动词强制使用虚拟语气，固定格式为“(should) + 动词原形”，其中 should 经常省略。不管从句主语是不是第三人称单数（比如这里的 he），也不管时间是不是将来（next week），动词一律用原形！\n【选项逐个排雷】A. fulfill 是省略了 should 的动词原形，完全符合 It is necessary that 从句的虚拟语气规则，正确；B. will fulfill 是陈述语气的将来时，掉进了后面时间状语 next week 的坑，错误；C. will have fulfilled 是将来完成时，同样违背了从句必用虚拟的规则，错误；D. fulfills 是陈述语气一般现在时的三单形式，受了主语 he 的干扰而错加了 s，错误。",
+    "cheatTip": "It is necessary that从句必虚拟，动词直接用(should)+原形，三单也不加s！"
+  }
+]

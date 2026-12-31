@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2020_q01",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The actress is not so beautiful as the local newspaper described. 这位女演员并不像当地报纸描述的那样漂亮。\n【白话点拨】这道题考的是表示“不如……那样……”的固定比较搭配。英文里想说“A和B一样……”，用“as + 形容词/副词原级 + as”；如果是否定句“A不像B那样……”，第一个 as 可以换成 so，变成“not so/as + 形容词/副词原级 + as”。看到题干里有 not so beautiful，后面必须找 as 来配对。\n【选项逐个排雷】A. that 常用在 so...that...（如此……以至于……）里，但这里后面没有“结果怎么样”，只是和报纸描述作对比，排除；B. which 不能和 not so 搭配构成比较结构，排除；C. as 正好与前面的 not so beautiful 组成固定搭配 not so...as...，完全正确；D. so 不能放在后面与前面的 so 配对，没有 not so...so... 这种说法，排除。",
+    "cheatTip": "看见not so加原级，后面必跟as来配对，意思就是“不像……那样”。"
+  },
+  {
+    "id": "eng_2020_q02",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】His mother often says to him, \"It's high time that you got married and settled down.\" 他的妈妈经常对他说：“该是你结婚并安定下来的时候了。”\n【白话点拨】这道题考两个点：第一是固定虚拟句型“It is (high/about) time that...”，意思是“早该是……的时候了”，它后面从句的动词不能用一般现在时，必须往后退一步用一般过去时（或者用 should + 动词原形，且 should 不能省）；第二是并列词 and，它连接的两个动词动作形式必须一模一样，前面用过去式，后面也得用过去式。\n【选项逐个排雷】A. 前半句 got married 是过去式，但 and 后面的 settle down 用了动词原形，前后不一致，排除；B. getting 是现在分词，不能直接放在主语 you 后面作谓语动词，且和后面 settle 也不一致，排除；C. 该句型从句不能用 would + 动词原形，只能用过去式或 should + 动词原形，排除；D. got married 和 settled down 都是过去式，既符合 It's high time that 从句用过去式的虚拟规则，又做到了 and 前后形式一致，正确。",
+    "cheatTip": "见到It's high time that，从句动词变过去，and前后时态要对齐。"
+  },
+  {
+    "id": "eng_2020_q03",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】They always give the available seats to whoever comes first. 他们总是把空座位让给任何先来的人。\n【白话点拨】这道题考介词后面的宾语从句引导词辨析。句中的 give sth. to sb. 里的 to 是介词，后面跟着一整句“……comes first”。仔细看这个从句，动词 comes 前面空着，说明从句缺主语！既要能跟在介词 to 后面引导从句，又要在从句里当主语，还得表示“任何……的人”，那就只能用 whoever（相当于 anyone who）。\n【选项逐个排雷】A. whoever 意为“无论谁、任何……的人”，本身是主格形式，正好在从句中作 comes 的主语，正确；B. whomever 是宾格形式，只能在从句里作宾语，不能作主语（后面紧跟谓语动词 comes，显然缺主语），排除；C. who 表示疑问“谁”，句意“把座位给谁先来”不通顺，这里强调“无论谁先来都给”，排除；D. whom 是疑问词 who 的宾格，既不能表“无论谁”，也不能在从句里作主语，排除。",
+    "cheatTip": "介词to后接从句缺主语，选whoever表“任何……的人”，不选宾格。"
+  },
+  {
+    "id": "eng_2020_q04",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】Having got a driver's license, my father could drive to anywhere he wanted to. 拿到驾照后，我爸爸就能开车去任何他想去的地方了。\n【白话点拨】这道题考非谓语动词作状语。首先看逗号：逗号后面“my father could drive...”是一个完整句子，逗号前后没有连词，所以前面绝不能再写完整的谓语句子，只能用非谓语动词。接着判断两点：第一，主动还是被动？是“我爸爸主动拿到驾照”，用 ing 形式；第二，先后顺序？肯定是“先拿到驾照，后来才能开车”，动作明显发生在主句之前，所以要用现在分词的完成式 having + 过去分词。\n【选项逐个排雷】A. Having been got 多了个 been，变成了被动语态（“被拿到”），但前面没有主语“驾照”，主句主语是“我爸爸”，人不能“被拿到驾照”，逻辑不对，排除；B. Getting 表示动作和主句同时发生或一般性主动，不如完成式准确体现“先拿证、后开车”的先后关系，排除；C. Having to get 意思是“不得不去拿”，变成“因为不得不拿驾照，爸爸就能随便开车”，逻辑完全说不通，排除；D. Having got 是主动的完成式，准确表达“已经主动拿到驾照之后”，与主句完美衔接，正确。",
+    "cheatTip": "先拿到驾照再开车，主动又完成，句首分词用Having done。"
+  },
+  {
+    "id": "eng_2020_q05",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】All things considered, her suggestion is of greater value than yours. 综合考虑所有情况，她的建议比你的更有价值。\n【白话点拨】这道题考非谓语动词里的“独立主格结构”。看逗号后面“her suggestion is...”是个完整句子，前面没有连词（如 if/when），所以逗号前绝不能是一个带谓语动词的完整句子。再看前面自己的名词 All things（所有情况）和后面的主语 her suggestion（她的建议）不是同一个东西，这就叫“独立主格”：前面自己带一个名词，后面配非谓语动词。因为“所有情况”是被大家“考虑”的，表被动，所以直接用过去分词 considered。\n【选项逐个排雷】A. considering 是现在分词，表主动，“所有情况自己去考虑”说不通，应该是情况“被考虑”，排除；B. All things considered 是标准的独立主格结构，名词 All things + 过去分词 considered（表被动），是高频固定表达，意为“考虑到所有情况”，正确；C. All things were considered 是一个带 be 动词 were 的完整句子，英文里逗号不能直接连接两个完整句子（缺少连词），排除；D. With all things were considered 中，介词 with 后面只能接“名词 + 非谓语动词”，不能接带谓语动词 were 的完整句子，多了一个 were，排除。",
+    "cheatTip": "前后主语不一致，独立主格来救急；事情被考虑，直接选过去分词。"
+  },
+  {
+    "id": "eng_2020_q06",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】Wounded as he was, he refused to come back from the front. 尽管他受伤了，但他还是拒绝从前线撤回来。\n【白话点拨】这道题考让步状语从句的特殊倒装结构。正常语序应该是“Although he was wounded（虽然他受伤了）”，但题目故意把形容词/过去分词 Wounded 提到最前面，变成了“Wounded + 连词 + he was”。记住一条铁律：把表语、副词或动词原形提到句首表示“虽然、尽管”的倒装结构时，中间只能填 as（或者 though），绝对不能用 although！\n【选项逐个排雷】A. since 意为“自从；既然”，引导时间或原因状语从句，既不符合“虽然受伤但拒绝回来”的转折意思，也不能这样倒装，排除；B. for 意为“因为”，只能放在句子中间连接两个完整分句，不能用于句首倒装结构，排除；C. as 引导让步状语从句时必须使用倒装语序（形容词/副词/名词 + as + 主语 + 谓语），意为“尽管、虽然”，完全契合题干结构与句意，正确；D. although 虽然意思对，但语法规定 although 引导的让步状语从句绝对不能倒装，排除。",
+    "cheatTip": "形容词放句首表“虽然”，中间只能用as或though，although绝不倒装。"
+  },
+  {
+    "id": "eng_2020_q07",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】The workers are practicing singing for the coming party of the New Year's Eve. 工人们正在为即将到来的除夕晚会练习唱歌。\n【白话点拨】这道题考固定非谓语动词搭配。英文里有一批动词后面接另一个动作时，只能用动名词 doing，不能用不定式 to do，其中“practice（练习）”就是高频常考词之一，固定搭配就是 practice doing sth.（练习做某事）。同时，主语是工人们，“唱歌”是工人们主动去唱，所以用主动形式 singing 即可。\n【选项逐个排雷】A. to sing 是不定式，practice 后面不能跟 to do，排除；B. to be singing 是不定式的进行式，同样不能跟在 practice 后面，排除；C. singing 是动名词主动形式，符合固定搭配 practice doing sth.，且与主语“工人们”是主动关系，正确；D. being sung 是动名词的被动形式（“被唱”），工人是“唱歌”而不是“被唱”，语态错误，排除。",
+    "cheatTip": "practice练习后只能跟doing，见到practice别碰to do。"
+  },
+  {
+    "id": "eng_2020_q08",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Hardly had he opened the door when a gust of wind blew out the candle. 他刚打开门，一阵强风就吹灭了蜡烛。\n【白话点拨】这道题考“一……就……”的固定搭配和部分倒装。背熟这两对铁搭档：hardly...when... 和 no sooner...than...，都是“刚……就……”的意思。而且“刚做完”比“就发生”更早一步，所以前面主句要用过去完成时（had + 过去分词），后面从句用一般过去时。如果把否定副词 hardly 或 no sooner 放在句首，主句要“部分倒装”，也就是把助动词 had 提到主语 he 前面，变成 Hardly had he opened...。\n【选项逐个排雷】A. 句子中间已经给了 when，而 no sooner 必须配 than，不能配 when，排除；B. Hardly 与句中的 when 完美配对，且 Hardly 放句首把助动词 had 提到了主语 he 前面，后面接过去分词 opened，时态和倒装全对，正确；C. 一方面用了 did 导致时态不对（应该用过去完成时 had），另一方面助动词 did 后面必须接动词原形 open，不能接过去分词 opened，语法大错，排除；D. No sooner 要配 than，不能配句中的 when，且时态应该用 had 而不是 did，排除。",
+    "cheatTip": "Hardly配when，no sooner配than，放句首用had提前半倒装。"
+  },
+  {
+    "id": "eng_2020_q09",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】The house that has been washed away in the floods must be rebuilt before winter comes. 这所在洪水中被冲走的房子必须在冬天来临前重建起来。\n【白话点拨】这道题考定语从句里的动词时态和语态。首先看主语 The house，后面紧跟 that 引导的定语从句来修饰这所房子，整个从句缺谓语动词。判断两件事：第一，语态，“房子”和“冲走（wash away）”之间是被动关系，房子不可能自己冲走自己，只能是“被洪水冲走”，所以一定要有“be + 过去分词”；第二，时态，房子被冲走这个结果一直影响到现在（所以现在才“必须重建”），用现在完成时“has been + 过去分词”最准确。\n【选项逐个排雷】A. has been washed away 是现在完成时的被动语态，既体现了“已经被冲走”对现在的影响，又符合“房子被冲走”的被动逻辑，正确；B. has to be washed away 意思是“不得不被冲走”，房子怎么能“不得不”被洪水冲走呢？意思荒谬，排除；C. has them washed away 意思是“让它们被冲走”，不仅主动关系错，还莫名其妙多了一个代词 them（定语从句已经用 that 指代房子了，不能再加 them），排除；D. has washed them away 是主动语态（“已经冲走了它们”），房子成了发出动作的洪水，主被动彻底搞反，排除。",
+    "cheatTip": "房子被水冲走是被动，影响至今用现在完成被动has been done。"
+  },
+  {
+    "id": "eng_2020_q10",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】The young man who we thought should have won the game failed in the end. 我们原以为本该赢得这场比赛的那个年轻人最后失败了。\n【白话点拨】这道题考带“插入语”的定语从句。很多同学一看到空格后面有 we thought（我们以为），就以为空格在 thought 后面作宾语，错选了 whom！教你一个秒杀绝招：像 we thought / I think / he believes 这种夹在从句中间的短语，都是“插入语”，做题时直接拿笔把它划掉！划掉之后句子变成“The young man ________ should have won the game”，一眼就能看出空格紧挨着谓语动词 should have won，在从句中作主语，修饰前面的“年轻人（指人）”，所以必须用主格 who。\n【选项逐个排雷】A. who 是关系代词主格，修饰前面的先行词 The young man（指人），且划掉插入语 we thought 后在从句中作主语，正确；B. whom 是宾格，只能在从句中作宾语，但这里空格在谓语 should have won 前面作主语，不能用宾格，排除；C. as 引导定语从句一般需要前面有 such/the same 等词配合，或指代整句话，这里不符合用法，排除；D. which 只能用来指代物，不能指代前面的“年轻人（The young man）”，排除。",
+    "cheatTip": "先把we thought插入语划掉，从句缺主语指人，果断选who。"
+  },
+  {
+    "id": "eng_2020_q11",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】Although he looks in his teens, he is in fact a nine-year-old boy. 虽然他看起来像十几岁，但实际上他是个九岁的男孩。\n【白话点拨】这道题考状语从句的逻辑关系与词性辨析。先读懂前后两句话的逻辑：前半句说“他看起来像十几岁的青少年”，后半句说“他实际上才九岁”，一正一反，明显是“虽然……但是……”的转折让步关系！注意：英语里 although 和 but 不能同时出现在一个句子里，所以前半句有了 Although，后半句不用写 but 也表达了转折。\n【选项逐个排雷】A. Since 意思是“自从；既然”，表示时间或原因，代入句子变成“既然他看起来十几岁，所以他实际九岁”，逻辑不通，排除；B. For 意思是“因为”，首先逻辑不对，其次 for 表原因时一般不放在句首，排除；C. Although 意为“虽然、尽管”，后面可以接完整句子“he looks in his teens”，完美表达前后的让步转折关系，正确；D. Owing to 意思是“由于、因为”，不仅原因逻辑不对，而且它是个介词短语，后面只能跟名词或动名词，不能直接接完整句子，排除。",
+    "cheatTip": "前面看着像十几岁，后面实际才九岁，语义转折用Although引导。"
+  },
+  {
+    "id": "eng_2020_q12",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】You ought to have written a letter to James. However, you didn't. 你本应该给詹姆斯写一封信的。然而，你并没有写。\n【白话点拨】这道题考情态动词表“与过去事实相反的遗憾/责备”。做这类题一定要看后面的提示句：“However, you didn't（然而你当时并没有写）”，这个 didn't 说明事情发生在过去，而且当时没有做成。英文里想表达“（过去）本应该做某事，但实际上却没做”，固定用“ought to have + 过去分词”或者“should have + 过去分词”。\n【选项逐个排雷】A. ought to write 意思是“现在或将来应该写”，没有体现出“过去本该做却没做”的遗憾含义，与后面 didn't 矛盾，排除；B. ought to have written 是“ought to + 现在完成式”，专门用来表示“过去本应该写（但实际没写）”，与后句完美呼应，正确；C. should write 意思是“现在或将来应该写”，和 A 一样无法与过去时 didn't 搭配出虚拟责备语气，排除；D. should be writing 意思是“现在应该正在写”，时间上和后句的过去时 didn't 冲突，排除。",
+    "cheatTip": "后句说“然而你没写”，证明过去本该做却没做，选ought to have done。"
+  },
+  {
+    "id": "eng_2020_q13",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】It was not until my brother got married that he could afford to buy his own house. 直到我哥哥结婚，他才买得起自己的房子。\n【白话点拨】这道题考“not...until...”句型的强调句变形。先记强调句的万能骨架：It is/was + 被强调的部分 + that/who + 句子剩下的部分。当我们要强调“直到……才……”里面的时间部分时，会把 not 和 until 拉到一起放进强调句里，形成铁板一块的固定句型：It is/was not until + 时间/从句 + that + 主句（注意此时后面的主句不再出现 not）。另外看从句动词 got 和 could 都是过去时，所以前面 be 动词必须用过去式 was。\n【选项逐个排雷】A. 强调句的第二个空必须用 that（指人时也可用 who），绝对不能用 then，排除；B. 一方面从句 got married 是过去时，前面用 is 时态不对；另一方面强调句第二个空不能用 when，只能用 that，排除；C. 不仅 is 时态不对，而且少了否定词 not，句意变成“直到结婚他才买得起”漏掉了“不……才……”的否定含义，排除；D. It was not until; that 既使用了过去式 was 呼应全文过去时态，又完整套用了强调句型 It was not until...that...，正确。",
+    "cheatTip": "强调not until结构，记住公式It was not until...that...。"
+  },
+  {
+    "id": "eng_2020_q14",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Neither my friends nor I am able to persuade him to change his mind. 我的朋友们和我都未能说服他改变主意。\n【白话点拨】这道题考主谓一致中的“就近原则”。很多同学看到前面有 my friends（复数）加上 I（两个人以上），就顺手选了复数 are 或 were，这就掉坑里了！记住专升本必考的“就近原则”连词组合：neither...nor...（既不……也不……）、either...or...（要么……要么……）、not only...but also...（不仅……而且……）。它们连接两个主语时，后面的谓语动词用单数还是复数，完全听离它最近的那个主语的！离空格最近的主语是 I，搭配的 be 动词当然是 am。\n【选项逐个排雷】A. is 用于第三人称单数，不与 I 搭配，排除；B. are 用于复数或第二人称 you，虽然前面有 my friends，但遵循就近原则要看离空格最近的 I，排除；C. am 与离空格最近的主语 I 完美匹配，且句子陈述一般客观状态用一般现在时，正确；D. were 是复数过去式，不仅不遵循就近原则与 I 匹配，题干也没有提示要用过去时，排除。",
+    "cheatTip": "neither...nor...连接双主语，谓语单复数听离它最近那个的。"
+  },
+  {
+    "id": "eng_2020_q15",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】I apologize for not having kept my promise that I would take you to the seaside. 我为没有遵守带你去海边的承诺而道歉。\n【白话点拨】这道题同时考动名词的“完成式”和“否定式位置”。第一步：apologize for（为……道歉）中的 for 是介词，介词后面必须接动词的 ing 形式，不能用原形；第二步：“没有遵守承诺”发生在“现在道歉”之前，先发生的动作用完成式“having + 过去分词（kept）”；第三步（最容易错！）：非谓语动词变否定，否定词 not 必须放在整个结构的最前面！也就是 not having kept，绝对不能插在 having 和 kept 中间。\n【选项逐个排雷】A. not keep 是动词原形，介词 for 后面不能接动词原形，排除；B. not having kept 既用了动名词完成式体现“先违约、后道歉”，又把否定词 not 放在了最前面，格式完全正确，选 B；C. not have kept 用的不是 ing 形式，介词 for 后不能直接跟 have，排除；D. having not kept 把否定词 not 放到了 having 后面，语序错误（口诀：非谓语否定，not 永远站第一），排除。",
+    "cheatTip": "先爽约后道歉用having kept，否定词not放最前变not having kept。"
+  },
+  {
+    "id": "eng_2020_q16",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】I woke up in the night and found we had water dripping through the ceiling. 我夜里醒来，发现天花板一直在滴水。\n【白话点拨】这道题考使役动词 have 后面接宾语补足语的四种区别。看到“have + 某物（water）+ 空格”，意思要结合生活画面来选：半夜醒来，天花板里的水正在“不停地、持续地往下滴”。在英文里，表示“让某人/某物一直处于某种持续动作中”或者“遭遇某事一直在发生”，固定用“have sth. doing”。\n【选项逐个排雷】A. had water dripping 是 have sth. doing 结构，生动表示“水一直在滴”，符合半夜醒来看到漏水的持续场景，正确；B. had water drip 是 have sth. do（让某人/物做某事，通常指命令或使某人做一次完整动作），不适合描述无生命的水持续漏水，排除；C. had water dripped 是 have sth. done，意思是“水被滴”，水是自己往下滴，不是被动语态，排除；D. had water to drip 是 have sth. to do，意思是“有水要滴”（类似我有作业要做 I have homework to do），不符合 found 后面“发现正在发生漏水”的语境，排除。",
+    "cheatTip": "水一直往下滴，用have sth. doing表示让某物处于持续动作中。"
+  },
+  {
+    "id": "eng_2020_q17",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】The team leader promised to attend the meeting the moment he arrived at the office. 团队领导答应一到办公室就去参加会议。\n【白话点拨】这道题考引导时间状语从句的名词短语。先看句子的结构：前面“The team leader promised...”是一个完整句子，后面“he arrived at the office”也是一个完整句子，中间没有连词，所以空格必须是一个能当连词用、把两句话连起来的词组。再看意思：“领导答应他____到办公室就去开会”，明显是“一……就……”，英文里 the moment / the minute / the instant 都可以直接当连词用，表示“一……就……”。\n【选项逐个排雷】A. for the time being 意思是“暂时、眼下”，它只是个普通时间副词短语，不能当连词连接后面的完整句子，排除；B. the moment 可以直接当作时间连词使用，意思等同于 as soon as（一……就……），既能连句又完全符合语境，正确；C. in order that 意思是“为了、以便”，引导目的状语从句，代入变成“答应去开会以便他到达办公室”，逻辑反了，排除；D. the day 意思是“在……的那一天”，虽然也能连句子，但变成“答应在他到办公室的那天去开会”，不如“一到办公室就开会”贴合工作场景的紧迫语气，排除。",
+    "cheatTip": "the moment可直接当连词用，表示“一……就……”，后面直接接完整句子。"
+  },
+  {
+    "id": "eng_2020_q18",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】Doctors have said that as many as 50 percent of patients don't take medicine as directed. 医生说多达 50% 的病人不按医嘱服药。\n【白话点拨】这道题考方式状语从句的“省略现象”。完整的句子本来是“...don't take medicine as they are directed（就像他们被指示的那样）”。在英文的状语从句里，如果从句的主语和主句主语（patients）一样，而且从句里有 be 动词（are），就可以把“主语 + be 动词”一起省掉，直接留下连词 as 和后面的过去分词 directed，合成地道短语 as directed（按照指示/按医嘱）。\n【选项逐个排雷】A. like 在日常口语里有时能代替 as，但 like 本身主要是介词（后接名词或代词），在正式英语和专升本语法题中，不能用于“连词 + 过去分词”的状语从句省略结构，排除；B. to be directed 是不定式被动式，表示“将要被指示”，句意不对，排除；C. as directed 是方式状语从句 as (they are) directed 的标准省略形式，意为“按照指示”，是固定高频用法，正确；D. thus directed 里的 thus 是副词（因此、这样），不是连词，不能连接前面主句来说明“按照什么方式”，排除。",
+    "cheatTip": "按照指示吃药用as directed，它是as they are directed的省略。"
+  },
+  {
+    "id": "eng_2020_q19",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】I would rather get a ticket myself than wait here for hours in despair. 我宁愿自己去买票，也不愿在这里绝望地等上几个小时。\n【白话点拨】这道题考表示“宁愿……而不愿……”的固定句型辨析。先看题干的两个动作：第一个空后面是动词原形 get，第二个空后面也是动词原形 wait。英文里有两个常用表示“宁愿/更喜欢”的结构，用法完全不同：1）prefer A to B，这里的 A 和 B 必须是名词或者动名词 doing；2）would rather + 动词原形 + than + 动词原形，两头都要用动词原形。因为题干给的是 get 和 wait 两个原形，所以只能选 would rather...than...。\n【选项逐个排雷】A. prefer...to... 后面必须接名词或 doing 形式（如 prefer getting...to waiting...），不能接动词原形 get 和 wait，排除；B. would do...rather than do... 虽然也用动词原形，但后面绝不能再加 to（原题选项多了一个 to），排除；C. prefer 不能和 than 搭配使用，属于经典中式错误搭配，排除；D. would rather; than 完美匹配句中的两个动词原形 get 和 wait，构成“would rather do A than do B”，正确。",
+    "cheatTip": "宁愿做A不愿做B，口诀would rather do...than do，两头都用动词原形。"
+  },
+  {
+    "id": "eng_2020_q20",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】Once Charles starts a job, he will do it till it is finished. 一旦查尔斯开始一项工作，他就会一直做下去，直到完成为止。\n【白话点拨】这道题考两个时间/条件状语从句连词的逻辑配合。先通读大意：“____查尔斯开始一项工作，他就会去做它，____它被完成。”结合生活常理，最顺畅的中文意思就是“一旦（Once）开始，就会一直做到直到（till）结束”。做这类双空题，只要把前后两半句的中文逻辑拼起来读一遍，就能瞬间锁定答案。\n【选项逐个排雷】A. Since 引导时间从句（自从）时主句通常要用完成时，且 where 引导地点从句（在……地方），“在它完成的地方做”语义怪异，排除；B. Each time（每次）放第一空虽通顺，但第二空 once（一旦）放进去变成“他会去做，一旦它完成”，动作先后完全颠倒（都完成了还做什么？），排除；C. Once（一旦）放第一空引出前提，till（直到……为止）放第二空说明坚持到结束，逻辑严丝合缝，正确；D. The moment（一……就……）放在第一空可以，但第二空 as（当……时、由于）放进去变成“他会去做，当它完成时”，同样逻辑颠倒，排除。",
+    "cheatTip": "“一旦”开始工作用Once，一直做到“直到”完成用till，逻辑最顺畅。"
+  }
+]

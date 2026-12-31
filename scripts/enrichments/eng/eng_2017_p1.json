@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2017_q01",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】In order to search for the escaped prisoner, the police decided to question whoever comes along the road. 为了搜寻逃犯，警方决定盘问任何沿着这条路走过来的人。\n【白话点拨】这道题考“宾语从句引导词”。动词 question（盘问）后面跟了一整句话作宾语。空格后面的动词 comes（来）缺一个主语，而且结合句意，警察要盘问的是“无论谁、任何顺路过来的人”，所以要用主格形式的 whoever（相当于 anyone who）。\n【选项逐个排雷】A. who（谁），通常表示特定疑问“是谁”，没有“无论谁/任何人”的意思，不符合语境；B. whom（谁，宾格），只能在从句中作宾语，不能作 comes 的主语；C. whoever（无论谁），主格，既能引导宾语从句，又能在从句中作主语，完全正确；D. whomever（无论谁，宾格），只能作宾语，不能作 comes 的主语。",
+    "cheatTip": "从句缺主语表“无论谁”，锁定主格 whoever，切忌误选宾格 whomever。"
+  },
+  {
+    "id": "eng_2017_q02",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】Albert Einstein often stressed to interviewers that his accomplishments would certainly have been achieved by others had he never lived. 阿尔伯特·爱因斯坦经常向采访者强调，如果他从未生活在这个世上，他的成就也一定会被其他人取得。\n【白话点拨】这道题考“虚拟条件句省略 if 后的倒装”。主句用的是 would have been achieved（本会被取得），这是与过去事实相反的虚拟语气，对应的完整从句原本应该是 if he had never lived（如果他从未活过）。在虚拟条件句中，如果从句含有 had、were 或 should，可以把连词 if 省掉，然后把 had/were/should 提到主语前面，变成 had he never lived。\n【选项逐个排雷】A. he had never 只是普通陈述语序，前面没有连词 if，不能直接连在主句后面；B. never had he 把否定词 never 放在最前面，这是普通否定句放句首的倒装形式，但这里需要的是省略 if 的虚拟倒装（把 had 提前）；C. never he had 语序混乱且缺少连词 if；D. had he never 省掉了 if 并把助动词 had 提到主语 he 之前，完全符合虚拟条件句倒装规则，正确。",
+    "cheatTip": "虚拟从句省掉 if，要把 had/were/should 提前放主语前。"
+  },
+  {
+    "id": "eng_2017_q03",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Some companies have introduced flexible working time with less emphasis on pressure and more on efficiency. 一些公司推行了弹性工作制，减少了对压力的强调，更加注重效率。\n【白话点拨】这道题考“固定介词搭配与平行对称结构”。记住固定搭配 put/place emphasis on...（把重点放在……上），介词必须用 on。句子前面说 less emphasis on pressure（较少强调压力），后面为了对比并列，用 and 连接，承前省掉了重复的名词 emphasis，完整结构其实就是 and more (emphasis) on efficiency（而更多强调效率）。\n【选项逐个排雷】A. and more on efficiency 既用 and 构成了“少……而多……”的对称，又保留了搭配 emphasis 的介词 on，正确；B. and more efficiency 漏掉了关键介词 on，导致语义变成“更多的效率”而不是“把重点放在效率上”，结构不对称；C. than efficiency 前面是 less emphasis on pressure，如果用 than，前面不能表达“少强调压力、多强调效率”的并列递进逻辑，且缺介词 on；D. than more on efficiency 出现比较级 than 后面又跟 more，语法语义双重重复冲突。",
+    "cheatTip": "前面 less emphasis on，后面并列省略重复词，锁定 and more on。"
+  },
+  {
+    "id": "eng_2017_q04",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】They are going to have the serviceman install an air-conditioner in the office next week. 他们打算下周让维修工在办公室里安装一台空调。\n【白话点拨】这道题考“非谓语动词作宾补（使役动词用法）”。这里的 have 不是“有”，而是“让、使”的意思。固定句型 have sb. do sth. 表示“让某人做某事”，当宾语是人（the serviceman 维修工），而且是他主动去执行安装（install）这个动作时，后面的动词必须用不带 to 的动词原形。\n【选项逐个排雷】A. install（安装，动词原形），符合 have sb. do sth. 结构，维修工主动去装空调，正确；B. to install（带 to 的不定式），使役动词 have 后面作宾补不能带 to（get sb. to do sth. 才带 to）；C. to be installed（不定式被动式），格式不对且逻辑变成了“维修工被安装”；D. installed（过去分词），虽然 have sth. done 可以表被动，但这里宾语是“维修工”，他是“安装空调”的发出者而不是被安装的对象，不能用被动。",
+    "cheatTip": "使役动词 have 让某人主动干活，宾补直接用省 to 的动词原形。"
+  },
+  {
+    "id": "eng_2017_q05",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】More and more people begin to realize that it is about time the government took further measures to control pollution. 越来越多的人开始意识到，政府早就该采取进一步措施来控制污染了。\n【白话点拨】这道题考“固定句型的虚拟语气”。见到 It is time / It is about time / It is high time (that)... 这个句型（意思是“早就该……的时候了”），后面从句的谓语动词必须用虚拟语气：要么用动词过去式，要么用 should + 动词原形（且 should 不能省略）。选项里只有 took 是过去式，直接秒选。\n【选项逐个排雷】A. must take（必须采取），该句型固定用过去式或 should do，不能用 must；B. is taking（正在采取，现在进行时），不符合该句型的虚拟语气要求；C. takes（采取，一般现在时），没有变成过去式；D. took（take 的过去式），完美契合 It is about time + 过去式的虚拟结构，正确。",
+    "cheatTip": "看到 It is (about/high) time，从句谓语直接选过去式。"
+  },
+  {
+    "id": "eng_2017_q06",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】While crossing the mountain areas, all the men had guns for protection lest they be attacked by the local bandits. 在穿越山区时，所有男人都带着枪自卫，以免遭到当地土匪的袭击。\n【白话点拨】这道题考“lest 引导目的状语从句的虚拟语气”。连词 lest 的意思是“以免、唯恐”，它引导的从句必须用虚拟语气，结构是 (should) + 动词原形，而且 should 经常被省略。句中“他们”和“袭击”是被动关系（被土匪袭击），所以用 (should) be attacked，省掉 should 就剩下 be attacked。\n【选项逐个排雷】A. be attacked（省略了 should 的被动虚拟式），完全符合 lest 从句的语法要求，正确；B. were attacked（一般过去时被动），虽然主句是过去时 had，但 lest 从句必须用虚拟语气而不能用陈述语气过去时；C. must be attacked（情态动词 must + 被动），lest 后面虚拟只用 should，不能用 must；D. would be attacked（情态动词 would + 被动），同样不符合 lest 固定搭配 should + 动词原形的规则。",
+    "cheatTip": "见到 lest 表“以免”，从句虚拟用 (should) + 动词原形。"
+  },
+  {
+    "id": "eng_2017_q07",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】The manager promised to keep me informed of how our business was going on. 经理答应随时让我了解我们业务的进展情况。\n【白话点拨】这道题考“非谓语动词作宾语补足语及固定搭配”。动词 keep 后面接“宾语 + 宾语补足语”，表示“使某人保持某种状态”。动词 inform 的意思是“通知、告知”，这里“我（me）”是“被告知、被通知”的对象（即别人告诉我业务情况），两者是被动关系，所以要用过去分词 informed，构成高频搭配 keep sb. informed of sth.（使某人随时了解某事）。\n【选项逐个排雷】A. to be informed（不定式被动式），表示将来动作，不符合 keep sb. + 形容词/分词表持续状态的结构；B. on informing（介词+动名词），keep on doing 是“继续做某事”，中间夹着宾语 me 不能这么用，且语意不对；C. informed（过去分词），表示“被告知的/知情的”，与 me 构成被动关系，正确；D. informing（现在分词），表示主动“去通知别人”，与句意“让我了解”相反。",
+    "cheatTip": "固定搭配 keep sb. informed of，我是“被告知”所以用过去分词。"
+  },
+  {
+    "id": "eng_2017_q08",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】The novels by Mary Jane Homes mirror the ideas and opinions of women in the United States in the latter part of the 1800s. 玛丽·简·霍姆斯的小说反映了19世纪后期美国女性的思想和观点。\n【白话点拨】这道题考“句子主干分析与主谓一致”。先看空格后面的词 mirror，它在这里是动词原形（意为“反映、折射”），并且是复数形式（没有加 s）。这就说明空格里必须填入一个“复数名词短语”来做整句话的主语，才能和复数谓语 mirror 搭配。\n【选项逐个排雷】A. Whether the novels of Mary Jane Homes 前面加了连词 Whether（是否），使它成了未完待续的从句，后面却只剩一个谓语 mirror，导致句子残缺；B. The novels by Mary Jane Homes 是标准的复数名词短语（玛丽·简·霍姆斯写的那些小说），正好作复数谓语 mirror 的主语，正确；C. Mary Jane Homes wrote novels 本身已经是一个完整的“主谓宾”句子，填进去后后面又紧跟动词 mirror，会出现两个谓语冲突；D. Why Mary Jane Homes wrote novels 是主语从句（一件事），从句作主语时谓语动词必须用单数形式（mirrors），与句中的复数动词 mirror 不匹配。",
+    "cheatTip": "看清谓语动词 mirror 是复数原形，前面必须配复数名词短语作主语。"
+  },
+  {
+    "id": "eng_2017_q09",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】What my father wants to do after he retires is to write a book. 我父亲退休后想做的事情就是写一本书。\n【白话点拨】这道题考“主语从句引导词”。主句的谓语动词是 is，前面的“______ my father wants to do after he retires”整体作主语（主语从句）。从句中动词 do（做）缺少宾语（想做什么事？），在名词性从句中，既能引导从句、又能在从句里充当宾语、意思是“……的事情”的万能引导词就是 what。\n【选项逐个排雷】A. Which（哪一个），通常有明确的选择范围（比如几者之中选哪一个），这里没有范围，不能选；B. That 引导主语从句时在从句中不充当任何成分，也没有“……的事”的意思，但这里 do 缺宾语，所以不能用 that；C. What（……的事情），在从句中作 wants to do 的宾语，语义和语法双双满足，正确；D. Those（那些），是指示代词，不能引导主语从句。",
+    "cheatTip": "主语从句缺宾语，意思是“……的事”，二话不说选 what。"
+  },
+  {
+    "id": "eng_2017_q10",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】The speed at which light travels is said to be the maximum in the universe. 据说光传播的速度是宇宙中的极限速度。\n【白话点拨】这道题考“定语从句中‘介词 + 关系代词’的固定搭配”。先行词是 The speed（速度），后面的定语从句还原成正常语序其实是：light travels at the speed（光以这个速度传播）。英文中表示“以……的速度”固定搭配介词 at（如 at a high speed），把介词提到关系代词 which 前面，就变成了 at which。\n【选项逐个排雷】A. by which（通过……），speed 不与介词 by 搭配（by 通常表工具或交通方式）；B. from which（从……），表示来源，不能修饰速度；C. in which（在……里面），不能与 speed 搭配；D. at which（以……的速度），与先行词 speed 精准搭配成 at the speed，正确。",
+    "cheatTip": "先行词是 speed（速度），“以……速度”固定配介词 at，选 at which。"
+  },
+  {
+    "id": "eng_2017_q11",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】Steven couldn’t have received my letter; otherwise he would have replied before now. 史蒂文不可能收到我的信；否则他现在早就回信了。\n【白话点拨】这道题考“情态动词 + have done 表示对过去事情的推测与含蓄虚拟”。看后半句的提示词 otherwise（否则），它引出了与过去事实相反的虚拟结果 he would have replied（他早就回复了）。既然实际上没回复，反推前面发生的事就是“史蒂文过去不可能收到我的信”。英语里对过去发生的事情表示否定的推测（“不可能做了某事”），固定用 couldn’t have done。\n【选项逐个排雷】A. has received（已经收到，现在完成时），如果收到了信，和后半句“否则早就回信了”逻辑完全矛盾；B. should have received（本应该收到，实际上没收到），带有责备或遗憾语气，而这里纯粹是根据结果反推原因（不可能收到）；C. couldn’t have received（过去不可能收到），完美契合“没回信所以肯定没收到”的否定推测逻辑，正确；D. ought to have received（本应该收到，同 should have received），同样不符合推理“不可能”的语境。",
+    "cheatTip": "对过去情况作否定推测“不可能做过”，固定用 couldn’t have done。"
+  },
+  {
+    "id": "eng_2017_q12",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】Your hair wants cutting. You’d better have it done tomorrow. 你的头发需要剪一剪了。你最好明天找人理一下。\n【白话点拨】这道题考“非谓语动词中主动形式表被动意义的固定用法”。记牢三个核心动词：want、need、require，当它们的主语是“物”（比如这里的 Your hair 你的头发），意思是“某物需要被做某事”时，后面直接跟动名词 doing，用主动形式来表达被动含义。所以 wants cutting 就等同于 needs to be cut（需要被剪）。\n【选项逐个排雷】A. to cut（去剪，主动不定式），头发不能自己去剪东西，主被动逻辑错误；B. cutting（动名词），符合“物 + want/need/require + doing”主动表被动的固定考点，最地道正确；C. to be cut（不定式被动式），虽然在部分语法书中也可表被动，但在专升本考试和习惯表达中，want 后接不定式通常表“想要”，表示“某物需要修理或修剪”时首选动名词 doing；D. being cut（动名词被动式），表示“正在被剪”，不用于 want 之后表“需要被……”。",
+    "cheatTip": "物作主语加 want/need/require，表“需要被做”直接选 doing。"
+  },
+  {
+    "id": "eng_2017_q13",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Tom can’t speak Chinese, but Peter does. 汤姆不会说汉语，但是彼得会说。\n【白话点拨】这道题考“省略句中的代动词与主谓一致”。为了避免重复前面出现过的实义动词短语 speak Chinese，英语常常用助动词 do/does/did 来代替整个动词短语（注意四个选项里没有情态动词 can，只能用助动词代替 speak Chinese）。句子说的是两人现在的语言能力，用一般现在时，而且后半句主语 Peter 是第三人称单数，所以助动词必须用三单形式 does。\n【选项逐个排雷】A. do（动词原形助动词），Peter 是第三人称单数，不能用 do；B. does（第三人称单数助动词），时态为一般现在时且与单数主语 Peter 一致，完美替代 speaks Chinese，正确；C. did（过去式助动词），整句话都在讲现在的客观能力，没有过去时间状语，不能用过去式；D. done（过去分词），不能单独作谓语动词。",
+    "cheatTip": "后句省去重复动词短语，看清主语 Peter 单数和现在时，直接用 does 代替。"
+  },
+  {
+    "id": "eng_2017_q14",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】All those are matters worthy of attention. 所有那些都是值得关注的问题。\n【白话点拨】这道题考“形容词短语作后置定语及固定介词搭配”。先记住核心词组：be worthy of + 名词（值得……的）。再看句子结构，前面已经有主系结构 All those are matters（所有那些都是问题），句子主干已经完整，后面再放一个词组修饰 matters，只能用形容词短语作后置定语，而不能再加一个没有连词的谓语动词。\n【选项逐个排雷】A. is worthy 既多出了一个谓语动词 is（与前面的 are 冲突），而且单数 is 也和复数 matters 不搭配，还漏了介词 of；B. worthy 后面缺少介词 of，不能直接跟名词 attention（只有 worth 才直接接名词）；C. worthy of 是形容词短语直接作后置定语修饰 matters，且 worthy of attention 搭配完全正确；D. which is worthy of 虽然用了定语从句，但先行词 matters 是复数，从句里的谓语却用了单数 is（应该是 which are worthy of），主谓不一致，排除。",
+    "cheatTip": "“值得……”看清词尾：worth 直接接名词，worthy 必须配 of。"
+  },
+  {
+    "id": "eng_2017_q15",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】But for your help, I would have failed again. 要不是有你的帮助，我可能就再次失败了。\n【白话点拨】这道题考“含蓄条件句的虚拟语气”。开头短语 But for... 的意思是“要不是……、如果没有……”（相当于 without），是专升本虚拟语气的超级信号词。结合选项里的 failed again，这里指的是“要不是当时你帮了我，我那次就又失败了”，表示与过去事实相反，主句必须用 would/could/should/might + have + 过去分词。\n【选项逐个排雷】A. can have failed again 中 can 通常不用于肯定句表虚拟或对过去的肯定推测；B. may have failed again 表示对过去可能发生之事的普通猜测（“也许已经失败了”），不是虚拟语气；C. will have failed again 是将来完成时，不能用于虚拟语气；D. would have failed again 符合“与过去事实相反”的虚拟主句标准公式 would + have done，正确。",
+    "cheatTip": "句首出现 But for/Without，主句虚拟过去选 would have done。"
+  },
+  {
+    "id": "eng_2017_q16",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】Mr. Grant has been living in Hangzhou since 2006. He loves this city. 格兰特先生从2006年起就一直住在杭州。他很喜欢这座城市。\n【白话点拨】这道题考“动词时态（现在完成进行时）”。抓牢时间状语标志词 since 2006（自从2006年以来）。凡是出现“since + 过去时间点”，表示动作从过去一直持续到现在，并且现在还在继续（第二句说他喜欢这座城，说明人现在还在杭州住着），就要用现在完成时或现在完成进行时（have/has been doing）。\n【选项逐个排雷】A. has been living（现在完成进行时），精准表达从2006年一直住到现在并且还在继续住，与 since 2006 完美呼应，正确；B. lived（一般过去时），表示以前住过但现在不住了，与 since 2006 及后句矛盾；C. will be living（将来进行时），不能和 since 2006 连用；D. will have been living（将来完成进行时），通常要搭配“by + 将来时间点”，不能和 since 2006 连用。",
+    "cheatTip": "见到 since 加过去时间点，动作持续至今还在做，锁定现在完成进行时。"
+  },
+  {
+    "id": "eng_2017_q17",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】They were in such an anxious rush when they left that they forgot the airline tickets. 他们离开时走得如此匆忙，以至于忘了带机票。\n【白话点拨】这道题考“such... that... 引导结果状语从句的固定语序”。句子里有 that，表示“如此……以至于……”。当中心词是名词（这里是单数可数名词 rush“匆忙”）时，要用 such 来修饰，固定语序公式是：such + a/an + 形容词 + 单数名词（注意 anxious 是元音音素开头，前面冠词要用 an）。\n【选项逐个排雷】A. a rush so anxious 语序错误，so 必须放在形容词前，且不能放到名词后面；B. a such anxious rush 语序错误，such 必须放在不定冠词 a/an 的前面（即 such a/an...），而不是放在冠词后面；C. such an anxious rush 完全符合“such + a/an + 形容词 + 单数名词”的标准公式，且 anxious 配冠词 an 准确无误，正确；D. so an anxious rush 语序错误，如果非要用 so，只能说 so anxious a rush（即 so + 形容词 + a/an + 名词），不能把 an 放在形容词前面。",
+    "cheatTip": "记住语序大口诀：such a/an 形名，so 形 a/an 名，不混淆。"
+  },
+  {
+    "id": "eng_2017_q18",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Under no circumstances are they to borrow our car. 无论在什么情况下，他们都不准借用我们的车。\n【白话点拨】这道题考“否定词置于句首引起的部分倒装”。Under no circumstances 的意思是“决不、无论在任何情况下都不”，属于否定意义的介词短语。英语有个铁律：把含有否定意义的词或短语放到句首强调时，后面的主句必须用“部分倒装”——也就是像变一般疑问句那样，把 be 动词、助动词或情态动词提到主语前面。\n【选项逐个排雷】A. they are borrow 既没有把 are 提到主语 they 前面倒装，而且 are borrow 两个动词直接连用也是严重语法错误；B. are they to borrow 把 be 动词 are 提前到了主语 they 之前完成倒装，同时 be to do 表示“按规定/应该/被允许做某事”，符合“绝不允许借车”的句意，正确；C. they will borrow 是正常陈述语序，没有倒装；D. could they be borrowing 虽然倒装了，但“可能正在借”的进行时态与表达禁止规定的 Under no circumstances 语意不符。",
+    "cheatTip": "否定短语放句首，主句必须部分倒装，把 be/助/情态动词提主语前。"
+  },
+  {
+    "id": "eng_2017_q19",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】You’re going to the United States next year. You should now practice speaking English as much as possible. 你明年就要去美国了。你现在应该尽可能多地练习说英语。\n【白话点拨】这道题考“非谓语动词中只能接动名词作宾语的高频动词”。动词 practice（练习）是一个固定只能接动名词（doing）作宾语的词，意思是“练习做某事”（practice doing sth.），绝对不能接动词不定式 to do。\n【选项逐个排雷】A. speak（动词原形），practice 后面不能直接跟动词原形；B. to speak（动词不定式），practice 不接 to do 结构；C. speaking（动名词），完全符合固定搭配 practice doing sth.，正确；D. spoke（过去式），不能跟在动词 practice 后面作宾语。",
+    "cheatTip": "practice（练习）后只接动名词 doing，绝对不接 to do。"
+  },
+  {
+    "id": "eng_2017_q20",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】All flights having been canceled because of the snowstorm, we decided to take the train. 由于暴风雪，所有的航班都被取消了，我们决定坐火车去。\n【白话点拨】这道题考“非谓语动词中的独立主格结构”。看标点，中间只有一个逗号，没有 and、because 等连词，说明前面不是一个独立完整的句子（所以不能选带谓语动词的选项）。逗号前半部分有自己的逻辑主语 All flights（所有航班），和后半句的主语 we（我们）不一样，这就构成“名词 + 非谓语动词”的独立主格结构。因为“航班”和“取消（cancel）”是被动关系，而且“航班取消”明显发生在“我们决定坐火车”之前，所以要用现在分词的完成被动式 having been canceled。\n【选项逐个排雷】A. were canceled（一般过去时被动谓语），逗号前后没有连词，不能出现两个谓语动词；B. had been canceled（过去完成时被动谓语），同理，没有连词不能用谓语形式；C. having canceled（现在分词完成主动式），意思是“航班主动取消了别人”，主被动关系搞反了；D. having been canceled（现在分词完成被动式），既体现了“航班被取消”的被动关系，又体现了动作先于决定发生，构成完美独立主格，正确。",
+    "cheatTip": "无连词却有两套主语考独立主格，先发生且被动用 having been done。"
+  }
+]

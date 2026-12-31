@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2024_q46",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：All our sale items are slightly imperfect.（我们所有的特价商品都略有瑕疵）；修饰成分：sale 作定语修饰 items（特价商品），slightly 为程度副词修饰形容词 imperfect（略微有瑕疵的）。\n【选项排雷与依据】\nA. 错把 sale items 译成“所售的所有商品”，且把 imperfect（有瑕疵的）彻底译反成“非常完美”；\nB. 完美对应原句，“sale items”准确译为“特价商品”，“slightly imperfect”译为“略有瑕疵”，完全正确；\nC. 漏掉了“特价（sale）”和“略微（slightly）”两处关键限定信息；\nD. 既把 sale items 误译成“畅销产品”（畅销是 best-selling），又把 imperfect 译反成“很完美”。",
+    "cheatTip": "sale items指特价品，slightly是略微，imperfect前缀im表否定即有瑕疵。"
+  },
+  {
+    "id": "eng_2024_q47",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：You don’t have to spend a fortune（你不必花一大笔钱）；目的状语：to give your family a tasty and healthy meal（来让家里人吃上美味又健康的餐食）。\n【选项排雷与依据】\nA. 把 fortune（大笔钱、财富）误译成“幸运”，且否定位置错乱，意思完全跑偏；\nB. 把 don’t have to（不必、不需要）译反成了“肯定需要”；\nC. 既准确译出了 don’t have to（并不需要），又完整译出了 spend a fortune（花许多钱），后半句“让家里人吃美味又健康的餐食”也自然通顺，完全正确；\nD. 虽然意思接近，但漏译了 a fortune 中的“许多/大笔”，只笼统说“费钱”，不如 C 项对原词的还原度高。",
+    "cheatTip": "don't have to表没必要不必，spend a fortune是花大钱，别把fortune错译成幸运。"
+  },
+  {
+    "id": "eng_2024_q48",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：We were impressed（我们很是赞赏/印象深刻）；原因状语：to see...（看到……）；宾语从句：how well they had done already（他们已经做得那么好）。\n【选项排雷与依据】\nA. 错把副词 well（修饰动词 had done，表示“做得好”）理解成形容词“身体健康的”，属于典型词性误判；\nB. 错把 impressed（印象深刻、钦佩赞赏）和 stressed/pressed（有压力）搞混，译成了“很有压力”；\nC. 精准译出“看到他们做的那么好，我们很是欣赏”，句意与时态（过去完成时体现“已经做得”）全部吻合，完全正确；\nD. 与 A 项犯了同样的错，把 how well they had done 错译成“已身体那么健康”。",
+    "cheatTip": "impressed表赞赏或印象深，副词well修饰done译为做得好，切忌望文生义译作身体健康。"
+  },
+  {
+    "id": "eng_2024_q49",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：I think (that) you could have done better（我觉得你可以做得更好）；伴随状语：Without wanting to criticize（并不是想要批评谁）。\n【选项排雷与依据】\nA. 漏掉了否定介词 Without，把“不是想批评”译反成了“我得批评你”；\nB. Without wanting to criticize 准确译为“我不是想要批评谁”，could have done better 也精准译出了“觉得你可以做的更好”，语气委婉贴切，完全正确；\nC. 把虚拟语气 could have done better（本可以做得更好，潜台词是还不够好）错译成了“你已经做得很好了”；\nD. 既把“并非想批评”错译成“不想批评你了”，又丢失了 could have done 的“本来可以”这层委婉提醒。",
+    "cheatTip": "without表否定先排肯定项，could have done表本可以却未做，译出遗憾语气秒锁定。"
+  },
+  {
+    "id": "eng_2024_q50",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：the zoo has installed pools, plants and flowers（动物园新建了水池，种植了植物和花）；目的状语：In order to enrich pastime activities for two new pandas（为了丰富新来的两只大熊猫的娱乐活动）。\n【选项排雷与依据】\nA. 把 installed（安装、修建新设施）错译成“新修缮”（修缮是修理旧的），且“添置植物和花”搭配不如“种植”贴切；\nB. 把 pastime activities（消遣、娱乐活动）拆词望文生义成了“怀念过去时光”（past + time），完全错译；\nC. 把“丰富娱乐活动”偷换缩水成“丰富生活”，且同样把 installed 误译为“修缮”；\nD. pastime activities 准确译为“娱乐活动”，installed 兼顾水池和花草合理译为“新建了水池，种植了植物和花”，全部精准匹配，完全正确。",
+    "cheatTip": "pastime是消遣娱乐而非过去时光，install表新建安装而非修缮，紧扣核心词精准排雷。"
+  },
+  {
+    "id": "eng_2024_q51",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境：Baduanjin, a traditional Chinese [51] qigong, used to be popular with the elderly, but now young people are also [52] it. 对应左侧中文：“八段锦，中国传统健身气功，过去多受老年人喜爱，但现在年轻人也开始喜欢上八段锦。”\n【选词思路】① 词性判断：空格位于形容词 Chinese 和名词 qigong 之间，此处需要填入一个名词作定语（或形容词）来修饰 qigong，说明八段锦是什么类型的气功。② 对照左侧中文“健身气功”，对应“健身”的词是 I. fitness（fitness qigong 即“健身气功”）。候选库中的其他名词如 B. curriculum（课程）、C. column（专栏）、F. fire（火）、G. hit（轰动一时的事物）、J. witness（目击者），语义上都无法和“气功”搭配成“健身气功”。",
+    "cheatTip": "前有Chinese后有qigong，中间缺健身作定语，锁定名词fitness秒配健身气功。"
+  },
+  {
+    "id": "eng_2024_q52",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境：Baduanjin, a traditional Chinese [51] qigong, used to be popular with the elderly, but now young people are also [52] it. 对应左侧中文：“……但现在年轻人也开始喜欢上八段锦。”\n【选词思路】① 词性判断：空格前面有 be 动词 are（are also [52]），后面紧跟代词宾语 it，说明此处必须填入一个及物的现在分词（或“动词-ing+介词”短语），构成进行时态。② 对照左侧中文“开始喜欢上”，E. getting into 意为“开始对……产生兴趣、迷上、喜欢上”，完美贴合语境。候选库里唯一同为“-ing+介词”形式的干扰项是 H. looking into，但 look into 意为“调查、研究”，代入后变成“年轻人也在调查它”，明显不符合句意。",
+    "cheatTip": "be also后接it需及物-ing短语，get into表开始喜欢上，排除表调查的look into。"
+  },
+  {
+    "id": "eng_2024_q53",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境：Recently, a video of a foreigner doing Baduanjin has become a [53] on Chinese social media, with many netizens leaving [54] such as “Apparently, no one can resist the charm of Baduanjin”. 对应左侧中文：“近来，一位老外练习八段锦的视频在中国社交媒体上火了。”\n【选词思路】① 词性判断：空格前是不定冠词 a，后面是地点状语 on Chinese social media，所以这里必须填入一个可数名词单数。② 对照左侧中文“火了”，英文中 become a hit 是非常地道的固定搭配，指“爆红、大受欢迎、成为热门事物”，因此选 G. hit。最容易踩坑的干扰词是 F. fire（火），很多同学容易按中文字面直译选 fire，但英文里不说 become a fire 来表示走红；另外 B. curriculum（课程）、C. column（专栏）、J. witness（目击者）语义均不符。",
+    "cheatTip": "become a hit是爆红热门固定搭配，冠词a后用单数名词，切忌中式直译选fire。"
+  },
+  {
+    "id": "eng_2024_q54",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境：Recently, a video of a foreigner doing Baduanjin has become a [53] on Chinese social media, with many netizens leaving [54] such as “Apparently, no one can resist the charm of Baduanjin”. 对应左侧中文：“很多网民评论说：‘显然，没人能拒绝八段锦的魅力’。”\n【选词思路】① 词性判断：空格位于现在分词 leaving 之后作宾语，且前面没有冠词 a，后面还用 such as 举出了具体话语，所以这里需要填入复数可数名词（或不可数名词）。② 对照左侧中文“很多网民评论说”，leave comments 意为“留言、发表评论”，故锁定 A. comments。候选库里另一个复数名词干扰词是 D. moments（时刻、瞬间），“留下时刻”与后面引号里的网民留言内容不搭配，可直接排除。",
+    "cheatTip": "leave comments是发表评论固定搭配，复数名词接such as举例，排除表时刻的moments。"
+  },
+  {
+    "id": "eng_2024_q55",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境：In fact, this Chinese exercise has been spreading worldwide and has even become part of the [55] at the University of Johannesburg in South Africa. 对应左侧中文：“事实上，八段锦一直在世界范围内传播，甚至已经成为南非约翰内斯堡大学课程的一部分。”\n【选词思路】① 词性判断：空格前是定冠词 the（part of the [55]），后面接大学名称地点状语，此处需要填入一个名词。② 对照左侧中文“课程的一部分”，B. curriculum 意为“（学校设置的）全部课程”，正好对应“大学课程”，因此选 B。候选库中剩下的其他名词 C. column（专栏）、J. witness（目击者）、I. fitness（健身，且第 51 题已用）都不符合“大学课程”的语义。",
+    "cheatTip": "定冠词the后填名词，对照中文大学课程一部分，直接锁定表示全部课程的curriculum。"
+  },
+  {
+    "id": "eng_2024_q56",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：Don’t put off / postpone ... till tomorrow.（不要把……推迟到明天）；宾语从句：what should be done today（今天应该做的事情），整体作 put off/postpone 的宾语。\n【必背词组与句型】① 推迟：put off / postpone；② 把……推迟到……：put off A till B；③ what 引导的宾语从句（含被动语态）：what should be done today（今日该做的事）。祈使句用一般现在时否定结构 Don’t + 动词原形。参考译文：Don’t put off/postpone what should be done today till tomorrow.\n【避坑对比】\n✗ 中式硬译：Today’s thing today finish.（逐字拼词，没有谓语动词也没有句型逻辑）\n✓ 正确改写：Don’t put off what should be done today till tomorrow.（反话正译，用祈使句+what宾语从句地道表达“今日事今日毕”）",
+    "cheatTip": "今日事作宾从用what should be done，推迟到明天套用put off...till结构。"
+  },
+  {
+    "id": "eng_2024_q57",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：Employees are encouraged to use the library（员工们被鼓励去使用图书馆）；目的状语（放句尾）：to improve their professional skills（来提高自己的专业水平）。也可调整为“Employees are encouraged to improve their professional skills（主干）+ by using the library（方式状语）”。\n【必背词组与句型】① 鼓励某人做某事（被动转换）：sb. be encouraged to do sth.（中文无主句“鼓励……”在英语中常把受动者“员工”变成主语，用被动语态）；② 提高专业水平：improve one’s professional skills；③ 通用陈述用一般现在时被动（are encouraged）。参考译文：Employees are encouraged to use the library to improve their professional skills. 或 Employees are encouraged to improve their professional skills by using the library.\n【避坑对比】\n✗ 中式硬译：Encourage employees use library to improve their professional level.（无主句直接动词原形开头变成祈使句，且漏了 encourage sb. to do 中的 to）\n✓ 正确改写：Employees are encouraged to use the library to improve their professional skills.（把“员工”提前作主语用被动，接不定式 to improve 表目的）",
+    "cheatTip": "中文无主句说鼓励某人，英译常用被动be encouraged to do，表方式接by doing。"
+  },
+  {
+    "id": "eng_2024_q58",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：This touching story happened（这个感人的故事发生了）；地点状语（先放）：in the villages on the central plains（在中原村庄）；时间状语（后放）：at the beginning of the 21st century / in the early 21st century（在21世纪初）。\n【必背词组与句型】① 感人的故事：touching story（注意：修饰“故事/事物”让人感动用 -ing 形容词 touching，不能用 touched）；② 发生：happen / take place（不及物动词，绝对没有被动语态）；③ 21世纪初：at the beginning of the 21st century / in the early 21st century；④ 时态：讲过去发生的事，用一般过去时 happened。参考译文：This touching story happened in the villages on the central plains at the beginning of the 21st century/in the early 21st century.\n【避坑对比】\n✗ 中式硬译：This touched story was happened in the early 21st century in the central plains villages.（混用 touched；误把 happen 用成被动 was happened；且把时间放到了地点前面）\n✓ 正确改写：This touching story happened in the villages on the central plains at the beginning of the 21st century.（happen 用主动过去式，英语语序遵循“先地点、后时间”）",
+    "cheatTip": "happen是不及物动词无被动，时间地点状语按先小地点后大时间排列，即先中原村庄再21世纪初。"
+  },
+  {
+    "id": "eng_2024_q59",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：I would appreciate it / be very grateful（我将感激不尽）；条件状语从句（放主干后）：if (I were) allowed to visit / pay a visit to your school（如果能允许我拜访贵校）。\n【必背词组与句型】① 如果……我将感激不尽：I would appreciate it if... / I would be grateful very much if...（注意 appreciate 后面不能直接接 if 从句，必须先加形式宾语 it！）；② 允许某人做某事（被动）：(I were) allowed to do sth.（“被允许”用被动，且可省略 I were 构成状语从句的省略）；③ 拜访：visit / pay a visit to；④ 时态与语气：表委婉请求，主句用 would appreciate，从句可用一般过去时虚拟语气（were allowed）。参考译文：I would appreciate it/be grateful very much if (I were) allowed to visit/pay a visit to your school.\n【避坑对比】\n✗ 中式硬译：If allow me to visit your school, I will appreciate very much.（从句缺主语；appreciate 后漏了形式宾语 it，且直接用 will 语气不够委婉）\n✓ 正确改写：I would appreciate it if (I were) allowed to pay a visit to your school.（牢记 appreciate it if 铁律，并用被动 allowed 表“被允许”）",
+    "cheatTip": "感激不尽套用I would appreciate it if，若被允许注意用虚拟语气或被动allowed。"
+  },
+  {
+    "id": "eng_2024_q60",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】让步状语从句（放句首）：Old as he is（尽管他年纪大了）；主干（谁干啥）：he still leads / lives a busy life（他仍然过着忙碌的生活）。\n【必背词组与句型】① 尽管……（倒装句型）：形容词/副词/名词 + as + 主语 + 谓语，此处为 Old as he is（相当于 Although he is old，注意用 as 倒装时形容词必须提前到句首）；② 过着……的生活：lead/live a ... life；③ 时态：描述现在的状态，用一般现在时。参考译文：Old as he is, he still leads/lives a busy life.\n【避坑对比】\n✗ 中式硬译：Although he is old, but he still lives a busy life.（受中文“虽然……但是……”影响，同时出现 although 和 but，属于严重语法错误）\n✓ 正确改写：Old as he is, he still lives a busy life.（用 as 倒装让步状语从句，主句前绝不加 but）",
+    "cheatTip": "despite/although之外，as引导让步状语从句要把表语提前倒装，记牢Old as he is。"
+  },
+  {
+    "id": "eng_2024_q61",
+    "routineId": "eng_ec_tense_voice",
+    "analysis": "【整句翻译】一旦航班被确认，你就可以付款了。\n【错因拆解】(B) [confirmed] -> [is confirmed]。Once 在这里引导条件/时间状语从句，从句中主语是 the flight（航班），必须有完整的谓语动词才能成句；而单个 confirmed 只是过去分词（或过去式表主动“航班确认了别人”），逻辑不对！“航班”只能是“被确认”，而且主句是 can pay（一般现在时/情态动词），所以从句要用一般现在时的被动语态，补全 be 动词写成 is confirmed。\n【同类搭配与口诀】① 常考易混：once + 主语 + be done（完整从句）vs Once confirmed, the flight...（省略主语和 be 的状语从句）；② 记忆口诀：“从句有主语，谓语不能缺；主语若受动，be + done 别漏写。”",
+    "cheatTip": "Once引导条件从句不能少谓语，主语航班只能被确认，缺be动词果断补成is confirmed。"
+  },
+  {
+    "id": "eng_2024_q62",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】他欣慰地看到这本书成了畅销书。\n【错因拆解】(C) [to become] -> [become]。这里的核心动词是前面的感官动词 seeing（原形 see）。在英语中，“看到某人/某物做了某事（强调全过程或既成事实）”的固定结构是 see sb./sth. do sth.，后面的宾语补足语用动词原形（也就是省略了 to 的不定式），绝对不能带 to！所以要把 to become 里的 to 去掉，直接改成 become。\n【同类搭配与口诀】① 常见“一感二听三让四看”省 to 动词：feel, listen to/hear, let/make/have, look at/see/watch/notice；② 对比：see sb. do sth.（看见做过/全过程）vs see sb. doing sth.（看见正在做）；③ 口诀：“感官使役真霸道，主动句里把 to 省掉。”",
+    "cheatTip": "感官动词see后接省略to的不定式作宾补，牢记see sb do sth，看见全过程绝不加to。"
+  },
+  {
+    "id": "eng_2024_q63",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】文明的游客让风景看起来更加美丽。\n【错因拆解】(D) [most] -> [more]。most beautiful 是形容词最高级，意思是“最美的”，使用最高级通常需要有明确的“三者及以上比较范围”（比如 in the world），而且前面一般要加定冠词 the（the most beautiful）。这里既没有范围，也没有 the，句意表达的是文明游客让风景“比平时/比不文明时更美”，属于隐含比较，所以要把最高级 most 改成比较级 more。\n【同类搭配与口诀】① 易混区分：most beautiful（无 the 时也可作“非常美丽”讲，但此处 help...look... 强调“促使变得更……”，语境是比较意义）vs more beautiful（更美丽）；② 口诀：“没有范围莫选最，隐含对比比较级。”",
+    "cheatTip": "无明确范围不用最高级most，且最高级前多有the；表比以前更美用比较级more。"
+  },
+  {
+    "id": "eng_2024_q64",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】我们必须倾听各种问题，无论是真实的还是想象出来的。\n【错因拆解】(D) [imagination] -> [imaginary]。并列连词 or 前面连接的是形容词 real（真实的），用来修饰前面的名词 problems，那么 or 后面的词也必须保持词性一致，用形容词来修饰 problems！但原词 imagination 是名词（意思是“想象力”），词性不对称，必须把它改成形容词 imaginary（虚构的、想象中的）。\n【同类搭配与口诀】① 易混词辨析：imagination（名词，想象力）vs imaginary（形容词，虚构的、想象出来的）vs imaginative（形容词，富有想象力的）；② 口诀：“并列连词 or/and 现，前后词性一条线。”",
+    "cheatTip": "连词or前后词性必须对称，real是形容词，后面的名词imagination也要变成形容词imaginary。"
+  },
+  {
+    "id": "eng_2024_q65",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】周密的计划有助于避免最后一刻的惊慌。\n【错因拆解】(C) [help] -> [helps]。先找句子主语：Careful planning（周密的计划）。无论是把 planning 看作不可数名词，还是动名词作主语，在英语里它都相当于“单数第三人称（相当于 it）”。整句话讲的是一个普遍道理，用一般现在时，所以主语是单数时，后面的谓语动词 help 必须加上 -s，变成第三人称单数形式 helps。\n【同类搭配与口诀】① 同类主谓一致考点：Doing sth. + 动词单数（如 Reading books makes me happy）；② 搭配：help (to) do sth. 帮助做某事；③ 口诀：“动名词/不可数作主语，谓语一律用单数。”",
+    "cheatTip": "动名词或不可数名词planning作主语看作单数，一般现在时谓语动词别忘加s变helps。"
+  },
+  {
+    "id": "eng_2024_q66",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】星号指的是供高阶学习者使用的项目。\n【错因拆解】(B) [what] -> [that/which]。分析句子结构：items（项目）是名词，后面紧跟着一个从句来修饰说明“什么样的项目”，这就是定语从句！专升本改错最爱考这条死规矩：what 绝对不能引导定语从句！因为前面已经有先行词 items（指物），而且定语从句里缺主语（... are intended for...），所以必须把 what 改成指物且能作主语的关系代词 that 或 which。\n【同类搭配与口诀】① 易混对比：定语从句（前面有名词先行词，用 that/which）vs 名词性从句（前面没先行词，用 what = the thing that）；② 口诀：“what 永不进定从，先行是物用 that/which。”",
+    "cheatTip": "what不能引导定语从句！前面有先行词items且从句缺主语，立刻把what换成that或which。"
+  },
+  {
+    "id": "eng_2024_q67",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】当太阳光线照射到地球时，大量的热量被反射回太空。\n【错因拆解】(D) [the space] -> [space]。space 这个词很特别：当它表示“太空、宇宙空间”时，是一个抽象的不可数名词，前面绝对不加定冠词 the，固定短语就是 into space（进入太空）或 in space（在太空中）；只有当它具体指“某个空位、某块空间”时（如 park in the space），才会加 the。所以这里必须把 the 去掉，改为 space。\n【同类搭配与口诀】① 易混对比：in space（在太空中，不加 the）vs in the space（在那个空位/空间里，特指）；② 类似不加 the 的固定搭配：in nature（在自然界中）、at sea（在海上航行）。口诀：“宇宙太空太抽象，见了 space 别加 the。”",
+    "cheatTip": "space作太空宇宙讲时是不可数抽象名词，前面绝对不能加定冠词the，直接用into space。"
+  },
+  {
+    "id": "eng_2024_q68",
+    "routineId": "eng_ec_pronoun_noun",
+    "analysis": "【整句翻译】她没有露面的原因是她的公交车在交通堵塞中延误了。\n【错因拆解】(D) [his] -> [her]。读一下句子前后人物：前面主语明明是 she（女“她”，她没出现），解释她没来的原因时，后面却突然冒出了 his bus（男“他的”公交车），男女代词指代前后打架！因为前面主语是 she，所以后面必须保持性别一致，把 his 改成形容词性物主代词 her（她的）。\n【同类搭配与口诀】① 常见代词性别/单复数错配：he/him/his 对应男，she/her/hers 对应女，they/them/their 对应复数；② 顺便记住高频句型：The reason why ... is that ...（……的原因是……，不能用 because）；③ 口诀：“代词出题先回头，男女单复要对齐。”",
+    "cheatTip": "前面主语明明是she女她，后面物主代词冒出his男他，代词性别前后打架改her就对了。"
+  },
+  {
+    "id": "eng_2024_q69",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】你应该在花瓶被打碎之前把它收起来。\n【错因拆解】(D) [breaking] -> [broken]。这里的 it 指代前面的 the vase（花瓶），花瓶自己不会主动“打碎”别人，它只能“被打碎”。在英语里，“get + 过去分词”是一个非常高频的被动/状态变化结构（相当于 be + 过去分词，如 get hurt 受伤、get lost 迷路、get married 结婚）。breaking 是现在分词表主动，逻辑错误，必须改成过去分词 broken 表被动。\n【同类搭配与口诀】① 同类高频搭配：get broken（被打碎）、get damaged（被损坏）、get caught in the rain（淋雨）；② 口诀：“主动 -ing 被动 -ed，get 后状态看主语；花瓶自己不会碎，改成 broken 表被动。”",
+    "cheatTip": "get+过去分词表被动状态，花瓶只能被摔碎，把表主动的breaking改成过去分词broken。"
+  },
+  {
+    "id": "eng_2024_q70",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】这位老师后悔批评了她的学生，因为她后来发现是她自己的错。\n【错因拆解】(B) [to criticize] -> [criticizing]。关键看动词 regret 后接两种非谓语的天差地别：regret to do sth. 意思是“很遗憾地要去做某事”（事情还没做，常见于通知坏消息，如“我遗憾地通知你……”）；regret doing sth. 意思是“后悔已经做了某事”（事情已经做完了）。看后半句“她后来发现是自己的错”，说明“批评学生”这件事早就发生完了，老师现在是“后悔批评过”，所以必须把 to criticize 改成动名词 criticizing。\n【同类搭配与口诀】① 同类“一词两意”必背高频动词：forget/remember to do（记得/忘记要去做，未做）vs doing（记得/忘记做过，已做）；stop to do（停下来去做另一件事）vs doing（停止正在做的事）；② 口诀：“to do 表将来还没做，doing 表过去已发生；发现错了才后悔，果断改成 criticizing。”",
+    "cheatTip": "regret to do是遗憾去做还没做，regret doing是后悔做过，做完后悔改成动名词。"
+  }
+]

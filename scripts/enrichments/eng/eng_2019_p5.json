@@ -1,0 +1,68 @@
+[
+  {
+    "id": "eng_2019_q91",
+    "routineId": "eng_ec_tense_voice",
+    "analysis": "【整句翻译】当我到达车站时，我意识到火车已经开走了。\n【错因拆解】(D) has gone away -> had gone away。\n句中有两个表示过去动作的动词：arrived at（到达）和 realized（意识到），说明整个故事发生在过去。而“火车开走”发生在“我意识到”之前，也就是语法上常说的“过去的过去”。表示“过去的过去”必须用过去完成时（had + 动词过去分词），不能用表示“到现在为止已经……”的现在完成时 has gone away。\n【同类搭配与口诀】\n1. 常考时间标志词：by the end of + 过去时间、before + 过去时间，主句也常配 had done。\n2. 记忆口诀：主句一般过去时，从句动作更早生，过去的过去用 had done。",
+    "cheatTip": "主句过去时，动作先发生，过去的过去必用过去完成时 had done！"
+  },
+  {
+    "id": "eng_2019_q92",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】我应该告诉你，你会发现很难和那个年轻人交朋友。\n【错因拆解】(C) make friend with -> make friends with。\n“与某人交朋友”是英语里的高频固定搭配，因为交朋友是两个人之间的事，所以英语习惯固定写成 make friends with sb.，其中的 friend 必须用复数形式 friends，不能用单数 friend。\n【同类搭配与口诀】\n1. 易混同类复数固定搭配：shake hands with sb.（和某人握手）、take turns to do sth.（轮流做某事）、make preparations for（为……做准备）。\n2. 记忆口诀：交友握手都要双人成行，friend 和 hand 必须加 s！",
+    "cheatTip": "交朋友是双方的事，固定搭配 make friends with 中 friend 必加 s！"
+  },
+  {
+    "id": "eng_2019_q93",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】在发展中国家，每天都有成千上万的儿童因饮用不洁净的水而死亡。\n【错因拆解】(A) Thousand of -> Thousands of。\nthousand（千）这类数词有两种固定用法：表示精确数字时（如 two thousand），不加 s 也不加 of；表示模糊、泛指的“成千上万”时，前面没有具体数字，必须加 s 并搭配 of，写成 thousands of。句首没有具体数字，所以必须把 Thousand 改成 Thousands，且首字母大写。\n【同类搭配与口诀】\n1. 同类数词：hundreds of（成百上千的）、millions of（数百万的）、billions of（数十亿的），用法完全相同。\n2. 记忆口诀：前有具体数字不加 s 和 of，前无具体数字加 s 又加 of。",
+    "cheatTip": "百千万词口诀：前有具体数字不加 s 和 of，前无数字加 s 又加 of！"
+  },
+  {
+    "id": "eng_2019_q94",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】太阳温暖着大地，这使得植物生长成为可能。\n【错因拆解】(B) this -> which。\n逗号前面是一个完整的主谓宾句子（The sun warms the earth），逗号后面又是一个以动词 makes 开头的谓语结构。英语里两个完整意群不能只靠一个逗号加上指示代词 this 直接连起来，必须用关系代词 which 引导非限制性定语从句，指代前面“太阳温暖大地”这整件事。\n【同类搭配与口诀】\n1. 易混对照：如果是“..., and this makes it possible...”（中间有连词 and），那用 this 就对了；没有 and，只剩逗号，就只能用 which。\n2. 记忆口诀：逗号隔开两句话，无连词时别用 it 或 this，指代整句快换 which。",
+    "cheatTip": "两句中间只有逗号无连词，不能用 this/it，指代整句必选 which！"
+  },
+  {
+    "id": "eng_2019_q95",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】小说写完后，史密斯小姐建议把它寄给牛津出版社。\n【错因拆解】(D) to send -> sending。\n动词 suggest（建议）后面如果直接跟另一个动作作宾语，英语固定要求只能接动名词（动词-ing形式），也就是 suggest doing sth.，绝对不能接不定式 to do。所以这里必须把 to send 改成 sending。\n【同类搭配与口诀】\n1. 同样只接 doing 的高频动词：enjoy（喜欢）、finish（完成）、mind（介意）、practice（练习）、avoid（避免）、consider（考虑）。\n2. 记忆口诀：喜欢完成多练习（enjoy/finish/practice），建议考虑别介意（suggest/consider/mind），后面通通加 ing。",
+    "cheatTip": "建议做某事 suggest doing sth.，后面只接 ing，见到 to do 直接改！"
+  },
+  {
+    "id": "eng_2019_q96",
+    "routineId": "eng_ec_conj_parallel",
+    "analysis": "【整句翻译】我们刚一走进教室，上课铃就响了。\n【错因拆解】(C) than -> when。\n这是一道专门考“一……就……”倒装句固定搭配的题目。英语中表示“刚一……就……”有两组固定搭档：hardly / scarcely ... when ...，以及 no sooner ... than ...。因为本句开头用的是 Scarcely had...，后面必须和 when 搭配，不能用 than。\n【同类搭配与口诀】\n1. 同义句型对照：No sooner had we come into the classroom than the bell rang.（用 no sooner 才用 than）。\n2. 记忆口诀：前有倒装“刚一……就……”，scarcely/hardly 配 when，no sooner 配 than（记法：sooner 是比较级，所以配比较连词 than）。",
+    "cheatTip": "一……就……固定搭配：hardly/scarcely 配 when，no sooner 才配 than！"
+  },
+  {
+    "id": "eng_2019_q97",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】在放弃等她之前，你能不能考虑再给她五分钟时间？\n【错因拆解】(A) to give -> giving。\n动词 consider 表示“考虑”时，后面如果直接跟动词作宾语，固定搭配是 consider doing sth.（考虑做某事），只能用动名词（-ing形式），不能用不定式 to do。所以 to give 要改为 giving。\n【同类搭配与口诀】\n1. 易混对比：consider doing sth. 表示“考虑做某事”；而 consider sb./sth. to be... 表示“认为某人/某物是……”，注意区分意思。\n2. 记忆口诀：考虑做啥用 consider doing，见到 to do 立马动手改 ing。",
+    "cheatTip": "考虑做某事 consider doing sth.，后接动作只用 ing，见到 to do 必改！"
+  },
+  {
+    "id": "eng_2019_q98",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】如果到那时我把一切都准备好了，明天我就去让人把我的信打出来。\n【错因拆解】(B) have my letter type -> have my letter typed。\n这里考查使役动词 have 的核心结构：have + 宾语 + 宾语补足语。判断后面动词用原形（do）还是过去分词（done），就看宾语和动作之间是主动还是被动。宾语是 my letter（我的信），信自己不会打字，只能“被别人打印”，属于被动关系，所以必须用过去分词 typed，构成 have sth. done（让某事被做/请人做某事）。\n【同类搭配与口诀】\n1. 主动与被动对照：have sb. do sth.（让某人做某事，主动用原形）；have sth. done（让某事被做，被动用过去分词，如 have my hair cut 理发）。\n2. 记忆口诀：使役动词 have 后，人主动做用原形，物被处理用 done。",
+    "cheatTip": "使役动词 have sth. done 表被动，信是被打印的，动词原形要改过去分词！"
+  },
+  {
+    "id": "eng_2019_q99",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】汤姆取得巨大进步的原因是他从不浪费时间。\n【错因拆解】(C) for -> that。\n这是专升本英语最高频的固定句型之一：The reason (why...) is that...（……的原因是……）。主语是 The reason，系动词 is 后面需要一个由 that 引导的表语从句来说明原因的具体内容。中文常说“原因是……因为……”，但英语里 reason 已经包含“原因”的意思，如果再用 because 或 for 就会语义重复，因此只能用没有实际词义的连词 that。\n【同类搭配与口诀】\n1. 常见错误对照：The reason why he was late is because...（错） -> The reason why he was late is that...（对）。\n2. 记忆口诀：看见 The reason is 莫慌张，后面只配 that 不配 for 和 because。",
+    "cheatTip": "The reason is 后面只能接 that 引导表语从句，绝不能用 because 或 for！"
+  },
+  {
+    "id": "eng_2019_q100",
+    "routineId": "eng_ec_pronoun_noun",
+    "analysis": "【整句翻译】火势迅速蔓延到一楼，烧毁了语言实验室里的所有设备。\n【错因拆解】(D) equipments -> equipment。\nequipment（设备、器材）在英语里是一个典型的不可数名词。不可数名词没有复数形式，就算前面出现了 all the（所有的），词尾也绝对不能加 s。所以必须把 equipments 去掉 s，改回原形 equipment。\n【同类搭配与口诀】\n1. 专升本必背“看似可数实则不可数”高频词：information（信息）、advice（建议）、news（新闻）、furniture（家具）、luggage/baggage（行李）、progress（进步）。\n2. 记忆口诀：设备家具和行李，建议信息与消息，不可数词记心底，词尾永远不加 s。",
+    "cheatTip": "equipment（设备）是不可数名词，同 advice/news 一样词尾绝不能加 s！"
+  },
+  {
+    "id": "eng_2019_q101",
+    "routineId": "eng_writing_argument",
+    "analysis": "【审题拆解】\n本题要求围绕“Part-time Jobs（兼职工作）”写一篇不少于 120 词的议论文。题目明确给出了三段式提纲，正好对应专升本最稳妥的“正反观点/利弊对比”三段套路：\n第一段：引出现象（目前越来越多大学生选择做兼职，成为热门话题）。\n第二段：对比利弊（先写好处：赚取收入、接触社会、培养责任感；再用转折词引出弊端：分散学习精力、影响健康、社会复杂存在安全隐患）。\n第三段：个人观点（总结呼吁大学生要在学业和兼职之间保持平衡，牢记学习才是第一要务）。\n\n【保底高分模板句】\n1. 引出现象：In contemporary society, college students' taking part-time jobs has become a hot topic.（在当代社会，大学生做兼职已经成为一个热门话题。）\n2. 过渡利弊：I believe there are both benefits and drawbacks.（我认为这件事既有利也有弊。）\n3. 结尾总结：In my opinion, college students ought to keep a balance between academic study and part-time jobs.（在我看来，大学生应当在学业和兼职之间保持平衡。）\n\n【参考范文与白话译文】\n（以下沿用原卷参考范文，并微调了原卷个别大小写与拼写笔误以便直接背诵）\n\nPart-time Jobs\n\nIn contemporary society, college students' taking part-time jobs has become a hot topic. It has a great influence on their life.\n\nI believe there are both benefits and drawbacks. Clearly, in addition to getting an income, college students taking part-time jobs may enjoy a more exciting lifestyle as they can meet people from all walks of life and develop a sense of responsibility which can't be learned in the classroom. On the other hand, the negative effects of part-time jobs are also obvious. Students who take part-time jobs may spend less time focusing on study, and if they seek to excel in both the part-time job and study, the busy life they lead may put their health at risk. Besides, the society is much more complicated than they have expected, and they sometimes may be exposed to danger.\n\nIn my opinion, college students ought to keep a balance between academic study and part-time jobs, and always bear in mind that a student's priority is to acquire knowledge at school.\n\n白话译文：\n兼职工作\n在当代社会，大学生做兼职已经成为一个热门话题。它对他们的生活产生了很大的影响。\n我认为这件事有利有弊。显然，除了获得一份收入外，做兼职的大学生还能享受更丰富多彩的生活，因为他们能接触到各行各业的人，并培养出在课堂上学不到的责任感。另一方面，兼职的负面影响也很明显。做兼职的学生花在专注学习上的时间可能会减少；而且如果他们既想做好兼职又想学业优秀，忙碌的生活可能会危及身体健康。此外，社会比他们预想的要复杂得多，他们有时可能会置身于危险之中。\n在我看来，大学生应当在学业和兼职之间保持平衡，并且永远牢记：学生的首要任务是在学校获取知识。\n\n亮点句子注解：\n1. \"...meet people from all walks of life and develop a sense of responsibility...\"：用到了高级加分短语 from all walks of life（来自各行各业的人）和 a sense of responsibility（责任感），比简单说 meet many people 档次高很多。\n2. \"...keep a balance between academic study and part-time jobs, and always bear in mind that...\"：用 keep a balance between A and B（在A和B之间保持平衡）和 bear in mind that...（牢记……）收尾，句型工整地道，是议论文结尾万能加分表达。",
+    "cheatTip": "利弊议论文三段套路：首段点出普遍现象，中段正反对比利弊，尾段呼吁把握平衡！"
+  }
+]

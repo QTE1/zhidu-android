@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2021_q01",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：谁会在每周五晚上观看学校的足球比赛？正确选项 C 的大白话意思是：所有住在这个镇上的人。\n【原文定位】定位到第一段最后一句：“The entire town come out to watch our football matches on Friday evenings.”（每周五晚上，全镇的人都会出来看我们的足球比赛。）原文的 The entire town（全镇人）在选项 C 中被同义替换成了 All the people who live in the town（所有住在镇上的人），意思完全一致。\n【选项排雷与依据】\nA. 所有人（偷换概念/范围扩大，原文限定的是全镇的人，而不是泛指全世界或所有地方的人）；\nB. 学校里的男生（无中生有/范围缩小，原文没说只有学校男生来看）；\nC. 所有住在镇上的人（正确，精准对应原文中的 The entire town）；\nD. 对足球感兴趣的男生（无中生有，原文并未作此限定）。",
+    "cheatTip": "细节题抓准主体同义替换，文中the entire town就是全镇居民，选带有城镇范围限定的选项。"
+  },
+  {
+    "id": "eng_2021_q02",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问：Ben 一开始为什么踢足球？正确选项 A 的大白话意思是：他想和他的朋友们待在一起。\n【原文定位】定位到第二段前两句：“All of my friends do sports. Although at the beginning I was just doing what everybody else was doing, I found that the positive side of taking part in a sport was the friendship it created.”（我所有的朋友都参加体育运动。虽然一开始我只是跟着大家一起做同样的事，但我发现参加体育运动积极的一面是它带来的友谊。）从“朋友都运动”以及“我一开始只是跟风大家”，可以顺理成章地推断出：Ben 最早踢球就是为了合群、和朋友们在一起。\n【选项排雷与依据】\nA. 他想和朋友们在一起（正确，由“朋友们都做运动、自己一开始只是跟着大家做”合理推断得出）；\nB. 他喜欢足球（无中生有，原文开头没说他一开始就热爱足球本身）；\nC. 他想保持健康/强壮（无中生有，文中未提及健身目的）；\nD. 他想赢比赛（张冠李戴/与后文意思相反，第三段明确提到不是每个孩子运动都是为了次次赢）。",
+    "cheatTip": "问起因紧盯开头背景句，跟着大家一起做就是想和朋友待一块，别脑补原文没提的喜好或健身。"
+  },
+  {
+    "id": "eng_2021_q03",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问：Ben 的球队曾经赢过足球比赛吗？正确选项 D 的大白话意思是：是的，他们赢过一些比赛。\n【原文定位】定位到第二段最后一句：“The people in my football team are now some of my best friends and our friendship has become even stronger for the fact that we won and lost together.”（现在我足球队里的队友都是我最好的朋友，正因为我们一起赢过也输过，我们的友谊变得更深厚了。）此外第三段也提到“going into the semi-finals”（打进了半决赛）。既然“一起赢过也输过（won and lost together）”，就说明他们肯定赢过一部分比赛。\n【选项排雷与依据】\nA. 是的，他们赢了州锦标赛的半决赛（偷换概念，第三段只说“打进了半决赛 going into the semi-finals”，没说赢了半决赛）；\nB. 是的，他们赢了所有的比赛（绝对化，原文说又赢又输 won and lost together，不可能全胜）；\nC. 他们本赛季只赢了一场（无中生有，文中根本没提具体赢了几场）；\nD. 是的，他们赢过一些（正确，由 won and lost together 合理推断得出）。",
+    "cheatTip": "细节推断别过度脑补，看到won and lost together既赢过也输过，稳选赢过一些，避开绝对词。"
+  },
+  {
+    "id": "eng_2021_q04",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：根据文章内容，父母应该意识到什么？正确选项 B 的大白话意思是：也许他们的孩子（踢球/运动）只是想交朋友。\n【原文定位】定位到第三段后两句：“I think parents should realize that not every child who plays sports out there is to win every time. Maybe they play just to make a few friends.”（我认为父母应该意识到，并不是每个在外面运动的孩子都是为了每次都赢。也许他们运动只是为了交几个朋友。）题干的 what should parents realize 直接锁定原文的 parents should realize，选项 B 则是把紧随其后的 Maybe they play just to make a few friends 做了直接改写。\n【选项排雷与依据】\nA. 他们的孩子想要赢的机会（以偏概全/偏离作者意图，作者强调的是并非每个孩子每次都为赢）；\nB. 也许他们的孩子想交朋友（正确，与原文“也许他们只是为了交几个朋友”完全对应）；\nC. 他们的孩子可能是失败者（无中生有，文中没有贬低孩子是 loser）；\nD. 他们的孩子是赢家（无中生有，原文并未这样总结）。",
+    "cheatTip": "问某人该意识到什么，直接回原文找should realize原句，答案往往就在紧跟的下一句里。"
+  },
+  {
+    "id": "eng_2021_q05",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：从最后一段我们可以了解到，一些年轻人停止做运动是因为什么？正确选项 D 的大白话意思是：教练不是一个友善随和的人。\n【原文定位】定位到最后一段最后一句：“Some young players have stopped doing a sport just because they think the trainer is not a pleasant person.”（一些年轻球员放弃了一项运动，仅仅是因为他们觉得教练不是一个友善的人。）题干中的 stopped doing sports 对应原文 stopped doing a sport，because 后面直接给出了原词答案。\n【选项排雷与依据】\nA. 这项运动很无聊（无中生有，文中没说运动本身无聊）；\nB. 输掉比赛让人不愉快（无中生有，这里没提输球导致放弃）；\nC. 他们自己不友善（张冠李戴，把原文主语“教练 the trainer”偷换成了“他们自己 they”）；\nD. 教练不是一个友善的人（正确，几乎原词重现原文内容）。",
+    "cheatTip": "因果细节题盯紧because后面，分清主语是谁，原文是教练不友善，别张冠李戴成学生自己。"
+  },
+  {
+    "id": "eng_2021_q06",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问：从第一段中，我们可以得知作者和那位面试官是什么关系？正确选项 B 的大白话意思是：作者并不认识那位面试官。\n【原文定位】定位到第一段前两句：“A few months ago I was having breakfast in downtown Washington. I couldn't help but overhear a casual job interview happening at the table next to me.”（几个月前，我在华盛顿市中心吃早饭。我无意中听到了邻桌正在进行的一场非正式求职面试。）注意两个关键细节：一是作者在“邻桌（the table next to me）”，二是动词用了“overhear（无意中听到、偷听到）”，而且通篇都用“the interviewer（那个面试官）”指代，说明作者和他只是邻桌陌生人，并不认识。\n【选项排雷与依据】\nA. 作者是参加面试的人（偷换概念，作者是在邻桌吃饭的旁听者，不是求职者）；\nB. 作者不认识这位面试官（正确，从邻桌吃早饭并无意中听到对话可稳妥推断）；\nC. 作者是面试官的朋友（无中生有，如果是朋友就不会只是在邻桌旁听）；\nD. 以上都不是（排除，因为 B 项正确）。",
+    "cheatTip": "推人物关系看动作细节，在邻桌overhear无意听见一场面试，说明作者和面试官根本不熟。"
+  },
+  {
+    "id": "eng_2021_q07",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：面试官为什么想雇佣一个擅长写作的人？正确选项 B 的大白话意思是：他需要一个人帮忙给联邦机构写项目申请书/提案。\n【原文定位】定位到第一段第三、四句：“The interviewer owned a government contracting business. He was looking to hire a person to help write proposals to federal agencies.”（这位面试官自己开了一家政府承包公司。他正想雇一个人来帮忙给联邦机构写提案。）题干的 want to hire 对应原文 looking to hire，后面的不定式 to help write proposals to federal agencies 就是直接原因。\n【选项排雷与依据】\nA. 他曾是数学专业且擅长写作（张冠李戴/答非所问，原文只说他是数学专业，觉得现在商业中最大的区别是好文笔，这并非他招人的直接具体工作内容）；\nB. 他需要人帮忙给联邦机构写提案（正确，原句直接对应）；\nC. 很多大学毕业生写作能力不好（答非所问，这是后文全国调查反映的现状，不是他这个岗位招人的具体目的）；\nD. 他单纯喜欢写作（无中生有，文中没说他个人爱好写作）。",
+    "cheatTip": "问招聘目的先找hire后面不定式，to help write proposals就是直接目的，别被后文带偏。"
+  },
+  {
+    "id": "eng_2021_q08",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：根据文章内容，哪一种求职者在雇主中间很受欢迎？正确选项 D 的大白话意思是：以上三种人全都受欢迎。\n【原文定位】定位到第二段第二句：“According to national surveys, employers want to hire college graduates who can write coherently, think creatively, and analyze quantitative data.”（根据全国调查，雇主希望雇佣能够写作连贯、有创造性思维并且会分析定量数据的大学毕业生。）这里做了三处同义替换：write coherently 对应 A 项的 good writing skills；analyze quantitative data 对应 B 项的 know how to handle data（处理数据）；think creatively 对应 C 项的 do creative thinking。\n【选项排雷与依据】\nA. 有良好写作能力的人（正确但不全面，只是三个条件之一）；\nB. 知道如何处理数据的人（正确但不全面，只是三个条件之一）；\nC. 能进行创造性思考的人（正确但不全面，只是三个条件之一）；\nD. 以上全部都是（正确，完整覆盖了原文中雇主看重的全部三项能力）。",
+    "cheatTip": "遇到三个并列要求而选项各占一个时，果断看D项All of the above，专升本常考全选汇总。"
+  },
+  {
+    "id": "eng_2021_q09",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：哪些行业可能会要求具备良好的沟通能力？正确选项 C 的大白话意思是：几乎每一个行业。\n【原文定位】定位到第三段第二、三句：“An analysis found that writing and communication are the most essential job requirements across nearly every industry. They are even required in fields such as information technology and engineering.”（一项分析发现，写作和沟通几乎是每个行业最基本的工作要求。甚至在信息技术、工程等领域也是必需的。）选项 C 直接原词复现了 across nearly every industry。\n【选项排雷与依据】\nA. 政府承包业务（以偏概全，这只是第一段面试官自己的公司业务）；\nB. 信息技术和工程（以偏概全，原文用 such as 举了这两个领域作为例子来证明“几乎所有行业”都需要）；\nC. 几乎每个行业（正确，原文原词复现）；\nD. 教育行业（无中生有/以偏概全，最后一段只提到了英语教授教写作，并非沟通技能的限定范围）。",
+    "cheatTip": "问涉及范围选大不选偏，原文说nearly every industry几乎所有行业，IT和工程只是例子。"
+  },
+  {
+    "id": "eng_2021_q10",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问：在最后一段中，那位英语教授说“I've had it.”是什么意思？正确选项 A 的大白话意思是：他对此感到非常失望和无奈。\n【原文定位】定位到最后一段教授说的话：“My students can't write a clear sentence to save their lives, and I've had it. In 10 years of teaching writing, I have experimented with different assignments... all to help students write coherent articles... And as anyone who keeps up with trends in higher education knows, such efforts largely fail.”（我的学生连一句清楚的话都写不出来，我真是受够了。教写作这十年来，我尝试了各种作业、活动……全是想帮学生写出通顺的文章，但这些努力大多都失败了。）日常英语中“I've had it.”表示“我受够了、彻底没辙/心灰意冷了”，结合后文的努力失败（fail），明显流露出失望情绪。\n【选项排雷与依据】\nA. 他对此感到失望（正确，符合语境中的失望与无奈）；\nB. 他对此漠不关心（与原文相反，他花了十年尝试各种办法，说明非常上心）；\nC. 他对此很高兴（与原文相反，努力大多失败不可能高兴）；\nD. 他对此觉得无所谓/可以接受（与原文相反，连清楚句子都写不出显然不能接受）。",
+    "cheatTip": "句意理解结合上下情感词，学生写不出好句且十年努力多半失败，I've had it就是失望受够了。"
+  },
+  {
+    "id": "eng_2021_q11",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：根据作者的说法，单身汉抗拒婚姻主要是什么原因？正确选项 A 的大白话意思是：他害怕做出承诺，而他认为这种承诺是很痛苦的。\n【原文定位】定位到第三段前三句：“Ask a bachelor why he resists marriage. If he is honest, he will tell you that he is afraid of making a commitment to marriage. For commitment is in fact quite painful.”（问一个单身汉为什么抗拒婚姻。如果他够坦诚，他会告诉你他害怕对婚姻做出承诺。因为事实上，承诺是相当痛苦的。）选项 A 把第二句的“害怕做承诺”和第三句的“承诺很痛苦”无缝拼在了一起。\n【选项排雷与依据】\nA. 他害怕做出他认为很痛苦的承诺（正确，精准整合原文两句因果信息）；\nB. 他觉得约会比结婚更有意思（无中生有，文中没拿“约会”和“婚姻”做对比）；\nC. 他认为保持单身生活会更不开心（逻辑颠倒/与原文相反，原文说单身生活充满乐趣和刺激）；\nD. 他担心婚姻会终结他的乐趣、冒险与刺激（偷换主因，文中虽然写了单身有乐趣、冒险和刺激，但原文明确回答“抗拒原因”时点出的是害怕承诺的痛苦）。",
+    "cheatTip": "问抗拒原因紧盯why和for引导的原因句，害怕承担痛苦的承诺才是主因，别把单身乐趣当主因。"
+  },
+  {
+    "id": "eng_2021_q12",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问：在作者看来，抚养孩子是一件什么样的事？正确选项 C 的大白话意思是：一件辛苦但值得、有回报的事。\n【原文定位】定位到倒数第二段：“I don't know any parent who would choose my word 'fun' to describe raising children. But couples who decide not to have children would never know the joys of watching a child growing up or playing with a child.”（我没见过哪个父母会用“好玩”来形容养孩子。但是决定不要孩子的夫妻，永远体会不到看着孩子长大、陪孩子玩耍的快乐。）前半句说养娃并不“好玩”（还要熬夜、没法轻松度假），但 But 转折后指出其中有巨大的快乐（the joys），说明虽然辛苦，却非常有价值、有收获（rewarding）。\n【选项排雷与依据】\nA. 一种道德责任（无中生有，作者没有从道德义务角度去谈）；\nB. 不可避免且无止境的痛苦之源（以偏概全/绝对化，原文只说包含痛苦，并未说“无止境”，而且后面肯定了快乐）；\nC. 一件值得付出的任务（正确，呼应了虽累但有独特快乐的观点）；\nD. 对夫妻来说既强迫又吃力不讨好的差事（无中生有且态度相反，thankless 吃力不讨好与文中强调的 joys 矛盾）。",
+    "cheatTip": "评价类推断题看转折词But后面，先说不轻松再点出joys乐趣，说明辛苦却有回报即rewarding。"
+  },
+  {
+    "id": "eng_2021_q13",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：要想理解真正的幸福是什么，一个人必须做到什么？正确选项 B 的大白话意思是：能够把“幸福”和“享乐/好玩”区分开来。\n【原文定位】定位到最后一段第一句：“Understanding and accepting that true happiness has nothing to do with fun is one of my most liberating realization.”（理解并接受“真正的幸福与享乐毫无关系”，是我获得的最让人解脱的认识之一。）原文的“true happiness has nothing to do with fun（真幸福和好玩没关系）”，在选项 B 中被同义改写为“distinguish happiness from fun（把幸福和好玩区分开）”。\n【选项排雷与依据】\nA. 在年轻时尽可能多找乐子（与原文相反，把享乐当成幸福正是作者批驳的误区）；\nB. 能够区分幸福和享乐（正确，准确对应“真幸福与享乐无关”）；\nC. 在任何情况下都要忍受痛苦（only/all 绝对化，under all circumstances 过于极端）；\nD. 尽一切努力避开痛苦（与全文主旨相反，通往幸福的事往往伴随一些痛苦，躲避痛苦反而得不到真幸福）。",
+    "cheatTip": "题干问必须做什么，回文找真幸福与乐趣无关那句，把has nothing to do with换成区分二者。"
+  },
+  {
+    "id": "eng_2021_q14",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问：从最后一段中我们可以了解到，嫉妒有时源于什么？正确选项 B 的大白话意思是：源于误解（misunderstanding）。\n【原文定位】定位到最后一段最后一句：“And it liberates us from envy: we now understand that all those who are always having so much fun actually may not be happy at all.”（它还能让我们摆脱嫉妒：我们现在明白了，那些天天看起来玩得很开心的人，实际上可能根本就不幸福。）既然“明白了他们其实并不幸福”就能让我们“不再嫉妒”，说明以前之所以嫉妒别人，是因为误以为“玩得开心就是幸福”，这就是一种“误解（misunderstanding）”。\n【选项排雷与依据】\nA. 无知（偏离语境核心，文中强调的是把快乐误当成幸福的认知偏差，不是单纯的知识缺乏）；\nB. 误解（正确，准确概括了“误把享乐当幸福”而产生嫉妒的心理根源）；\nC. 理解（逻辑相反，真正理解了反而会摆脱嫉妒）；\nD. 幻想（不如 misunderstanding 贴合“对他人幸福状态的误判”）。",
+    "cheatTip": "因果推断看摆脱了什么，理解真相后不再嫉妒，反推以前的嫉妒正是源自把乐趣当幸福的误解。"
+  },
+  {
+    "id": "eng_2021_q15",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问：作者想通过这篇文章告诉我们什么？正确选项 A 的大白话意思是：幸福常常与痛苦相伴相随。\n【原文定位】定位到第一段最后一句的主旨句：“But, in fact, the opposite is true: more often than not, things that lead to happiness involve some pain.”（但事实上恰恰相反：通常情况下，能带来幸福的事情往往包含着一些痛苦。）后文用婚姻、养孩子、事业成就等例子反复论证这一点。选项 A 用 goes hand in hand with（齐头并进、相伴相随）完美同义替换了 involve（包含），often 对应 more often than not。\n【选项排雷与依据】\nA. 幸福常与痛苦相伴（正确，精准概括了文章核心主旨）；\nB. 一个人必须知道如何获得幸福（大而化之，没有点出文章最核心的“幸福与痛苦的关系”）；\nC. 有时候不可避免要忍受痛苦（以偏概全，只提到了忍受痛苦，漏掉了“为了获得真幸福”这一半）；\nD. 做出承诺很重要（以偏概全，承诺只是第三段谈婚姻时的一个分论点，不能代表全篇）。",
+    "cheatTip": "主旨题盯紧首段But转折句，点明幸福常伴痛苦后全篇都在举例论证，抓核心观点直接秒选。"
+  },
+  {
+    "id": "eng_2021_q16",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问：第一段中画线的词“conspicuous”是什么意思？正确选项 A 的大白话意思是：显眼的、引人注目的（noticeable）。\n【原文定位】定位到第一段第一、二句：“The idea of conspicuous consumption implies some amount of showing off. You buy stuff to demonstrate, in conspicuous fashion, just how well you're doing.”（炫耀性消费这个概念暗示了一定程度上的炫耀。你买东西就是为了以一种显眼的方式，向别人展示你过得有多好。）既然是为了“showing off（炫耀）”和“demonstrate（展示给别人看）”，那这种方式必然是“显眼的、容易被人注意到的”，即 noticeable。\n【选项排雷与依据】\nA. 显眼的、显著的（正确，与 showing off 和 demonstrate 展示给人看的语境完美契合）；\nB. 富有的（偷换词义，有钱买贵东西不等于 conspicuous 本身意思就是“富有的”）；\nC. 有吸引力的（偏离语境，侧重外表好看迷人，而不是刻意显摆引人注意）；\nD. 令人敬佩的/印象深刻的（词义偏差，强调让人赞叹，不如 noticeable 贴近“显眼、惹人注目”）。",
+    "cheatTip": "词义猜测看同段复述句，买东西显摆自己过得好就是引人注目，顺着showing off挑近义词。"
+  },
+  {
+    "id": "eng_2021_q17",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：关于炫耀性消费，新研究发现了什么？正确选项 B 的大白话意思是：自我价值感受损的人会想要买昂贵的商品。\n【原文定位】定位到第一段最后两句：“But a set of new studies show that buying high-status goods isn't only about showing off. You might also be willing to purchase expensive goods for entirely internal reasons—specifically, to help repair harmed self-worth.”（但一组新研究表明，买高端地位商品并不仅仅是为了炫耀。你也可能完全出于内在原因而愿意购买昂贵商品——具体来说，就是为了帮助修复受损的自我价值感。）选项 B 把 purchase expensive goods 和 repair harmed self-worth 做了直接同义改写。\n【选项排雷与依据】\nA. 更高的价格意味着更好的产品和服务（无中生有，全文没讨论商品质量和售后服务）；\nB. 自我价值感受损的人想要昂贵的商品（正确，精准对应新研究指出的内在原因）；\nC. 人们炫耀性消费是为了炫富（答非所问/未体现新发现，炫富是大家早就知道的传统解释，不是“new studies”的新发现）；\nD. 高端地位商品主要是时尚产品（无中生有，原文没限定一定是时尚用品）。",
+    "cheatTip": "问新研究发现直接找new studies后面，重点看破折号或冒号后的具体解释，即修复受损自尊。"
+  },
+  {
+    "id": "eng_2021_q18",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问：这些新研究帮助我们更好地理解哪一类人？正确选项 C 的大白话意思是：因为某种原因而感到沮丧的人。\n【原文定位】定位到第二段最后一句：“Through a series of studies, the researchers came to the conclusion that we consume not only to impress others, but also to relieve psychological pain—in other words, to make you feel better when you're feeling depressed.”（通过一系列研究，研究者得出结论：我们消费不仅是为了给别人留下好印象，也是为了缓解心理痛苦——换句话说，就是在你感到沮丧时让你感觉好一点。）选项 C 中的 who are depressed 直接原词复现了原文的 feeling depressed。\n【选项排雷与依据】\nA. 对自己很自信的人（与原文相反，研究针对的是自我价值受损、感到沮丧的人）；\nB. 拥有高地位和财富的人（偏离重点/与原文不符，第二段还专门提到穷人反而会把更大比例收入花在地位消费上）；\nC. 出于某种原因感到沮丧的人（正确，直接对应原文的 feeling depressed）；\nD. 不喜欢奢侈品的人（与原文相反，研究对象正是购买昂贵地位商品的人群）。",
+    "cheatTip": "研究结论看in other words换句话说后面，feeling depressed直接原词复现进选项。"
+  },
+  {
+    "id": "eng_2021_q19",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：根据文章内容，以下哪一项陈述是不正确的（NOT true）？正确选项 C 的大白话意思是：人们买昂贵商品“仅仅”是为了吸引别人的注意。\n【原文定位】定位到第一段第三句：“But a set of new studies show that buying high-status goods isn't only about showing off.”（买高端商品并不仅仅是为了炫耀。）以及第二段最后一句：“we consume not only to impress others, but also to relieve psychological pain”（我们消费不仅是为了给别人留下深刻印象，也是为了缓解心理痛苦）。原文明确用了 not only（不仅仅），而选项 C 偷换成了 only（仅仅），与文章核心结论直接冲突，因此选 C。\n【选项排雷与依据】\nA. 人们可能出于内在原因买昂贵产品（原文第一段末句原话支持，属实）；\nB. 人们可能买昂贵产品来向别人传递自己的正面信息（原文最后一段首句提及，属实）；\nC. 人们买昂贵产品仅仅是为了吸引别人注意（正确选项，属于“only 绝对化”陷阱，把原文的 not only 改成了 only，说法错误）；\nD. 人们有时买昂贵产品是为了缓解心理痛苦（原文第二段末句原话支持，属实）。",
+    "cheatTip": "选NOT true题优先扫描only、never等绝对词，原文明明是not only，改成only必错。"
+  },
+  {
+    "id": "eng_2021_q20",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问：研究者为什么说此前的经济学解释是不完整的？正确选项 D 的大白话意思是：因为人们也需要对自己感觉良好（自我感觉与自我评价）。\n【原文定位】定位到最后一段：“'The economic explanation—that people purchase conspicuous goods because they want to signal positive things about themselves to others—felt incomplete,' says Sivanathan. ... 'Our research shows that part of what is behind these consumption decisions is the desire to change the way they feel about and value themselves.'”（西瓦纳坦说：“那种经济学解释——即人们买显眼商品是因为想向他人展示自己的正面信号——让人觉得不完整。”……“我们的研究表明，这些消费决定背后的一部分原因，是渴望改变他们对自己的感受和自我评价。”）选项 D 的 feel good about themselves 正是对 change the way they feel about and value themselves 的通俗同义转述。\n【选项排雷与依据】\nA. 人们也想得到别人的好评（张冠李戴，这恰恰是旧的经济学解释已经包含的内容，不是它“不完整”的原因）；\nB. 人们也在争夺更好的社会地位（偏离研究新发现，仍属于外部信号范畴）；\nC. 人们也会受到朋友的影响（无中生有，文中没有讨论朋友影响）；\nD. 人们也需要对自己感觉良好（正确，精准对应“改变对自己的感受和自我评价”）。",
+    "cheatTip": "问理论为何不完整，直接定位incomplete所在段引号里的研究结论，专挑旧解释漏掉的内心感受。"
+  }
+]

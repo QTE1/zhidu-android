@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2021_q46",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：how can you stand in the same place?（你怎么能原地踏步呢？）；从句/定语/状语修饰：When you see them working hard to get good academic scores（When引导时间状语从句：当你看到他们正努力学习争取好成绩时）。\n【选项排雷与依据】A项错把“working hard to get good academic scores”译成“努力工作”且漏译了“争取好成绩”，还把“stand in the same place”死板直译为“站在原地”；B项把“working hard”译成“努力工作”，且“academic scores”在学生语境中指“好成绩/学业成绩”而非“学术成果”；C项“努力学习”贴切，但漏译了“争取好成绩”，后半句“站在原地”也未意译；D项主从句完整对应，把“stand in the same place”地道意译为“原地踏步”，最为准确。",
+    "cheatTip": "语境定词义：academic scores译好成绩，stand in the same place意译原地踏步。"
+  },
+  {
+    "id": "eng_2021_q47",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：The swimming pool is two times the size of the previous one（这个游泳池是先前的那个的两倍大）；从句/定语/状语修饰：newly broadened（过去分词短语作前置定语，修饰swimming pool，表“新扩建的”）。\n【选项排雷与依据】英文倍数句型“A + be + 倍数 + the size of + B”意思是“A是B的几倍大”（相当于A比B大“倍数减1”倍）。A项准确译为“新扩建的游泳池是先前的两倍大”；B项译成“比先前的大两倍”（相当于三倍），倍数换算错误；C项“扩建两次后面积未变”完全曲解了two times和the size of；D项“面积增加了两倍”同B项，多了1倍，属于常见倍数翻译陷阱。",
+    "cheatTip": "牢记“倍数+the size of”直接译为“是……的几倍大”，别错译成“比……大几倍”！"
+  },
+  {
+    "id": "eng_2021_q48",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：Hardly had the football match begun（足球比赛刚一开始，Hardly放句首引起部分倒装，将had提到主语前）；从句/定语/状语修饰：when it started raining（when引导时间状语从句，紧接前文表“就……”，即天就开始下雨了）。\n【选项排雷与依据】固定句型“Hardly...when...”表示“一……就……”或“刚……就……”。A项“还未开始就下雨”弄反了时间先后；B项“无法开始了”无中生有；C项“已经开始了，天也下雨了”丢失了“刚……就……”的紧迫衔接关系；D项准确还原了Hardly...when...的固定搭配与过去完成时语境，完全正确。",
+    "cheatTip": "见到Hardly...when...别当否定翻“几乎不”，它专表“刚……就……”！"
+  },
+  {
+    "id": "eng_2021_q49",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：There were so many customers in the shop（店里有如此多的顾客）；从句/定语/状语修饰：during the Spring Festival（时间状语：春节期间），that the shop assistant couldn't offer timely service to all of them（so...that...引导结果状语从句：以至于店员无法向所有顾客都提供及时的服务）。\n【选项排雷与依据】A项和D项都把“customers（顾客）”错看成了形近词“customs（习俗）”，直接排除；B项漏译了关键词“timely（及时的）”，且“无法向所有顾客提供服务”语义不如C项精准；C项准确抓住了customers（顾客）、timely service（及时的服务）和部分否定含义，译文最完整准确。",
+    "cheatTip": "警惕形近词陷阱：customer是顾客，custom是习俗；定语timely千万别漏译！"
+  },
+  {
+    "id": "eng_2021_q50",
+    "routineId": "eng_trans_choice",
+    "analysis": "【句子切分】主干（谁干啥）：I don't mind...（我不介意……）；从句/定语/状语修饰：As long as he works hard（As long as引导条件状语从句：只要他努力工作）；when he finishes his new project（when引导宾语从句，作mind的宾语：他何时完成他的新项目）。\n【选项排雷与依据】A项和C项把“As long as（只要）”误译成了“长时间”，且A项还把“don't mind（不介意）”错译为“不知道”；D项前面“只要”译对了，但后面把“when（何时）”偷换成了“能否（whether）”；B项准确把握了As long as（只要）、don't mind（不介意）和when（何时），全句无遗漏无曲解。",
+    "cheatTip": "As long as放句首是“只要”引导条件句，不是“长时间”，when要译为“何时”！"
+  },
+  {
+    "id": "eng_2021_q51",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境为“Paper cutting is one of China's most popular traditional [51]”，对应左侧【中文原文】第一句“剪纸是中国最为流行的传统民间艺术形式之一”。\n【选词思路】① 先看词性与单复数：前面有“one of + 形容词最高级 + traditional（形容词）”，说明空格必须填复数名词（短语），构成“最……的……之一”。② 对照左侧中文“民间艺术”锁定H项 folk arts（民间艺术，复数形式符合one of要求）。候选库中的其他名词短语如 A. happy hours（快乐时光）、B. joyous atmosphere（喜庆气氛）、C. marriage（婚姻）、F. wedding celebrations（婚礼庆典）、J. engagement（订婚），意思均与“民间艺术”无关，全部排除。",
+    "cheatTip": "看见“one of+最高级”先锁复数名词，再按左侧中文“民间艺术”秒选folk arts！"
+  },
+  {
+    "id": "eng_2021_q52",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境为“People often [52] their homes with paper cutting.”，对应左侧【中文原文】第三句“人们常用剪纸装点居家环境”。\n【选词思路】① 先看词性与时态：主语是复数 People，后面是宾语 their homes，中间缺一个动词原形作谓语，且能搭配介词 with 构成“用……装点……”结构。② 对照左侧中文“装点”锁定I项 decorate（装饰、装点，decorate...with... 为固定搭配）。候选库里的其他动词中，D. create（创造）虽是原形但语义不符；E. symbolizes（象征）和 G. illustrates（说明）都是第三人称单数形式且意思不对，直接排除。",
+    "cheatTip": "缺谓语先找动词原形，对照中文“装点”与空格后with，秒配decorate...with！"
+  },
+  {
+    "id": "eng_2021_q53",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境为“During the Spring Festival and [53] in particular, paper cutting is used to ornament doors, windows and rooms...”，对应左侧【中文原文】第四句前半部分“特别是在春节和婚庆期间，剪纸被用来装饰门窗和房间”。\n【选词思路】① 先看词性：介词 During 后接“the Spring Festival and [53]”，and 连接两个并列成分，故空格处需填名词或名词短语表示节日或喜庆场合。② 对照左侧中文“婚庆”锁定F项 wedding celebrations（婚礼庆典、婚庆）。候选库中词义相近的干扰项有 C. marriage（侧重婚姻关系本身，不指庆典场合）和 J. engagement（订婚），都不如 wedding celebrations 贴合“春节和婚庆”这类喜庆仪式语境。",
+    "cheatTip": "marriage指婚姻，engagement是订婚，喜庆热闹的“婚庆”要选wedding celebrations！"
+  },
+  {
+    "id": "eng_2021_q54",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境为“...in order to enhance the [54] .”，对应左侧【中文原文】第四句后半部分“以增加喜庆的气氛”。\n【选词思路】① 先看词性：动词 enhance（增强、提升）和定冠词 the 后面，必须接名词或“形容词+名词”短语作宾语。② 对照左侧中文“喜庆的气氛”锁定B项 joyous atmosphere（欢乐/喜庆的气氛）。候选库里看似相近的干扰项 A. happy hours（快乐时光）虽是名词短语，但语义与“气氛”不符；其余名词 C. marriage、J. engagement 意思也不搭，直接排除。",
+    "cheatTip": "看见enhance the先锁名词短语，对照中文“喜庆的气氛”直选joyous atmosphere！"
+  },
+  {
+    "id": "eng_2021_q55",
+    "routineId": "eng_banked_cloze",
+    "analysis": "【对应句意】英文语境为“The color most frequently used in paper cutting is red, which [55] health and prosperity.”，对应左侧【中文原文】最后一句“剪纸最常用的颜色是红色，象征健康和兴旺”。\n【选词思路】① 先看词性与单复数：which 引导非限制性定语从句，指代前面的单数名词 red，从句中缺少谓语动词，且陈述客观事实应用一般现在时第三人称单数形式。② 对照左侧中文“象征”锁定E项 symbolizes（象征，三单形式）。候选库中同为动词三单形式的干扰项是 G. illustrates（阐明、举例说明），意思不对应“象征”；D. create 和 I. decorate 既不是三单形式，意思也完全不符。",
+    "cheatTip": "which指代单数名词red，从句缺三单动词，对照中文“象征”秒杀symbolizes！"
+  },
+  {
+    "id": "eng_2021_q56",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：本句由两个分句构成条件与结果呼应，前半句“你工作越努力”（条件），后半句“你的进步就越大”（结果）；状语/定语从句放哪：采用“the + 比较级..., the + 比较级...”经典比较句型，把副词比较级 harder 和形容词比较级 more 分别提到两个分句的句首。\n【必背词组与句型】核心句型：“The + 比较级 + 主语 + 谓语, the + 比较级 + 主语 + 谓语”（越……，就越……）；高频搭配：make progress（取得进步，progress 为不可数名词，不可加 s）；时态要求：遵循“主将从现”，前半句用一般现在时 work，后半句用一般将来时 will make。参考译文：The harder you work, the more progress you will make.\n【避坑对比】✗ You work harder, you will make more progresses.（错把两句直接逗号拼接，且 progress 错加复数 s） ✓ The harder you work, the more progress you will make.",
+    "cheatTip": "“越……越……”套用the+比较级，主将从现不能忘，progress不可数千万别加s！"
+  },
+  {
+    "id": "eng_2021_q57",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：you have to obey the law（你都要遵守法律）；状语/定语从句放哪：“不管你是谁”是让步状语从句，放在句首作状语，用 No matter who 或 Whoever 引导。\n【必背词组与句型】核心句型：“No matter + 疑问词”或“疑问词 + -ever”引导让步状语从句，表“无论/不管……”；高频短语：have to（必须、不得不）、obey the law（遵守法律）；时态要求：陈述普遍道理用一般现在时，且从句必须用陈述语序 you are。参考译文：No matter who/ Whoever you are, you have to obey the law.\n【避坑对比】✗ Regardless who are you, you must obey law.（漏掉 of、从句误用倒装语序 are you，且 law 前缺冠词 the） ✓ No matter who you are, you have to obey the law.",
+    "cheatTip": "“不管你是谁”用No matter who或Whoever，后面用陈述语序you are，别倒装！"
+  },
+  {
+    "id": "eng_2021_q58",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：This is the most beautiful campus（这是最漂亮的校园）；状语/定语从句放哪：“她见过的”是修饰 campus 的定语，英文中长定语要后置，变成定语从句 (that) she has ever seen 紧跟在 campus 后面。\n【必背词组与句型】核心句型：先行词被形容词最高级修饰时，定语从句关系代词优先用 that（在从句中作宾语可省略），不用 which；核心词汇：campus（校园）、the most beautiful（最漂亮的）；时态要求：主句用一般现在时 is，从句表示“至今为止见过”的经历，用现在完成时 has ever seen。参考译文：This is the most beautiful campus (that) she has ever seen.\n【避坑对比】✗ This is she has seen most beautiful campus.（按中文语序把定语放在名词前，且最高级漏了 the） ✓ This is the most beautiful campus (that) she has ever seen.",
+    "cheatTip": "最高级后接定语从句，引导词认准that（可省），表“曾见过”用has ever seen！"
+  },
+  {
+    "id": "eng_2021_q59",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：We look forward to exciting developments（我们期待振奋人心的发展）；状语/定语从句放哪：地点状语 in our school（在学校）和时间状语 in the future（在未来）按“先地点后时间”放在句末。\n【必背词组与句型】高频短语：look forward to + 名词/动名词（期待……，注意 to 是介词，后不能接动词原形或从句）；词形辨析：修饰物“发展”用令人振奋的 exciting，不用修饰人的 excited；developments 用复数表多方面的发展；时间状语用 in the future。时态要求：表达当下期待用一般现在时。参考译文：We look forward to exciting developments in our school in the future.\n【避坑对比】✗ We look forward to our school will have excited development in future.（to 后误接完整句子，excited 误修饰物且 future 前缺 the） ✓ We look forward to exciting developments in our school in the future.",
+    "cheatTip": "look forward to的to是介词，后只接名词或doing；修饰“发展”用exciting！"
+  },
+  {
+    "id": "eng_2021_q60",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：The government convinced the public (that)...（政府使公众相信……）；状语/定语从句放哪：“这个问题很快会得到解决”作 convinced 的宾语从句，放在 the public 之后。\n【必背词组与句型】高频短语：convince sb. (that)...（使某人相信……）；被动语态：“问题被解决”必须用被动结构 be solved；时态呼应：主句用一般过去时 convinced，从句中的“很快会”必须对应变为过去将来时 would be solved soon。参考译文：The government convinced the public (that) the problem would be solved soon.\n【避坑对比】✗ The government made the public believe the problem will solve soon.（主句过去时从句却用 will，且问题不会自己主动 solve） ✓ The government convinced the public (that) the problem would be solved soon.",
+    "cheatTip": "“使某人相信”用convince sb. that...；问题被解决用被动，主过从过will变would！"
+  },
+  {
+    "id": "eng_2021_q61",
+    "routineId": "eng_ec_pronoun_noun",
+    "analysis": "【整句翻译】对我来说，独自一人为这次旅行做准备是很难的。\n【错因拆解】(D) me -> myself。前半句已经说了“for me（对我来说）”，后面再说“all by...”时，动作的执行者和逻辑主语是同一个人（都是“我”），英文必须用反身代词构成固定搭配 (all) by oneself（某人独自、单独），不能直接用人称代词宾格 me。\n【同类搭配与口诀】常见易混对比：by oneself（独自，靠自己）vs. for oneself（亲自，为自己）vs. of oneself（自动地）。口诀：主宾同一人，反身代词跑不掉，all by oneself 表“独自”。",
+    "cheatTip": "看到all by接人称宾格先警觉，主宾同指一人必改成反身代词oneself！"
+  },
+  {
+    "id": "eng_2021_q62",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】如果我有翅膀，我就会尽快飞回我的家乡。\n【错因拆解】(B) will -> should/would/could/might（常用 would）。人不可能长出翅膀，所以这是一个“与现在事实相反”的虚拟语气假设。从句用了过去式 had，主句的谓语就必须用“should/would/could/might + 动词原形”，不能用普通将来时的 will。\n【同类搭配与口诀】与现在事实相反的虚拟条件句固定公式：If + 主语 + 动词过去式(be动词用were), 主语 + would/could/should/might + 动词原形。口诀：假如有翅膀，现在虚拟从过去、主句would加原形。",
+    "cheatTip": "与现在事实相反的If虚拟句：从句用过去式(had/were)，主句will必变would！"
+  },
+  {
+    "id": "eng_2021_q63",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】我们现在不能出去，因为雨太大了。\n【错因拆解】(D) big -> heavy。中文习惯说“雨很大”，新手容易直译成 the rain is big，但英语里 big 主要形容物体积、面积或规模大；形容雨、雪、雾、交通等“量多、猛烈、严重”必须用 heavy（大雨是 heavy rain，暴雪是 heavy snow）。\n【同类搭配与口诀】常考易混程度修饰：大雨/大雪/交通拥堵用 heavy（heavy rain / heavy traffic）；大风用 strong（strong wind）；大雾用 thick/dense（thick fog）。口诀：雨雪大用heavy，风大要用strong，千万别用big直译！",
+    "cheatTip": "中式英语大雷区：形容雨雪“大”不能用big或large，地道搭配必须用heavy！"
+  },
+  {
+    "id": "eng_2021_q64",
+    "routineId": "eng_ec_pronoun_noun",
+    "analysis": "【整句翻译】那些还没有交作文的人被要求今天把作文交上来。\n【错因拆解】(D) it -> them。后面 hand ... in 的宾语指代的是前面提到的“the compositions（作文）”，注意 compositions 末尾带了 s，是复数名词！it 只能指代单数或不可数名词，指代复数名词必须用复数宾格代词 them。\n【同类搭配与口诀】代词指代一致对照：单数可数或不可数名词用 it；复数名词用 them（宾格）/ they（主格）。口诀：出现代词it/them，往前找准指代词，单复数必须一模一样！",
+    "cheatTip": "改错遇it/them必查前文指代物，前面compositions是复数，后面只能用them！"
+  },
+  {
+    "id": "eng_2021_q65",
+    "routineId": "eng_ec_tense_voice",
+    "analysis": "【整句翻译】因为成本太高，这个工具在实际使用中受到限制。\n【错因拆解】(C) limit -> is limited。主句的主语是“the tool（这个工具，单数）”，工具自己不会去“限制”别人，而是“被限制”使用，因此必须用被动语态（be + 过去分词）；同时整句话陈述客观事实且前面 costs 为一般现在时，所以要用一般现在时单数被动 is limited。\n【同类搭配与口诀】主被动判断对照：the tool limits sth.（工具限制某物，主动）vs. the tool is limited（工具受到限制，被动）。口诀：物作主语先想被动，看清主语单复数，时态跟着前句走！",
+    "cheatTip": "无生命名词the tool作主语，后接及物动词limit无宾语，必用被动is limited！"
+  },
+  {
+    "id": "eng_2021_q66",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】他的朋友们很喜欢和他一起共事，因为他很有幽默感。\n【错因拆解】(B) to work -> working。动词 appreciate 表示“欣赏、感激、喜欢”，在英文中它后面只能接动名词（doing）作宾语，即固定用法 appreciate doing sth.，绝对不能接不定式 to do。\n【同类搭配与口诀】专升本必背“只接 doing 不接 to do”的高频动词：appreciate（感激/喜欢）、enjoy（喜欢）、mind（介意）、practice（练习）、avoid（避免）、suggest（建议）、finish（完成）。口诀：欣赏喜欢不介意，避免练习建议完，后面统统加doing！",
+    "cheatTip": "牢记appreciate只接doing不接to do，看见appreciate to work改成working！"
+  },
+  {
+    "id": "eng_2021_q67",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】这本小说出版时，吉姆和他的朋友们都对它不感兴趣。\n【错因拆解】(C) was -> were。当“neither...nor...（既不……也不……）”连接两个并列主语时，谓语动词的单复数要遵循“就近原则”——看离谓语动词最近的那个主语。这里离谓语最近的是复数名词 his friends，且从句 was published 为一般过去时，所以主句谓语要从单数 was 改成复数 were。\n【同类搭配与口诀】常见“就近原则”连词组合：neither...nor...（既不……也不……）、either...or...（或者……或者……）、not only...but also...（不仅……而且……）、There be 句型。口诀：四大连词就近走，谁挨谓语近就听谁的数！",
+    "cheatTip": "neither...nor...连接主语看“就近原则”，紧挨复数his friends，was改were！"
+  },
+  {
+    "id": "eng_2021_q68",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】如果天气允许，晚饭后她会和父母一起出去散步。\n【错因拆解】(A) permits -> permitting。逗号后面是一个完整的句子“she will go out...”，逗号前后两部分之间没有连词（如 if），英语里不允许两个完整谓语句子仅用逗号连接。这里 Weather 和主句主语 she 不一致，前半部分必须降级为“独立主格结构（名词+非谓语）”。“天气”和“允许”是主动关系，故把谓语 permits 改成现在分词 permitting。\n【同类搭配与口诀】高频固定独立主格：Weather permitting（如果天气允许）、Time permitting（如果时间允许）。对比条件句：If weather permits（有连词If用谓语permits）vs. Weather permitting（无连词用分词）。口诀：两句无连词，一主降分词，天气时间常主动，permitting记心中！",
+    "cheatTip": "逗号隔开无连词，两句不能各带谓语！天气时间允许独立主格固定写Weather permitting。"
+  },
+  {
+    "id": "eng_2021_q69",
+    "routineId": "eng_ec_tense_voice",
+    "analysis": "【整句翻译】他得出结论：宇宙中最快的速度是光速。\n【错因拆解】(D) was -> is。虽然主句“He came to the conclusion（他得出结论）”是一般过去时，但后面 that 引导的同位语从句讲的是“宇宙中最快的速度是光速”——这是一条永恒不变的客观真理/科学事实。在英文中，无论主句是什么时态，只要从句陈述客观真理或自然规律，从句一律要用一般现在时。\n【同类搭配与口诀】常见客观真理句型：The teacher told us that the earth moves around the sun.（老师告诉我们地球绕太阳转）。口诀：主句过去从句也过去，唯独客观真理永不变，一律用一般现在时！",
+    "cheatTip": "从句遇客观真理（如光速、地球公转），不管主句是不是过去式，一律用一般现在时！"
+  },
+  {
+    "id": "eng_2021_q70",
+    "routineId": "eng_ec_conj_parallel",
+    "analysis": "【整句翻译】这个国家正是在2000年成功发射了第一艘载人宇宙飞船。\n【错因拆解】(B) when -> that。把“It was”和连接词去掉，剩下的“in 2000 the country successfully launched the first manned spaceship”是一个完全完整通顺的句子，说明这是“强调句（It is/was + 被强调部分 + that/who + 其他）”。即使被强调部分是时间（in 2000）或地点，后面的连接词也只能用 that，不能错用 when 或 where。\n【同类搭配与口诀】强调句 vs. 定语从句判断法：去掉 It is/was 和连接词后句子依然完整就是强调句，固定用 that（强调人也可用 who）；去掉后不完整才是其他从句。口诀：强调时间也用that，见到It was+时间+when十有八九改成that！",
+    "cheatTip": "强调句剥去It was和连接词若句意完整，即使强调时间也只能用that，不用when！"
+  }
+]

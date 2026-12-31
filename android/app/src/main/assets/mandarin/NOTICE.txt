@@ -1,0 +1,16 @@
+知渡本机普通话识别
+仅用于在设备上将语音转换为文字，模型和运行库未修改。
+
+sherpa-ncnn v2.1.15 (k2-fsa, Apache License 2.0)
+https://github.com/k2-fsa/sherpa-ncnn/releases/tag/v2.1.15
+sherpa-ncnn-v2.1.15-android.tar.bz2
+SHA256 7fbdb6f8bb1f8ec092467ed61d9ec85c01f060d125ccf632ef9d7ec5816d4a65
+
+Chinese streaming Zipformer 14M (marcoyang, Apache License 2.0)
+https://huggingface.co/marcoyang/sherpa-ncnn-streaming-zipformer-zh-14M-2023-02-23
+revision caf018c3b4ab7fabb313cbf89066283d38324682
+See Apache-2.0.txt.
+
+ncnn (Tencent, BSD 3-Clause and third-party notices)
+https://github.com/Tencent/ncnn
+See ncnn-LICENSE.txt.

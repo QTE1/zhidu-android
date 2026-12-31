@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2024_q21",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】Especially, those who live alone, have limited mobility, or are unfamiliar with smartphone use.（尤其是那些独居、行动不便或不熟悉使用智能手机的老年人。）\n【白话点拨】这道题考“代词回指 + 定语从句”。上一句刚刚提到主语是复数人群 many elderly citizens（许多老年公民），这一句说“尤其是那些……的人”。英文里表达“那些……的人”，必须用固定结构 those who...，而且从句里的动词 live、have、are 都是复数原形，证明空格也必须填复数指人的代词。\n【选项逐个排雷】A. that（那个/那些）：做代词指代复数人群时不直接和 who 搭配成 that who...；B. these（这些）：近指代词，英语里没有 these who... 这种特指某类人的说法；C. someone（某人）：单数不定代词，如果选它，后面的 live、have、are 全都要改成单数第三人称，与原文不符；D. those（那些人）：正确，构成固定搭配 those who...，精准回指上文的复数老年人。",
+    "cheatTip": "见 who 后接复数谓语，回指上文复数人，选 those who 准没错。"
+  },
+  {
+    "id": "eng_2024_q22",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Especially, those who live alone, have limited mobility, or are unfamiliar with smartphone use.（尤其是那些独居、行动不便或不熟悉使用智能手机的老年人。）\n【白话点拨】这道题考高频固定介词搭配。表达“某人对某事熟悉/不熟悉”，英文固定说 be familiar / unfamiliar with sth.；如果反过来，主语是物、宾语是人（某物为某人所熟悉），才用 be familiar to sb.。本题前面主语是人（those 老年人），后面宾语是物（smartphone use 智能手机使用），所以选 with。\n【选项逐个排雷】A. to：通常用于“物 be familiar to 人”，这里主语是人、宾语是物，搭配对象反了；B. with：正确，构成固定搭配 be unfamiliar with sth.（对……不熟悉）；C. on：英文中无 be unfamiliar on 的搭配；D. from：英文中无 be unfamiliar from 的搭配。",
+    "cheatTip": "人对物熟悉或不熟悉固定用 with（be unfamiliar with），物为人所熟才用 to。"
+  },
+  {
+    "id": "eng_2024_q23",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Companies that provide workers to accompany individuals to the hospital and assist patients throughout the process are beginning to profit as demand rises.（随着需求上升，那些提供工作人员陪同个人去医院并全程协助病人的公司正开始盈利。）\n【白话点拨】这道题考“并列结构对称 + 动词词义辨析”。先看形式：空格前面的 and 连接两个并列动作，前面是 to accompany（陪同，动词原形跟在不定式符号 to 后面），后面省略了 to，所以空格也必须用动词原形，直接秒杀带 -ing 的选项。再看词义：陪诊员是去“协助（assist）”病人，而不是“坚持（insist）”病人。\n【选项逐个排雷】A. insisting：既带了 -ing 不符合平行原形要求，词义“坚持”也不对；B. assist：正确，动词原形，意为“协助、帮助”，与前面的 accompany 平行共用 to；C. insist：动词原形，意为“坚持”，是不及物动词（常说 insist on），不能直接接 patients；D. assisting：-ing 形式无法与前面的原形 accompany 构成并列。",
+    "cheatTip": "and 前后动作形式要对称（to accompany and assist），再靠词义排掉 insist。"
+  },
+  {
+    "id": "eng_2024_q24",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】Companies that provide workers to accompany individuals to the hospital and assist patients throughout the process are beginning to profit as demand rises.（随着需求上升，那些提供工作人员陪同个人去医院并全程协助病人的公司正开始盈利。）\n【白话点拨】这道题考“长难句主谓一致 + 上下文逻辑”。第一步找主语：句首的 Companies（公司，复数）才是真正主语，中间 that provide... process 只是用来修饰公司的定语从句，可以直接先跳过不看，所以主句谓语要用复数 are，先淘汰单数 is。第二步看逻辑：后半句说 as demand rises（随着需求上升），市场需求大了，这些公司自然是“开始”盈利（beginning to profit），而不是主观“计划”去赚钱。\n【选项逐个排雷】A. is beginning：单数 is 与复数主语 Companies 冲突；B. is planning：单数 is 错误，且“计划盈利”不如“开始盈利”自然；C. are beginning：正确，复数 are 对应 Companies，表示随着需求增长正开始盈利；D. are planning：plan to do 意为“计划做某事”，不符合需求上涨带来盈利的客观趋势。",
+    "cheatTip": "跳过 that 从句找主语 Companies（复数）用 are，需求上升所以“开始”盈利。"
+  },
+  {
+    "id": "eng_2024_q25",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】This type of service is known as Peizhen, which translates to “medical treatment accompaniment.”（这种服务被称为“陪诊”，译为“就医陪同”。）\n【白话点拨】这道题考非限制性定语从句引导词。看到逗号后面紧跟空格，且空格后面直接接动词 translates（缺少主语），这是典型的非限制性定语从句。先行词是前面的服务名称 Peizhen（指物），指物并在从句中作主语、且前面有逗号隔开，只能选 which。记住一条铁律：what 永远不能引导定语从句。\n【选项逐个排雷】A. which：正确，指代前面的 Peizhen 这项服务（物），引导非限制性定语从句并作主语；B. who：只能指代“人”，不能指代“陪诊”这项服务；C. what：只能引导名词性从句（主语/宾语/表语从句），绝不能引导定语从句；D. when：关系副词，指代时间且在从句中作状语，而本句缺主语且先行词不是时间。",
+    "cheatTip": "逗号隔开指物作主语，非限定语从句只选 which，记住 what 绝不进定从。"
+  },
+  {
+    "id": "eng_2024_q26",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】The elderly, as well as certain enterprise customers, professionals and young people living alone in the city, make up the majority of the demand.（老年人，以及某些企业客户、职场人士和城市独居青年，构成了需求的主体。）\n【白话点拨】这道题考固定并列连词短语辨析。空格前面是名词短语 The elderly（老年人），后面也是一串并列的名词短语（企业客户、职场人士、独居青年），句意是“老年人，以及这些人群……”。连接两个名词成分表示“以及、除……之外还有”，只能用介词短语性质的 as well as。\n【选项逐个排雷】A. as long as：连词，意为“只要”，后面必须接完整句子，引导条件状语从句；B. as soon as：连词，意为“一……就……”，后面也要接完整句子，引导时间状语从句；C. as well as：正确，意为“以及、还有”，用来连接并列的名词或短语；D. as good as：意为“和……一样好；几乎等于”，不符合此处列举消费人群的语境。",
+    "cheatTip": "连接名词并列选 as well as（以及）；接完整句子才看 as long as 和 as soon as。"
+  },
+  {
+    "id": "eng_2024_q27",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】The elderly, as well as certain enterprise customers, professionals and young people living alone in the city, make up the majority of the demand.（老年人，以及某些企业客户、职场人士和城市独居青年，构成了需求的主体。）\n【白话点拨】这道题考“并列结构词性 + 名词单复数”。观察空格左右两边：前面是复数名词 customers（客户），后面是复数名词 young people（年轻人），中间并列的这个词也必须是表示“某类人”的复数名词。professionals 作名词时意为“专业人士、职场白领”，刚好是复数指人名词。\n【选项逐个排雷】A. professional：作形容词意为“专业的”，作名词是单数“专业人士”，前面无冠词 a，无法与左右复数人群并列；B. profession：名词，意为“职业、行业”，指事物不指人；C. professor：名词单数，意为“教授”，既未用复数，范围也太窄不符合文章受众；D. professionals：正确，复数指人名词，意为“专业人士/职场人士”，与左右复数群体完美并列。",
+    "cheatTip": "前后都是复数人群（customers / young people），中间也选指人的复数 professionals。"
+  },
+  {
+    "id": "eng_2024_q28",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】The elderly, as well as certain enterprise customers, professionals and young people living alone in the city, make up the majority of the demand.（老年人，以及某些企业客户、职场人士和城市独居青年，构成了需求的主体。）\n【白话点拨】这道题考“主谓一致 + 动词短语辨析”。先看短语含义：表示“占……的大多数、构成……”，固定用 make up（make up the majority of...）。再看单复数：虽然主语部分有 as well as 遵循“就远原则”（看最前面的主语），但最前面的主语 The elderly 属于“the + 形容词”结构，表示“老年人这一类人”，在英语中本身就当复数看待，所以谓语动词要用原形 make up，不能加 s！\n【选项逐个排雷】A. make up：正确，意为“构成、占（比例）”，且匹配复数概念主语 The elderly；B. makes up：第三人称单数形式，误把 the elderly 当成了单数；C. mark up：意为“加价、在……上做记号”，不符合“占大部分需求”的意思；D. marks up：既单数形式不对，词义“加价”也错误。",
+    "cheatTip": "the+形容词（the elderly）表一类人算复数，占比例用固定搭配 make up。"
+  },
+  {
+    "id": "eng_2024_q29",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】The latter typically have more stringent requirements, such as health consultation and expert reservation.（后者通常有更严格的要求，比如健康咨询和专家预约。）\n【白话点拨】这道题考上下文指代。前一句把客户群分成了两波：最前面提到的老年人（The elderly）和后面补充的企业客户、职场人士及独居青年。这句话紧接着用 The ___29___ 指代其中一波。定冠词 The 后面需要名词性代词，先排除副词 formerly；再结合“前者 the former / 后者 the latter”的固定对照用法，这里用 the latter 指代上面刚刚列出的后半部分人群（企业客户、白领及独居青年等），他们对健康咨询、专家预约等服务要求更精细。\n【选项逐个排雷】A. formerly：副词“从前、以前”，不能跟在 The 后面作主语；B. former：the former 意为“前者”（即老年人），但根据文章后文逻辑及真题设定，这里指代上述后半部分的客户群体；C. later：意为“稍后的”，多指时间上的先后，不用于指代前文提到的“后者”；D. latter：正确，the latter 固定表示“后者”，指代上文列举靠后的客户群体。",
+    "cheatTip": "区分时间与顺序：the former 前者，the latter 后者；时间推后才用 later。"
+  },
+  {
+    "id": "eng_2024_q30",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】The hourly rate ranges from 20 yuan to 100 yuan, depending on the service content, requirements and staff background, with those with medical backgrounds charging more.（每小时的收费标准从 20 元到 100 元不等，取决于服务内容、要求和人员背景，有医学背景的收费更高。）\n【白话点拨】这道题考“词性判断 + 生活常识”。空格在定冠词 The 和名词 rate（费率、收费标准）之间，必须填形容词来修饰 rate。按生活常识，陪诊服务收费 20 到 100 元，肯定是按“每小时”计算，不可能按“每秒”收费。hourly 作形容词意为“每小时的”，the hourly rate 就是固定表达“时薪/每小时收费”。\n【选项逐个排雷】A. hour：名词“小时”，不能像形容词那样直接修饰 rate（固定搭配是 hourly rate）；B. hourly：正确，形容词“每小时的”，组成 the hourly rate（每小时收费）；C. second：作形容词是“第二的”，作名词是“秒”，“第二费率”或“每秒收费”均不合逻辑；D. secondly：副词“第二、其次”，不能修饰名词 rate。",
+    "cheatTip": "修饰名词 rate（费率）必须用形容词，小时收费标准固定说 hourly rate。"
+  },
+  {
+    "id": "eng_2024_q31",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】The hourly rate ranges from 20 yuan to 100 yuan, depending on the service content, requirements and staff background, with those with medical backgrounds charging more.（每小时的收费标准从 20 元到 100 元不等，取决于服务内容、要求和人员背景，有医学背景的收费更高。）\n【白话点拨】这道题考高频动词短语辨析。前面说“收费在 20 元到 100 元之间波动”，后面列出服务内容、要求、人员背景等影响价格的因素，很明显是说收费高低“取决于”这些因素。“取决于、视……而定”固定用 depend on，这里放在逗号后面作伴随状语，用现在分词 depending on。\n【选项逐个排雷】A. centering：center on 意为“以……为中心”，不符合“价格因条件而异”的逻辑；B. depending：正确，depending on... 意为“取决于……、根据……”，是专升本完形超高频短语；C. surrounding：意为“围绕、包围”，不与 on 连用表示“取决于”；D. focusing：focus on 意为“专注于”，通常是人专注于某事，价格不能“专注于”服务内容。",
+    "cheatTip": "价格区间变动后紧跟决定因素，直接秒杀高频“取决于”短语 depending on。"
+  },
+  {
+    "id": "eng_2024_q32",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】“Peizhen is a brand-new industry. Our company’s primary market is older individuals who buy the service for themselves or whose children purchase the service,” said Yu Weisheng...（于伟生说：“陪诊是一个全新的行业。我们公司的主要市场是那些自己购买这项服务，或者由子女为他们购买这项服务的老年人……”）\n【白话点拨】这道题考定语从句关系词辨析。先看先行词 older individuals（老年人，指人），空格后面直接是谓语动词 buy（买），说明从句缺少主语。指人且在从句中作主语时，应选关系代词 who，而且也和后面 or 并列的定语从句 whose children... 保持 who 系列代词的呼应。\n【选项逐个排雷】A. who：正确，先行词指人并在从句中作主语，且与后面的 whose 构成工整并列；B. that：虽也可指人，但在正式语境中先行词指人（尤其与 whose 并列时）首选更明确的 who；C. whose：意为“……的”，作定语，后面必须紧跟名词（如后半句的 whose children），不能直接接动词 buy；D. whom：指人但只能作宾语，不能作从句的主语。",
+    "cheatTip": "定从先行词指人且后接动词缺主语，首选 who；whom 只作宾，whose 后接名词。"
+  },
+  {
+    "id": "eng_2024_q33",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】“Peizhen is a brand-new industry. Our company’s primary market is older individuals who buy the service for themselves or whose children purchase the service,” said Yu Weisheng...（于伟生说：“陪诊是一个全新的行业。我们公司的主要市场是那些自己购买这项服务，或者由子女为他们购买这项服务的老年人……”）\n【白话点拨】这道题考“同义复现 + 主谓一致”。先看意思：前面刚说老年人“自己买（buy the service）”，or 后面换了另一种情况：“或者他们的孩子______这项服务”。显然也是“购买”的意思！purchase 正是 buy 的正式同义词，意为“购买”。再看单复数：children 是 child 的复数形式（孩子们），复数主语配动词原形，所以选不加 s 的 purchase。\n【选项逐个排雷】A. purchases：词义对，但加了 -s 是单数形式，与复数主语 children 不符；B. charge：意为“收费、要价”，商家才收费，子女是花钱买服务；C. purchase：正确，动词原形“购买”（呼应前半句 buy），且匹配复数主语 children；D. charges：既词义不对（收费），单数形式也错误。",
+    "cheatTip": "前有 buy 后找正式同义词 purchase，主语 children 是复数千万别加 s。"
+  },
+  {
+    "id": "eng_2024_q34",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】“We also collaborate with the district administrations in some neighborhoods, which fund the elderly service,” said Yu.（于表示：“我们还与一些社区的区级管理部门合作，由他们为老年服务提供资金支持。”）\n【白话点拨】这道题考段落间的逻辑副词。上一段于伟生刚刚介绍完公司的主要客户（老人自己买或子女买），这一段紧接着补充公司的另一种业务合作模式：“我们**还（也）**和街道/区级管理部门合作”。表示补充说明“也、还”，且放在主语 We 和实义动词 collaborate 中间，只有副词 also 最合适。\n【选项逐个排雷】A. till：意为“直到……为止”，多作介词或连词，不能夹在主语和动词中间作副词；B. ever：意为“曾经、究竟”，多用于疑问句、否定句或完成时，不用于此处的肯定陈述；C. yet：意为“还、尚”时通常用于否定句或疑问句句尾，作“然而”时多放句首表转折；D. also：正确，副词“也、还”，位于实义动词前，顺承上段补充另一条合作渠道。",
+    "cheatTip": "上段讲个人客户，本段补充政府合作，句中实义动词前表“也/还”选 also。"
+  },
+  {
+    "id": "eng_2024_q35",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】“We also collaborate with the district administrations in some neighborhoods, which fund the elderly service,” said Yu.（于表示：“我们还与一些社区的区级管理部门合作，由他们为老年服务提供资金支持。”）\n【白话点拨】这道题考形近动词词义辨析。逗号后的 which 指代前面的区级行政部门（district administrations），公司和政府部门合作开展养老陪诊服务，政府部门对这项服务的作用当然是“出钱资助、拨款支持”！英文中 fund 作名词是“基金”，作动词就是“资助、为……提供资金”。这四个词长得很像，考试极易考混。\n【选项逐个排雷】A. find：意为“找到、发现”，管理部门“找到”养老服务不如“资助”合理；B. found：作原形意为“创立、建立”，作过去式意为“找到”，但养老服务公司本身已存在，此处讲政府出资支持而非创办；C. fund：正确，作动词意为“资助、拨款支持”，且复数原形匹配先行词 administrations；D. band：意为“联合、结盟”或“乐队”，搭配 the elderly service 语义不通。",
+    "cheatTip": "形近词速记：find 找到，found 建立，fund 才是政府“资助/拨款”。"
+  },
+  {
+    "id": "eng_2024_q36",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】“Typically, elderly people must travel to a nearby hospital for out-patient, rehabilitation therapy, and dialysis services.”（于解释说：“通常，老年人必须前往附近的医院接受门诊、康复治疗和透析服务。”）\n【白话点拨】这道题考“形容词词义辨析 + 语境常识”。上文刚提到公司和社区（neighborhoods）合作，而且开头就说老年人行动不便（limited mobility）。老年人去做门诊、康复理疗和透析这种高频常规就医，按常理肯定是去“附近的”医院，而不是跑去偏远医院。空格在 a 和 hospital 之间，需要形容词，nearby 意为“附近的”。\n【选项逐个排雷】A. distant：形容词“遥远的”，行动不便的老人日常看病一般不会舍近求远去遥远的医院；B. nearby：正确，形容词“附近的”，a nearby hospital（附近的医院）完全符合社区陪诊语境；C. thereby：副词“从而、因此”，词性不对，不能修饰名词 hospital；D. far：意为“远的”，既不合就医常识，far 一般也不直接放在 a ___ hospital 中作前置定语。",
+    "cheatTip": "结合社区合作与老人行动不便语境，日常看病理疗去“附近的” nearby hospital。"
+  },
+  {
+    "id": "eng_2024_q37",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】“They engage our workers to assist them because they do not have children or the children are not living with them,” Yu explained.（于解释说：“他们雇佣我们的工作人员来协助他们，因为他们没有子女，或者子女不和他们住在一起。”）\n【白话点拨】这道题考“句间因果逻辑 + 连词与介词短语区分”。先判逻辑：前半句说“老人雇佣陪诊员”（结果），后半句说“没有子女或子女不在身边”（原因），前果后因，必须填“因为”。再判结构：空格后面是一个完整句子（they do not have children... 有主语也有谓语），所以要用连词 because，而不能用介词短语 because of。\n【选项逐个排雷】A. so：意为“所以”，表示前因后果，把因果方向弄反了；B. because：正确，连词“因为”，后面接完整的原因状语从句；C. because of：介词短语“因为”，后面只能接名词、代词或动名词，不能直接接完整句子；D. though：意为“虽然、尽管”，表示让步转折，逻辑不通。",
+    "cheatTip": "前果后因找“因为”，后面接完整句子选 because，接名词才用 because of。"
+  },
+  {
+    "id": "eng_2024_q38",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Yu wants the government to create a series of access qualification, training, and certification programs to improve management and assure the industry’s healthy development.（于希望政府制定一系列准入资质、培训和认证项目，以改善管理并确保行业的健康发展。）\n【白话点拨】这道题考高频固定搭配和非谓语动词时态。见到动词 want 后面跟人/机构（the government），再接动作时，直接套用核心句型 want sb. to do sth.（想要/希望某人做某事），所以要用带 to 的不定式。因为这个建议是希望政府将来去制定规则（还没做完），用普通一般式 to create 即可。\n【选项逐个排雷】A. to create：正确，符合固定搭配 want sb. to do sth.，且表示尚未发生的期望动作；B. create：动词原形，want 后不能接不带 to 的原形作宾补；C. created：过去分词通常表被动或完成，政府制定项目是主动动作；D. to have created：不定式完成式，表示动作在 wants 之前早就完成了，与呼吁政府“去制定”的将来语义冲突。",
+    "cheatTip": "牢记固定搭配 want sb. to do sth.，期望将来动作直接用一般式 to create。"
+  },
+  {
+    "id": "eng_2024_q39",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Yu wants the government to create a series of access qualification, training, and certification programs to improve management and assure the industry’s healthy development.（于希望政府制定一系列准入资质、培训和认证项目，以改善管理并确保行业的健康发展。）\n【白话点拨】这道题考形容词词义辨析与高频搭配。前半句说政府要建标准、抓培训、改善管理，这么做的目的当然是为了保证这个新行业能够“健康发展”。在行业发展和政策类英语文章中，“健康发展”的固定表达就是 healthy development。\n【选项逐个排雷】A. rough：意为“粗糙的、艰难的”，规范行业不是为了让它“艰难发展”；B. worthy：意为“值得的”，常用于 be worthy of...，不直接用来修饰 development；C. wealthy：意为“富有的、富裕的”，通常形容人、家庭或国家，不与 development 搭配；D. healthy：正确，形容词“健康的”，healthy development（健康发展）是地道固定搭配。",
+    "cheatTip": "加强行业规范管理的目的是确保“健康发展”，固定搭配 healthy development。"
+  },
+  {
+    "id": "eng_2024_q40",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】“It’s a new business; there are no rules governing staff qualification, background, pricing, risk management, patients’ medical records, or privacy protection,” he said.（他说：“这是一个新行业；目前还没有关于员工资质、背景、定价、风险管理、患者病历或隐私保护的规则。”）\n【白话点拨】这道题考“否定句中的并列连接词”！很多同学看到一串名词列举，顺手就选 and，结果掉进坑里！一定要看清前面有一个否定词 no（there are no rules... 没有规则去规范 A、B、C、D、E 和 F）。在英语里，否定句中并列列举多个事物表示“既没有……也没有……”时，最后必须用 or 连接，不能用 and。\n【选项逐个排雷】A. and：只用于肯定句的并列列举，本句开头有否定词 no，否定句并列必须改用 or；B. but：意为“但是”，表转折，而“患者病历”和“隐私保护”属于同一类监管事项，是并列不是转折；C. or：正确，在否定句（no rules...）中连接多个并列宾语，表示全都不包含；D. nor：意为“也不”，常与 neither 搭配（neither... nor...），不单独用在多个逗号列举的末尾。",
+    "cheatTip": "看见否定词 no/not 管一串并列名词，结尾连接词必把 and 换成 or。"
+  },
+  {
+    "id": "eng_2024_q41",
+    "routineId": "eng_reading_detail",
+    "analysis": "【整句翻译】新年伊始，荷兰的课堂上将全面禁止使用智能设备。\n【原文定位】Secondary schools in the Netherlands will ban mobile phones, tablets and smart watches from the classroom in the new year to try to reduce distractions. The only exceptions to the rule will be when the devices are integral to the topic being studied, or if individual students have specific needs, because of factors such as disability.（荷兰的中学将在新年起禁止在课堂上使用手机、平板电脑和智能手表，以试图减少分心。该规定的唯一例外情况是，当这些设备对所学的课题不可或缺时，或者个别学生因残疾等因素有特殊需求时。）\n【选项排雷与依据】选 B（False）。虽然题干和原文都提到了“荷兰（Dutch / the Netherlands）”、“新年（in the new year）”以及“禁止智能设备进课堂”，但存在两处明显细节差异：① 范围扩大（以偏概全）：原文明确限定实施禁令的是“荷兰的中学（Secondary schools）”，而题干笼统写成了“荷兰的课堂（Dutch classroom）”，把范围扩大到了所有学校课堂；② 忽略例外条件（绝对化）：原文第二段明确写了有例外情况（exceptions，如教学必需或残疾学生特殊需求），并非绝对一刀切禁止，故判为 False。",
+    "cheatTip": "细节题盯紧范围词：原文限定“中学”且有例外，题干泛化为全荷兰课堂必错。"
+  },
+  {
+    "id": "eng_2024_q42",
+    "routineId": "eng_reading_detail",
+    "analysis": "【整句翻译】在荷兰，残疾学生被禁止使用智能设备。\n【原文定位】The only exceptions to the rule will be when the devices are integral to the topic being studied, or if individual students have specific needs, because of factors such as disability.（该规定的唯一例外情况是，当这些设备对所学的课题不可或缺时，或者个别学生因残疾等因素有特殊需求时。）\n【选项排雷与依据】选 B（False）。比对两处细节异同：① 相同点：都提到了荷兰（the Netherlands）、智能设备（smart devices）以及残疾学生群体（disability / disabled students）；② 核心不同点（完全相反）：原文把“因残疾等特殊需要”列为禁令的“例外（exceptions）”，也就是说残疾学生是**被允许**使用智能设备的，而题干却写成了“被禁止使用（are banned to use）”，与原文意思完全相反，故判为 False。",
+    "cheatTip": "看见 exceptions（例外）就反推“允许”，题干偷换成 banned（禁止）直接选 False。"
+  },
+  {
+    "id": "eng_2024_q43",
+    "routineId": "eng_reading_detail",
+    "analysis": "【整句翻译】罗伯特·戴克赫拉夫赞成在课堂上使用智能设备。\n【原文定位】...but Education Minister Robbert Dijkgraaf said that while such pieces of technology “are intertwined with our lives, they do not belong in the classroom”. “...Mobile phones are a disturbance, scientific research shows. We need to protect students against this,” he said.（……但教育部长罗伯特·戴克赫拉夫表示，虽然这类科技产品“与我们的生活交织在一起，但它们不属于课堂”。他还说：“……科学研究表明，手机是一种干扰。我们需要保护学生免受其害。”）\n【选项排雷与依据】选 B（False）。比对两处细节异同：① 相同点：人物都是教育部长 Robbert Dijkgraaf，讨论的都是“智能设备在课堂中的使用”；② 核心不同点（态度颠倒）：原文中他表示这些设备“不属于课堂（do not belong in the classroom）”，且是“干扰（a disturbance）”，持明确反对态度；题干中的 approved of 意为“赞成、认可”，把反对偷换成了赞成，故判为 False。",
+    "cheatTip": "看清人物态度词：原文说不属于课堂（do not belong），题干说赞成（approved of）必假。"
+  },
+  {
+    "id": "eng_2024_q44",
+    "routineId": "eng_reading_detail",
+    "analysis": "【整句翻译】芬兰被普遍认为拥有世界上最好的教育体系。\n【原文定位】The move follows similar steps taken recently in Finland, a country that is widely regarded as having one of the best education systems in the world...（此举紧随芬兰近期采取的类似举措之后，芬兰被普遍认为是世界上拥有最佳教育体系之一的国家……）\n【选项排雷与依据】选 B（False）。比对两处细节异同：① 相同点：国家都是芬兰（Finland），前半部分句式几乎完全一致（is widely regarded as having...）；② 核心不同点（偷换限定程度）：原文用的是 one of the best education systems（世界上最好的教育体系**之一**，用复数 systems），而题干故意删掉了关键短语 one of，并将 systems 改成单数 system，变成了“世界上最好的教育体系（唯一第一）”，属于典型的绝对化偷换陷阱，故判为 False。",
+    "cheatTip": "原文有 one of（…之一），题干偷偷删掉变“唯一最好”，绝对化陷阱秒判 False。"
+  },
+  {
+    "id": "eng_2024_q45",
+    "routineId": "eng_reading_detail",
+    "analysis": "【整句翻译】法国也已出台了关于智能设备使用的类似官方规定。\n【原文定位】France has also had a ban in place since September 2018. Newspaper Le Figaro reported that before the ban, around 30 to 40 percent of all sanctions issued in senior schools related to the use of mobile phones in the classroom.（自 2018 年 9 月以来，法国也一直在实施一项禁令。《费加罗报》报道称，在该禁令出台前，高中开出的所有处分中约有 30% 至 40% 与课堂使用手机有关。）\n【选项排雷与依据】选 A（True）。比对两处细节对应与同义替换：① 国家与态度一致：都提到了法国“也（also）”已有相关举措，原文的 has also had a ban in place（自 2018 年起就已实施禁令）与题干的 also has issue of similar official rule（也出台了类似官方规定）事实一致；② 内容同义概括：前文围绕手机、平板等智能设备进课堂的禁令展开，原文法国针对课堂使用手机的禁令（a ban... related to the use of mobile phones）正对应题干的“关于智能设备使用的类似官方规定”，意思完全吻合，故判为 True。",
+    "cheatTip": "法国自 2018 年起就已有禁令（had a ban），对应题干“也出台类似规定”，选 True。"
+  }
+]

@@ -1,0 +1,4 @@
+project_id = "zhidu-local"
+
+[functions.zhidu-mcp]
+verify_jwt = false

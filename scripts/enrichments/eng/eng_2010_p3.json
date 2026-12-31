@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2010_q41",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】In one sense there are as many different kinds of English as there are speakers of it. 从某种意义上说，有多少说英语的人，就有多少种不同的英语。\n【白话点拨】这道题考“上下文词汇复现”。看前一句刚问“什么是完美的英语发音（English pronunciation）”，后半句又出现“speakers of it（说它的人）”，整篇文章都在聊“英语”，所以这里“有多少种不同的____”，直接填上下文反复出现的中心词 English 就对了。\n【选项逐个排雷】A. language 意为“语言”，范围太泛，前文已经明确限定话题是英语，且前面有 kinds of 修饰具体某种语言流派时原文围绕 English 展开；B. linguistic 意为“语言的、语言学的”，是形容词，而介词 of 后面需要名词，词性不对；C. English 意为“英语”，紧扣前文“perfect English pronunciation”和下文“speakers of it”，最贴合语境；D. linguist 意为“语言学家”，指人，放到句中变成“有多少种不同的语言学家”，逻辑不通。",
+    "cheatTip": "完形首句定主题，of后面找名词，上下文原词复现直接锁English。"
+  },
+  {
+    "id": "eng_2010_q42",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】No two speakers speak in exactly the same way. 没有两个说话者的发音方式是完全一样的。\n【白话点拨】这道题考“动词时态和主谓一致”。整段话都在讲客观事实和普遍规律，必须用一般现在时；主语是 No two speakers，意思等于“不止一个说话人”，是复数概念，所以后面的谓语动词要用原形 speak。\n【选项逐个排雷】A. spoke 是 speak 的过去式，这里不是讲过去发生的故事，而是陈述客观规律，时态不对；B. spoken 是过去分词，不能单独拿来当句子的谓语动词用；C. speaks 是第三人称单数形式，但主语 No two speakers（复数名词 speakers）不是单数，不能加 s；D. speak 是动词原形，既符合一般现在时的客观事实，又和复数主语保持一致，正确。",
+    "cheatTip": "客观事实用一般现在时，two加复数主语，谓语动词用原形不加s。"
+  },
+  {
+    "id": "eng_2010_q43",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】No two speakers speak in exactly the same way. 没有两个说话者的说话方式是完全一样的。\n【白话点拨】这道题考“固定介词搭配”。英文里表示“用……方式”，最地道的组合就是 in the ... way。句中的 exactly the same 只是夹在中间做修饰，意思是“完全相同的”，合起来 in the same way 就是“以同样的方式”。\n【选项逐个排雷】A. way 意为“方式、方法”，和前面的介词 in 组成高频固定搭配 in the same way（以同样的方式），完美契合“说话方式”；B. form 意为“形式、表格”，常搭配 in the form of（以……的形式），不强调说话方式；C. sort 意为“种类”，常和 of 连用，不和 in the same 搭配表示说话方式；D. type 意为“类型”，同样强调分类，不表示说话的方式方法。",
+    "cheatTip": "看见介词in配the same，脑中秒现in the same way以同样方式。"
+  },
+  {
+    "id": "eng_2010_q44",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】We can always hear differences between them, and the pronunciation of English varies a great deal in different geographical areas. 我们总能听出他们之间的差异，而且英语的发音在不同的地理区域也有很大不同。\n【白话点拨】这道题考“固定搭配和介词辨析”。表示“……之间的差异/区别”，英语里最稳的固定表达是 differences between...，哪怕后面指代一群人中的两两对比，习惯上也用 between 来强调个体相互之间的区别。\n【选项逐个排雷】A. of 意为“……的”，differences of 后面一般接“在某方面的差异”，不接“人”表示彼此间的不同；B. among 意为“在三者及以上之中”，虽然常用于多个人，但在“differences + 介词 + 对比对象”这个搭配里，习惯用 between 表示相互对比；C. between 意为“在……之间”，differences between them 表示“他们彼此之间的差异”，搭配最地道；D. from 意为“来自、不同于”，常用于 be different from，不直接用 differences from them 表示彼此差异。",
+    "cheatTip": "对比两者或个体彼此差异，锁定固定搭配differences between。"
+  },
+  {
+    "id": "eng_2010_q45",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】We can always hear differences between them, and the pronunciation of English varies a great deal in different geographical areas. 我们总能听出他们之间的差异，而且英语的发音在不同的地理区域差异很大。\n【白话点拨】这道题考“近义动词词义辨析”。后半句想表达的不是英语发音“从旧变成新”，而是“随着地区不同而各有差异、各不相同”。英文里专门表示“（因地点、时间、条件不同而）有差异、不相同”的动词是 vary。\n【选项逐个排雷】A. varies 意为“变化、存在差异”，常用来表示不同地区或不同人之间“各不相同”，符合“不同地区发音不同”的语境；B. changes 意为“改变、变成”，多指某样东西从一种状态变成另一种状态，不适合指地区间的静态差异；C. shifts 意为“转移、移动”，多指位置、重心或方向的挪动；D. alters 意为“局部修改、改动”，常指人为修改衣服、计划等，不用于语言发音的地区差异。",
+    "cheatTip": "不强调前后变样，只说各地各不相同，用varies最地道。"
+  },
+  {
+    "id": "eng_2010_q46",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】We can always hear differences between them, and the pronunciation of English varies a great deal in different geographical areas. 我们总能听出他们之间的差异，而且英语的发音在不同的地理区域差异很大。\n【白话点拨】这道题考“名词搭配”。空格前面有形容词 geographical（地理的、地域的），“不同的地理____”最自然的组合就是“地理区域”，英文常用 geographical areas。而且下文第52空所在句也有 this area 呼应。\n【选项逐个排雷】A. spaces 意为“空间、空地”，多指物理上的空隙或场所，不和 geographical 搭配；B. parts 意为“部分”，通常说 parts of the world（世界某些地区），很少直接说 geographical parts；C. countries 意为“国家”，同一个国家内部（比如美国南北、英国各地）发音也不同，用“国家”范围太死板；D. areas 意为“地区、区域”，geographical areas 是标准搭配，表示“地理区域”，且与下文 this area 呼应。",
+    "cheatTip": "看到geographical找区域，固定搭配areas且与下文this area相呼应。"
+  },
+  {
+    "id": "eng_2010_q47",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】How do we decide what sort of English to use as a model? 我们如何决定把哪一种英语作为学习榜样（范本）呢？\n【白话点拨】这道题考“下文原词复现”。如果你做完形第一遍拿不准，一定要往后扫两句！后面马上出现了三次原词：use as a model BBC English（把BBC英语当作范本）、take as your model（把……当作你的范本）。这就相当于出题人直接把答案印在后面了。\n【选项逐个排雷】A. guide 意为“向导、指南”，下文没有用这个词来指代模仿的发音标准；B. model 意为“模范、范本、标准”，use ... as a model 表示“把……用作模仿范本”，在下文第53、57、59空所在句反复原词重现，必选；C. symbol 意为“象征、符号”，英语发音是用来模仿学的，不是某种象征；D. direction 意为“方向、指导”，放在 use as a direction 里意思不通顺。",
+    "cheatTip": "完形填空别硬猜，往后多看两句话，高频复现原词model就是答案。"
+  },
+  {
+    "id": "eng_2010_q48",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】This is not a question that can be answered in the same way for all foreign learners of English. 这不是一个能用同一种方式来为所有外国英语学习者回答的问题。\n【白话点拨】这道题考“动宾固定搭配”。前面的主语是 a question（一个问题），后面是被动语态 that can be...，“问题被____”，最基础也最固定的搭配就是“回答问题（answer a question）”。\n【选项逐个排雷】A. given 意为“给”，通常搭配给建议、给答案（give an answer），但“问题”不能说被“给”；B. answered 意为“回答、解答”，answer a question 是铁打的固定搭配，变成被动就是 a question that can be answered；C. satisfied 意为“使满意、满足”，通常说满足要求或需要，不和 question 搭配；D. responded 意为“回应”，它是不及物动词，想接宾语必须加介词 to（respond to a question），这里后面没有 to，直接排除。",
+    "cheatTip": "看见question想answer，respond是不及物，没加to就直接踢。"
+  },
+  {
+    "id": "eng_2010_q49",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】If you live in a part of the world as India, where there is a long tradition of speaking English for general communication purpose, you should select to acquire a good variety of the pronunciation of this area. 如果你住在像印度这样的地方，那里有着把英语用于日常交流的悠久传统，你就应该选择习得该地区的一种优秀发音变体。\n【白话点拨】这道题考“上下文逻辑平行”。往后看第55空那一句：“On the other hand, if you live in a country...（另一方面，如果你住在一个……的国家）”。前后两段明显在做对比分类讨论，后面用了 if，前面对应的就是“如果……”，所以这里填 If 最通顺。\n【选项逐个排雷】A. Because 意为“因为”，表原因，这里不是在解释原因，而是在分情况假设讨论；B. When 意为“当……时候”，强调时间点，不符合分两类情况讨论的逻辑；C. Whether 意为“是否”，常用在 whether...or... 结构里，不能直接引导“如果……”的条件句；D. If 意为“如果”，与下文 On the other hand, if you live in... 形成前后对称的两种假设情况，逻辑严密。",
+    "cheatTip": "后文出现On the other hand, if...，前文对称找If开启分情况讨论。"
+  },
+  {
+    "id": "eng_2010_q50",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】If you live in a part of the world as India, where there is a long tradition of speaking English for general communication purpose, you should select to acquire a good variety of the pronunciation of this area. 如果你住在像印度这样的地方，那里有着把英语用于日常交流的悠久传统，你就应该选择习得该地区的一种优秀发音变体。\n【白话点拨】这道题考“语境常识与句意推理”。空格后面的定语从句给出关键线索：这个地方“有着长期把英语用于日常交流（general communication）的传统”。四个选项国家里，印度曾长期受英国影响，英语至今是其官方和日常通用语言，完全符合线索。\n【选项逐个排雷】A. Russia（俄罗斯）、B. Mongolia（蒙古）、D. Japan（日本）这三个国家虽然也学英语，但都不是把英语作为本国日常通用交流语言的国家，没有“长期用英语日常交际的传统”；C. India（印度）有英语作为通用交际语言的深厚历史传统，完全吻合定语从句描述，正确。",
+    "cheatTip": "靠后面定语从句找线索，长期用英语日常交流的国家果断选印度India。"
+  },
+  {
+    "id": "eng_2010_q51",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】If you live in a part of the world as India, where there is a long tradition of speaking English for general communication purpose, you should select to acquire a good variety of the pronunciation of this area. 如果你住在像印度这样的地方，那里有着把英语用于日常交流的悠久传统，你就应该选择习得该地区的一种优秀发音变体。\n【白话点拨】这道题考“名词近义词辨析与下文提示”。前面有形容词 long（悠久的、长期的），而且下文第56空对比说“no traditional use of English（没有使用英语的传统）”，提示这里讲的正是历史传承下来的“传统（tradition）”。\n【选项逐个排雷】A. tradition 意为“传统”，a long tradition of... 表示“……的悠久传统”，符合一个国家长期使用英语的历史背景；B. use 意为“使用”，一般不说 a long use of speaking，词义重复别扭；C. custom 意为“风俗、习俗”，多指过节、礼仪等民间风俗习惯；D. habit 意为“个人习惯”，指抽烟、早起等个人行为习惯，不能用于整个国家的历史文化。",
+    "cheatTip": "国家历史传承用tradition，民间风俗用custom，个人行为才选habit。"
+  },
+  {
+    "id": "eng_2010_q52",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】If you live in a part of the world as India, where there is a long tradition of speaking English for general communication purpose, you should select to acquire a good variety of the pronunciation of this area. 如果你住在像印度这样的地方，那里有着把英语用于日常交流的悠久传统，你就应该选择习得该地区的一种优秀发音变体。\n【白话点拨】这道题考“动词搭配与词义辨析”。宾语是“一种好的英语发音变体（a good variety of the pronunciation）”。表示通过学习、模仿后天“习得、获得（知识/技能/口音）”，英文最地道的词就是 acquire。\n【选项逐个排雷】A. seize 意为“抓住、夺取”，常用于抓住机会、占领地盘，语气太猛，不能用来配发音；B. acquire 意为“（通过努力或长期接触）获得、习得”，专门用来搭配语言、技能、知识等，非常精准；C. have 意为“拥有”，表达静态拥有，而 select to do 强调主动去学来、获得，have 太弱；D. hold 意为“握住、持有、举办”，不能和“学习某种发音”搭配。",
+    "cheatTip": "学语言、练技能、掌握口音这种后天习得，高级固定搭配认准acquire。"
+  },
+  {
+    "id": "eng_2010_q53",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】It would be mistaken in these circumstances to use as a model BBC English or anything of the sort. 在这种情况下，把BBC英语或诸如此类的发音当作范本是错误的。\n【白话点拨】这道题考“介词固定短语”。英文里想说“在这种情况下/在这些条件下”，有一个专升本高频固定词组叫 in these circumstances。看到前面是介词 in，后面是 these，直接优先想 circumstances。\n【选项逐个排雷】A. actions 意为“行动、动作”，一般搭配 take action，不和 in these 构成“在这种情况下”的意思；B. decisions 意为“决定”，不用于 in these decisions 表示处境；C. combinations 意为“结合、组合”，带入句中“在这些组合中”完全说不通；D. circumstances 意为“情况、环境”，in these circumstances 是固定搭配，意为“在这种情况下”，完美贴合语境。",
+    "cheatTip": "看见in these加名词复数，高频固定短语in these circumstances表示在这种情况下。"
+  },
+  {
+    "id": "eng_2010_q54",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】It would be mistaken in these circumstances to use as a model BBC English or anything of the sort. 在这种情况下，把BBC英语或诸如此类的发音当作范本是错误的。\n【白话点拨】这道题考“固定习惯用语”。英文里列举了一样东西后，如果想说“或者诸如此类的任何东西”，固定短语就是 or anything of the sort（或者这一类的任何东西）。这里的“错了（mistaken）”含有否定意味，所以也不用 everything，而用 anything。\n【选项逐个排雷】A. everything 意为“每件事”，说“BBC英语或此类每样东西”不符合英语固定表达；B. nothing 意为“什么都没有”，放进去意思变成“用BBC英语或什么都不用”，逻辑矛盾；C. things 意为“事物”，缺少“此类任何东西”的泛指感，不构成习惯搭配；D. anything 意为“任何事物”，anything of the sort 是地道固定短语，意为“诸如此类的任何东西”，准确。",
+    "cheatTip": "列举之后说诸如此类，固定短语认准or anything of the sort。"
+  },
+  {
+    "id": "eng_2010_q55",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】On the other hand, if you live in a country where there is no traditional use of English, you must take as your model some forms of practical English pronunciation. 另一方面，如果你住在一个没有使用英语传统的国家，你就必须把某些实用的英语发音形式当作你的范本。\n【白话点拨】这道题考“定语从句关系词”。先找先行词是 a country（一个国家，表示地点）。再看后面的从句：there is no traditional use of English（那里没有使用英语的传统），主语、系动词、表语全都不缺，是一个完整的句子！既然从句不缺主语也不缺宾语，只是在“那个国家里（in the country）”缺少地点状语，所以必须选关系副词 where。\n【选项逐个排雷】A. which 和 B. that 都是关系代词，它们在定语从句里必须充当主语或宾语，但这里 there be 句型成分完整，用它们会多出一个成分；C. where 是关系副词，相当于 in which，在从句中作地点状语（在这个国家里），完全符合语法；D. wherever 意为“无论哪里”，用来引导地点状语从句，不能用来引导前面有明确先行词 country 的定语从句。",
+    "cheatTip": "定语从句先看缺不缺主宾，先行词是地点且从句成分完整，果断选where。"
+  },
+  {
+    "id": "eng_2010_q56",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】On the other hand, if you live in a country where there is no traditional use of English, you must take as your model some forms of practical English pronunciation. 另一方面，如果你住在一个没有使用英语传统的国家，你就必须把某些实用的英语发音形式当作你的范本。\n【白话点拨】这道题考“词性判断与名词搭配”。看空格前后：前面是形容词 traditional（传统的），后面是介词 of。夹在“形容词”和“of”中间，必须填一个名词！而且“traditional use of English”意思是“使用英语的传统”，和前文第51空的“tradition of speaking English”形成对比。\n【选项逐个排雷】A. use 这里用作名词，意为“使用、运用”，traditional use of English 表示“使用英语的传统”，词性和语义都完美；B. used 是过去式/过去分词或形容词“用过的”，不能被 traditional 修饰后接 of；C. useful 是形容词“有用的”，形容词后面不能直接接 of English 当名词中心语；D. usefulness 意为“有用性、实用性”，意思不对，这里讲的是“使用英语的传统”，不是“英语有没有用的传统”。",
+    "cheatTip": "形容词加空格再加of，中间必须填名词，使用英语用use不用useful。"
+  },
+  {
+    "id": "eng_2010_q57",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】On the other hand, if you live in a country where there is no traditional use of English, you must take as your model some forms of practical English pronunciation. 另一方面，如果你住在一个没有使用英语传统的国家，你就必须把某些实用的英语发音形式当作你的范本。\n【白话点拨】这道题考“上下文语义理解”。前文刚说完在没有英语传统的国家里，后面接着说“你选哪一种形式其实关系不大，最有效的是选你最常听到的那种”。这说明作者并不强求某种高高在上的标准，而是建议选“实用的、实际可接触到的（practical）”英语发音作为范本。\n【选项逐个排雷】A. domestic 意为“国内的、家庭的”，没有英语传统的国家本国就没有英语发音，不可能学“国内的”；B. practical 意为“实际的、实用的”，指在现实学习环境中真正用得上、方便模仿的英语发音，与下文“选最常听到的”逻辑一致；C. national 意为“国家的、民族的”，意义同 domestic，在非英语国家里找不到所谓的“本国英语发音”；D. new 意为“新的”，文章并没有提要学“最新潮的”发音，而是强调实用和好模仿。",
+    "cheatTip": "没有英语传统的国家不求高大上，要选现实可用的范本，锁定practical实用的。"
+  },
+  {
+    "id": "eng_2010_q58",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】It does not matter very much which form you choose. 你选择哪一种形式并不太重要。\n【白话点拨】这道题考“高频固定句型”。零基础同学一定要把 It does not matter... 背成条件反射，意思是“没关系、不重要”。这句话里 It 是形式主语，真正的主语是后面的 which form you choose（你选哪一种形式）。\n【选项逐个排雷】A. matter 意为“要紧、有关系”，It does not matter... 是铁打的固定句型，表示“……并不重要”；B. affect 意为“影响”，是及物动词，后面必须直接接受影响的对象（affect something），不能光秃秃放这儿；C. trouble 意为“麻烦、困扰”，同样是及物动词，意思和结构都不对；D. care 意为“关心、在意”，主语通常是人（I don't care），不能用形式主语 It 来说“It doesn't care”。",
+    "cheatTip": "形式主语It配does not，表示没关系不重要，铁定句型选matter。"
+  },
+  {
+    "id": "eng_2010_q59",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】The most effective way is to take as your model the sort of English you can hear most often. 最有效的方法就是把你能最常听到的那种英语当作你的范本。\n【白话点拨】这道题考“形容词词义辨析与语境推理”。前面刚说“你选哪种形式不太要紧”，紧接着就要给出一个最好用、最有效果的建议了。“The most ____ way（最……的方法）”，拿最常听到的英语当范本，这样学习效果最好，当然是“最有效的（effective）方法”。\n【选项逐个排雷】A. ordinary 意为“普通的、平常的”，作者在给学习者提最优建议，不会说“最普通的方法”；B. sensitive 意为“敏感的、体贴的”，通常形容人或皮肤，不能用来修饰方法；C. effective 意为“有效的”，the most effective way 表示“最有效的方法”，完全贴合提建议的语境；D. careful 意为“仔细的、小心的”，通常修饰人或做事态度，很少直接说“最仔细的方法”。",
+    "cheatTip": "给建议说最管用的办法，首选effective有效的，别选普通的或仔细的。"
+  },
+  {
+    "id": "eng_2010_q60",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】The most effective way is to take as your model the sort of English you can hear most often. 最有效的方法就是把你能最常听到的那种英语当作你的范本。\n【白话点拨】这道题考“及物动词与不及物动词用法辨析”。前面讲的是英语“发音（pronunciation）”，发音是用来用耳朵“听”的。关键看语法：A项 listen 是不及物动词，后面必须加介词 to 才能接宾语（listen to English），空格后面根本没有 to！而 D项 hear 是及物动词，可以直接接前面的 English（定语从句省略了宾语 that），而且 hear 强调“自然听到、经常接触听到”，正符合语境。\n【选项逐个排雷】A. listen 意为“听”，虽然也是听，但它是绝对的不及物动词，后面没有介词 to 就不能用，最容易踩坑；B. find 意为“找到、发现”，跟发音听觉联系不如 hear 贴切；C. notice 意为“注意到”，多指视觉或意识上留意到，不如“听到”准确；D. hear 意为“听见、听到”，既是及物动词（不需加 to），又符合“最常听到的英语发音”这一意思，完美入选。",
+    "cheatTip": "listen后没跟to就直接淘汰，能直接听见声音的及物动词选hear。"
+  },
+  {
+    "id": "eng_2010_q61",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】这篇文章主要围绕什么内容展开？（正确选项 D 的意思是：生命是如何在一座火山形成的岛屿上开始的。）\n【原文定位】第一段讲火山喷发形成海岛：“an undersea volcano broke out... In this way, an island rose up in the sea.（海底火山爆发……就这样一座岛屿在海中升起）”；第二段讲土壤形成：“In this way, soil and sand came into being.（就这样土壤和沙子形成了）”；第三段讲植物率先扎根，随后昆虫和动物才能生存：“So plants had to be the first life on this new island.（所以植物必然是这座新岛上的第一批生命）”。全篇把“火山造岛→风化出土壤→植物成为首批生命”串联起来，同义概括就是 D 选项。\n【选项排雷与依据】A. 海底火山是如何爆发的——以偏概全，只是第一段开头引子；B. 一座岛屿如何在海中升起——以偏概全，只涵盖了第一段；C. 土壤是如何在新岛上形成的——以偏概全，只涵盖了第二段；D. 生命是如何在火山形成的岛屿上开始的——准确概括了全篇三段从造岛、生土到生命诞生的完整主线，正确。",
+    "cheatTip": "主旨题最怕只见树木不见森林，只讲某一段的选项都是以偏概全，选串起全篇的D。"
+  },
+  {
+    "id": "eng_2010_q62",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章内容，这座岛屿最初的土壤是从哪里来的？（正确选项 C 的意思是：从它自身的岩石。）\n【原文定位】定位到第二段：“As time went on, hot sun and cool rains made the rock split and break to pieces. Sea waves hit against the rock. In this way, soil and sand came into being.（随着时间推移，烈日和冷雨使岩石裂开并碎成小块。海浪撞击岩石。就这样，土壤和沙子形成了。）”这里明确说明土壤是由岛上的“岩石（the rock）”碎裂转化来的，直接对应选项 C（its own rock）。\n【选项排雷与依据】A. 海浪——偷换概念，海浪只是撞击岩石的外力工具，不是土壤本身的原料来源；B. 风吹来的沙子——无中生有，原文第三段才提风吹来植物种子和昆虫，没说风吹来沙子；C. 它自身的岩石——与第二段“岩石裂开碎成小块形成土壤”完全吻合，正确；D. 冷雨——偷换概念，冷雨同样只是使岩石风化裂开的条件之一，不是土壤本身来源。",
+    "cheatTip": "问事物来源先找原材料，雨水海浪只是外力工具，岩石碎裂才是土壤真身。"
+  },
+  {
+    "id": "eng_2010_q63",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】第三段中的“naked”一词可以被下面哪个词替换？（正确选项 D 的意思是：光秃秃的、荒芜的。）\n【原文定位】定位到第三段第一句：“Nothing lived on the naked soil.（没有任何生物生活在这片____土壤上。）”既然上面“Nothing lived（什么生命都没有）”，没有草也没有树也没有动物，那这片土壤的状态肯定就是“光秃秃的、裸露的”。选项 D 的 bare 正好就是“裸露的、光秃秃的”意思，完美替换。\n【选项排雷与依据】A. red 意为“红色的”，原文完全没提土壤颜色，属于无中生有；B. new 意为“新的”，虽然岛是新岛，但紧挨着 Nothing lived on...，强调的是上面空无一物、光秃秃的状态，而不是时间新旧；C. old 意为“旧的、老的”，和文章“新形成的岛屿”意思相反；D. bare 意为“赤裸的、光秃秃的”，与 naked 同义，且完美贴合“上面没有任何生物”的语境，正确。",
+    "cheatTip": "猜词题看紧邻上下文，前文说Nothing lived无生物，光秃裸露就选bare。"
+  },
+  {
+    "id": "eng_2010_q64",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】事物在这座岛上出现（形成）的先后顺序是什么？（正确选项 A 的意思是：土壤、植物和动物。）\n【原文定位】按段落时间线定位：第二段末尾说“In this way, soil and sand came into being.（土壤和沙子形成了）”——先有土壤；第三段接着说“Only plants could grow first.（只有植物能最先生长）”、“Insects couldn’t stay until there were plants for them to eat. So plants had to be the first life on this new island.（直到有了植物可吃昆虫才能留下，所以植物必然是第一批生命）”——接着是植物，最后才能有以植物为食的昆虫等动物。顺序就是：土壤 → 植物 → 动物。\n【选项排雷与依据】A. 土壤、植物和动物——完全符合第二段出土壤、第三段先长植物再留动物的时间线，正确；B. 土壤、小生物和植物——顺序颠倒，原文明确说了没有植物提供食物，小生物留不下来；C. 土壤、鸟类和植物——偷换概念，鸟只是路过带去种子，不是在岛上形成定居的生命顺序；D. 土壤、人类和动物——无中生有，全文根本没有提到人类（human beings）。",
+    "cheatTip": "排序题按段落时间线捋，无土不生草，无草不留虫，顺序铁定是土、植物、动物。"
+  },
+  {
+    "id": "eng_2010_q65",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章内容，以下哪一项是正确的？（正确选项 C 的意思是：没有植物，昆虫就无法在这个岛上生存。）\n【原文定位】定位到第三段倒数第二句：“Insects couldn’t stay until there were plants for them to eat.（直到有了供它们食用的植物，昆虫才能留下来。）”这句话用“not...until...”句型表达，换句大白话说就是“没有植物，昆虫就活不下来”，与选项 C（Insects could not live on the island without plants）实现了完美的同义替换。\n【选项排雷与依据】A. 蜘蛛是岛上最早能生存的生命——与原文相反，原文明确指出“plants had to be the first life（植物才是第一批生命）”，蜘蛛织了网也没虫吃；B. 这座岛离任何一块陆地都很遥远——偷换概念且绝对化，原文第一段只说“miles from the nearest island（距离最近的岛屿几英里远）”，并没有说离“任何一片陆地”都很远；C. 没有植物昆虫就无法在岛上生活——精准同义替换了原文的 couldn't stay until there were plants，正确；D. 植物是人类带到岛上的——偷换概念，原文第三段说的是“wind and birds brought plant seeds（风和鸟带来了植物种子）”，不是人类。",
+    "cheatTip": "正误判断题紧盯not...until同义替换，没植物就留不下，对应without plants不能活。"
+  }
+]

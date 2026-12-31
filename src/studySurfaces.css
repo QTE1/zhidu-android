@@ -1,0 +1,207 @@
+/* The wallpaper is shared by the task pages and the full-screen panels.
+   Use opaque paper for notation, and a separate outer layer for controls. */
+:root[data-photo] {
+  --desk-scrim:rgba(6,14,26,.39);
+  --desk-panel:linear-gradient(145deg,#ffffff1a,#c2e4ff07),rgba(12,23,39,.59);
+  --desk-raised:rgba(12,24,42,.78);
+  --desk-stroke:rgba(244,250,255,.25);
+  --desk-shadow:inset 0 1px 0 #ffffff4a,inset 0 -1px 0 #cbeaff12,0 7px 21px #04091621;
+  --desk-blue:#096adb;
+  --page-paper:#192537;
+  --paper-inset:#233248;
+}
+:root[data-photo][data-theme=dark]{
+  --desk-scrim:rgba(4,10,22,.58);--desk-panel:linear-gradient(130deg,#c7dfff17,#c7dfff05),#071124ab;
+  --desk-raised:#081428ce;--page-paper:#111b2c;--paper-inset:#1c2b42;
+}
+:root[data-surface][data-photo]{
+  --desk-scrim:#03183050;--desk-panel:linear-gradient(148deg,#b6e4ff2b,#80caf706),#06223b9c;
+  --desk-raised:#07273dc9;--desk-stroke:#c5ecff61;--page-paper:#112b41;--paper-inset:#193951;
+  --desk-shadow:inset 1px 1px 1px #d3f5ff82,inset -1px -1px 1px #72d0f848,0 10px 26px #001c3433;
+}
+:root[data-photo] :is(main[data-view]:not([data-view=dashboard]),.coach-screen,.zd-personal,.zd-wordpack-screen,.zd-geo3d-screen,
+ [data-testid=welcome-gate],[data-testid=formula-drawer],.glass-sheet,[data-testid=note-editor-modal],[data-testid=routine-overview-modal],dialog.z-sheet,.daily-share-dialog,.study-home .study-details){
+  --bg-app:var(--page-paper);--bg-card:var(--paper-inset);--bg-elevated:var(--page-paper);--bg-subtle:#c7e1ff1a;
+  --border-strong:#c8dcf646;--border-subtle:#e2f1ff24;--line:#daecff32;--field:#10213fcf;
+  --paper:var(--page-paper);--soft:#cedfff1b;--text-primary:#f7fbff;--text-secondary:#e0eaff;--text-muted:#d4def1;
+  --ink:#f5faff;--quiet:#cfdef3;--accent-primary:#85c6ff;--accent-success:#6ee9bc;--accent-error:#ffb0ad;--tint:#6bb6ff2e;
+  --water:#c8e8ff;--mist:#abceff20;--iris:#bbe4ff44;--lg-text:#f7fbff;--lg-muted:#daeaff;--lg-popup:#0f2139b8;--lg-shine:#ffffff10;--lg-edge:#ffffff42;
+  --step-ink:white;--step-base:#081b3299;--step-mark:#5395e56b;
+  color:var(--text-primary);color-scheme:dark;
+}
+:root[data-photo] main[data-view]:not([data-view=dashboard]){
+  background:var(--desk-scrim);border-radius:20px 20px 0 0;min-height:calc(100dvh - 60px)
+}
+:root[data-photo] :is(.coach-screen,.zd-personal,[data-testid=welcome-gate],.zd-wordpack-screen,.zd-geo3d-screen){
+  background:#102035;isolation:isolate;
+}
+:root[data-photo] :is(.coach-screen:not([data-page=appearance],[data-page=options],[data-page=teacher]:has(.companion-hello)),
+ .zd-personal,[data-testid=welcome-gate],.zd-wordpack-screen,.zd-geo3d-screen)::before{
+  content:"";position:fixed;inset:-4%;z-index:-1;pointer-events:none;
+  background:linear-gradient(var(--desk-scrim),var(--desk-scrim)),var(--wall-image) var(--wall-position) / cover;
+  filter:blur(var(--wall-blur,7px)) brightness(.74) saturate(1.15)
+}
+:root[data-photo] .coach-screen:has(.companion:not(:has(.companion-hello))) {background:var(--page-paper)}
+:root[data-photo] :is(.coach-screen,.zd-personal,.zd-wordpack-screen,.zd-geo3d-screen)>header{
+  background:var(--desk-panel)!important;box-shadow:var(--desk-shadow)!important;color:white
+}
+:root[data-photo] :is(.coach-screen,.zd-personal,.zd-wordpack-screen,.zd-geo3d-screen)>header button{
+  color:var(--ink);background:#e0f2ff1e;box-shadow:inset 0 1px 1px #fff4
+}
+:root[data-photo] :is(main[data-view]:not([data-view=dashboard]),.coach-screen,.zd-personal)
+ :is(.panel,.surface-card,.session-heading,.module-header,.paper-cover,.empty-review,.coach-entry,.estimate-grid>div,.probe-main,
+  .z-stack>details,.rhythm,.personal-panel,.coach-line,.home-daily-grid>button,.z-deep:not(.exam-run)>details,.agent-list),
+:root[data-photo] .zd-personal :is(article,fieldset),
+:root[data-photo] .coach-screen .companion .turn.user,
+:root[data-photo] .study-home .study-details:not([inert]){
+  background:var(--desk-panel);border-color:var(--desk-stroke);border-radius:var(--sheet-radius);
+  box-shadow:var(--desk-shadow);color:var(--text-primary)
+}
+:root[data-photo] .study-home .study-details .study-grid{background:none}
+:root[data-photo] :is(.session-heading,.module-header,.empty-review){padding:14px}
+:root[data-photo] .module-header>.session-row{background:none}
+:root[data-photo] .module-header>div:not(.session-row){background:#101e334d}
+:root[data-photo] .module-header :is(p,small){color:var(--text-secondary);text-shadow:0 1px 4px #0006}
+:root[data-photo] .study-stepper button[aria-current=step]{color:#fff}
+:root[data-photo] .study-stepper button[aria-current=step] span{background:#fff;color:#123f75}
+:root[data-photo] .zd-personal .zd-tab[aria-pressed=true],:root[data-photo] .zd-personal button.zd-primary,
+:root[data-photo] :is(.coach-form,.z-deep,.coach-practice) :is(.primary,.coach-solid,.coach-start,.z-primary),
+:root[data-photo] :is(.paper-title,.years) button[aria-pressed=true],:root[data-photo] .paper-title button:first-child,
+:root[data-photo] .years button[aria-pressed=true] small,
+:root[data-photo] .exam-running button.mock-exam-grade{
+  background:var(--desk-blue);color:white;border-color:#c8e4ff77;box-shadow:inset 0 1px 1px #ffffff78
+}
+:root[data-photo] .paper-title button:not(:first-child){background:#ffffff1a;color:white;box-shadow:var(--wall-ring)}
+:root[data-photo] .years button:not([aria-pressed=true]){background:#ffffff15;color:var(--ink);border-color:var(--desk-stroke)}
+:root[data-photo] .years button:not([aria-pressed=true]) small{color:var(--text-muted)}
+:root[data-photo] .papers .year-panel{padding:14px}
+:root[data-photo] .paper-cover .study-paper{color:#c1e0ff}
+:root[data-photo] :is(.exam-running .mock-exam-exit,.session-row button,.session-row .counter,.exam-map button:not([aria-current=true]),
+ .coach-body .coach-small,.coach-body .coach-line,.zd-personal button:not(.zd-primary,.is-on),.z-deep button:not(.primary,.z-primary),
+ .companion .quick-ask button,.companion>.coach-row button,.coach-body .hello-actions button,.practice-topic-list button){
+  color:#f6faff;background-color:#a2cdff1c;border-color:var(--border-strong)
+}
+:root[data-photo] .coach-screen[data-page=teacher]:has(.companion-hello) .coach-body .companion{--text-secondary:white}
+:root[data-photo] .coach-screen .companion .turn.assistant{
+  background:var(--page-paper);color:#f8fbff;padding:14px;border-radius:21px;box-shadow:var(--desk-shadow)
+}
+:root[data-photo] .coach-chat.companion .chat-write{
+  --lg-popup:#102442c9;--lg-shine:#ffffff10;--lg-text:#fff;--lg-muted:#c9dbed;
+  color:#fff;border-color:#fff4!important;box-shadow:var(--wall-ring)!important
+}
+:root[data-photo] .companion .chat-write textarea{color:#fff}
+:root[data-photo] .companion .chat-write button.attach-toggle,
+:root[data-photo] .companion .chat-write .send-row button:disabled{background:#ffffff24;color:#f8faff}
+:root[data-photo] .companion .chat-write .send-row button:not(:disabled,:is(.recording,.listening)){background:var(--desk-blue);color:#fff}
+:root[data-photo] .companion :is(.byline,.talk-date,.companion-kicker,.companion-hello p){color:var(--text-secondary)}
+:root[data-photo] .companion .attachment-menu{background:var(--page-paper);color:var(--ink)}
+:root[data-photo] :is(.coach-screen,.zd-personal,main[data-view]:not([data-view=dashboard]),dialog.z-sheet,.glass-sheet)
+  :is(input:not([type=checkbox],[type=range],[type=radio],[type=file]),select,textarea):not(.chat-write textarea){
+  color:var(--ink);background-color:#142437bf;border-color:var(--border-strong);caret-color:#88daff
+}
+:root[data-photo] :is(.coach-screen,.zd-personal,.item-sheet,.glass-sheet,dialog.z-sheet) :is(input,textarea)::placeholder{
+  color:#d4e3f5;opacity:.82
+}
+:root[data-photo] :is(.item-sheet,.coach-practice .guide-stem,.exam-content,.analysis-box,.equation-proof,.formula-example>section,
+  [data-testid=formula-drawer],.diagnostic-passage){
+  color:var(--text-primary);background:var(--page-paper);text-shadow:none
+}
+:root[data-photo] .item-sheet{
+  padding:clamp(12px,3.4vw,20px);border-radius:22px;box-shadow:var(--desk-shadow);
+  overflow-wrap:anywhere;min-width:0
+}
+:root[data-photo] .item-sheet .item-meta{color:var(--text-secondary);border-color:var(--border-subtle)}
+:root[data-photo] .item-sheet :is(.objective,.subjective,.thought,.analysis-box) {color:var(--text-primary)}
+:root[data-photo] :is(.item-sheet,.coach-screen,.zd-personal,.glass-sheet,.exam-content,.z-sheet)
+ :is(.text-slate-900,.text-gray-900,.text-zinc-900,.text-black){color:#eff5ff}
+:root[data-photo] :is(.item-sheet,.coach-screen,.zd-personal,.glass-sheet,.exam-content,.z-sheet)
+ :is(.text-emerald-600,.text-emerald-700,.text-emerald-800,.zd-ok){color:#80e7bc}
+:root[data-photo] :is(.item-sheet,.coach-screen,.zd-personal,.glass-sheet,.exam-content,.z-sheet)
+ :is(.text-amber-600,.text-amber-700,.text-amber-800,.zd-warn){color:#ffd082}
+:root[data-photo] :is(.item-sheet,.coach-screen,.zd-personal,.glass-sheet,.exam-content,.z-sheet)
+ :is(.text-rose-600,.text-rose-700,.text-red-600,.text-red-700){color:#ffa7ae}
+:root[data-photo] :is(.item-sheet,.coach-screen,.glass-sheet,.z-sheet)
+ :is(.text-indigo-700,.text-blue-700,.text-violet-700,.text-sky-700){color:#b4d9ff}
+:root[data-photo] :is(.item-sheet,.coach-screen,.zd-personal,.glass-sheet,dialog.z-sheet) .katex{color:inherit}
+:root[data-photo] main .next-controls{
+  background:var(--desk-raised);border-radius:23px;border:1px solid var(--desk-stroke);padding:8px;box-shadow:var(--desk-shadow)
+}
+:root[data-photo] .next-controls button{background:#ffffff17;color:#fff}
+:root[data-photo] .next-controls button:not(:disabled):last-of-type{background:var(--desk-blue)}
+:root[data-photo] :is(.glass-sheet,dialog.z-sheet,.daily-share-dialog,[data-testid=routine-overview-modal],[data-testid=note-editor-modal]){
+  --lg-popup:#102035ed;--lg-text:white;--lg-muted:#dbe8ff;--ink:white;
+  color:var(--text-primary);border-color:var(--desk-stroke)!important;
+}
+:root[data-photo] :is([data-testid=formula-drawer],.zd-geo3d-screen,.zd-wordpack-screen)>header{border-bottom-color:var(--desk-stroke)}
+:root[data-photo] :is(.companion,.item-sheet,.coach-form) .z-help{background:#2660a6;color:white;border-color:var(--desk-stroke)}
+:root[data-photo] .study-layer[data-open=true][data-drawer=false]{background:rgba(9,19,34,.12)}
+:root[data-photo] .study-layer .study-picker{background-color:#0d2033db!important;box-shadow:var(--wall-ring),0 16px 40px #00102454!important}
+:root[data-photo] .study-layer .study-picker button{color:white}
+:root[data-photo] .study-layer .study-picker button[aria-pressed=true]{background:#2188ed61}
+:root[data-photo] :is(.session-heading,.paper-cover,.study-stepper,.mock-exam-actions,.coach-line,.surface-card,.next-controls,.settings-hub){
+  -webkit-backdrop-filter:blur(13px) saturate(150%);backdrop-filter:blur(13px) saturate(150%)
+}
+:root[data-low-gpu] :is(.session-heading,.paper-cover,.study-stepper,.mock-exam-actions,.coach-line,.surface-card,.next-controls,.settings-hub){
+ -webkit-backdrop-filter:none;backdrop-filter:none
+}
+:root[data-wall=classic] :is(.study-top,.study-bottom,.study-drawer,.study-picker,.study-results,.glass-sheet,.z-sheet,.coach-screen,.study-composer,.tool-menu){
+ --text-primary:#181818;--text-secondary:#555;--text-muted:#656565;--ink:#181818;--quiet:#666;--lg-text:#181818;--lg-muted:#666;
+}
+:root[data-wall=classic][data-theme=dark] :is(.study-top,.study-bottom,.study-drawer,.study-picker,.study-results,.glass-sheet,.z-sheet,.coach-screen,.study-composer,.tool-menu){
+ --text-primary:#fafafa;--text-secondary:#d5d5d5;--text-muted:#bcbcbe;--ink:#fff;--quiet:#bdbdbd;--lg-text:#fff;--lg-muted:#bdbdbd;
+}
+:root[data-wall=classic] .wall-options{background:var(--bg-app);border-color:var(--border-strong)}
+:root[data-wall=classic] .wall-picker button{color:var(--text-primary)}
+:root[data-wall=classic] .study-intro .phase-link{color:var(--text-primary)}
+@media(max-width:380px){
+ :root .mobile-desk .study-chips{gap:2px}
+ :root .mobile-desk .study-chips>button{padding-inline:4px;font-size:12px}
+ :root .mobile-desk .study-chips>button svg{width:14px}
+ :root .study-stepper>button{font-size:12px;gap:3px}
+ :root[data-photo] .item-sheet{padding:12px}
+}
+/* Modal shadows and the wallpaper must not turn a panel into a second
+   scroll container when Android moves focus to the first control. */
+:root .coach-screen{overflow:clip!important;overscroll-behavior:contain}
+:root .coach-screen>.coach-body{min-height:0;min-width:0;overflow-x:hidden;overflow-y:auto;scroll-padding-block:12px 88px}
+:root .coach-screen>.coach-body:has(.companion){overflow:hidden}
+:root[data-photo] .coach-screen .voice-input-bar:not(.error){color:#fff;background:#112641e6;text-shadow:none}
+:root[data-photo] .coach-screen .voice-input-bar.error{color:#ffd4cc;background:#472629}
+:root[data-photo] .coach-screen .voice-input-bar button{color:inherit}
+:root[data-photo] .coach-form :is(.coach-line,.coach-entry,.probe-main){padding:12px 15px;line-height:1.55}
+:root[data-photo] .coach-form .coach-line{border-radius:19px;min-height:44px}
+:root[data-photo] .coach-form .estimate-grid>div{padding:14px}
+:root[data-photo] .module-header .session-row{flex-wrap:wrap;row-gap:6px;column-gap:9px}
+:root[data-photo] .session-row .counter{border-radius:12px;padding:2px 8px;font-variant-numeric:tabular-nums}
+:root[data-photo] .session-row h2{font-size:clamp(19px,5.4vw,24px)}
+:root[data-photo] .module-header .session-row h2{flex:0 1 auto;min-width:0;overflow-wrap:anywhere}
+:root[data-photo] .exam-running .mock-time-left{color:#ffcf92!important}
+:root[data-photo] main .paper-title{min-width:0}
+:root[data-photo] .papers .section-head h2{white-space:nowrap}
+:root[data-photo] .papers .section-head .z-picker{min-width:0;flex:1}
+:root[data-photo] .item-sheet :is(.surface-card,[data-testid=question-stem]){box-shadow:none;border:0;background:transparent;color:var(--text-primary);padding-inline:0}
+:root[data-photo] .item-sheet button[data-excluded]{box-shadow:none}
+:root[data-photo] [data-testid=formula-drawer]{--ink:white;--text-primary:white;--text-secondary:#dae7ff;--text-muted:#bbd2ef;--bg-app:var(--page-paper);--bg-card:var(--paper-inset);--bg-subtle:#28405a;--bg-elevated:var(--page-paper);--border-subtle:#b0d6ff38;--border-strong:#a9d3ff50;background:var(--page-paper);color:white}
+:root[data-photo] [data-testid=formula-drawer] :is(h2,h3,h4,summary,.extras,.method-path){color:#f5f8ff}
+:root[data-photo] [data-testid=formula-drawer] .extras{line-height:1.8;font-size:14px}
+:root[data-photo] [data-testid=formula-drawer] .formula-example section{padding:13px;box-shadow:inset 0 1px 0 #ffffff16}
+:root[data-photo] [data-testid=formula-drawer] nav button[aria-selected=true],:root[data-photo] [data-testid=formula-drawer] .z-help{color:white;background:#155eaa}
+:root[data-photo] [data-testid=formula-drawer] .katex{color:inherit}
+:root[data-photo] .equation-proof>div:not(:first-child){max-width:100%;white-space:normal;overflow-wrap:anywhere}
+:root[data-photo] .equation-proof .katex{font-size:1.08em}
+:root[data-photo] .equation-proof .katex .base{white-space:nowrap}
+:root[data-photo] :is(.zd-personal,.coach-screen) .z-deep button.primary{background:var(--desk-blue);color:#fff}
+:root[data-photo] .coach-body .coach-form :is(.primary,.coach-solid,.coach-start){color:#fff}
+:root[data-photo] .coach-screen[data-page=teacher] .coach-chat .voice-talk-btn{overflow:visible}
+:root[data-photo] .coach-screen .coach-body .coach-chat .chat-write:has(.voice-talk-btn:not(.idle)) textarea{opacity:0}
+:root .chat-write .voice-talk-btn:has(.zd-voice-pill:not([data-stage=idle])){overflow:visible;scale:1}
+:root .zd-voice-pill:not([data-stage=idle]){color:white;text-shadow:none;z-index:10}
+:root .wall-options .wall-category h4{font-weight:550}
+:root .wall-options .wall-category:has([data-scene=lake]) .wall-picker{grid-template-columns:repeat(4,minmax(0,1fr))}
+:root[data-wall=classic] .study-top button,:root[data-wall=classic] .coach-screen header button{background:none;box-shadow:none}
+:root[data-wall=classic] .study-home.mobile-desk .home-subline,:root[data-wall=classic] .study-home.mobile-desk .daily-task-link{color:var(--text-secondary)}
+@media(max-width:420px){
+ :root[data-photo] .papers .section-head{align-items:stretch;flex-direction:column;gap:7px}
+ :root[data-photo] .paper-cover .study-paper{display:none}
+ :root[data-photo] .paper-title .paper-actions button{font-size:14px;padding-inline:14px}
+}

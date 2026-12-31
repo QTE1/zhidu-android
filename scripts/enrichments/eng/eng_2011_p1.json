@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2011_q01",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The shop assistant was dismissed as she was accused of cheating customers. 这名女店员因被指控欺骗顾客而被解雇了。\n【白话点拨】这道题考的是“被指控做某事”的固定动词搭配，突破口在于空格后面的介词 of。在英语里，表示“指责、指控某人做某事”，要用 accuse sb. of doing sth.，变成被动语态就是 be accused of doing sth.。只要记住后面跟的是 of，就能一秒锁定答案 A。\n【选项逐个排雷】A. accused 意为“指控、控告”，常与介词 of 搭配（be accused of），符合空格后的 of cheating，正确；B. charged 也可表示“控告”，但它固定搭配介词 with（be charged with），不能接 of，排除；C. scolded 意为“责骂”，常用搭配为 scold sb. for doing sth.，不与 of 连用，排除；D. cursed 意为“诅咒、咒骂”，常用搭配为 curse sb. for sth.，不与 of 连用，排除。",
+    "cheatTip": "看见of选accused，看见with选charged，被指控搭配牢记！"
+  },
+  {
+    "id": "eng_2011_q02",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】The murderer was brought in, with his hands tied behind his back. 这名杀人犯双手被反绑在背后带了进来。\n【白话点拨】这道题考的是“with + 宾语 + 宾语补足语”的复合结构，核心是判断“他的双手（his hands）”和“绑（tie）”之间是什么关系。人不会自己把自己双手反绑起来，所以“手”和“绑”是被动关系；而且犯人是被绑好之后才带进来的，动作已经完成，因此要用过去分词 tied 来同时表示“被动”和“已完成”。\n【选项逐个排雷】A. being tied 是现在分词的被动式，表示“正在被绑”，不符合“绑好后才带进来”的语境，排除；B. having tied 是现在分词的完成主动式，表示主动动作，而手是被绑的，排除；C. to be tied 是不定式的被动式，表示“将要被绑”，与已发生的动作不符，排除；D. tied 是过去分词，既表被动又表动作完成，符合题意，正确。",
+    "cheatTip": "with复合结构看主被动，双手是被绑住，果断选过去分词tied！"
+  },
+  {
+    "id": "eng_2011_q03",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Needless to say, he inherited his good looks and sense of humor from his mother. 不用说，他俊朗的外表和幽默感都是遗传自他母亲。\n【白话点拨】这道题考的是动词词义辨析与介词 from 的搭配。句意说他的好相貌和幽默感都是“从妈妈那里得来的”，也就是“遗传、继承”。英语中“从某人那里继承/遗传……”固定用 inherit sth. from sb.。同时要注意 C 选项 inhibit 和 A 选项长得特别像，考试专门用来迷惑粗心的同学。\n【选项逐个排雷】A. inherited 意为“继承、遗传”，常与 from 连用（inherit...from...），符合“外貌和幽默感遗传自母亲”的句意，正确；B. carried 意为“携带、搬运”，不能表示遗传特质，排除；C. inhibited 意为“抑制、阻碍”，词义与句意完全不符，属于形近词干扰，排除；D. resembled 意为“看起来像、类似”，本身是及物动词，直接接宾语（resemble his mother），不能加介词 from，排除。",
+    "cheatTip": "inherit...from表从某人那继承，注意形近词inhibit是抑制！"
+  },
+  {
+    "id": "eng_2011_q04",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】They have figured out most carefully the time and the materials needed to complete the project. 他们非常仔细地计算出了完成这个项目所需的时间和材料。\n【白话点拨】这道题考的是“动词 + out”构成的短语动词辨析。做项目前需要把时间和材料“算清楚、弄明白”，对应的短语就是 figure out（计算出、想出、弄明白）。做这类题只要把四个短语的中文意思代入句子读一遍，就能马上判断谁最合理。\n【选项逐个排雷】A. picked out 意为“挑选出、辨认出”，不能说“仔细挑选出时间”，搭配不当，排除；B. left out 意为“遗漏、省去、忽视”，与“仔细规划项目所需时间和材料”意思相反，排除；C. taken out 意为“拿出、取出、带出”，不符合计算时间和材料的语境，排除；D. figured out 意为“计算出、弄清楚”，完美贴合“仔细算出时间和材料”，正确。",
+    "cheatTip": "算出、想出用figure out，挑选pick、遗漏leave要分清！"
+  },
+  {
+    "id": "eng_2011_q05",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】The room is quite neat, it doesn't need cleaning. 这个房间相当整洁，不需要打扫。\n【白话点拨】这道题考的是动词 need 的双重身份以及“主动形式表被动”的固定用法。首先，这里的 it 指代前面的房间，房间自己不会打扫，只能“被需要去打扫”。当主语是物时，need 作实义动词，后面可以直接加动名词（need doing）表示“需要被做”，等价于 need to be done；而且实义动词变成否定要用助动词 doesn't need。如果把 need 当情态动词用，否定形式是 needn't，后面必须直接跟动词原形（如 needn't be cleaned），绝对不能加 to 或动名词。\n【选项逐个排雷】A. doesn't need to cleaning 结构杂糅错误，要么用 to be cleaned，要么直接用 cleaning，排除；B. needn't to cleaning 错误，情态动词 needn't 后直接加动词原形，既不能带 to 也不能用动名词，排除；C. doesn't need cleaning 中 need 作实义动词，doesn't 构成否定，need cleaning 用主动形式表被动含义，等同于 doesn't need to be cleaned，正确；D. needn't cleaning 错误，情态动词 needn't 后不能直接跟动名词，排除。",
+    "cheatTip": "物作主语表需要被做，实义动词用need doing，主动形式表被动！"
+  },
+  {
+    "id": "eng_2011_q06",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】Were she to leave right now, she would get there on Sunday. 如果她现在就动身的话，她周日就能到那儿。\n【白话点拨】这道题考的是“与将来事实相反的虚拟语气”以及“省略 if 的倒装结构”。看后半句主句是 she would get...（would + 动词原形），再结合 right now，说明这是对现在或将来情况的虚拟假设。表示与将来事实相反时，if 从句有三种写法：一般过去时、should + 动词原形、were to + 动词原形。当省略连词 if 时，需要把从句里的 were、had 或 should 提前到主语前面构成倒装，即 If she were to leave 变成 Were she to leave。\n【选项逐个排雷】A. Would she leave 错用情态动词 would 提前，if 虚拟条件句本身不能用 would，也不能用 would 倒装，排除；B. If she leave 主谓不一致且时态错误，第三人称单数 she 后不能用原形 leave，虚拟语气需用过去时 left 或 were to leave，排除；C. Were she to leave 是 If she were to leave 省略 if 后的正确倒装形式，符合虚拟语气规则，正确；D. If she had left 表示与过去事实相反的虚拟，主句一般搭配 would have done，与主句的 would get 和时间状语 right now 矛盾，排除。",
+    "cheatTip": "与将来相反虚拟条件句，省略if要把were提前，变成Were+主语+to do！"
+  },
+  {
+    "id": "eng_2011_q07",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】He must have stayed up late last night, didn't he? 他昨晚肯定熬夜到很晚，不是吗？\n【白话点拨】这道题考的是“情态动词 + have done”表推测时的反意疑问句。很多同学一看到 must 就想选 mustn't，这是最容易掉进去的坑！当 must have done 表示对过去事情的肯定推测时，反意疑问句的助动词绝对不能用 mustn't，而是要看句子里有没有明确的过去时间状语：如果句子里有明确的过去时间（比如本题的 last night），就说明这是纯过去发生的动作，反意疑问句直接用一般过去时的助动词 didn't；如果没有明确过去时间，才用 haven't/hasn't。\n【选项逐个排雷】A. mustn't 错误，must 表推测时反意疑问句不能保留 must，排除；B. needn't 意思不对且不用于此类推测反意疑问句，排除；C. hasn't 是句子没有明确过去时间状语时才会用的助动词，本题句尾有明确的过去时间 last night，故不用 hasn't，排除；D. didn't 对应句中明确过去时间 last night，符合“有具体过去时间用一般过去时助动词”的规则，正确。",
+    "cheatTip": "must have done有明确过去时间，反意疑问句直接用didn't！"
+  },
+  {
+    "id": "eng_2011_q08",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】Supposing he does not come, shall we go without him? 假如他不来的话，我们就不等他自己走吗？\n【白话点拨】这道题考的是条件状语从句的引导词。后半句是一个完整的疑问句“shall we go without him?”，前面是“he does not come”，两个完整句子之间没有连词连接，所以空格处必须填一个能充当“连词”功能的词，相当于 if（如果、假如）。英语中 Supposing (that)... 或 Suppose (that)... 放在句首时，已经转化成了连词，意思就是“假如、假设”。\n【选项逐个排雷】A. Supposing 放在句首可直接用作连词，引导条件状语从句，相当于 If，符合句意和句子结构，正确；B. To suppose 是动词不定式，作目的状语意为“为了假设”，无法连接后面的完整从句 he does not come，排除；C. Supposed 意为“被假设的”，通常用于 be supposed to do（应该做），不能直接引导条件状语从句，排除；D. To be supposed 是不定式的被动形式，语法和语义均无法连接条件从句，排除。",
+    "cheatTip": "Supposing放句首表假如，相当于If引导条件状语从句！"
+  },
+  {
+    "id": "eng_2011_q09",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】He will pass two milestones before long, that is, he will receive his master's degree and find a challenging job. 他不久之后将会跨越人生的两个重要里程碑，也就是说，他将拿到硕士学位并找到一份富有挑战性的工作。\n【白话点拨】这道题考的是易混时间短语的辨析，关键线索是句子的时态——will pass（一般将来时）。“拿到学位”和“找工作”都是还没发生、马上就要发生的事，所以需要一个能搭配将来时、表示“不久以后”的短语，也就是 before long。而其它三个带 ago 或 long before 的短语都只能跟过去相关的时间连用。\n【选项逐个排雷】A. long ago 意为“很久以前”，只能用于一般过去时，与本题将来时 will pass 矛盾，排除；B. not long ago 意为“不久前”，同样只能用于一般过去时，排除；C. before long 意为“不久以后、很快”，常用于一般将来时（也可用于过去时表示此后不久），符合题意，正确；D. long before 意为“很久以前”或“在……之前很久”，一般用于过去完成时或一般过去时，不用于将来时，排除。",
+    "cheatTip": "将来时选before long表不久后，过去时才用ago和long before！"
+  },
+  {
+    "id": "eng_2011_q10",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Some diseases are transmitted by certain water animals. 有些疾病是由某些水生动物传播的。\n【白话点拨】这道题考的是形近动词辨析，四个选项都以 trans-（表示“转移、跨越”）开头。做题时抓准主语 Some diseases（疾病）就能快速分辨：疾病和信号、文化一样，都是“传播、传染”，对应的专有名词搭配是 transmit。\n【选项逐个排雷】A. transported 意为“运输、运送”，通常指用交通工具运送货物或人，不能说运输疾病，排除；B. transmitted 意为“传播、传染、传送”，常用于疾病、病毒、信号或信息的传递，完全贴合句意，正确；C. transformed 意为“使变形、彻底改变”，句子没有“改变疾病”的意思，排除；D. transplanted 意为“移植”，多用于器官移植或植物移栽，不用于传播疾病，排除。",
+    "cheatTip": "传播疾病信号用transmit，运输用transport，变形transform！"
+  },
+  {
+    "id": "eng_2011_q11",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Our hopes arose at the first sight of the doctor. 一看到医生，我们的希望就油然而生。\n【白话点拨】这道题考的是“arise / rise / raise / arouse”这四个高频易混动词的辨析。首先看空格后面没有接名词宾语，直接接了介词短语 at the first sight...，说明空格处需要一个“不及物动词”（后面不直接跟宾语），先排除及物动词 B 和 D。剩下 A（arise 的过去式 arose）和 C（rise 的过去式 rose），arise 专门用来指希望、问题、情绪、冲突等的“产生、出现、油然而生”，而 rise 多指太阳、温度、价格、水位等具体的“上升、上涨”。\n【选项逐个排雷】A. arose 是不及物动词 arise 的过去式，意为“产生、出现、油然而生”，常与 hopes、doubts、problems 等抽象名词连用，正确；B. raised 是及物动词 raise（举起、提高、筹集）的过去式，后面必须带宾语，排除；C. rose 是不及物动词 rise 的过去式，多指具体高度、数量或水位等的“上升”，在表达“希望油然而生”的经典搭配中不如 arose 贴切，排除；D. aroused 是及物动词 arouse（唤醒、激发）的过去式，后面必须跟宾语，比如 arouse our hopes，此处缺宾语且主语是 hopes，排除。",
+    "cheatTip": "希望产生用arise，不及物无宾语，过去式arose专考词义辨析！"
+  },
+  {
+    "id": "eng_2011_q12",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Eating too much fat can contribute to heart disease and cause high blood pressure. 吃太多脂肪会诱发心脏病并导致高血压。\n【白话点拨】这道题考的是以介词 to 结尾的四个高频动词短语辨析。句子前半段说“吃太多脂肪”，后面是“心脏病”，并且用 and 并列了“cause high blood pressure（导致高血压）”，由此可知空格处也要填一个表示“导致、促成、引发”的短语，那就是 contribute to。很多同学容易把 attribute to 和 contribute to 搞混，记住 attribute A to B 是“把 A 归因于 B”，用法和意思都不同。\n【选项逐个排雷】A. attribute to 常用结构为 attribute A to B（把 A 归因于 B），不能直接说“吃脂肪归因于心脏病”，排除；B. contribute to 意为“促成、导致、有助于”，可以直接接导致的结果（心脏病），与后面的 cause 呼应，正确；C. attend to 意为“照料、处理、专心于”，与患病语境无关，排除；D. devote to 常用结构为 devote...to（把……奉献给/致力于……），意思完全不符，排除。",
+    "cheatTip": "导致、促成用contribute to，归因才是attribute to！"
+  },
+  {
+    "id": "eng_2011_q13",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】That beautiful young foreign lady is their English teacher. 那位年轻漂亮的外国女士是他们的英语老师。\n【白话点拨】这道题考的是多个形容词同时修饰一个名词时的排列顺序。英语里有句万能顺口溜：“美小圆旧黄，法国木书房”，意思是排列顺序按：主观评价（美丽 beautiful）→ 大小长短 → 形状 → 年龄新旧（年轻 young）→ 颜色 → 国籍出处（外国 foreign）→ 材料 → 用途，越是主观的放越前面，越是本质属性的放越靠近名词。套用这个顺序：beautiful（评价）在最前，young（年龄）在中间，foreign（国籍出处）紧挨着 lady。\n【选项逐个排雷】A. young beautiful foreign 把年龄放在了观点评价前面，语序不对，排除；B. beautiful young foreign 完全符合“观点评价 + 年龄 + 国籍出处”的形容词排序规律，正确；C. young foreign beautiful 把观点评价放到了最后，语序错误，排除；D. foreign young beautiful 顺序完全颠倒，排除。",
+    "cheatTip": "多形容词排序记口诀：美小圆旧黄，法国木书房，观点在前年龄在后！"
+  },
+  {
+    "id": "eng_2011_q14",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】I don't think it advisable that Tom be assigned to the job since he has no experience. 既然汤姆没有经验，我认为派他去做这项工作并不明智。\n【白话点拨】这道题考的是“形容词 + that 从句”中的虚拟语气。在英语里，遇到 advisable（明智的）、important（重要的）、necessary（必要的）、essential（必不可少的）这类表示“建议、要求、必要性”的形容词构成 It is + 形容词 + that... 句型时，that 引导的主语从句要用虚拟语气，也就是“should + 动词原形”，而且 should 经常省略。题干中 Tom 和 assign（指派）是被动关系，所以原本是 should be assigned，省掉 should 之后，就只剩下动词原形 be assigned。\n【选项逐个排雷】A. is assigned 是普通陈述语气的被动语态，没有体现虚拟语气动词原形的要求，排除；B. will be assigned 是一般将来时的被动语态，不符合虚拟语气规则，排除；C. be assigned 符合“(should) + 动词原形”的虚拟语气被动形式（省略了 should），正确；D. has been assigned 是现在完成时的被动语态，不符合虚拟语气要求，排除。",
+    "cheatTip": "it is advisable that后接虚拟，should省略直接用动词原形！"
+  },
+  {
+    "id": "eng_2011_q15",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】He is the only one of those boys who is willing to take on another assignment. 他是那些男孩中唯一一个愿意再接一项任务的人。\n【白话点拨】这道题考的是定语从句中的“主谓一致”，这是专升本最爱考的经典陷阱！看定语从句里的谓语动词是单数 is（is willing），说明前面先行词指的是“唯一的那一个人”。记住固定结论：如果是 one of + 复数名词 + who...，定语从句修饰复数名词，谓语动词要用复数（are）；但一旦前面加上了 the only，变成 the only one of + 复数名词 + who...，定语从句修饰的是 the only one（唯一一个），所以谓语动词必须用单数（is）。\n【选项逐个排雷】A. the only one 构成 the only one of those boys 结构，先行词视为单数概念“唯一的那个人”，完美匹配从句单数谓语 is，正确；B. only one 缺少定冠词 the，在强调“唯一的一个”时必须用 the only one，排除；C. one 构成 one of those boys 时，定语从句修饰的是复数名词 boys，谓语动词应该用复数 are，与句中的 is 冲突，排除；D. a 不能与 of those boys 这样搭配表“……中的一个”，语法错误，排除。",
+    "cheatTip": "the only one of+复数名词，定语从句谓语用单数；无only用复数！"
+  },
+  {
+    "id": "eng_2011_q16",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】I don't think it will rain, but I'll take an umbrella in case it does. 我认为不会下雨，但我还是会带把伞，以防万一。\n【白话点拨】这道题考的是状语从句连词的词义辨析。说话人觉得不会下雨，但还是带了一把伞，原因很明显就是“以防万一真的下雨”。在英语中，表示“万一、以防”的固定连词短语是 in case，后面直接接可能发生的情况。\n【选项逐个排雷】A. as if 意为“好像、似乎”，不能说“带伞好像下雨”，逻辑不通，排除；B. in case 意为“万一、以防、假使”，完全贴合“认为不会下但带伞防万一”的逻辑，正确；C. as though 同样意为“好像、仿佛”，与 as if 同义，不符合防备某种情况的语境，排除；D. even if 意为“即使、哪怕”，表示让步转折（“即使下雨我也带伞”不符合常理），排除。",
+    "cheatTip": "万一、以防用in case，好像as if，即使even if别搞混！"
+  },
+  {
+    "id": "eng_2011_q17",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】All the tasks having been fulfilled ahead of time, they decided to go on holiday for a week. 所有的任务都已提前完成，他们决定去度假一周。\n【白话点拨】这道题考的是“独立主格结构”（即非谓语动词自带主语）。先看整个句子：逗号前后两半句都有自己的主语——前半句主语是 All the tasks（所有任务），后半句主语是 they（他们），而且中间没有任何连词（没有 and、so、because 等）。既然没有连词，前半句就不能出现真正的谓语动词（先排除 A 和 B），只能用非谓语动词！接着判断关系：任务是“被完成”的，而且“完成任务”明显发生在“决定去度假”之前，所以既要被动又要表完成，用现在分词的完成被动式 having been fulfilled。\n【选项逐个排雷】A. had been fulfilled 是过去完成时的谓语动词，两个句子之间无连词不能用谓语，排除；B. were fulfilled 是一般过去时的谓语动词，同样因为缺少连词不能构成独立主格，排除；C. having been fulfilled 是现在分词的完成被动式，与前面的名词 All the tasks 一起构成独立主格结构，准确体现“被动且动作先完成”，正确；D. been fulfilled 形式残缺，过去分词直接作独立主格时只能写 fulfilled，不能单独保留 been，排除。",
+    "cheatTip": "前后主语不同又无连词，果断用独立主格，完成被动选having been done！"
+  },
+  {
+    "id": "eng_2011_q18",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】He didn't allow smoking in his room, actually he didn't allow his family to smoke at all. 他不允许别人在他房间里抽烟，实际上他根本不允许他的家人抽烟。\n【白话点拨】这道题考的是高频动词 allow 的两种固定用法，只需要记住“有没有人称宾语”就行：当 allow 后面直接跟动作，没有“某人”时，要用动名词，即 allow doing sth.（允许做某事）；当 allow 后面先接了“某人”，再接动作时，必须用不定式作宾补，即 allow sb. to do sth.（允许某人做某事）。第一空后面没有“某人”，填 smoking；第二空后面有 his family（某人），填 to smoke。\n【选项逐个排雷】A. to smoke…to smoke 第一空 allow 后直接接动作不能用不定式 to smoke，排除；B. smoking… to smoke 第一空符合 allow doing sth.，第二空符合 allow sb. to do sth.，完全正确；C. to smoke… smoking 两个空的用法刚好完全写反了，排除；D. smoking… smoking 第二空有宾语 his family，必须接 to smoke，不能用 smoking，排除。",
+    "cheatTip": "allow后直接做某事用doing，允许某人做某事用allow sb to do！"
+  },
+  {
+    "id": "eng_2011_q19",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Susan is strong enough to lift the heavy box. 苏珊足够强壮，能搬起那个重箱子。\n【白话点拨】这道题考的是副词 enough 的语序以及“形容词/副词 + enough + to do sth.”固定句型。很多零基础同学容易把汉语语序“足够强壮”直接翻译成 enough strong，这是错的！在英语中，enough 修饰形容词或副词时，必须老老实实放在形容词或副词的“后面”，也就是 strong enough，后面再接不定式 to lift 表示结果“足够……去做某事”。\n【选项逐个排雷】A. strong 缺少程度副词 enough，无法与后面的结果不定式 to lift 构成“足够……以至于能……”的完整句型，排除；B. enough strong 把 enough 放到了形容词前面，语序错误，排除；C. strong enough 语序正确，构成“be + 形容词 + enough + to do”句型，正确；D. strong too 语序和语义都错，表示“太……而不能”时是 too + 形容词 + to do，不仅 too 要放在形容词前，而且意思会变成“太强壮而举不起来”，与句意相反，排除。",
+    "cheatTip": "enough修饰形容词必须放后面，形副+enough+to do考频极高！"
+  },
+  {
+    "id": "eng_2011_q20",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】By the end of this term, we will have finished the textbook. 到这学期结束时，我们将会学完这本课本。\n【白话点拨】这道题考的是动词时态，核心信号词是句首的 By the end of this term（到本学期末为止）。只要看见“by + 将来时间点”，意思就是“到将来某个时间点为止，某件事已经做完了”，必须使用将来完成时，固定结构是 will have + 动词过去分词（will have finished）。注意顺便记一下另外两个时间：by + 过去时间用过去完成时（had done），by now 用现在完成时（have/has done）。\n【选项逐个排雷】A. finish 是一般现在时，表示经常性动作，不能搭配“到本学期末为止”的完成概念，排除；B. have finished 是现在完成时，表示到现在为止已经完成，而“本学期末”还没到，排除；C. will finish 是一般将来时，只表示将来要做，不能体现“到该时间点为止已经全部完成”的含义，排除；D. will have finished 是将来完成时，完美对应“by + 将来时间”的标志，正确。",
+    "cheatTip": "看到by the end of加将来时间，锁定将来完成时will have done！"
+  }
+]

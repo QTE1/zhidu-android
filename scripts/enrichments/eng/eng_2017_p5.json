@@ -1,0 +1,68 @@
+[
+  {
+    "id": "eng_2017_q91",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】如果他知道（有）她的电话号码，就能省去很多麻烦了。\n【错因拆解】(C) has known -> had。这是一道典型的 if 虚拟语气题。你看主句里的 would save（would + 动词原形），说明这是在假设“现在或将来”本来不可能发生的情况。既然主句用“would + 动词原形”，那么 if 引导的条件从句就必须跟着往后退一步，用一般过去时（动词过去式）。原句从句里写了现在完成时 has known，时态和主句根本不搭，按照真题答案把 has known 改为一般过去式 had（表示“如果他现在有她的电话号码”）就能完美呼应主句。\n【同类搭配与口诀】① 对现在的虚拟：if 从句用过去式（be 动词用 were），主句用 would/could/should/might + 动词原形；② 对过去的虚拟：if 从句用 had + 过去分词，主句用 would/could/should/might + have + 过去分词。口诀：主句 would 加原形，从句退回过去式。",
+    "cheatTip": "主句would+动词原形表现在虚拟，if从句动词直接用一般过去式，看到has/have赶紧改had！"
+  },
+  {
+    "id": "eng_2017_q92",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】一个成熟的人是一个善于把失败转化为成功的人。\n【错因拆解】(D) succeed -> success。先看固定短语 turn A into B，意思是“把 A 变成 B”。这里的 into 是个介词，英语里介词后面就像个“名词收纳盒”，只能放名词或动名词，绝对不能直接放动词原形。原句里的 succeed 是动词（意为“成功”），放在介词 into 后面就犯了词性大忌，必须把它变成对应的名词形式 success（成功），和前面的名词 failure（失败）正好对称。\n【同类搭配与口诀】易混词族对照：succeed（动词，成功）— success（名词，成功）— successful（形容词，成功的）— successfully（副词，成功地）。口诀：介词后面要接名，动词原形不能行。",
+    "cheatTip": "介词into后面要跟名词，turn A into B意为把A变成B，动词succeed必须变身名词success。"
+  },
+  {
+    "id": "eng_2017_q93",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】真正重要的不是你说了什么，而是你做了什么。\n【错因拆解】(A) Which -> What。先把句子切开：is 是全句的谓语动词，说明前面那一大块 “[Which] really matters” 整个儿是个主语从句。很多同学一看到问句或从句就乱用 which，其实 which 表示“哪一个”，使用前提是得有特定的选择范围或前面有先行词；而这句话没有任何先行词，也无范围限定，意思就是“真正重要的事情”，表示“……的事情/东西”且在从句中作主语时，只能用万能引导词 What（而且后面两个分句也用的是 what you said / what you did，刚好呼应）。\n【同类搭配与口诀】对比记忆：that 引导名词性从句时不作成分、无词义；what 引导名词性从句时既作主语或宾语，又翻译成“……的东西/事情”；which 则表“哪一个”。口诀：无先行词缺成分，表达“啥事”就用 what。",
+    "cheatTip": "句首缺少主语、后面没有先行词时，不能用which，直接请出万能主语从句引导词what！"
+  },
+  {
+    "id": "eng_2017_q94",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】世界上再也找不到比约翰更愚蠢的人了。\n【错因拆解】(B) you can -> can you。注意看句首第一个词 Nowhere（在任何地方都不），它是一个表示否定意义的副词。英语语法有一条铁律：当表示否定或半否定意义的副词或短语放在句子最开头时，后面的主句必须发生“部分倒装”，也就是说要把助动词、be 动词或情态动词（这里是 can）提到主语（you）的前面，变成类似于一般疑问句的语序，所以必须把 you can 改成 can you。\n【同类搭配与口诀】常见放句首触发部分倒装的否定词：never（从不）、seldom（很少）、hardly（几乎不）、little（几乎没有）、not only（不仅）、nowhere（无处）。口诀：否定副词打头阵，助情提前部分倒。",
+    "cheatTip": "否定词nowhere放句首，句子必须部分倒装，情态动词can要抢在主语you前面！"
+  },
+  {
+    "id": "eng_2017_q95",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】无论谁最后离开教室都应该关灯。\n【错因拆解】(D) turn up -> turn off。这道题考的是常识和动词短语辨析。turn up 的意思是“调高（音量、温度）、出现、露面”，而电灯只有开和关，没有“调高音量”的说法！按照常理，“最后离开教室”为了节约用电当然是要“关灯”，所以应该把 turn up 改成表示“关掉（电器、水电开关）”的 turn off。\n【同类搭配与口诀】turn 高频四兄弟：turn on（打开电器）— turn off（关掉电器）；turn up（调大音量/出现）— turn down（调小音量/拒绝）。口诀：开关电器 on 和 off，调大调小 up 和 down。",
+    "cheatTip": "离开教室要关灯不是调高音量，turn off表关闭电器，turn up则是把音量或火候调大。"
+  },
+  {
+    "id": "eng_2017_q96",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】考虑到她还只是个孩子，让她独自一人去是不安全的。\n【错因拆解】(D) lonely -> alone。很多同学分不清 alone 和 lonely，其实特别简单：alone 只说明客观状态“独自一人、单独地”，不带感情色彩，可以作副词修饰动词 go（go alone 表示“单独去”）；而 lonely 是形容词，专指内心感到“孤独的、寂寞的”。一个小孩自己出门并不是因为她心里寂寞，而是说没有大人陪、独自出去不安全，所以必须用副词 alone，不能用带感情色彩的 lonely。\n【同类搭配与口诀】对比记忆：live alone（独自居住，客观状态）vs. feel lonely（感到孤独，内心情绪）。口诀：alone 重客观“一个人”，lonely 重内心“真寂寞”。",
+    "cheatTip": "go alone强调独自一人去，lonely带感情色彩表孤独寂寞，让小孩单独出门只能用alone！"
+  },
+  {
+    "id": "eng_2017_q97",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】他们认为其他国家的企业不如美国的企业有竞争力。\n【错因拆解】(B) is -> are。这道题专考“找准真主语”的主谓一致陷阱。believe 后面是一个宾语从句，从句主语是 businesses in other countries。千万别被紧挨着空格的修饰成分搞晕——先用括号把修饰成分“in other countries（在其他国家的）”划掉，剩下的真正主语是复数名词 businesses（企业），复数主语配的谓语动词当然只能用 are，不能用单数 is（后面指代它的代词用的也是复数 those，正好印证主语是复数）。\n【同类搭配与口诀】找主谓一致黄金法则：遇上“名词 + 介词短语（in/of/with...）”作主语，一律看介词前面的那个核心名词单复数。口诀：主语后面跟介短，先删介短再定单复。",
+    "cheatTip": "找准真正主语再定谓语单复数，去掉介词短语in other countries，复数businesses配are！"
+  },
+  {
+    "id": "eng_2017_q98",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】为这所学院任命一位新院长是非常理想的（非常有必要的）。\n【错因拆解】(C) is appointed -> (should) be appointed。记住一个专升本超高频虚拟语气句型：It is + desirable / necessary / important / suggested / ordered + that 从句。这类表示“建议、要求、必要、理想”的形容词或动词后面的 that 从句，谓语必须用虚拟语气，结构固定为“should + 动词原形”，且 should 经常省略。同时，“新院长”和“任命（appoint）”之间是被动关系（院长是被任命的），所以不能用普通现在时 is appointed，必须变成被动形式的虚拟结构 (should) be appointed。\n【同类搭配与口诀】同款必考句型：It is important/necessary/essential/advisable that sb. (should) do sth.。口诀：It is 建议/必要 that 从句，动词一律 (should) 加原形，被动就变 be done。",
+    "cheatTip": "It is desirable that从句必用虚拟，谓语套用should+动词原形，被动语态就是be done！"
+  },
+  {
+    "id": "eng_2017_q99",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】没钱但又不想让任何人知道，他干脆说自己不吃晚饭了。\n【错因拆解】(A) Have -> Having。做改错题先数动词和连词：逗号后面的主句已经有了核心谓语动词 said，前面和主句之间并没有 and、so 之类的连词连接，而且并列连词 but 后面用的是非谓语短语 not wanting（现在分词的否定形式）。既然句子已经不缺谓语，句首的 Have 就不能以动词原形（谓语/祈使句）的身份出现，必须变成非谓语动词；因为主语 he 和“有/没有（have）”之间是主动关系，且要和后面的 not wanting 保持形式对称，所以把 Have 改成现在分词 Having。\n【同类搭配与口诀】非谓语对称检查：遇到“______ , 主语 + 谓语”且句中无从句引导词或并列连词时，句首动词必考非谓语（主动用 doing，被动用 done）。口诀：一句只能一谓语，没有连词变非谓，主动 doing 被动 done。",
+    "cheatTip": "一句话里已有谓语said且无连词连接，句首动词只能变非谓语，主语he主动发出用Having！"
+  },
+  {
+    "id": "eng_2017_q100",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】我妻子在她的信中说，她将很感激能不时收到你的来信。\n【错因拆解】(C) to hear -> hearing。这是专升本非谓语动词里最经典的一道送分题！英语中有一批固定只接动名词（doing）作宾语、绝不接不定式（to do）的动词，appreciate（感激、欣赏）就是其中常客。虽然中文常说“感激去做什么”，但英语语法规定 appreciate 后面必须跟动词的 -ing 形式，即 appreciate doing sth.，所以要把 to hear 改成 hearing。\n【同类搭配与口诀】专升本必背只接 doing 作宾语的高频动词：enjoy（喜欢）、mind（介意）、avoid（避免）、finish（完成）、practice（练习）、suggest（建议）、appreciate（感激）、look forward to（期待，这里的 to 是介词）。口诀：喜欢介意多避免，完成练习提建议，感激期待后加 ing。",
+    "cheatTip": "appreciate后只能接doing不能接to do，看到appreciate to do直接改doing！"
+  },
+  {
+    "id": "eng_2017_q101",
+    "routineId": "eng_writing_argument",
+    "analysis": "【审题拆解】原卷写作未附参考范文，以下按专升本阅卷标准编写保底示范范文。本题属于非常经典的“对比观点类议论文”，围绕“挫折是不是一件坏事（Is Frustration a Bad Thing?）”展开。严格按照中文提纲安排三段结构：第一段先引出话题，客观陈述“有些人认为挫折是坏事”及其理由（让人失望、打击自信）；第二段用转折词切入，说明“更多人并不认为挫折是坏事”，阐述挫折能磨砺意志、带来成长；第三段用过渡词亮明“我的看法”，给出积极应对挫折的建议并升华收尾。\n\n【保底高分模板句】\n1. 引出争议话题句：When it comes to whether ..., people hold different opinions.（当谈到是否……时，人们持有不同的看法。）\n2. 阐述另一方观点句：However, a growing number of people do not agree with this view. They argue that ...（然而，越来越多的人并不同意这种观点。他们认为……）\n3. 表达个人立场句：As far as I am concerned, ... is not a bad thing as long as we deal with it properly.（就我而言，只要我们处理得当，……并不是一件坏事。）\n\n【参考范文与白话译文】\nWhen it comes to whether frustration is a bad thing, people hold different opinions. Some people believe that frustration is entirely harmful. In their eyes, facing setbacks often brings disappointment, lowers self-confidence, and even stops them from moving forward.\n\nHowever, a growing number of people do not agree with this view. They argue that frustration is an unavoidable part of life and can actually be turned into a valuable lesson. By overcoming difficulties, we become stronger, wiser, and more patient. As the saying goes, failure is the mother of success.\n\nAs far as I am concerned, frustration is not a bad thing as long as we deal with it properly. Instead of losing heart, we should stay positive, learn from our mistakes, and keep trying until we succeed.\n\n（白话译文：当谈到挫折是否是一件坏事时，人们持有不同的看法。有些人认为挫折完全是有害的。在他们看来，面对挫折往往会带来失望、打击自信，甚至阻碍他们继续前进。然而，越来越多的人并不赞同这种观点。他们认为挫折是生活中不可避免的一部分，而且实际上可以转化为宝贵的教训。通过克服困难，我们会变得更坚强、更聪明、更有耐心。俗话说，失败是成功之母。就我而言，只要我们正确对待，挫折并不是一件坏事。我们不应该灰心丧气，而应当保持积极，从错误中学习，并不断尝试，直到成功。）\n\n亮点句子注解：\n1. 亮点句一：“In their eyes, facing setbacks often brings disappointment, lowers self-confidence, and even stops them from moving forward.” 用动名词短语 facing setbacks 作主语，并用三个动词短语构成平行排比结构（brings... lowers... stops...），阅卷老师一眼就能看到扎实的句式功底。\n2. 亮点句二：“Instead of losing heart, we should stay positive, learn from our mistakes, and keep trying until we succeed.” 巧用介词短语 Instead of（而不是）与高频词组 lose heart（灰心）、stay positive（保持积极）以及 until 引导的时间状语从句，结尾简洁有力、正能量满满。",
+    "cheatTip": "观点对比议论文牢记三段式：第一段先抑说弊端，第二段转折讲好处，第三段亮明自己态度！"
+  }
+]

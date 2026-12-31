@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2013_q66",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】美国人喜欢拥有一辆“甲壳虫”（Bug）汽车是因为____。正确答案 B 的大白话意思是：因为它既可靠又省油。\n【原文定位】定位到第 3 段第 2–3 句：“They feel it's because these cars have a history of reliable, inexpensive transportation. The cars average about 30 miles per gallon of gas.”（他们认为这是因为这种车向来可靠、代步成本低。这种车平均每加仑汽油能跑约 30 英里。）原文中的“reliable（可靠的）”原词对应选项 B 的 reliable，“inexpensive transportation（省钱的交通工具）”和“每加仑跑 30 英里”同义替换为选项 B 的“energy-saving（节能/省油的）”。\n【选项排雷与依据】\nA. 因为它已经停产了：偷换因果/错位搭配，原文第 1 段确实提到“VW Company has already stopped producing them（大众已经停产了）”，但这说的是“人们高价求购更显得了不起”的背景，而不是美国人喜欢这辆车的原因；\nB. 因为它可靠又省油：与第 3 段“reliable”和“30 miles per gallon of gas”完美同义替换，正确；\nC. 因为它很非凡且容易驾驶：前半句“remarkable”偷换自第 1 段修饰“停产后依然抢手很了不起”，后半句“easy to drive（好开）”原文完全未提，属于无中生有；\nD. 因为它很安全：与原文第 4 段相悖，原文明确写到一些安全领域人士认为它面对更重的车毫无防御力（defenseless），并非因为安全才受欢迎。",
+    "cheatTip": "喜欢理由找积极描述，把原文“可靠+省油”直接同义替换成“reliable and energy-saving”！"
+  },
+  {
+    "id": "eng_2013_q67",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章内容，下面哪一项陈述是正确的？正确答案 D 的大白话意思是：自从 1977 年以后，就再也没有“甲壳虫”汽车被运往美国了。\n【原文定位】定位到第 2 段第 1–2 句：“A spokesman for Volkswagen of America says there were about five million ‘Bugs’ on American roads in 1977. That was the last year they were shipped to America.”（美国大众汽车公司的一位发言人表示，1977 年美国公路上大约有 500 万辆“甲壳虫”。那是它们最后一年被运往美国。）“1977 年是最后一年运往美国”同义替换为“自 1977 年起就再也没有运往美国（No ‘Bugs’ have been shipped to America since 1977）”。\n【选项排雷与依据】\nA. “甲壳虫”在美国比其他汽车更受欢迎：无中生有且过度比较，原文只说它正在卷土重来、二手车商车位一车难求，从未说它“比其他所有车都更受欢迎”；\nB. “甲壳虫”现在正少量生产：与原文矛盾，第 1 段最后一句明确说“VW Company has already stopped producing them（大众公司已经停产了）”；\nC. 如果美国人能拥有一辆“甲壳虫”会感到自豪：无中生有，原文第 1 段只说拥有它的人打算永远留着它，没提“感到自豪（feel proud）”；\nD. 1977 年后再没有“甲壳虫”运往美国：与第 2 段“That was the last year they were shipped to America”完全一致，正确。",
+    "cheatTip": "年份题紧盯“last year”，1977是最后一年运往美国，反推就是1977年后再也没有运过去！"
+  },
+  {
+    "id": "eng_2013_q68",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】在第二段的最后一句中，单词“them”指的是_____。（注：题干中 world 为原卷拼写笔误，实为 word“单词”）。正确答案 A 的大白话意思是：一种名叫大众甲壳虫的汽车。\n【原文定位】定位到第 2 段全文：“A spokesman for Volkswagen of America says there were about five million ‘Bugs’ on American roads in 1977. That was the last year they were shipped to America. VW calculates that about four million of them are still running, and running, and running.”（……1977 年美国路上有大约 500 万辆“甲壳虫”。那是它们最后一年被运往美国。大众公司估算其中大约 400 万辆至今仍在不停地跑着。）再结合第 1 段第 1 句“The old Volkswagen（VW）Beetle --‘The Bug’”，可知“them”指代前文的“Bugs”，也就是大众甲壳虫汽车。\n【选项排雷与依据】\nA. 一种名叫大众甲壳虫的汽车：指代准确，第 1 段已明确说明“Volkswagen（VW）Beetle”就是“The Bug”，正是 400 万辆仍在行驶的汽车，正确；\nB. 从其他国家进口的更重的汽车：张冠李戴，“heavier cars”是第 4 段拿来对比碰撞安全性的其他重型车，不是“them”；\nC. 安全领域的人士：张冠李戴，该表述出现在第 4 段，且“人”不能搭配原文的“still running（仍在公路上跑着）”；\nD. 国家公路交通安全管理局的人员：张冠李戴，该机构同样在第 4 段才出现，与第 2 段无关。",
+    "cheatTip": "代词指代往前找最近复数名词，前面刚说“five million Bugs”，所以them就指甲壳虫车！"
+  },
+  {
+    "id": "eng_2013_q69",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】“甲壳虫”汽车有什么毛病/缺点？正确答案 B 的大白话意思是：它在冬天坐起来不舒服。\n【原文定位】定位到第 4 段前 3 句：“But all hasn't been smoothly going for the ‘Bugs’. The heating system is poor. And since it travels very close to the ground, large cars tend to splash it with winter's snow and mud.”（但“甲壳虫”也并非十全十美。它的供暖系统很差。而且因为它的底盘离地面很近，大车往往会把冬天的雪和泥溅到它身上。）“供暖系统差”加上“冬天被大车溅一身雪和泥”，正是同义概括为选项 B 的“在冬天不舒服（not comfortable in winter）”。\n【选项排雷与依据】\nA. 它行驶得不平稳：望文生义/偷换概念，原文“all hasn't been smoothly going for the ‘Bugs’”是说“它的发展并非一帆风顺（也就是存在缺点）”，并不是指汽车本身开起来颠簸不平稳；\nB. 它在冬天不舒服：精准概括了第 4 段供暖差和冬天易被溅雪溅泥两大缺点，正确；\nC. 它会溅起泥和水：主被动颠倒/张冠李戴，原文是“large cars tend to splash it（大车把冬天的雪和泥溅到它身上）”，受害者是甲壳虫，不是它溅别人；\nD. 它跑得太慢了：无中生有，第 4 段只说它“travels very close to the ground（贴近地面行驶，即底盘低）”，没说速度慢。",
+    "cheatTip": "问缺点就盯转折词But后面，“供暖差+冬天溅泥雪”合起来就是冬天不舒服，千万别选错成大车！"
+  },
+  {
+    "id": "eng_2013_q70",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】根据美国国家公路交通安全管理局的说法，可以得出什么结论？正确答案 D 的大白话意思是：“甲壳虫”汽车是适合使用/安全好用的。\n【原文定位】定位到第 4 段最后一句：“But the National Highway Traffic Safety Administration has nothing that shows any problem with them at all.”（但是美国国家公路交通安全管理局没有任何证据表明这些车存在任何问题。）由权威交通安全部门“查无任何问题”结合前文“400 万辆仍在行驶”，可以合情合理地推断出该车状况良好、适合继续使用（good for use）。\n【选项排雷与依据】\nA. 他们打算去调查“甲壳虫”的问题：无中生有，原文只说管理局手头没有任何显示它有问题的记录，并未提到将要展开调查；\nB. 有一些“甲壳虫”已经不能再用了：反向干扰/无中生有，原文强调有约 400 万辆仍在正常运行，且管理局未发现任何问题，选项 B 与管理局的积极立场相悖；\nC. 当它被重型车撞击时毫无防御力：张冠李戴，这是前一句“Some in the safety field（一些安全领域人士）”的看法，后面紧跟着“But”转折引出交通安全管理局的不同立场；\nD. “甲壳虫”是适合使用的：根据“未发现任何问题”合理推断得出，正确。",
+    "cheatTip": "看清是谁的结论！安全界人士说不安全，但管理局说“没有任何问题”，别张冠李戴！"
+  },
+  {
+    "id": "eng_2013_q71",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】如果你想了解世界上不同人群的差异，你可以______。正确答案 C 的大白话意思是：可以研究人们所穿的不同类型的衣服。\n【原文定位】定位到第 1 段第 1–2 句：“There are many ways to learn about people of other lands. One way is to study the clothing other people wear.”（了解其他地区人们的方式有很多种。其中一种方法就是研究别人穿的衣服。）题目把“people of other lands（其他地区的人）”同义替换为“the differences about people in the world（世界人群的差异）”，“study the clothing other people wear”几乎原词对应选项 C。\n【选项排雷与依据】\nA. 应该知道研究其他地区的方法：偷换对象，原文说“了解其他地区的人有很多方法”，重点是去了解人，而不是去死记有哪些研究方法；\nB. 应该知道文中给出的四大原因：偷换概念，文中“four big reasons”指的是“人们穿不同衣服的四大原因”，并不是了解不同人群本身的前提条件；\nC. 可以研究人们所穿的不同种类的衣服：与第 1 段第 2 句“One way is to study the clothing other people wear”完全匹配，正确；\nD. 可能会对人们戴帽子的方式感到惊讶：以偏概全且无中生有，戴草帽只是第 5 段的一个小例子，且原文从未提“surprised（感到惊讶）”。",
+    "cheatTip": "问“想要……可以怎样”，回第一段找“One way is to...”，直接原词复现秒选！"
+  },
+  {
+    "id": "eng_2013_q72",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】在许多穆斯林国家，女性在公共场合必须______。正确答案 B 的大白话意思是：戴面纱把脸遮住。\n【原文定位】定位到第 2 段第 2–3 句：“In many Moslem countries, women must wear veils to hide their faces. The veils must be worn in public.”（在许多穆斯林国家，女性必须戴面纱来遮住脸。在公共场合必须佩戴面纱。）原文“must”对应题干“have to”，“in public”原词复现，空格内容直接照搬“wear veils to hide their faces”。\n【选项排雷与依据】\nA. 比男性穿更多的衣服：无中生有，原文根本没有把女性和男性的穿衣数量作比较；\nB. 戴面纱遮住她们的脸：原文原词再现，完全符合，正确；\nC. 保护她们的脸不受伤害：偷换目的，原文第 2 段说戴面纱是为了“hide their faces（遮脸）”，属于宗教规定（religion），而“防晒保护”是第 5 段中国和墨西哥农民戴草帽的作用；\nD. 穿漂亮的衣服：无中生有，第 2 段完全没有提到衣服是否漂亮。",
+    "cheatTip": "地名+人群双定位，“Moslem women”对应原句“戴面纱遮脸”，原词重现不犹豫！"
+  },
+  {
+    "id": "eng_2013_q73",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】以下哪一项是造成衣着差异的原因？正确答案 A 的大白话意思是：各国用于制作衣服的材料各不相同。\n【原文定位】定位到第 3 段第 1 句：“The second reason is that different materials are used in different countries.”（第二个原因是不同国家使用的材料不同。）选项 A“Materials used for clothes differ from country to country”是对“different materials are used in different countries”的标准同义改写（differ from country to country = different in different countries）。\n【选项排雷与依据】\nA. 做衣服的材料因国而异：精准对应第 3 段提到的第二个原因，正确；\nB. 棉花是常见的制衣材料：细节陈述而非“差异的原因”，原文只说法国也会用棉，大多数中国人穿棉衣，但这只是举例说明用料不同，不是导致全球衣着差异的原因本身；\nC. 人造材料被发明用来做衣服：无中生有且非原因，原文只提到法国用的材料里包含“man-made materials（人造材料）”，没提“发明”一事，也不是衣着差异的原因；\nD. 大多数人喜欢丝绸衣服：与原文不符/偷换信息，原文只说法国可能用到丝绸，而大多数中国人穿的是棉布（cotton），并非大多数人喜欢丝绸。",
+    "cheatTip": "找衣着差异原因，第二段首句直接点明“不同国家用料不同”，原词对应轻松选！"
+  },
+  {
+    "id": "eng_2013_q74",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】衣着不同的第三个原因是______。（注：题干中 different 为原卷笔误，应为 differences）。正确答案 B 的大白话意思是：制作衣服的方式不同。\n【原文定位】按顺序梳理全文结构：第 2 段“One reason might be religion.（宗教）”是第 1 个原因；第 3 段“The second reason is that different materials are used...（不同材料）”是第 2 个原因；第 4 段第 1–2 句：“The ways clothes are made are also very different. This is another reason why people dress differently.”（衣服的制作方式也大不相同。这是人们穿着不同的另一个原因。）由此可见，第 3 个原因就是“制作衣服的方式不同（different ways of making clothes）”。\n【选项排雷与依据】\nA. 不同的材料：错位干扰，这是第 3 段说的“第二个原因（The second reason）”；\nB. 不同的制衣方式：精准对应第 4 段给出的第三个原因，正确；\nC. 不同的穿衣风格：偷换概念，原文第 4 段强调的是“制作衣服的方式（机器制作 vs 手工制作）”，不是穿衣风格；\nD. 不同的宗教：错位干扰，这是第 2 段说的“第一个原因（One reason）”。",
+    "cheatTip": "顺藤摸瓜数原因：一宗教、二材料、三制作方式，第四段首句就是第三个原因！"
+  },
+  {
+    "id": "eng_2013_q75",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】最后一段给出两个戴帽子的例子，是为了说明______。正确答案 A 的大白话意思是：风俗习惯对穿衣风格的影响。\n【原文定位】定位到最后一段第 1–3 句：“Worldwide differences in customs also lead to differences in clothing. A Mexican farmer wears a straw hat with a brim up. In China, a farmer wears a straw hat with a brim down.”（世界各地风俗习惯的差异也会导致衣着上的不同。墨西哥农民戴帽檐朝上的草帽，而在中国农民戴帽檐朝下的草帽。）在英语阅读里，段落中的具体例子都是用来证明该段中心句（通常是首句）的，这两个戴帽子的例子紧跟在“风俗差异导致衣着不同”后面，就是为了证明风俗对衣着风格的影响。\n【选项排雷与依据】\nA. 风俗习惯对穿衣风格的影响：精准对应第 5 段主题句“differences in customs also lead to differences in clothing”，正确；\nB. 戴草帽的功能：以偏概全，第 4 句确实顺带提了一句“Both hats are used to protect the farmers from the sun（两种帽子都用来遮阳）”，但这只是补充说明帽子共同用途，不是举这两个“帽檐朝上/朝下对比”例子的写作目的；\nC. 戴草帽的正确方法：无中生有，原文只是客观对比两国风俗，没有说哪种戴法才“正确”；\nD. 某些习俗的悠久历史：以偏概全，最后一句提到“其中一些习俗已经流传了数千年”，只是补充说明习俗历史悠久，并非举帽檐正反例子的核心主旨。",
+    "cheatTip": "段落例子总为首句观点服务！末段首句讲风俗影响衣着，草帽例子就是证明它！"
+  },
+  {
+    "id": "eng_2013_q76",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据第一条规则，使用者应该_______。正确答案 A 的大白话意思是：密切看管着高压锅。\n【原文定位】定位到第 1 条规则：“1. Never leave the cooker unwatched when it is in use.”（1. 高压锅使用时，绝不要让它处于无人看管的状态。）原文用双重否定“Never leave... unwatched（绝不让它无人看管）”，正话反说就是选项 A 的“keep the cooker under close watch（密切看管高压锅）”。\n【选项排雷与依据】\nA. 密切看管着锅：将“Never leave... unwatched”精准转换为肯定表达，正确；\nB. 总是让锅保持半满：无中生有且混入第 2 条规则，第 2 条只说不要超过推荐注水线（recommended fill point），并未要求“半满”；\nC. 绝不要把锅空着：无中生有，第 1 条只说使用中别离开看管，没有提空锅；\nD. 绝不要关掉炉灶：完全违背常识且无中生有，原文根本没提到不要关火。",
+    "cheatTip": "否定表达正话反说：原文“绝不让锅无人看管”，等价于“密切看着锅”！"
+  },
+  {
+    "id": "eng_2013_q77",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据第二条规则，高压锅里的液体太多可能会导致_______。正确答案 D 的大白话意思是：排气孔被堵塞。\n【原文定位】定位到第 2 条规则：“2. Add sufficient liquid but never past the recommended fill point. Overfilling the cooker may block the vent pipe (排气孔) and cause the cooker to explode.”（2. 加入足够的液体，但绝不要超过推荐的注水刻度线。装得太满可能会堵住排气孔，并导致高压锅爆炸。）题干“too much liquid”对应“never past the recommended fill point / Overfilling”，“result in（导致）”对应“may block the vent pipe”，即造成“a blocked vent pipe（堵塞的排气孔）”。\n【选项排雷与依据】\nA. 一顿毁掉的饭菜：错位干扰，这是第 4 条规则提到的（火候和时间掌握不好会导致“a ruined one”）；\nB. 没煮熟的食物：错位干扰，这是第 3 条规则提到的（时间太短会导致“undercooked food”）；\nC. 压力太小：无中生有/与文意相反，装太满会堵住排气孔，压力只会过大甚至爆炸，不会太小；\nD. 堵塞的排气孔：与第 2 条规则“block the vent pipe”完全一致，正确。",
+    "cheatTip": "找因果关键词“result in”，对应原文“过满会堵住排气孔”，直接秒杀！"
+  },
+  {
+    "id": "eng_2013_q78",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据第五条规则，高压锅的锅盖应该_______再打开。正确答案 D 的大白话意思是：在它冷却下来之后。\n【原文定位】定位到第 5 条规则：“5. Never try to force a pressure cooker cover open. Allow the cooker to cool or run it under cool water before trying to open the cover.”（5. 绝不要试图强行撬开高压锅盖。在尝试打开锅盖之前，让锅冷却下来或者用冷水冲洗降温。）原文“Allow the cooker to cool... before trying to open”同义替换为选项 D 的“after it is cooled down（在它冷却之后）”。\n【选项排雷与依据】\nA. 烹饪一结束就打开：与常识和第 5 条完全相反，刚煮完压力高、温度高，必须先冷却才能开；\nB. 当它还在炉子上时打开：同样危险且与原文“先降温再开”矛盾；\nC. 当锅还热的时候强行打开：与原文“Never try to force a pressure cooker cover open”直接相反；\nD. 在它冷却下来之后打开：完美同义替换“before opening, allow it to cool”，正确。",
+    "cheatTip": "开盖时机看时间连接词“before”，打开前要先冷却，也就是“冷却之后再开”！"
+  },
+  {
+    "id": "eng_2013_q79",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据说明书内容，下面哪一项是正确的？正确答案 B 的大白话意思是：温和的洗涤剂和热水最能把锅洗干净。\n【原文定位】定位到第 6 条规则第 1–3 句：“6. Clean the cooker thoroughly after each use. Mild detergent (洗涤剂) and hot water work the best.”（6. 每次使用后彻底清洗高压锅。温和的洗涤剂和热水效果最好。）选项 B 几乎是第 2 句的原词重现。\n【选项排雷与依据】\nA. 密封圈应该用冷水彻底清洗：与原文相反，第 6 条最后两句明确说“The gasket (密封圈) is best cleaned in warm soapy water（最好用温肥皂水清洗）”，不是冷水；\nB. 温和的洗涤剂和热水最能洗净高压锅：与原文“Mild detergent and hot water work the best”完全一致，正确；\nC. 肥皂水经常会损坏高压锅：与原文相反，原文说密封圈最适合用温肥皂水（warm soapy water）清洗，真正会伤锅的是“stove ash or sand（炉灰或沙子）”；\nD. 可以用沙子来洗锅：与原文直接相反，第 6 条明确警告“Do not use stove ash or sand for they may damage the cooker（不要用炉灰或沙子，因为它们会损坏高压锅）”。",
+    "cheatTip": "判断题先找最明显的肯定原话，“温和洗涤剂和热水最好用”原句直接送分！"
+  },
+  {
+    "id": "eng_2013_q80",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】以下哪种操作可能是危险的？正确答案 A 的大白话意思是：把食物和水往高压锅里装得太满。\n【原文定位】定位到第 2 条规则第 2 句：“Overfilling the cooker may block the vent pipe (排气孔) and cause the cooker to explode.”（把高压锅装得太满可能会堵住排气孔，并导致高压锅爆炸。）会引起“explode（爆炸）”的操作，自然就是题干说的“may be dangerous（可能是危险的）”。\n【选项排雷与依据】\nA. 把锅里的食物和水装得太满：直接对应第 2 条说的“Overfilling the cooker”会导致爆炸，属于危险操作，正确；\nB. 用洗涤剂清洗高压锅：属于第 6 条推荐的安全正确做法（用温和洗涤剂和热水清洗）；\nC. 用冷水给高压锅降温：属于第 5 条推荐的安全正确做法（run it under cool water）；\nD. 把烹饪时间设得太短：根据第 3 条，时间太短只会导致“undercooked food（食物没煮熟）”，并不会造成安全危险（时间太长导致压力过高才危险）。",
+    "cheatTip": "问哪种操作危险，找后果最严重的词“explode（爆炸）”，对应前文“装太满”！"
+  },
+  {
+    "id": "eng_2013_q81",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：他总能找到解决办法（he always finds ways to solve them）；让步状语从句放句首：无论问题看起来怎么复杂（No matter how complicated the problems may seem to be）。\n【必背词组与句型】\n1. 固定句型：`No matter how + 形容词/副词 + 主语 + 谓语`（相当于 `However + 形容词/副词...`），表示“无论多么……”。\n2. 高频搭配：`complicated`（复杂的）、`seem to be`（看起来是……）、`find ways to do sth.`（找到做某事的方法）、`solve the problems`（解决问题，注意前面用复数 `problems`，后面代词用 `them` 呼应）。\n3. 时态要求：表达一贯的能力或经常性动作（“总能”），主句用一般现在时 `finds`，从句可用 `may seem` 或 `seem`。\n参考译文：`No matter how complicated the problems may seem to be, he always finds ways to solve them.`\n【避坑对比】\n✗ 中式硬译：No matter how the problems look complicated, he always can find solutions. （把副词 how 和形容词 complicated 拆开，且 `can` 通常放 `always` 之前，语序不地道）\n✓ 正确改写：No matter how complicated the problems may seem to be, he always finds ways to solve them. （`how` 必须紧紧拉着形容词 `complicated` 一起提前）",
+    "cheatTip": "“无论多么……”用No matter how+形容词，后面接主谓宾，别漏掉系动词be！"
+  },
+  {
+    "id": "eng_2013_q82",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：作家坐在书房里（the writer sat in the study）；时间状语从句/分词状语放句首：吃过早饭后（After she had had her breakfast 或 Having taken her breakfast）；目的/伴随状语放句末：处理早上来的信件（to deal with her morning letters / among her morning letters）。\n【必背词组与句型】\n1. 两种高分时间表达：① 状语从句法：`After + 主语 + had done...`（强调“吃完早饭”发生在“坐下”之前，用过去完成时 `had had`）；② 分词进阶法：`Having + 过去分词（Having taken/had...）`，表示动作先于主句发生。\n2. 高频短语：`take/have breakfast`（吃早饭）、`in the study`（在书房里，注意 `study` 作名词可表“书房”）、`deal with`（处理，也可以用 `among her morning letters` 体现“埋头在信件中”）、`morning letters`（早上的信件）。\n3. 时态要求：叙述过去发生的事，主句用一般过去时 `sat`（sit 的过去式）。\n参考译文：`Having taken her breakfast, the writer sat in the study among her morning letters.` 或 `After she had had her breakfast, the writer sat in the study to deal with her morning letters.`\n【避坑对比】\n✗ 中式硬译：After eat breakfast, the writer sit in the study to deal the morning letters. （`after` 后直接接动词原形、主句漏掉过去时 `sat`、`deal with` 漏掉介词 `with`）\n✓ 正确改写：After she had had her breakfast, the writer sat in the study to deal with her morning letters. （时态先后分明，固定搭配完整）",
+    "cheatTip": "先做完动作再做主句动作，用“Having done”或“After had done”最地道！"
+  },
+  {
+    "id": "eng_2013_q83",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：她给我一个愉快的问候（She gives me a cheery greeting）；频率副词“总是”放动词前：always。\n【必背词组与句型】\n1. 固定搭配：`give sb. a cheery/warm greeting`（愉快地/热情地向某人打招呼），把中文里的动词“愉快地打招呼”巧妙转换成英语常用的“give + 名词短语”，比生硬翻译动词加副词更地道。\n2. 核心词汇：`cheery`（愉快的、开朗的，也可以用 `cheerful`）、`greeting`（问候、招呼，可数名词单数前加 `a`）。\n3. 时态要求：由“总是（always）”可知表达习惯性动作，用一般现在时，第三人称单数 `She` 后面动词加 `-s` 变为 `gives`。\n参考译文：`She always gives me a cheery greeting.`\n【避坑对比】\n✗ 中式硬译：She always happily say hello to me. （`say` 忘记随第三人称单数变成 `says`，且副词 `happily` 位置生硬，不如名词短语地道）\n✓ 正确改写：She always gives me a cheery greeting. （地道固定搭配，单三变化准确）",
+    "cheatTip": "“愉快地打招呼”别只会用greet，名词短语give sb. a cheery greeting更拿分！"
+  },
+  {
+    "id": "eng_2013_q84",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：你去旅游吗（Are you traveling...）；方式状语放句末：走陆路还是水路（by land or by sea）。\n【必背词组与句型】\n1. 核心选择疑问句：`Are you doing ... A or B?`（你是做 A 还是做 B？），用现在进行时表按计划将要进行的动作（如出行、旅游）。\n2. 必背交通方式短语：`by land`（走陆路/乘车）、`by sea`（走水路/乘船），注意“by + 交通方式/途径”中间绝对不能加冠词 `the` 或 `a`。\n3. 常用动词：`travel`（旅游、出行，现在分词美式拼写 `traveling`，英式 `travelling` 均可）。\n参考译文：`Are you traveling by land or by sea?`\n【避坑对比】\n✗ 中式硬译：Do you travel walk the land road or water road? （逐字硬译“走陆路/水路”，漏掉核心介词 `by`，句子语病严重）\n✓ 正确改写：Are you traveling by land or by sea? （标准选择疑问句配零冠词交通短语）",
+    "cheatTip": "交通方式“走陆路/水路”记住零冠词固定搭配：by land / by sea，中间千万别加the！"
+  },
+  {
+    "id": "eng_2013_q85",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：孩子的性格受到影响（Child's character is greatly influenced）；方式/施动者状语放句末：被家庭环境（by family environment）。\n【必背词组与句型】\n1. 核心被动语态：`be influenced by...`（受……影响），注意副词“很大/极大地（greatly）”放在 `be` 动词和过去分词 `influenced` 中间，即 `is greatly influenced by`。\n2. 核心词汇：`child's character`（孩子的性格，泛指一类时也常写 `A child's character`）、`family environment`（家庭环境）。\n3. 时态要求：陈述普遍规律或客观事实，使用一般现在时的被动语态 `is influenced`。\n参考译文：`Child's character is greatly influenced by family environment.`\n【避坑对比】\n✗ 中式硬译：Child's character receives family environment influence very big. （套用中文“受到……影响很大”，既没用被动语态 `be influenced by`，又错用 `very big` 修饰动词）\n✓ 正确改写：Child's character is greatly influenced by family environment. （一眼到位的被动句型配副词 `greatly`）",
+    "cheatTip": "汉译英遇到“受……影响”，立刻反应被动结构“be influenced by”，副词放be动词后！"
+  },
+  {
+    "id": "eng_2013_q86",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：物价变动（Prices vary）；伴随状语放句末：随着季节（with the seasons）。（本题原卷归类于翻译模块，实为英译汉直译练习）\n【必背词组与句型】\n1. 核心固定搭配：`vary with...`（随……而变化/变动），其中 `vary` 是不及物动词，意为“变化、不同”。\n2. 核心词汇：`prices`（复数形式泛指各类商品的“物价/价格”）、`seasons`（季节）。\n3. 翻译技巧：英文主谓状语序与中文完全一致，直接按顺序顺译成“物价随季节而变动”即可，干净利落。\n参考译文：`物价随季节而变动。`\n【避坑对比】\n✗ 生硬错译：价格和季节一起改变。 （把固定搭配 `vary with` 里的 `with` 误译成“和……一起”，丢掉了“随……而变化”的因果联动感）\n✓ 正确改写：物价随季节而变动。 （准确译出 `vary with` 的联动变化含义）",
+    "cheatTip": "英译汉先抓高频动词搭配，“vary with”就是“随……变化”，主谓顺译超简单！"
+  },
+  {
+    "id": "eng_2013_q87",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干结构：前半句 `A pen is to a writer`（A 之于 B）+ 表语从句引导词 `what` + 后半句 `a gun is to a fighter`（C 之于 D）。（本题原卷归类于翻译模块，实为英译汉经典句型）\n【必背词组与句型】\n1. 专升本必背神级类比句型：`A is to B what C is to D`，固定意思就是“A 之于 B 正如 C 之于 D（或者：A 对 B 来说，就像 C 对 D 一样）”。千万不要把 `what` 翻译成“什么”！\n2. 核心词汇：`writer`（作家）、`fighter`（战士/斗士）。\n3. 翻译技巧：套用中文书面语常用对仗结构“……之于……正如……之于……”，读起来既信达雅又贴合原句结构。\n参考译文：`笔之于一个作家正如枪支之于一名战士。`\n【避坑对比】\n✗ 生硬错译：一支笔对作家来说是什么，一支枪对战士来说也是。 （把类比句型里的 `what` 误按疑问词“什么”硬翻，导致整句话不知所云）\n✓ 正确改写：笔之于一个作家正如枪支之于一名战士。 （一眼识破 `A is to B what C is to D` 类比套路）",
+    "cheatTip": "记住神级类比句型“A is to B what C is to D”，翻译成“A之于B正如C之于D”！"
+  },
+  {
+    "id": "eng_2013_q88",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：许多女生专攻英语（Many girl students specialize in English）；无复杂从句修饰。（本题原卷归类于翻译模块，实为英译汉基础短语）\n【必背词组与句型】\n1. 核心动词短语：`specialize in...`（专攻……、专门研究……、主修……）。\n2. 名词作定语特例：`girl students`（女学生/女生），注意英文中 `man` / `woman` 修饰复数名词时要一起变复数（`women students`），但 `boy` / `girl` 修饰复数名词时保持单数不变（`girl students`）。\n3. 翻译技巧：主谓宾结构清晰，直接按语序顺译。\n参考译文：`许多女生专攻英语。`\n【避坑对比】\n✗ 生硬错译：许多女孩学生在英语里变得很特别。 （不认识短语 `specialize in`，硬拆词根猜测意思导致译错）\n✓ 正确改写：许多女生专攻英语。 （精准识别短语 `specialize in` 为“专攻/主修”）",
+    "cheatTip": "“specialize in”固定表“专攻、专门研究某领域”，主谓宾一步顺译到位！"
+  },
+  {
+    "id": "eng_2013_q89",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：Amy 到达了会议室（Amy arrived at the meeting room）；原因状语放句首：多亏了一位好心的出租车司机（Thanks to a kind-hearted taxi driver）；时间状语放句末：及时（in time）。（本题原卷归类于翻译模块，实为英译汉短语运用）\n【必背词组与句型】\n1. 高频核心短语：`thanks to...`（幸亏、多亏了、由于，注意这里不是“谢谢”）；`arrive at + 小地点`（到达会议室等小场所）；`in time`（及时，区别于 `on time` 准时）。\n2. 合成形容词：`kind-hearted`（好心的、善良的），由“形容词 + 名词-ed”构成。\n3. 翻译技巧：原因状语前置，主句顺译，人名 `Amy` 可直接保留或音译为“艾米”。\n参考译文：`幸亏遇到一位好心的出租车司机，Amy 及时到达了会议室。`\n【避坑对比】\n✗ 生硬错译：谢谢一个好心的出租车司机，Amy 在时间里到了会议室。 （把 `thanks to` 错译为“谢谢”，把 `in time` 拆字译成“在时间里”）\n✓ 正确改写：幸亏遇到一位好心的出租车司机，Amy 及时到达了会议室。 （准确拿下 `thanks to` 和 `in time` 两个考点短语）",
+    "cheatTip": "遇到“Thanks to”，翻译成“幸亏、多亏了”，不是“谢谢”；“in time”是“及时”！"
+  },
+  {
+    "id": "eng_2013_q90",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：自杀的动机可以被归类为多个方面（The motives for suicide can be categorized into areas）；举例同位/介词短语放句末：例如失败、需要关注、压力等等（such as failure, the need for attention, stress, and so on）。（本题原卷归类于翻译模块，实为英译汉长难句）\n【必背词组与句型】\n1. 核心被动短语：`be categorized into...`（被归类为……、被分为……类别），前面搭配情态动词 `can`，翻译时可灵活转为中文主动语态“可以分为……/种类很多”。\n2. 核心词汇：`motives for...`（做某事的动机/原因）、`suicide`（自杀）、`the need for attention`（需要被关注）、`such as... and so on`（例如……等等）。\n3. 翻译技巧：英文中偏抽象的被动句 `The motives... can be categorized into areas`，翻成中文时转化成“人们自杀的原因种类很多”，更符合汉语表达习惯。\n参考译文：`人们自杀的原因种类很多，例如失败、需要关注和压力等。`\n【避坑对比】\n✗ 生硬错译：为了自杀的动机能被分类进地区，像失败、注意力需要、紧张。 （把 `areas` 死板译作“地区”，把被动和 `for` 硬译出奇怪的中文腔）\n✓ 正确改写：人们自杀的原因种类很多，例如失败、需要关注和压力等。 （把 `areas` 灵活译为“种类/方面”，语序自然顺畅）",
+    "cheatTip": "看到“be categorized into”翻成“被归类为/分为……种类”，后面举例顺译即可！"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "eng_2010_q66",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：“欧内斯特·海明威在哪一年去世？”正确选项 D 的意思是“1961年”。\n【原文定位】定位第一段第一、二句：“Ernest Miller Hemingway was born on July 21, 1899 in Oak Park, Illinois. In the nearly sixty two years of his life that followed, he built a literary fame unsurpassed（无法超越）in the twentieth century.”（欧内斯特·米勒·海明威于1899年7月21日出生在伊利诺伊州的奥克帕克。在随后将近六十二年的人生里，他建立了二十世纪无人能及的文学声誉。）把出生年份1899加上“将近62年（nearly sixty two years）”的寿命，刚好算出是1961年，实现时间信息推算。\n【选项排雷与依据】\nA. 1969：算错年份（1899加70年），与原文寿命近62年不符；\nB. 1979：算错年份（1899加80年），属于数字干扰；\nC. 1981：算错年份（1899加82年），属于数字误导；\nD. 1961：正确，1899年7月出生，活了将近62年（差十几天满62周岁），正好就是1961年去世。",
+    "cheatTip": "出生年份加寿命，算准数字不踩坑：1899加近62年正好到1961，细节计算稳拿分。"
+  },
+  {
+    "id": "eng_2010_q67",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：“根据文章，下列哪一项陈述是不正确的（NOT true）？”正确选项 C 的意思是“他小时候自学音乐。”\n【原文定位】定位第三段第一句：“When he wasn’t hunting or fishing his mother taught him the good points of music.”（当他不打猎或不钓鱼的时候，他的母亲会教他音乐的精妙之处。）原文清清楚楚写的是母亲教他（his mother taught him），而选项 C 写成了自学（taught himself），主语和动作直接偷换，所以 C 是错误说法（即本题正确答案）。\n【选项排雷与依据】\nA. 他小时候父亲教他钓鱼和打猎：与第二段首句“As a boy he was taught by his father to hunt and fish”完全一致，陈述正确，排除；\nB. 他家在密歇根州北部有一栋避暑别墅：与第二段第二句“The Hemingways had a summer house in northern Michigan”一致，陈述正确，排除；\nC. 他小时候自学音乐：正确（本题选不正确的项），属于“偷换概念”，原文是妈妈教他，而不是他自学，后面还说他在妈妈教唱歌和音乐课上吃尽苦头；\nD. 他还去树林里猎松鼠：与第二段第四句“He would also go squirrel hunting in the woods”完全一致，陈述正确，排除。",
+    "cheatTip": "选错题抓主语动作：原文是妈妈教他音乐（mother taught），选项偷换成自学（taught himself）。"
+  },
+  {
+    "id": "eng_2010_q68",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：“在成名之后，欧内斯特·海明威_______。”正确选项 B 的意思是“选择住在比较偏僻清静的地方”。\n【原文定位】定位第二段最后一句：“...and though he often found himself living in major cities like Chicago, Toronto and Paris early in his life, once he became successful he chose somewhat isolated places to live in.”（……尽管他早年常常住在芝加哥、多伦多和巴黎这样的大城市，但一旦成名，他就选择了比较偏僻的地方居住。）题干的“After he became successful”对应原文“once he became successful”，选项 B 直接保留了原文的“chose... somewhat isolated places to live in”。\n【选项排雷与依据】\nA. 更喜欢待在大城市：偷换时间节点，原文说早年（early in his life）常住大城市，成名后恰恰相反；\nB. 选择住在比较偏僻的地方：正确，与原文最后半句几乎原词对应；\nC. 把家人搬到了巴黎：以偏概全且无中生有，巴黎只是他早年住过的大城市之一，并未说成名后举家搬去巴黎；\nD. 自杀了：无中生有，虽然历史上确实如此，但原文通篇只字未提自杀，做阅读题切忌用课外常识脑补。",
+    "cheatTip": "盯紧时间状语分水岭：早年住大城市是过去，once成名后选的是isolated偏僻清静地。"
+  },
+  {
+    "id": "eng_2010_q69",
+    "routineId": "eng_reading_attitude",
+    "analysis": "【题干翻译】题干问：“很有音乐天赋的海明威母亲，曾经想要_______。”正确选项 C 的意思是“作为歌手在舞台上表演”。\n【原文定位】定位第三段第二句：“She was a skilled singer who once had wished a life on stage, but at last settled down with her husband and spent her time by giving voice and music lessons to local children, including her own.”（她是一位技艺娴熟的歌手，曾经渴望过舞台生活，但最终和丈夫定居下来，把时间花在给当地孩子——包括她自己的孩子——上声乐和音乐课上。）原文“once had wished a life on stage”与选项 C 的“once wanted to perform on the stage as a singer”完美同义替换。\n【选项排雷与依据】\nA. 当一名音乐老师：张冠李戴，教音乐课是她后来退而求其次定居后做的事，不是她“曾经渴望”的梦想；\nB. 帮海明威学音乐：同样是她后来定居教当地孩子时顺带做的事，不是曾经的志向；\nC. 作为歌手在舞台上表演：正确，对应原文skilled singer和wished a life on stage；\nD. 嫁给一个有钱的丈夫：无中生有，原文只说settled down with her husband（与丈夫安顿下来），压根没提有钱没钱。",
+    "cheatTip": "注意once时间标志词：曾经想的是wished a life on stage登台献唱，不是后来教课。"
+  },
+  {
+    "id": "eng_2010_q70",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问：“这篇文章最有可能出自_______。”正确选项 A 的意思是“一篇文学人物传记”。\n【原文定位】综合全文首尾判断文体出处：第一段写海明威的出生日期、出生地以及二十世纪无人能及的文学声誉（literary fame）；第二、三段用第三人称“he”按成长脉络讲述他童年跟父亲打猎钓鱼、成名后隐居以及母亲教他音乐的生平往事，这正是典型的人物传记（biography）写法。\n【选项排雷与依据】\nA. 文学人物传记：正确，文章交代了作家的生卒年份线索、文学地位和童年家庭经历，完全符合文学传记特征；\nB. 科学教材：无中生有，文中没有任何科学理论、公式或实验科普；\nC. 学期论文：特征不符，论文通常有明确论点、文献引证与严密论证，本文只是平铺直叙讲生平故事；\nD. 个人日记：人称与内容不符，日记一般用第一人称“I”记录当天琐事，而本文用第三人称“he”概括一生。",
+    "cheatTip": "出生年月加生平事迹，第三人称讲作家，文章出处直接锁定biography人物传记。"
+  },
+  {
+    "id": "eng_2010_q71",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：“这篇文章主要告诉我们关于_______的内容。”正确选项 B 的意思是“未来人类将会长什么样子”。\n【原文定位】定位第一段第一句总起句：“What will man be like in the future -- in 5000 or even 50000 years from now?”（未来的人类会是什么样——比如从现在起五千年甚至五万年后？）随后第二到六段分别从身高（taller）、头部前额（head/forehead larger）、眼睛（eyes stronger）、四肢手指（arms, legs, fingers）、毛发（bald）五个方面描述未来人的长相与身体变化，最后一段也总结“future man will not be a very attractive creature to look at”（未来人类看起来可能没那么好看）。题干对应主旨，即“未来人会长什么样”。\n【选项排雷与依据】\nA. 未来人类的生活将会怎样：偏离主题，全文通篇在讲身体外貌的变化，并没有讲衣食住行等生活状况；\nB. 未来人类将会长什么样子：正确，完美概括首段设问及全文各个身体部位的外形推测；\nC. 未来人类器官功能将不同的事实：以偏概全且语气错位，文章重点写的是身高、前额、头发等外貌变化，且全篇都在“推测（make a guess）”，并非既定“事实（fact）”；\nD. 随着时间推移人类越变越丑的事实：曲解主旨且把猜测当事实，结尾只轻描淡写说可能外观没那么迷人，并不是全文核心，更不是fact。",
+    "cheatTip": "首段设问加各段串联找主旨：身高头眼四肢毛发全在说长相，直接秒选how look like。"
+  },
+  {
+    "id": "eng_2010_q72",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：“有证据表明人类正在发生变化，_______。”正确选项 A 的意思是“在过去的500年里，人类一直在长高”。\n【原文定位】定位第二段前三句：“Let us take an obvious example. Man, even five hundred years ago, was shorter than he is today. Now, on average, men are about three inches taller.”（让我们举一个明显的例子。即使在五百年前，人类也比今天更矮。现在，平均而言，人类大约高了三英寸。）五百年前比现在矮、如今高了约三英寸，同义替换为“过去500年一直在长高”。注意题干要的是已经发生的“证据（evidence）”，而不是对未来的猜测。\n【选项排雷与依据】\nA. 过去500年人类一直在长高：正确，是原文唯一拿来当做“obvious example（明显例证）”的既成事实；\nB. 人类现在的眼睛比以前更强壮了：与原文相反，第四段明确说现在用眼过度导致眼睛变弱甚至要戴眼镜（they become weaker），眼睛变强是对遥远未来的猜测；\nC. 他的头发正变得越来越稀疏：时间错位，第六段说的是将来头发可能会完全消失（will probably disappear），并不是已经证实的当前变化证据；\nD. 他的四肢正在变弱，因为倾向于少用：时间错位，第五段说的是未来很可能会变弱（are likely to grow weaker），属于未来预测而非已有证据。",
+    "cheatTip": "分清已发生证据与未来预测：只有过去500年变高是实锤evidence，其余全是猜测或说反。"
+  },
+  {
+    "id": "eng_2010_q73",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：“人类的前额将会变大，是因为_______。”正确选项 D 的意思是“随着时间的推移，他将不得不越来越多地使用大脑”。\n【原文定位】定位第三段第三、四句：“As time goes on, however, we shall have to use our brains more and more, and eventually we shall need larger ones. This is likely to bring about a physical change --- the head, in particular the forehead, will grow larger.”（然而，随着时间的推移，我们将不得不越来越多地使用大脑，最终我们需要更大的大脑。这很可能会带来身体上的变化——头部，尤其是前额，将会变大。）选项 D 几乎一字不差复现了导致变化的原因句。\n【选项排雷与依据】\nA. 他将只利用大脑容量的约20%：张冠李戴，原文说的是“我们现在依然只使用了约20%”，这是现状，不是未来前额变大的原因；\nB. 他大脑的另外80%会适时生长：无中生有，原文根本没提剩下80%的大脑会自动长大；\nC. 几百年前他的前额相当窄：无中生有，原文从未把几百年前的前额拿出来对比；\nD. 随着时间推移他不得不越来越频繁地用脑：正确，直接对应原文原因句“As time goes on... use our brains more and more”。",
+    "cheatTip": "因果题紧盯题干because往回找：前额变大是因为用脑越来越多，原句同义复现直接选。"
+  },
+  {
+    "id": "eng_2010_q74",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：“未来的人类很可能会_______。”正确选项 C 的意思是“视力更好（看得更清楚）”。\n【原文定位】定位第四段最后一句：“But over very long period of time it is likely that man’s eyes will grow stronger.”（但经过漫长的时间，人类的眼睛很可能会变得更强壮。）这里“eyes will grow stronger（眼睛变得更强壮）”同义替换为选项 C 的“see better（视力更好）”。\n【选项排雷与依据】\nA. 长着更小的眼睛：无中生有，原文只说眼睛会变强，没提尺寸大小变化；\nB. 长着更大的眼睛：偷换概念，第三段说变大（larger）的是头和前额（head/forehead），不是眼睛；\nC. 看得更清楚：正确，eyes grow stronger 的大白话意思就是视力变好；\nD. 不得不戴更好的眼镜：张冠李戴，戴眼镜（wear glasses）是“如今（Nowadays）”人们用眼过度近视的现状，不是未来的样子。",
+    "cheatTip": "眼睛grow stronger等于视力see better，千万别和前一段头变大混成大眼睛。"
+  },
+  {
+    "id": "eng_2010_q75",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问：“相信未来人类会有所不同的原因是他_______。”正确选项 B 的意思是“从不停止变化”。\n【原文定位】定位第一段最后两句：“We can only make a guess, of course, but we can be sure that he will be different from what he is today. For man is slowly changing all the time.”（当然，我们只能猜测，但可以确定未来人会和今天不同。因为人类一直在缓慢地变化。）连词 For 引出原因，其中的“changing all the time（一直都在变化）”同义替换为选项 B 的“never stops changing（从未停止变化）”。\n【选项排雷与依据】\nA. 会变得更强壮：以偏概全，全文只说眼睛会变强，胳膊腿反而会变弱，不能作为整个人类变不同的原因；\nB. 从未停止变化：正确，完美同义替换原文“changing all the time”；\nC. 希望有所改变：无中生有，人类的进化改变是自然过程，原文没提人类主观希望改变；\nD. 将过着不同的生活：无中生有，全文没用“生活方式不同”来解释原因。",
+    "cheatTip": "看到For引导原因句直接锁定：all the time一直变，同义替换就是never stops changing。"
+  },
+  {
+    "id": "eng_2010_q76",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：“第一段中的‘bidder’指的是_______的人。”正确选项 C 的意思是“出价（报价）的人”。\n【原文定位】定位第一段第二、三句：“He asked the crowd assembled in the auction room to make offers, or bids, for the various items on sale. He encouraged buyers to bid higher figures, and finally named the highest bidder as the buyer of the goods.”（他让聚集在拍卖室里的人群为待售的各种物品出价，也就是“bids”。他鼓励买家报出更高的价格，最后指定出价最高的人作为这批货物的买主。）句中“make offers, or bids”直接用 or 点明了 bid = offer（出价），所以动词 bid 加后缀 -er 构成的 bidder 就是“出价的人”。\n【选项排雷与依据】\nA. 卖东西的人：偷换角色，卖东西的是卖家或拍卖师，bidder 是台下竞拍出价的人；\nB. 买东西的人：偷换概念，要注意最后一句话，只有出价最高的那个 bidder 才会被定为 buyer（买主），其他参与出价但没拍到的人也是 bidder，所以 bidder 的词义本身不是“买东西的人”；\nC. 出价的人：正确，由原文 make offers, or bids 和 bid higher figures 可直接推出就是出价的人；\nD. 借东西的人：无中生有，拍卖场里是买卖竞价，不是借东西。",
+    "cheatTip": "词义猜测找同位语和词根：原文make offers, or bids提示bid就是出价，加er就是出价人。"
+  },
+  {
+    "id": "eng_2010_q77",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：“被拍卖的商品是按所给出的_______价格卖出的。”正确选项 A 的意思是“按最高的（价格）”。\n【原文定位】定位第一段第三句：“He encouraged buyers to bid higher figures, and finally named the highest bidder as the buyer of the goods.”（他鼓励买家报出更高的数字，最后把出价最高的人定为货物的买主。）出价最高者得，意思就是商品以给出的最高价格（for the highest price）售出。\n【选项排雷与依据】\nA. 按最高的（价格）：正确，对应原文的 highest bidder（出价最高者）；\nB. 按固定的（价格）：与原文完全相反，拍卖就是大家不断往上加价，不是固定一口价；\nC. 按最低的（价格）：与原文 highest 反义冲突；\nD. 按意想不到的（价格）：无中生有，原文强调的是高价者得，没有说价格出人意料。",
+    "cheatTip": "拍卖常识加原文双保险：highest bidder最高出价者当买家，直接秒选the highest。"
+  },
+  {
+    "id": "eng_2010_q78",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：“竞拍结束被称为‘knocking down（落槌定音）’，是因为_______。”正确选项 D 的意思是“拍卖师用锤子敲击桌子”。\n【原文定位】定位第一段第四句：“This is called ‘knocking down the goods, for the bidding ends when the auctioneer bangs a small hammer on a table at which he stands’.”（这被称为“落槌成交”，因为当拍卖师在他站立的桌子上猛敲一把小锤子时，竞拍就结束了。）连词 for 后面就是原因，“bangs a small hammer on a table”与选项 D 的“bangs the table with a hammer”只是换了介词表达，意思完全相同。\n【选项排雷与依据】\nA. 拍卖师把买家打倒：望文生义，把 knock down 按字面“打倒”乱猜；\nB. 拍卖师把讲台敲倒：偷换对象，原文后一句说桌子放在叫 rostrum 的高台上，但锤子敲的是 table（桌子），不是把 rostrum 敲塌；\nC. 商品被摔倒在桌子上：偷换对象，原文敲的是锤子（hammer），不是把商品砸到桌上；\nD. 拍卖师用锤子敲桌子：正确，与原文 bangs a small hammer on a table 完全同义。",
+    "cheatTip": "生词短语看for后解释：knocking down是因为拍卖师用小锤bangs敲桌子，别按字面瞎猜。"
+  },
+  {
+    "id": "eng_2010_q79",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：“第二段中使用的‘蜡烛（candle）’是_______。”正确选项 D 的意思是“用来限制可以出价的时间”。\n【原文定位】定位第二段最后一句：“In England in the eighteenth century, goods were often sold ‘by the candle’: a short candle was lit by the auctioneer, and bids could be made while it stayed alight.”（十八世纪的英国，货物常“按蜡烛”出售：拍卖师点燃一根短蜡烛，在蜡烛保持燃烧期间都可以出价。）也就是说蜡烛一灭就不能出价了，它的作用就是限定出价时间，对应选项 D。\n【选项排雷与依据】\nA. 因为拍卖在晚上举行：无中生有，文中没提拍卖时间是在夜晚；\nB. 作为让人群聚集的信号：张冠李戴，第二段上一句说的是古罗马人把长矛插在地上作为人群聚集的信号（a spear being stuck in the ground as a signal for a crowd to gather），不是英国的蜡烛；\nC. 给拍卖师照明用：无中生有，把短蜡烛的计时功能瞎猜成了照明；\nD. 用来限制可以出价的时间：正确，完美总结“while it stayed alight”的意思。",
+    "cheatTip": "蜡烛亮着才能出价while it stayed alight，作用就是限时，千万别和罗马长矛信号混了。"
+  },
+  {
+    "id": "eng_2010_q80",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问：“拍卖目录（catalogue）会给潜在买家提供_______。”正确选项 B 的意思是“待售商品的详细信息”。\n【原文定位】定位第四段第一、二句：“An auction is usually advertised beforehand with full particulars of the articles to be sold and where and when they can be viewed by prospective buyers. If the advertisement cannot give full details, catalogues are printed, and each group of goods to be sold together, called a ‘lot’, is usually given a number.”（拍卖通常事先做广告，写明待售物品的完整详情以及潜在买家何时何地可以验看。如果广告无法给出全部细节，就会印刷目录……）正因为广告写不下“full details of the articles to be sold”，才改用目录来写，所以目录提供的是待售商品的详情，对应选项 B。\n【选项排雷与依据】\nA. 商品当前的市场价值：无中生有，原文并未提到目录里会印市场估价；\nB. 待售商品的详细信息：正确，由“广告给不全 details 就印目录”直接推出；\nC. 商品必须按其售出的顺序：与原文相反，第四段第三句明确指出拍卖师“need not begin with Lot 1 and continue in numerical order（不必从1号拍品开始按数字顺序拍）”；\nD. 免费进入拍卖会的门票：无中生有，原文压根没提入场免费。",
+    "cheatTip": "抓住因果衔接：广告写不下full details时才印catalogue目录，所以目录给的就是商品详情。"
+  }
+]

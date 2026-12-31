@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2018_q66",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】以下哪一项不包含在沙拉（salad）里？正确选项 C 的意思是“烤卷心菜（烤甘蓝）”。\n【原文定位】直接看短文 Salad（沙拉配料表）部分：“1/2 small Savoy cabbage (700g), finely shredded”（半颗切细丝的小皱叶甘蓝）、“2 green spring onions, finely sliced”（2根切细片的绿葱）、“1 medium red chilli, deseeded, thinly sliced”（1个去籽切薄片的中等红辣椒）、“100g packet fried noodles”（100克袋装炸面条）以及“1/2 cup dry roasted almonds, chopped”（半杯切碎的干烤杏仁）。原文说甘蓝是切丝（finely shredded），而“烤（roasted）”修饰的是后面的杏仁（almonds），并非卷心菜，这里用“偷换修饰对象”的同义陷阱来设置答案。\n【选项排雷与依据】A. Green spring onions（绿葱），沙拉配料表第二行明确列出，排除；B. Fried noodles（炸面条），配料表第四行明确列出，排除；C. Roasted cabbage（烤卷心菜），属于张冠李戴，原文卷心菜是切细丝而非烘烤，烤的是杏仁，故 C 为正确答案；D. Medium red chili（中等红辣椒），配料表第三行明确列出（chilli 与 chili 仅英美拼写差异），排除。",
+    "cheatTip": "细节题先圈关键词Salad，逐项回菜单核对修饰词，张冠李戴的Roasted直接排除。"
+  },
+  {
+    "id": "eng_2018_q67",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章内容，关于用作调味汁（dressing）的大蒜（garlic），哪一项说法是正确的？正确选项 B 的意思是“它必须被压碎（捣成蒜泥）”。\n【原文定位】定位到短文 Dressing（调味汁配料表）部分最后两行：“2 tsps finely grated fresh ginger”（2茶匙磨碎的新鲜生姜）和“3 cloves garlic, crushed”（3瓣大蒜，压碎）。题干问 garlic，原文后面的要求就是 crushed（压碎），与 B 项的 It must be crushed 完美同义对应。\n【选项排雷与依据】A. It must be finely grated（它必须磨成细末），张冠李戴，原文里 finely grated 说的是生姜（ginger），不是大蒜，排除；B. It must be crushed（它必须被压碎），与原文 3 cloves garlic, crushed 完全一致，当选；C. It must be fresh（它必须是新鲜的），张冠李戴，fresh 同样是修饰生姜（fresh ginger），原文未说明大蒜必须新鲜，排除；D. At must be 3 tsps（原卷印刷笔误将 It 印成 At，意为必须是3茶匙），数量单位偷换概念，原文大蒜是 3 cloves（3瓣），3 tsps（茶匙）说错单位，排除。",
+    "cheatTip": "定位Dressing食材表，看清修饰词归属谁，别把生姜的grated和fresh安到蒜头上。"
+  },
+  {
+    "id": "eng_2018_q68",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】调味汁（dressing）的用途是什么？正确选项 D 的意思是“用来与所有食材混合拌匀”。\n【原文定位】原文制作步骤中两次提到 dressing 的用法：第(3)步“Pour one-third of dressing over chicken. Toss well to coat.”（把三分之一的调味汁倒在鸡肉上，拌匀包裹）；第(5)步“To make salad, combine all ingredients in a bowl with remaining dressing. Toss well.”（制作沙拉时，将所有食材放入碗中与剩余的调味汁混合并拌匀）。D 项直接对应第(5)步“combine all ingredients... with remaining dressing”，且综合体现了将调味汁与鸡肉、沙拉各食材拌匀的作用。\n【选项排雷与依据】A. To coat the chicken（用来裹鸡肉），属于以偏概全，鸡肉只用了三分之一的调味汁，其余三分之二还要拌沙拉食材，因此不能只概括为裹鸡肉，排除；B. To mix with onion powder（用来和洋葱粉混合），张冠李戴，第(2)步明确说“Toss chicken with onion powder”，洋葱粉是直接拌鸡肉的，不和调味汁混，排除；C. To brush the chicken（用来刷在鸡肉上），张冠李戴，第(3)(4)步中用来刷鸡肉的是烤盘里的肉汁（brushing with pan juices），不是调味汁，排除；D. To mix with all ingredients（与所有食材混合），与第(5)步原文动作吻合且符合整体拌料用途，当选。",
+    "cheatTip": "遇到用途题通读步骤全貌，只写局部步骤的是以偏概全，涵盖整体拌料才是正解。"
+  },
+  {
+    "id": "eng_2018_q69",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】绿葱（green spring onions）的用途是什么？正确选项 C 的意思是“用来点缀/装饰这道菜肴”。\n【原文定位】直接看食谱开头用料总表第三行：“Sliced green spring onions, to garnish”（切好的绿葱，用于装饰点缀），以及制作步骤最后一步第(6)步：“Serve salad with chicken. Garnish with green spring onions.”（将沙拉与鸡肉一同端上桌，用绿葱点缀）。两处都明确出现 garnish 一词，C 项 To garnish the meal 属于原文原词复现。\n【选项排雷与依据】A. To make salad（用来做沙拉），虽然沙拉配料表里也提到了2根绿葱，但文章在开头单独列出“to garnish”且在结尾第(6)步重点强调最终用途是点缀整道菜，A 属于以偏概全，不如 C 贴切原文主设用途；B. To serve as dressing（用作调味汁），张冠李戴，调味汁配料表中根本没有绿葱，排除；C. To garnish the meal（用来装饰点缀这道菜），与原文两处 garnish 直接对应，当选；D. To brush the roasting pan（用来刷烤盘），无中生有，烤盘只是刷了油（oiled），和绿葱无关，排除。",
+    "cheatTip": "食材用途看专项标注和最后一步，看到to garnish原词复现直接秒选点缀菜肴。"
+  },
+  {
+    "id": "eng_2018_q70",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】这道菜可供多少人食用？正确选项 C 的意思是“5人”。\n【原文定位】定位到短文标题下方第一行说明：“Serves 4-6, Prep with 25 mins, Cook 1 hour”（可供4至6人食用，准备时间25分钟，烹饪1小时）。题干中的 serve 与原文的 Serves 4-6 完全对应，4到6人之间的合理整数即5人。\n【选项排雷与依据】A. 1（1人），远低于4-6人范围，排除；B. 3（3人），低于4-6人下限，排除；C. 5（5人），正好落在 Serves 4-6 的区间内，符合题意，当选；D. 7（7人），超出4-6人上限，排除。",
+    "cheatTip": "问人数直接看食谱开头的Serves范围，选项里唯一落在4到6之间的数字就是答案。"
+  },
+  {
+    "id": "eng_2018_q71",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】第一段中的单词“void”最有可能被哪个词替换？正确选项 A 的意思是“无效的、作废的”。\n【原文定位】回看第一段原句：“if you ignore and violate all safety warning notices indicated in this section, the camera warranty may be void.”（如果你无视并违反本节所示的所有安全警告提示，相机保修可能会失效/作废）。根据生活常识和上下文因果逻辑，不按安全规范使用相机，保修单（warranty）就会“失效”，A 项 Invalid（无效的）与 void 构成精准同义替换。\n【选项排雷与依据】A. Invalid（无效的、作废的），代入原句“保修可能无效”语义完全通顺，当选；B. illegal（非法的、违法的），违反说明书只是丢掉保修资格，并不是违法犯罪，词义过重且不符语境，排除；C. vacant（空缺的、空的），多指房间或职位空着，不能形容保修失效，排除；D. hollow（空心的、中空的），指物体内部是空的，与保修条款毫无关系，排除。",
+    "cheatTip": "猜词义先代入语境读通顺，违反安全警告导致保修失效，void就等于invalid无效。"
+  },
+  {
+    "id": "eng_2018_q72",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】为什么要把存储卡（memory cards）和电池（batteries）放在儿童够不到的地方？正确选项 A 的意思是“因为儿童可能会吞下它们”。\n【原文定位】定位到安全须知第(1)条：“Keep the camera and its accessories out of the reach of babies, toddlers and children. In particular, small parts such as memory cards and batteries could be easily dismantled and swallowed by them.”（请将相机及其配件放在婴儿、幼儿和儿童接触不到的地方。特别是存储卡和电池等小部件，很容易被他们拆下并吞咽。）题干中的 why 问原因，原文 swallowed by them 与 A 项 may swallow them 完全对应。\n【选项排雷与依据】A. Because children may swallow them（因为儿童可能会吞下它们），直接复现原文核心动词 swallow，当选；B. Because children may break them（因为儿童可能会弄坏它们），原文未提及“弄坏”，属于无中生有，排除；C. Because children may bite them（因为儿童可能会咬它们），原文明确说是“吞咽（swallow）”，而非仅仅咬，属于偷换动作，排除；D. Because children may lose them（因为儿童可能会弄丢它们），原文强调人身安全危险，未提丢失，无中生有，排除。",
+    "cheatTip": "因果题抓关键动词短语，不让小孩碰小零件是为了防吞咽，swallow原词复现秒选。"
+  },
+  {
+    "id": "eng_2018_q73",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】如果在用闪光灯（flash）时离动物的眼睛太近会发生什么？正确选项 D 的意思是“光线可能会惹怒/激怒它们”。\n【原文定位】定位到安全须知第(4)条：“When using the flash, do not go too close to human eyes (particularly for babies, toddlers, and children) or animal eyes. Otherwise, when the flash fires, the light may cause damage to human eyes or irritate animals.”（使用闪光灯时，切勿太靠近人眼或动物眼睛。否则，当闪光灯闪光时，光线可能会损伤人眼或激怒动物。）注意这句话把人类和动物分开了：损伤眼睛针对的是人眼，而针对动物的是 irritate animals，D 项的 make them angry 正是 irritate 的同义替换。\n【选项排雷与依据】A. The light may hurt their eyes（光线可能伤害它们的眼睛），典型张冠李戴陷阱！原文说 cause damage to human eyes（伤害人眼），并没有说伤害动物眼睛，排除；B. The light may make them run away（光线可能让它们跑掉），原文未提逃跑，属于无中生有，排除；C. The light may hurt their relationship with human beings（光线可能伤害它们与人类的关系），无中生有，排除；D. The light may make them angry（光线可能让它们生气/激怒它们），精准对应原文 irritate animals，当选。",
+    "cheatTip": "同句出现两个对象要分开看，伤眼睛是针对人类，对应动物的是irritate激怒。"
+  },
+  {
+    "id": "eng_2018_q74",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】电池用完后该如何处理？正确选项 D 的意思是“小心谨慎地处理它们”。\n【原文定位】定位到安全须知第(5)条：“Exercise care in handling any battery, particularly when placing it inside your pocket, purse, or other container with metal objects. Do not dispose of batteries in fire as they may explode.”（处理任何电池时都要小心，尤其是放入口袋、钱包或其他装有金属物品的容器内时。切勿将电池丢入火中，以免爆炸。）D 项 Exercise care in handling them 直接出自原文原句。\n【选项排雷与依据】A. Dispose of them in fire（把它们扔进火里处理），原文明确禁止 Do not dispose of batteries in fire，属于正反颠倒，排除；B. Place them in your pocket（把它们放在口袋里），原文特意提醒放在口袋或钱包里混放金属物很危险，并非推荐做法，属于曲解警告，排除；C. Put them with a conductive material（把它们和导电材料放在一起），原文说导电材料接触电极会形成短路发烫甚至受伤爆炸，是明确警示的风险，排除；D. Exercise care in handling them（小心处理它们），与原文 Exercise care in handling any battery 完全一致，当选。",
+    "cheatTip": "生活常识加原文核对，丢火里和放金属口袋都危险，只有小心处理才是正确做法。"
+  },
+  {
+    "id": "eng_2018_q75",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】以下哪一项陈述是错误的（WRONG）？正确选项 C 的意思是“即使电池是不可充电的，也要给它们充电”。\n【原文定位】定位到安全须知第(7)条：“Some camera models accept no-re-chargeable batteries. When using these batteries, do not charge them. Otherwise, dangers such as explosion and fire may occur.”（部分相机型号使用非充电电池。使用这类电池时，切勿充电，否则可能发生爆炸和火灾等危险。）原文明确说 do not charge them，C 项却说“哪怕不可充电也要充”，与原文完全相反。\n【选项排雷与依据】A. Use only the original accessories（只使用原装配件），与第(2)条原句完全一致，说法正确，不选；B. Do not dismantle the camera under any circumstances（任何情况下都不要拆卸相机），与第(3)条原句完全一致，说法正确，不选；C. Charge the batteries even if they are not-rechargeable（即使不可充电也要给电池充电），与第(7)条 do not charge them 完全违背，属于正反颠倒的错误陈述，符合题干“找错项”要求，当选；D. do not attempt to repair your camera by yourself（不要尝试自己修理相机），与第(6)条一致，说法正确，不选。",
+    "cheatTip": "选错误项先把四个句子回原文打钩，遇到not-rechargeable还要充电的反义词必错。"
+  },
+  {
+    "id": "eng_2018_q76",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】以下哪一项没有被提及为引发阿尔茨海默病（老年痴呆症）的因素之一？正确选项 C 的意思是“情绪（心情）”。\n【原文定位】定位到第一段第一句：“While no single factor has been identified as the cause of Alzheimer's it is thought that lifestyle choices, such as diet exercise and sleep habits can all have a significant impact on the risk.”（虽然尚未确定某一个单一因素是阿尔茨海默病的病因，但人们认为生活方式的选择，比如饮食、锻炼和睡眠习惯，都会对该病风险产生重大影响。）句中列举了 diet（饮食）、exercise（锻炼）和 sleep habits（睡眠习惯），唯独没有提到 Mood（情绪）。\n【选项排雷与依据】A. Diet（饮食），原文第一段明确列出，排除；B. Exercise（锻炼），原文第一段明确列出，排除；C. Mood（情绪），原文未提及，属于“未提及（NOT mentioned）”项，当选；D. Sleep habits（睡眠习惯），原文第一段明确列出，排除。",
+    "cheatTip": "NOT mentioned题找并列列举项，饮食锻炼睡眠都在列，没出现的Mood直接选出。"
+  },
+  {
+    "id": "eng_2018_q77",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】第一段中“与健康老龄化相关的生活方式改变看起来比药物研究更有前景”这句话暗示了什么？正确选项 B 的意思是“我们应该对与健康老龄化相关的生活方式改变做更多研究”。\n【原文定位】回到第一段末句：“In fact, research by the Albert Einstein College of Medicine has, so far, suggested that lifestyle changes related to healthy ageing looks more ‘promising than drug studies.’”既然研究表明改变生活方式比研究药物更“有前景/有希望（promising）”，言下之意就是研究方向应当更多向健康老龄化相关的生活方式改变倾斜，对应 B 项的“research more on lifestyle changes related to healthy ageing”。\n【选项排雷与依据】A. We should research more on drugs（我们应该更多研究药物），与原文“生活方式改变比药物研究更有前景”意思正好相反，排除；B. We should research more on lifestyle changes related to healthy ageing（我们应该更多研究与健康老龄化相关的生活方式改变），合理推论出科研重心所在，当选；C. We should promise to have more drug studies（我们应该承诺做更多药物研究），偷换词义陷阱，把形容词 promising（有前景的）强行误用为动词 promise（承诺），且方向相反，排除；D. We should promise to change lifestyles of whose health is ageing（我们应该承诺改变健康正在衰老之人的生活方式），同样错把 promising 当作 promise（承诺），属于典型的形近词干扰陷阱，排除。",
+    "cheatTip": "infer题紧扣句意不脑补，promising指有前景而不是promise承诺，别被形近词带偏。"
+  },
+  {
+    "id": "eng_2018_q78",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据第二段，血糖（blood sugar）和患痴呆症风险（risk of dementia）之间是什么关系？正确选项 A 的意思是“它们呈正相关关系”（注：原卷选项中“correction”系“correlation”相关性一词的印刷笔误）。\n【原文定位】定位到第二段最后一句：“A study published in the New England Journal of Medicine demonstrated that even a mild elevation of blood sugar is associated with an elevated risk of dementia.”（发表在《新英格兰医学杂志》上的一项研究表明，即使是血糖轻微升高，也与痴呆风险升高有关。）血糖“升高（elevation）”伴随着风险“升高（elevated）”，二者同升同降，在逻辑上属于正相关（positive correlation）。\n【选项排雷与依据】A. They have positive correction（它们存在正相关），精准对应“血糖升、风险也升”的同向变化关系，当选；B. They have negative correction（它们存在负相关），负相关是指一个升另一个降，与原文逻辑相反，排除；C. They have no relationship（它们没有关系），原文明确写了 is associated with（与……有关联），与原文矛盾，排除；D. They have no obvious relationship（它们没有明显关系），原文强调 even a mild elevation（哪怕轻微升高）都相关，说明关联显著，排除。",
+    "cheatTip": "关系题看变化方向，血糖升高伴随痴呆风险升高，同增同减就是正相关。"
+  },
+  {
+    "id": "eng_2018_q79",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据第三段，关于胰岛素（insulin）的哪一项陈述是正确的？正确选项 A 的意思是“它有助于脑细胞的存活”。\n【原文定位】定位到第三段第二句：“Our bodies produce insulin that is necessary for the survival of brain cells, but this process goes awry when a toxic protein, called ADDL, removes receptors from these cells and renders them insulin resistant. As the ADDLs accumulate, our memory can begin to deteriorate.”（我们的身体会产生对脑细胞存活至关重要的胰岛素，但当一种叫 ADDL 的有毒蛋白质去除这些细胞上的受体并使它们对胰岛素产生抵抗时，这一过程就会出错。随着 ADDL 的积累，我们的记忆力就会开始恶化。）原文“necessary for the survival of brain cells”与 A 项“help the survival of brain cells”构成同义替换。\n【选项排雷与依据】A. It can help the survival of brain cells（它能帮助脑细胞存活），与原文“对脑细胞存活至关重要”意思相符，当选；B. It can resist the aging of brain cells（它能抵抗脑细胞衰老），原文只说了对存活必要，未提抗衰老，属于无中生有，排除；C. It can help resist ADDLs（它能帮助抵抗 ADDL 蛋白），因果关系颠倒，原文是 ADDL 蛋白导致细胞对胰岛素产生抵抗（insulin resistant），而非胰岛素去抵抗 ADDL，排除；D. It can deteriorate our memory（它会使我们的记忆恶化），张冠李戴，原文说的是 ADDL 积累导致记忆力恶化（deteriorate），不是胰岛素，排除。",
+    "cheatTip": "生物机制题分清谁帮谁、谁害谁，胰岛素保细胞存活，记忆恶化是ADDLs干的。"
+  },
+  {
+    "id": "eng_2018_q80",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】以下都是优质脂肪（good fats），除了（EXCEPT）哪一项？正确选项 D 的意思是“益生菌（probiotic）”。\n【原文定位】定位到文章第四段最后一句：“Add plenty of good fats like avocados, raw nuts and coconut and other nut oils to the diet and try a high-quality probiotic to optimise the flora in the gut.”（在饮食中添加大量优质脂肪，如牛油果、生坚果、椰子和其他坚果油，并尝试高质量的益生菌以优化肠道菌群。）“good fats like”后面紧跟并列了 avocados、raw nuts 和 coconut，而 probiotic（益生菌）是 and 后半句独立推荐的“护肠”食物，不属于优质脂肪。\n【选项排雷与依据】A. avocados（牛油果），明确列在 good fats like 之后，属于优质脂肪，排除；B. raw nuts（生坚果），明确列在 good fats like 之后，属于优质脂肪，排除；C. coconut（椰子），明确列在 good fats like 之后，属于优质脂肪，排除；D. probiotic（益生菌），作用是优化肠道菌群（optimise the flora in the gut），并不在优质脂肪的举例清单内，符合 EXCEPT 要求，当选。",
+    "cheatTip": "EXCEPT题看清列举边界，good fats like后面的全排除，用来护肠道的益生菌出局。"
+  },
+  {
+    "id": "eng_2018_q81",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：即时短信很便捷（Instant message is so convenient）；结果状语从句放在主干后面：以至于大家现在都在用它（that everyone uses it now）。\n【必背词组与句型】1. 即时短信：instant message（名词短语，作主语）；2. 便捷的：convenient；3. 如此……以至于……：so + 形容词/副词 + that + 从句（高频结果状语从句结构）；4. 时态用一般现在时，注意不定代词 everyone 作主语时，后面谓语动词 use 必须用第三人称单数 uses。参考译文：Instant message is so convenient that everyone uses it now.\n【避坑对比】新手常写成“Instant message is very convenient that everyone use it.” ✗（错把 so...that 写成 very...that，且漏掉 everyone 后面动词的三单 -s）；正确写法是“Instant message is so convenient that everyone uses it now.” ✓。",
+    "cheatTip": "表示如此……以至于……必用so+形副+that，注意everyone作主语动词要变单数。"
+  },
+  {
+    "id": "eng_2018_q82",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：我们应该有积极的态度（We should have a positive attitude）；介词短语放后面补充说明对谁的态度：对人生（to/towards life）。\n【必背词组与句型】1. 对……有积极的态度：have a positive attitude to/towards...（专升本超高频短语，注意 attitude 本身可数，表示“一种……的态度”时前面要加不定冠词 a，后面的介词固定用 to 或 towards）；2. 积极的：positive；人生/生活：life；3. 情态动词 should 后接动词原形 have。参考译文：We should have a positive attitude to/towards life.\n【避坑对比】新手容易按中文直译写成“We should have positive attitude for life.” ✗（漏掉冠词 a，且错把介词 to/towards 写成 for）；正确写法是“We should have a positive attitude to/towards life.” ✓。",
+    "cheatTip": "对……有积极态度固定用have a positive attitude to/towards，可数名词前别漏a。"
+  },
+  {
+    "id": "eng_2018_q83",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】句首固定判断框架：毫无疑问（There is no doubt that...）；后面接同位语从句说明是什么事情（主干）：她是我们班上学习最好的同学之一（she is one of the best students in our class）。\n【必背词组与句型】1. 毫无疑问……：There is no doubt that...（固定句型，that 引导同位语从句，不能用 which 或省略）；2. 最……之一：one of the + 形容词最高级 + 复数名词（one of the best students，千万别忘了 students 的复数 s）；3. 在我们班上：in our class。时态用一般现在时即可。参考译文：There is no doubt that she is one of the best students in our class.\n【避坑对比】新手常按中式语序写成“No doubt she is one of the best student in our class.” ✗（少了完整句型框架 There is... that，且最高级后面的可数名词 student 忘了变复数）；正确写法是“There is no doubt that she is one of the best students in our class.” ✓。",
+    "cheatTip": "毫无疑问套用There is no doubt that，one of后必接最高级加复数名词。"
+  },
+  {
+    "id": "eng_2018_q84",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：未来取决于决定（The future depends/relies on his decision）；定语修饰“未来”放前面用 of 倒装：整个团队的（of the whole team）。\n【必背词组与句型】1. ……的未来：the future of...（中文“A的B”翻译时常倒过来写成“the B of A”）；2. 整个团队：the whole team；3. 取决于/依赖：depend on 或 rely on（注意 depend/rely 是不及物动词，后面必须跟介词 on 才能接宾语）；4. 他的决定：his decision。主语 future 是单数概念，一般现在时谓语动词要加 -s（depends/relies）。参考译文：The future of the whole team depends/relies on his decision.\n【避坑对比】新手容易中式硬译成“The whole team future depend his decision.” ✗（丢掉了 of 所属结构、漏了介词 on，且单数主语没给动词加 s）；正确写法是“The future of the whole team depends/relies on his decision.” ✓。",
+    "cheatTip": "取决于必记depend on或rely on，介词on不能丢，单数主语记得给动词加s。"
+  },
+  {
+    "id": "eng_2018_q85",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：我们必须观察变化（We must observe the changes）；介词短语作后置定语修饰“变化”：市场的（in the market）；方式状语放句末：仔细地（carefully）。\n【必背词组与句型】1. 观察：observe（比 look 更准确地道）；2. ……的变化：the changes in...（如 the changes in the market）；3. 仔细地：carefully（修饰动词 observe 要用副词形式，通常放在句尾）；4. 情态动词 must 后接动词原形。参考译文：We must observe the changes in the market carefully.\n【避坑对比】新手常顺着中文语序写成“We must careful look the market changes.” ✗（误把形容词 careful 当副词用、用错不及物动词 look 还没加介词，且语序偏中式）；正确写法是“We must observe the changes in the market carefully.” ✓。",
+    "cheatTip": "认真观察变化用observe the changes carefully，方式副词放句末最稳妥。"
+  },
+  {
+    "id": "eng_2018_q86",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】条件状语从句（假设条件）：If you were to exert your influence on him（如果你对他施加影响）；主句（可能结果）：he might change his mind（他可能会改变主意）。\n【必背词组与句型】1. If + 主语 + were to do..., 主语 + might/would + 动词原形：表示对将来不太可能发生事情的虚拟语气，翻译时不要翻出“过去”，直接按“如果……可能会……”译成通顺中文；2. exert one's influence on sb.：对某人施加影响；3. change one's mind：改变主意。参考译文：如果你对他施加影响，他可能会改变主意。\n【避坑对比】新手容易死扣 were 译成“如果你过去要发挥你的影响在他身上” ✗（把虚拟语气误当成一般过去时，且没把 exert... on... 顺过来）；地道译文是“如果你对他施加影响，他可能会改变主意。” ✓。",
+    "cheatTip": "if从句用were to表示对将来不太可能的假设，翻译时按条件句“如果……可能……”处理。"
+  },
+  {
+    "id": "eng_2018_q87",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】让步状语从句：Although she was new（尽管她还是个新人）；主句（谁干啥）：她升职了（she got a promotion）；时间状语：three months later（三个月后）；原因状语：for her diligence and intelligence（因为她的奋斗和智慧）。\n【必背词组与句型】1. Although 引导让步状语从句，意为“虽然/尽管”；2. new 在此指“新来的、初来乍到的（新人）”；3. get a promotion：获得晋升、升职；4. for 在此作介词表示原因“因为、由于”；5. diligence（勤奋/奋斗）and intelligence（智慧/聪慧）。参考译文：尽管她还是个新人，因为她的奋斗和智慧，三个月后她升职了。\n【避坑对比】新手容易把后面的介词 for 错译成目的“为了她的勤奋和聪明，她三个月后升职了” ✗（这里 for 后接名词表示导致升职的原因“因为”）；地道译文是“尽管她还是个新人，因为她的奋斗和智慧，三个月后她升职了。” ✓。",
+    "cheatTip": "看到Although先记只译“尽管”，中文可顺接但回译英文时千万别多加but。"
+  },
+  {
+    "id": "eng_2018_q88",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】时间状语从句（省略主语）：When choosing a job（当你选择职业时）；主句（谁干啥）：你应该找到工作（you should find out...）；宾语从句：what you enjoy doing（自己喜欢做的工作）；对比状语：instead of just applying for any job（而不仅仅只是随便申请一份工作）。\n【必背词组与句型】1. When choosing... = When you are choosing...，状语从句省略形式；2. find out：查明、找出；3. what you enjoy doing：由 what 引导的宾语从句，作 find out 的宾语，意为“你喜欢做的事情/工作”；4. instead of doing sth.：而不是做某事（后接动名词）；5. apply for：申请（职位/工作）。参考译文：当（你）选择职业时，你应该找到自己喜欢的工作而不仅仅只是申请一份工作。\n【避坑对比】新手容易卡在宾语从句和介词短语上，硬译成“当选工作时，你该发现什么你享受做代替申请任何工作” ✗（词序生硬且错把 instead of 翻成“代替”）；地道译文是“当（你）选择职业时，你应该找到自己喜欢的工作而不仅仅只是申请一份工作。” ✓。",
+    "cheatTip": "when后接doing是省略主语的状语从句，instead of译作“而不是”最地道。"
+  },
+  {
+    "id": "eng_2018_q89",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：他发言了（He spoke）；方式状语放后面：代表公司的所有员工（on behalf of all staff of the company）。\n【必背词组与句型】1. speak（过去式 spoke）：发言、讲话；2. on behalf of...：代表……（专升本高频固定介词短语，后接人或团体）；3. all staff of the company：公司的所有员工（staff 为集合名词，表示“全体职员/员工”，一般不加 s）。参考译文：他代表公司的所有员工发言。\n【避坑对比】新手不认识 on behalf of，容易按“在……的一半”瞎猜或写成“他说话在公司所有员工的那一边” ✗；记住固定短语后顺畅语序为“他代表公司的所有员工发言。” ✓。",
+    "cheatTip": "遇到on behalf of直接反应“代表……”，记住这个高频介词短语就能秒破全句。"
+  },
+  {
+    "id": "eng_2018_q90",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】前半句比较条件：The more exercise you take（你进行的锻炼越多）；后半句比较结果：the less you are likely to catch a cold（你就越不可能感冒）。\n【必背词组与句型】1. the + 比较级..., the + 比较级...：经典双比较句型，意为“越……，就越……”；注意这里 more 是越多，less 是“越少/越不”；2. take exercise：做锻炼、运动（exercise 作“锻炼”讲通常不可数）；3. be likely to do sth.：有可能做某事；4. catch a cold：感冒。参考译文：你进行的锻炼越多，就越不可能感冒。\n【避坑对比】新手最容易看漏 less 的否定方向，错译成“你锻炼越多，你就越容易感冒” ✗（把 the less 翻反了）；准确译文是“你进行的锻炼越多，就越不可能感冒。” ✓。",
+    "cheatTip": "看到The more..., the less...秒认“越……，就越不……”，注意less含否定方向。"
+  }
+]

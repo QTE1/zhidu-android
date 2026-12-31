@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2025_q21",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】In 2024, Team China, consisting of 405 athletes, competed in 30 sports during the Paris 2024 Olympic Summer Games. 2024年，由405名运动员组成的中国代表团在巴黎夏季奥运会期间参加了30个大项的比赛。\n【白话点拨】考非谓语动词与固定搭配。主干已有谓语动词 competed，前面逗号隔开部分不能再放谓语，只能用非谓语。consist of（由……组成）天生无被动形式，表主动“由……组成”用现在分词 consisting 作定语。\n【选项逐个排雷】A. consist 动词原形，作谓语与 competed 冲突；B. consisting 现在分词作后置定语，表主动且符合 consist of 用法，正确；C. consists 三单谓语，与 competed 冲突；D. consisted 过去分词表被动，consist of 无被动，排除。",
+    "cheatTip": "逗号隔开已有谓语，consist of 绝不用被动，见它作定语直接秒选 consisting！"
+  },
+  {
+    "id": "eng_2025_q22",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】In 2024, Team China, consisting of 405 athletes, competed in 30 sports during the Paris 2024 Olympic Summer Games. 2024年，由405名运动员组成的中国代表团在巴黎夏季奥运会期间参加了30个大项的比赛。\n【白话点拨】考时间介词辨析。主句说“参加了30个大项比赛”，后面是“2024年巴黎夏季奥运会”这一时间段，逻辑上需要“在……期间”才通顺。\n【选项逐个排雷】A. during（在……期间），符合“在巴黎奥运会期间参赛”语境，正确；B. before（在……之前），赛前不可能参赛，排除；C. after（在……之后），赛后参赛逻辑不通；D. since（自从……以来），常搭配完成时，此处谓语为过去时 competed，排除。",
+    "cheatTip": "看到主句是一般过去时且句意是“在某赛事期间”，无脑选 during，其余逻辑全不符！"
+  },
+  {
+    "id": "eng_2025_q23",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】It is participating in 236 out of the 329 medal events at the Games, which opened in the French capital on July 26. 它将参加本届奥运会329个奖牌项目中的236项，这届奥运会于7月26日在法国首都开幕。\n【白话点拨】考非限制性定语从句引导词。逗号后接动词 opened，说明需要引导非限制性定语从句，指代前面的物（the Games）且在从句中作主语。逗号后定从禁用 that，只能选 which。\n【选项逐个排雷】A. what 不能引导定语从句，排除；B. which 既能引导非限制性定语从句，又指物作主语，正确；C. that 不能用于逗号后的非限制性定语从句，排除；D. whose 表“谁的”，后面必须接名词，不能直接接动词 opened，排除。",
+    "cheatTip": "逗号后面考定从，先行词是物且缺主语，that 和 what 直接划掉，秒选 which！"
+  },
+  {
+    "id": "eng_2025_q24",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】China has come a long way in its Olympic journey. 中国在其奥林匹克征程中已经走过了漫长的道路。\n【白话点拨】考 j 开头形近名词辨析。前文说 come a long way（走过漫长道路），与之呼应的“奥运旅程/征程”自然是 journey。\n【选项逐个排雷】A. jungle（丛林），“奥运丛林”语义不通；B. justice（正义、公正），无法与“走过漫长道路”搭配；C. journal（日记、期刊），不符合中国体育发展语境；D. journey（旅程、历程），Olympic journey 意为“奥运征程”，正确。",
+    "cheatTip": "四个 J 开头形近词：jungle 丛林、justice 正义、journal 期刊，奥运“历程”只选 journey！"
+  },
+  {
+    "id": "eng_2025_q25",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】But what matters is not just numbers, the country's approach to sports has also evolved. 但重要的不仅仅是数字，国家对待体育的方式也在不断演变。\n【白话点拨】考主语从句引导词。系动词 is 前面是一整个主语从句，且从句里动词 matters 前缺少主语，表示“重要的事情”。在名词性从句中既作引导词又充当主语、前面无先行词，只能用 what。\n【选项逐个排雷】A. when 表时间，只作状语不作主语，填上仍缺主语；B. that 在主语从句中不充当任何成分，填上从句缺主语；C. what 相当于 the thing that，引导主语从句并作主语，正确；D. which 表“哪一个”，需有明确选择范围，此处无范围，排除。",
+    "cheatTip": "主语从句缺主语，指代“……的事情”无先行词，that 不充当成分直接排除，秒选 what！"
+  },
+  {
+    "id": "eng_2025_q26",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】While China's great skills in sports like table tennis and diving are expected to be maintained... 虽然中国在乒乓球和跳水等项目上的精湛技艺有望继续保持……\n【白话点拨】考不定式的被动语态。固定句型 be expected to do sth.（有望做某事），to 后必须接动词原形。再看主语 China's great skills（精湛技艺）与动作 maintain（保持）是被动关系，即“技艺被保持”，故用 to be maintained。\n【选项逐个排雷】A. maintains 三单形式，to 后不能接三单；B. maintained 过去分词，缺少动词原形 be；C. maintaining 动名词/现在分词，此处 to 是不定式符号不能接 -ing；D. be maintained 满足 to 后接原形 be 且表被动，正确。",
+    "cheatTip": "to 后先找动词原形，再看主语“技能”是被保持，被动不定式 to be done 稳稳拿下！"
+  },
+  {
+    "id": "eng_2025_q27",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Young athletes seek to capture global attention in emerging Olympic sports... 年轻运动员们力求在新兴奥运项目中吸引全球关注……\n【白话点拨】考词性辨析与动宾搭配。前面是 seek to（力求做……），to 后必须填动词原形。先排除非动词选项，再结合固定搭配 capture attention（吸引关注）即可锁定。\n【选项逐个排雷】A. capable（形容词，有能力的），词性不对；B. capital（名词，首都/资本），词性不对；C. captain（名词，队长），词性不对；D. capture（动词，捕获、吸引），capture global attention 意为“吸引全球关注”，正确。",
+    "cheatTip": "to 后缺动词原形，先排形容词 capable 和名词 capital/captain，吸引关注选 capture！"
+  },
+  {
+    "id": "eng_2025_q28",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】...in emerging Olympic sports from breaking to bicycle motocross (BMX)... ……在从霹雳舞到小轮车（BMX）等新兴奥运项目中……\n【白话点拨】考介词固定搭配。空格前有 from，后面紧跟另一项新兴运动 BMX，表示“从霹雳舞到小轮车”，直接套用固定搭配 from A to B（从 A 到 B）。\n【选项逐个排雷】A. in（在……里），不能与 from 搭配表示“从……到……”；B. on（在……上），无法与 from 构成范围搭配；C. to（到），构成固定搭配 from ... to ...，正确；D. at（在某点），不能与 from 连用列举项目，排除。",
+    "cheatTip": "看到前面有 from，后面并列另一个项目，直接套用“from A to B（从A到B）”秒选 to！"
+  },
+  {
+    "id": "eng_2025_q29",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】...from breaking to bicycle motocross (BMX), both of which see Chinese participation for the first time. ……从霹雳舞到小轮车，这两个项目都是首次出现中国选手的身影。\n【白话点拨】考上下文指代数量与主谓一致。前文恰好提到“霹雳舞和小轮车”两项运动，且后接的定语从句谓语动词 see 为复数形式，表示“两者都”且接复数谓语，只能用 both。\n【选项逐个排雷】A. either（两者之一），后接单数谓语，与复数 see 不符；B. both（两者都），指代两项运动且接复数谓语 see，正确；C. neither（两者都不），是否定词且接单数谓语，与文意相反；D. none（三者及以上都不），数量和肯定句意均不符。",
+    "cheatTip": "前文恰好提两项且后接复数动词 see，表“两者都”秒选 both，either/neither 谓语用单数！"
+  },
+  {
+    "id": "eng_2025_q30",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】On July 31, 18-year-old Deng Yawen won gold in the women's cycling BMX freestyle, marking China's first Olympic medal in this sport. 7月31日，18岁的邓雅文在女子自由式小轮车中夺金，标志着中国在该项目上的首枚奥运奖牌。\n【白话点拨】考上下文呼应与形近词辨析。前文刚提到邓雅文 won gold（赢得金牌），金牌属于“奖牌（medal）”，因此后文顺理成章指中国在该项目上的“首枚奥运奖牌”。\n【选项逐个排雷】A. model（模型/模特），“奥运模型”不通；B. metal（金属），赛场颁奖不说“奥运金属”；C. medal（奖牌），Olympic medal 呼应前文 won gold，正确；D. modal（情态的），多用于语法术语，排除。",
+    "cheatTip": "前文 won gold 赢金牌已明示，别被 metal 金属、model 模型干扰，奥运“奖牌”选 medal！"
+  },
+  {
+    "id": "eng_2025_q31",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】BMX freestyle, known for its fast and exciting bike races, made its Olympic debut at the delayed Tokyo 2020 Olympic Summer Games. 自由式小轮车以其节奏快、刺激的自行车竞速而闻名，它在推迟的2020年东京夏奥会上首次亮相。\n【白话点拨】考非谓语动词作定语与固定短语。句中已有谓语动词 made，逗号中间插空不能再用谓语动词。短语 be known for（因……而闻名）作后置定语时省略 be 动词，直接保留过去分词 known。\n【选项逐个排雷】A. knowing 现在分词表主动“知道”，小轮车只能“被熟知”，排除；B. known 过去分词，源自 be known for，修饰 BMX freestyle，正确；C. to know 不定式表目的或将来，不符；D. know 动词原形，会与 made 造成双谓语冲突。",
+    "cheatTip": "句中已有谓语 made，逗号插入语考“以……闻名 be known for”，去 be 直接留过去分词 known！"
+  },
+  {
+    "id": "eng_2025_q32",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】China's progress is largely due to the emphasis on integrating sports with education. 中国的进步很大程度上归因于对体教融合的重视。\n【白话点拨】考介词短语搭配与因果逻辑。句子前面讲“中国的进步（结果）”，后面讲“对体教融合的重视（原因）”，中间用表示“由于、归因于”的短语 due to 连接因果关系。\n【选项逐个排雷】A. due to（由于、归因于），准确连接进步与重视之间的因果关系，正确；B. similar to（与……相似），“进步与重视相似”逻辑不通；C. blind to（对……视而不见），与文意完全相反；D. kind to（对……友好），多形容人对人的态度，不合语境。",
+    "cheatTip": "前果后因考逻辑，看到进步与重视之间的因果关系，“归因于/由于”固定短语秒选 due to！"
+  },
+  {
+    "id": "eng_2025_q33",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】China's progress is largely due to the emphasis on integrating sports with education. 中国的进步很大程度上归因于对体教融合的重视。\n【白话点拨】考介词后接动名词的非谓语规则。空格前是介词 on，后面不能接动词原形或过去式；同时空格后直接带着名词宾语 sports，普通名词 integration 无法直接带宾语，只能用既有动词特性又能作介词宾语的动名词 integrating，构成 integrate A with B（体教融合）。\n【选项逐个排雷】A. integration（名词），后面缺少介词 of，不能直接带名词宾语 sports；B. integrating（动名词），既可作介词 on 的宾语，又能直接接 sports 作宾语，正确；C. integrate（动词原形），介词后不可接原形；D. integrated（过去式/分词），介词后不接过去式且不表主动带宾语。",
+    "cheatTip": "介词 on 后接动名词，且后面直接带了宾语 sports，名后不能直带宾语，果断选 integrating！"
+  },
+  {
+    "id": "eng_2025_q34",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】A diverse physical education program not only promotes students' physical and mental well-being but also helps fully develop their potential. 多样化的体育教育项目不仅促进学生身心健康，还帮助充分发掘他们的潜力。\n【白话点拨】考上下文原词复现与高频词组。前文讲体育课程和体教融合，本句紧接着出现 physical and mental well-being（身心健康），其中 physical education（简称 PE）正是固定表达“体育教育/体育课”。\n【选项逐个排雷】A. physical（身体的、体育的），构成 physical education（体育教育）且与下文 physical 原词复现，正确；B. moral（道德的），前文未提及道德教育；C. loyal（忠诚的），偏离体育主题；D. psychological（心理的），文章主线是体育课程而非心理课，排除。",
+    "cheatTip": "上下文原词复现最白给！前面讲 sports 后面出现 physical and mental，体教直接选 physical！"
+  },
+  {
+    "id": "eng_2025_q35",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】A diverse physical education program not only promotes students' physical and mental well-being but also helps fully develop their potential. 多样化的体育教育项目不仅促进学生身心健康，还帮助充分发掘他们的潜力。\n【白话点拨】考 p 开头形近动词辨析与动宾搭配。not only ... but also ... 连接两个积极结果，后面是“帮助发掘潜力”，前面宾语是“身心健康”，搭配“促进健康”只能用 promotes。\n【选项逐个排雷】A. practices（练习），不说“练习健康”，搭配不当；B. prevents（阻止），“阻止健康”与句意完全相反；C. pretends（假装），“假装健康”荒谬不通；D. promotes（促进、推动），promote well-being（促进健康）为地道搭配，正确。",
+    "cheatTip": "四个 p 开头三单动词：practice 练习、prevent 阻止、pretend 假装，表“促进健康”选 promotes！"
+  },
+  {
+    "id": "eng_2025_q36",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】In recent years, China has increased its focus on youth sports. 近年来，中国加大了对青少年体育的关注。\n【白话点拨】考“名词+介词”搭配与上下文语义呼应。上一段刚提到 emphasis on（对……的重视），此处顺承说明中国加大了对青少年体育的“关注/投入”，increase focus on sth. 为常见固定搭配。\n【选项逐个排雷】A. dependence on（对……的依赖），“增加对青少年体育的依赖”逻辑不通；B. operation on（对……手术/操作），用于医疗或机器，不合语境；C. focus on（对……的关注），契合前文重视青少年体育的语义，正确；D. check on（检查），与鼓励体育发展的基调不符。",
+    "cheatTip": "上文刚说 emphasis on（重视），此处语义复现加大对青少年体育的“关注”，固定搭配选 focus on！"
+  },
+  {
+    "id": "eng_2025_q37",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】The Olympic values of solidarity, equality and human dignity are more vital today than ever concerning the challenges the world faces. 面对当今世界的挑战，团结、平等和人类尊严的奥林匹克价值观比以往更加重要。\n【白话点拨】考并列结构词性对称。介词 of 后用 and 连接三个并列成分：solidarity（名词）、空格、human dignity（名词短语）。左右两边都是名词，中间必须保持词性一致，选名词 equality（平等）。\n【选项逐个排雷】A. equal（形容词/动词），词性不能与名词并列；B. equality（名词，平等），与前后名词对称作 of 的宾语，正确；C. equalize（动词，使平等），词性不符；D. equally（副词，平等地），不能作介词宾语。",
+    "cheatTip": "看到 A, B and C 并列结构，左右两边都是名词，中间词性必须保持一致，直接选名词 equality！"
+  },
+  {
+    "id": "eng_2025_q38",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】The Olympic values of solidarity, equality and human dignity are more vital today than ever concerning the challenges the world faces. 面对当今世界的挑战，团结、平等和人类尊严的奥林匹克价值观比以往更加重要。\n【白话点拨】考比较级固定句型。空格前有比较级 more vital（更加重要），空格后紧跟 ever（以往任何时候），合起来正是高频句型 more ... than ever（比以往任何时候都更……），直接选 than。\n【选项逐个排雷】A. than（比），构成固定比较搭配 more vital ... than ever，正确；B. then（然后/那时），副词，拼写易混但不能引导比较；C. that（那个），不能与 more 搭配对比；D. this（这个），指示代词，无法连接比较级与 ever。",
+    "cheatTip": "看见前面比较级 more vital 加上后面 ever，直接条件反射套用“more...than ever”秒选 than！"
+  },
+  {
+    "id": "eng_2025_q39",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】From an outsider to a major player, China has shown its commitment to the Olympics spirit in sports and beyond. 从局外人到主要参与者，中国在体育乃至更广阔的领域展现了其对奥林匹克精神的坚定投入。\n【白话点拨】考 -ment 结尾形近名词辨析与搭配。空格前有 its，后接介词 to 和 the Olympics spirit（奥运精神），固定表达 show one's commitment to sth. 意为“展现对某事的承诺/致力/投入”。\n【选项逐个排雷】A. requirement（要求），常接 for，“对精神的要求”语义别扭；B. complement（补充物），“对精神的补充物”逻辑不通；C. implement（名词：工具；动词：实施），“工具”语义完全无关；D. commitment（承诺、投入），与 to 搭配表对奥运精神的坚守，正确。",
+    "cheatTip": "四个 -ment 形近词，看到 show ... to the spirit（展现对奥运精神的投入/承诺），认准 commitment！"
+  },
+  {
+    "id": "eng_2025_q40",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Only by living up to these values can humanity meet the pressing challenges of our time. 只有践行这些价值观，人类才能应对我们这个时代紧迫的挑战。\n【白话点拨】考“Only + 状语放句首的部分倒装”。当 Only + 介词短语（by living up to these values）位于句首时，后面主句必须部分倒装，即把情态动词 can 单独提到主语 humanity 前面，实义动词 meet 留在主语后面，构成 can humanity meet。\n【选项逐个排雷】A. meet humanity can 语序混乱；B. can meet humanity 把实义动词 meet 也提前了，错用完全倒装；C. can humanity meet 只将情态动词 can 提至主语前，符合部分倒装规则，正确；D. humanity can meet 正常陈述语序，未倒装，排除。",
+    "cheatTip": "Only + 介词短语放句首，主句必须部分倒装，情态动词 can 提前到主语前，选 can humanity meet！"
+  },
+  {
+    "id": "eng_2025_q41",
+    "routineId": "eng_reading_detail",
+    "analysis": "【整句翻译】“小康（适度繁荣）”指的是人们既不富裕也不贫穷，但免于匮乏与艰难困苦的一种状态。\n【原文定位】第一段第一句：“...models of \"moderate prosperity\", which refers to a status where \"people are neither rich nor poor but free from want and hardship\".”中文意思：“小康”指的是人们既不富裕也不贫穷，但免于匮乏和艰难的一种状态。\n【选项排雷与依据】本题选 A. True。核对两处关键细节：1. 定义对象一致，题干与原文均解释 moderate prosperity refers to a status where...；2. 核心状态描述完全一致，均为 people are neither rich nor poor but free from want and hardship，零偏差，故判为 True。",
+    "cheatTip": "定义类判断题直接找 refers to 原句，核心特征 neither rich nor poor 与原文一致，秒选 True！"
+  },
+  {
+    "id": "eng_2025_q42",
+    "routineId": "eng_reading_detail",
+    "analysis": "【整句翻译】浙江省绿色乡村振兴计划于2018年9月荣获联合国“地球卫士奖”。\n【原文定位】第一段第一、二句：“The Green Rural Revitalization Program in Zhejiang Province... In September 2018, the project won the United Nations Championship of the Earth Award...”中文意思：浙江省绿色乡村振兴计划……2018年9月，该项目获得了联合国“地球卫士奖”。\n【选项排雷与依据】本题选 A. True。核对两处关键细节：1. 获奖主体与奖项一致，原文首句交代 The Green Rural Revitalization Program in Zhejiang Province，次句用 the project 指代其赢得 United Nations Championship of the Earth Award；2. 获奖时间一致，两者均为 in September 2018，完全吻合，故判为 True。",
+    "cheatTip": "专有名词加时间最容易定位，主体、奖项名称与 September 2018 三要素全对上，果断选 True！"
+  },
+  {
+    "id": "eng_2025_q43",
+    "routineId": "eng_reading_detail",
+    "analysis": "【整句翻译】绍兴市的棠棣村因其蜡染技艺而成功发展起来。\n【原文定位】第二段第三、四句：“Tangdi village in Shaoxing city has developed successfully from the orchid industry. Gejia in the city of Ningbo has become famous for its skills in batik.”中文意思：绍兴市棠棣村靠兰花产业成功发展；宁波市葛家村以蜡染技艺闻名。\n【选项排雷与依据】本题选 B. False。对比两处细节可见“张冠李戴”：1. 棠棣村真实产业是兰花产业（orchid industry），并非蜡染；2. 真正以蜡染技艺（skills in batik）闻名的是宁波葛家村（Gejia in the city of Ningbo）。题干将两个村的特色混搭，故判为 False。",
+    "cheatTip": "并列举例最爱考张冠李戴！棠棣村靠兰花，葛家村才靠蜡染，题干把两村特色混搭，直接判 False！"
+  },
+  {
+    "id": "eng_2025_q44",
+    "routineId": "eng_reading_detail",
+    "analysis": "【整句翻译】在第二阶段，农村人居环境得到了清理，逐步促进了整体生态环境的改善。\n【原文定位】第三段第二、三句：“From 2003-2010, the rural living environments was cleaned up gradually contributing to a better overall ecological environment. In the second phase, from 2011 to 2020, the efforts to build \"beautiful village\" brought about a transformation of local industries and culture sectors...”中文意思：2003—2010年农村人居环境被清理并改善了整体生态环境；在2011—2020年的第二阶段，建设“美丽乡村”带动了当地产业和文化部门转型。\n【选项排雷与依据】本题选 B. False。对比两处细节可见阶段错位：1. 清理人居环境改善生态是 2003—2010 年（第一阶段）的成果；2. 原文第二阶段（2011—2020年）实际推动的是产业和文化转型。题干把第一阶段内容强加给第二阶段，故判为 False。",
+    "cheatTip": "遇到阶段/年份题先圈时间轴！清理人居环境是 2003-2010 第一阶段的事，第二阶段张冠李戴，判 False！"
+  },
+  {
+    "id": "eng_2025_q45",
+    "routineId": "eng_reading_detail",
+    "analysis": "【整句翻译】渐渐地，浙江省绿色乡村振兴计划的蓝图已经变成现实。\n【原文定位】第三段末句（结合首段计划名称）：“...step by step the blueprint of the Green Rural Revitalization Program has materialized.”中文意思：……一步步地，绿色乡村振兴计划的蓝图已经变成现实。\n【选项排雷与依据】本题选 A. True。核对两处同义替换细节：1. 题干句首 Gradually（渐渐地）精准替换原文 step by step（一步步地）；2. 题干 has come true（已成真）精准替换原文 has materialized（已变成现实），且主语与首段计划一致，意思完全等价，故判为 True。",
+    "cheatTip": "记住两组高频同义替换：gradually = step by step，come true = materialize，意思全对判 True！"
+  }
+]

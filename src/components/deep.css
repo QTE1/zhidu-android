@@ -1,0 +1,99 @@
+body button.z-picker,body button.z-help,.z-deep .z-photo{
+ display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:22px;background:var(--bg-subtle,#f4f4f4);color:var(--text-primary,#171717);padding:9px 14px;font-size:14px;font-weight:500;min-height:40px;cursor:pointer
+}
+body button.z-picker{display:flex;width:100%;max-width:100%;justify-content:space-between;min-width:0;min-height:46px;padding:10px 12px;margin:6px 0;border:1px solid var(--border-subtle);border-radius:15px;text-align:left}
+.z-picker span{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.z-picker svg,.z-sheet svg{flex:none}
+dialog.z-sheet{position:fixed;inset:auto 0 0;margin:auto;background:var(--bg-app,#fff);color:var(--text-primary,#181818);width:min(100%,510px);max-width:100vw;max-height:88dvh;padding:0 0 max(16px,env(safe-area-inset-bottom));border:0;border-radius:26px 26px 0 0;overscroll-behavior:contain;box-shadow:0 4px 38px #0001}
+dialog.z-sheet::backdrop{background:#0005}
+dialog.z-sheet[open]{animation:z-appear .21s cubic-bezier(.18,.83,.32,1)}
+@keyframes z-appear{from{opacity:.45;transform:translateY(35px)}}
+.z-sheet>div{padding:8px 15px}
+.z-sheet header,.z-sheet [role=option]{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:52px;width:100%;padding:12px 14px}
+.z-sheet header{font-weight:600;position:sticky;top:0;background:var(--bg-app,#fff);z-index:1}
+.z-sheet header button{border-radius:50%;padding:7px;background:var(--bg-subtle)}
+.z-sheet [role=option]{font:inherit;font-size:15px;color:inherit;overflow-wrap:anywhere;text-align:left;border-radius:14px;cursor:pointer}
+.z-sheet [role=option][aria-selected=true],.z-sheet [role=option]:active{background:var(--bg-subtle,#f4f4f4)}
+dialog.z-confirm{margin:auto;inset:0;max-width:340px;width:90vw;border-radius:24px;padding:16px}
+.z-confirm p{line-height:1.75;margin-bottom:20px;text-align:left}
+.z-confirm>div{text-align:right;padding:8px}
+dialog.account-space-choice>div{display:grid;gap:9px;text-align:left}
+dialog.account-space-choice p{margin:3px 0 7px;font-size:14px}
+dialog.account-space-choice button{width:100%;margin-left:0;min-height:46px}
+dialog.account-space-choice button:first-of-type{color:var(--bg-app,#fff);background:var(--text-primary,#171717)}
+dialog.account-space-choice button:last-child{color:var(--text-secondary);background:transparent}
+.z-confirm button{min-width:74px;padding:10px 18px;border-radius:24px;font-weight:500;margin-left:7px;background:var(--bg-subtle)}
+.z-update{max-width:360px}
+.z-update h3{font-size:18px;line-height:1.4;font-weight:620;margin:2px 0 10px;text-align:left}
+.z-update p{margin-bottom:12px}
+.z-update .z-update-status{font-size:13px;line-height:1.6;color:var(--text-secondary,#666);min-height:1.4em}
+.z-update .z-update-actions{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap}
+.z-update .z-update-actions button{margin-left:0}
+body .z-deep,.z-mark{display:flex;flex-direction:column;gap:14px;color:var(--text-primary,#171717);font-size:15px;line-height:1.65;min-width:0;overflow-wrap:anywhere}
+.coach-body>.z-deep{max-width:700px;margin:auto;padding:16px clamp(16px,4vw,30px) 70px}
+.z-sheet .z-deep{padding:0 10px 8px}
+body .z-deep h2{font-size:23px;line-height:1.4;letter-spacing:-.4px;font-weight:620}
+.z-deep h3{font-size:17px;font-weight:620;margin-top:8px}
+.z-deep b,.z-deep strong{font-weight:600}
+.z-deep p{white-space:pre-wrap;margin:0}
+body .z-deep small{display:block;font-size:13px;color:var(--text-secondary,#666);font-weight:400;line-height:1.6}
+body .z-deep button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;border-radius:23px;padding:9px 15px;border:1px solid var(--border-subtle,#0001);font-size:14px;font-weight:500;background:var(--bg-subtle,#f4f4f4);color:inherit;cursor:pointer}
+body .z-deep :is(button.primary,button[aria-pressed=true]:not(.z-option)),.z-confirm button:last-child{color:var(--bg-app,#fff);background:var(--text-primary,#171717)}
+body .z-deep button.primary{min-height:48px;flex:auto}
+.z-deep button:disabled,.z-sheet button:disabled,button.z-picker:disabled{opacity:.42;cursor:default}
+body .z-deep button.z-row,body .z-deep button.z-option{width:100%;justify-content:flex-start;text-align:left;background:transparent;min-height:48px;opacity:1;border:1px solid var(--border-subtle,#ddd);border-radius:16px;padding:13px 15px;font-size:15px}
+body .z-deep button.z-option[aria-pressed=true]{border-color:currentColor;box-shadow:inset 0 0 0 .5px currentColor;background:var(--bg-subtle)}
+.z-row span{flex:1}.z-row small{margin-top:4px}
+body .z-deep :is(input:not([type=checkbox],[type=file]),textarea){background:var(--bg-subtle,#f5f5f5);border:1px solid var(--border-subtle,#eee);border-radius:16px;width:100%;min-height:44px;padding:11px 14px;margin:0;color:inherit;font:inherit;resize:vertical}
+body .z-deep input[hidden]{display:none}
+body .z-deep :focus-visible,.z-sheet :focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.z-deep details{width:100%;padding:6px 0;border-top:1px solid var(--border-subtle,#ddd)}
+.z-deep summary{cursor:pointer;font-size:14px;font-weight:520;padding:10px 0}
+.z-time{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:500}
+.z-time.late{color:#bf5123}
+.z-stem,.z-passage{font-size:16px;line-height:1.85;white-space:pre-wrap;overflow-x:auto}
+.z-passage{max-height:34dvh;border-block:1px solid var(--border-subtle);padding:12px 2px;overflow:auto;overscroll-behavior:contain}
+.z-flex,.z-stat>div,.z-step{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.z-flex>strong,.z-flex>b{margin-right:auto}
+.z-stat>div{justify-content:space-between;font-size:14px}
+.z-grid{display:grid;gap:2px;grid-template-columns:1fr 1fr;border-radius:17px;overflow:hidden}
+.z-grid>div{padding:14px;background:var(--bg-subtle,#f4f4f4)}
+.z-deep progress{width:100%;height:5px;accent-color:var(--text-primary);border-radius:5px;overflow:hidden}
+.z-deep progress::-webkit-progress-bar{background:var(--bg-subtle)}
+.z-deep progress::-webkit-progress-value{background:var(--text-primary)}
+.z-step{flex-wrap:nowrap;align-items:flex-start;padding:8px 0}
+.z-step label{min-width:0;flex:1;line-height:1.75}
+.z-step input[type=checkbox]{width:18px;height:18px;vertical-align:middle;accent-color:var(--text-primary);margin-right:8px}
+body .z-deep .z-step input[type=number]:not([type=file]){width:48px;padding:5px;text-align:center}
+.z-deep a{text-decoration:underline}
+@media(min-width:700px){dialog.z-sheet{margin:auto;inset:0;border-radius:24px}}
+@media(prefers-reduced-motion:reduce){dialog.z-sheet[open]{animation:none}}
+.z-shortcuts{display:flex;gap:5px;align-items:center;justify-content:center;flex-wrap:wrap}
+.home-plan .z-shortcuts button{font-size:13px;min-height:36px;background:none;color:var(--text-secondary);padding:6px 8px;font-weight:500}
+details.z-deep:not([open]){display:block}
+details.z-deep[open]>*{margin-block:7px}
+details.z-deep[open]>:is(input:not([type=checkbox],[type=file]),textarea){margin-block:7px}
+.z-stack{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+
+.z-clock{position:sticky;top:0;z-index:2;background:var(--bg-app,#fff);padding:6px 0}
+.z-clock progress{display:block;margin:10px 0}
+.z-deep mark{background:var(--text-primary,#181818);color:var(--bg-app,#fff);padding:2px 4px;border-radius:5px}
+.z-deep .katex-display,.z-deep .inline-math{max-width:100%;overflow-x:auto}
+
+:root .coach-form.placement button.probe-main.deep-choice{background:var(--text-primary);color:var(--bg-app)}
+:root .coach-form.placement button.probe-main.deep-choice :is(p,span){color:inherit}
+:root .coach-form.placement button.probe-main.deep-choice span{background:transparent;border:1px solid currentColor;border-radius:15px;padding:2px 7px}
+.question-actions{flex-wrap:wrap}
+.question-actions button.z-help{font-size:13px;min-height:34px;padding:7px 11px}
+
+
+/* 3.7 首次安装欢迎页：复用知渡账号表单，隐藏重复的 details 标题 */
+.welcome-account details.z-deep{border-top:0;padding:0}
+.welcome-account details.z-deep>summary{display:none}
+.retained-study{display:grid;gap:8px;padding:14px;margin:12px 0;border-radius:16px;border:1px solid var(--line);background:var(--soft)}
+.retained-study strong{font-size:16px}
+.retained-study .retained-entry{padding-top:8px;border-top:1px solid var(--line)}
+.retained-study .retained-entry p{font-size:13px;margin:5px 0;color:var(--text-secondary);line-height:1.5}
+.retained-study .z-flex{align-items:center;margin-top:10px;flex-wrap:wrap}
+.retained-study .z-flex span{font-size:13px;color:var(--text-primary);font-weight:600}
+.retained-study .z-flex button{padding-inline:13px;min-height:42px;font-size:13px}

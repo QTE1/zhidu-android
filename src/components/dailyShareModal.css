@@ -1,0 +1,21 @@
+.daily-share-overlay{position:fixed;inset:0;z-index:10050;background:rgba(15,23,42,.62);backdrop-filter:blur(6px);display:flex;align-items:flex-end;justify-content:center;padding:16px}
+@media(min-width:640px){.daily-share-overlay{align-items:center}}
+.daily-share-dialog{width:100%;max-width:520px;max-height:90dvh;background:var(--bg-card,#fff);color:var(--text-primary,#111827);border-radius:24px 24px 20px 20px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 24px 64px rgba(0,0,0,.32)}
+.daily-share-head{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 10px}
+.daily-share-head b{font-size:17px;display:block}
+.daily-share-head small{display:flex;align-items:center;gap:4px;font-size:12px;color:var(--text-muted,#6b7280);margin-top:4px}
+.daily-share-head button{border:0;background:transparent;color:inherit;padding:4px;cursor:pointer}
+.daily-share-tabs{display:flex;gap:6px;padding:0 18px 10px}
+.daily-share-tabs button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 12px;border-radius:12px;border:1px solid var(--border-subtle,rgba(120,125,140,.2));background:transparent;color:var(--text-secondary,#4b5563);font-size:13px;font-weight:600;cursor:pointer}
+.daily-share-tabs button.active{background:#4D6BFE;color:#fff;border-color:#4D6BFE}
+.daily-share-body{flex:1;overflow:auto;padding:0 18px;min-height:220px;background:var(--bg-subtle,rgba(120,130,155,.05))}
+.daily-share-poster{width:100%;display:block;border-radius:12px}
+.daily-share-text{white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:13.5px;line-height:1.7;padding:14px;margin:0;background:var(--bg-card,#fff);border-radius:12px}
+.daily-share-loading{display:flex;align-items:center;justify-content:center;gap:8px;padding:60px 0;color:var(--text-muted,#6b7280);font-size:13px}
+.daily-share-notice{margin:8px 18px 0;font-size:12px;color:#2563eb;line-height:1.5}
+.daily-share-actions{display:flex;gap:10px;padding:12px 18px 6px}
+.daily-share-actions button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 14px;border-radius:14px;font-size:14px;font-weight:600;cursor:pointer;border:0}
+.share-secondary{background:var(--bg-subtle,rgba(120,130,155,.12));color:var(--text-primary,#111827)}
+.daily-share-actions .share-primary{background:#4D6BFE;color:#fff;border-radius:12px;border:0}
+.daily-share-actions .share-secondary{border:1px solid #e5e7eb;background:#fff;color:#374151;border-radius:12px}
+.daily-share-hint{margin:0;padding:4px 18px 14px;font-size:11px;color:var(--text-muted,#6b7280);text-align:center}

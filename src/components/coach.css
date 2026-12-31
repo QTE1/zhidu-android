@@ -1,0 +1,201 @@
+/* 个人备考与老师 */
+.study-home .study-intro{padding-top:clamp(12px,calc((100dvh - 700px)*.21),76px)}
+.study-home .study-routes{margin-top:14px;margin-bottom:7px}
+.home-plan{width:min(100%,420px);text-align:center}
+.plan-date{display:flex;align-items:center;gap:8px;justify-content:center;color:var(--text-muted);font-size:13px;margin:5px auto 13px}
+.plan-date i{width:3px;height:3px;border-radius:50%;background:currentColor}
+.home-plan h1{margin:0 0 22px;text-indent:0;letter-spacing:-.5px}
+.home-task{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:18px 19px;width:100%;border-radius:24px;background:var(--ink);color:var(--bg-app);text-align:left}
+.home-task div{min-width:0}
+.home-task b,.home-task span{display:block}
+.home-task b{font-size:17px;line-height:1.5;font-weight:560}
+.home-task span{font-size:13px;opacity:.78;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;margin-top:4px}
+.home-task svg{flex:none}
+.home-links{display:flex;justify-content:space-between;gap:5px;margin:10px 0 0}
+.home-links button,.ask-teacher,.coach-small,.coach-row,.coach-row>span,.coach-line,.coach-solid,.coach-check,.coach-screen header,.chat-write label,.chat-write button,.speak{display:flex;align-items:center;gap:7px}
+.home-links button{min-height:42px;font-size:14px;padding:0 6px;white-space:nowrap}
+.home-links svg{width:17px;height:17px;stroke-width:1.8}
+.ask-teacher,.coach-small{border-radius:22px;padding:8px 13px;line-height:1.65;font-size:13px;background:var(--bg-subtle);color:var(--text-primary);width:fit-content;max-width:100%;overflow-wrap:anywhere}
+.study-chips .coach-chip{background:var(--ink);color:var(--bg-app)}
+.coach-screen{position:fixed;inset:0;z-index:88;isolation:isolate;display:flex;flex-direction:column;overscroll-behavior:contain;background:var(--bg-app);color:var(--ink);height:100dvh}
+body:has(.coach-screen){overflow:hidden}
+.coach-screen header{box-sizing:content-box;justify-content:space-between;margin:0 auto;width:min(100% - 18px,740px);padding:calc(4px + env(safe-area-inset-top,0px)) 0 4px;height:48px;flex:none}
+.coach-screen header button{display:grid;place-items:center;width:45px;height:45px;border-radius:50%}
+.coach-screen header h2{font-size:17px;font-weight:600}
+.coach-body{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain}
+.coach-form,.coach-chat{width:min(100%,700px);padding:20px 20px calc(36px + env(safe-area-inset-bottom,0px));margin:auto;display:flex;flex-direction:column;gap:17px;overflow-wrap:anywhere;line-height:1.7;font-size:16px}
+.coach-form h2,.tutor-welcome h2{font-size:25px;font-weight:620;line-height:1.4;letter-spacing:-.45px}
+.coach-form h3{margin-top:8px;font-size:18px;font-weight:600}
+.coach-form p,.coach-form details,.tutor-welcome p,.coach-chat [role=status]{font-size:14px;line-height:1.85;color:var(--text-secondary)}
+.coach-form small{font-size:13px;color:var(--text-muted)}
+.coach-form summary{cursor:pointer;color:var(--text-primary);padding-block:7px;font-weight:550}
+.coach-form a{font-size:13px;text-decoration:underline;color:var(--text-secondary)}
+.coach-form button:disabled,.chat-write button:disabled{opacity:.36}
+.coach-row{justify-content:space-between;gap:9px;font-size:14px}
+.coach-row button{min-height:36px;flex-shrink:0}
+.coach-form label{font-size:14px;font-weight:500}
+.coach-form :is(input:not([type=checkbox]),textarea){margin-top:7px;background:var(--bg-subtle);border:1px solid var(--border-subtle);border-radius:15px;width:100%;font-size:16px;padding:12px;display:block;outline-offset:1px;min-width:0;resize:vertical}
+.coach-check{gap:10px;font-size:14px;margin-block:2px}
+.coach-check input{accent-color:var(--ink);width:19px;height:19px}
+.coach-solid{justify-content:center;min-height:50px;padding:10px 18px;border-radius:28px;background:var(--ink);color:var(--bg-app);font-weight:550;font-size:15px}
+.coach-line{width:100%;min-height:44px;text-align:left;gap:10px;font-weight:520}
+.coach-line svg{width:19px;flex:none}
+.coach-line svg:last-child{margin-left:auto}
+.coach-line small{white-space:nowrap}
+.coach-entry{padding-top:15px;border-top:1px solid var(--border-subtle);font-size:15px}
+.coach-entry b{font-weight:560}
+.coach-entry p,.coach-entry>div{margin-top:8px}
+.coach-entry div:has(>.katex){max-width:100%;overflow:auto}
+.coach-message{padding:11px 18px;background:var(--bg-subtle);font-size:14px;text-align:center}
+.estimate-grid,.minute-row{display:flex;gap:9px}
+.estimate-grid>div{flex:1;min-width:0;background:var(--bg-subtle);border-radius:19px;padding:15px}
+.estimate-grid b{font-weight:620;font-size:21px;display:block;margin:4px 0 6px}
+.estimate-grid small{font-size:12px}
+.minute-row button,.cause-row button,.quick-ask button{background:var(--bg-subtle);font-size:14px;white-space:nowrap;border-radius:20px;min-height:40px}
+.minute-row button{flex:1}
+.minute-row button[aria-pressed=true],.cause-row button[aria-pressed=true]{background:var(--ink);color:var(--bg-app)}
+.timer-line{background:var(--bg-subtle);padding:8px 15px;border-radius:17px;font-variant-numeric:tabular-nums}
+.timer-line span{margin-right:auto}
+.coach-practice progress{width:100%;height:5px;accent-color:var(--ink);border-radius:8px;overflow:hidden}
+.coach-practice progress::-webkit-progress-bar{background:var(--bg-subtle)}
+.coach-practice progress::-webkit-progress-value{background:var(--ink);transition:width .2s var(--ease-out)}
+.test-block{display:grid;grid-template-columns:minmax(0,1fr);gap:13px;animation:show-analysis .2s var(--ease-out)}
+.test-stem{font-size:18px;line-height:1.9;padding:5px 0;overflow-x:auto}
+.test-option{width:100%;text-align:left;border:1px solid var(--border-strong);border-radius:17px;padding:13px 16px;min-height:55px;overflow:auto}
+.diagnostic-passage,.doc-page{font-size:16px;line-height:1.8;white-space:pre-wrap;overflow:auto;max-height:34dvh;padding:14px;border-radius:16px;background:var(--bg-subtle);user-select:text}
+.cause-row,.quick-ask{display:flex;gap:7px;flex-wrap:wrap;margin-block:10px}
+.cause-row button,.quick-ask button{padding:6px 12px;font-size:13px}
+.coach-chat{height:100%;padding:4px 14px calc(12px + env(safe-area-inset-bottom,0px));gap:8px;overflow:auto}
+.coach-chat>.coach-row{padding-inline:3px;flex-wrap:nowrap;gap:6px}
+.coach-chat>.coach-row button.coach-small{max-width:146px;white-space:nowrap;overflow:hidden}
+.chat-scroll{flex:1;min-height:115px;overflow:auto;padding:0 5px;overscroll-behavior:contain}
+.tutor-ref{font-size:14px;border-left:3px solid var(--border-strong);padding:6px 12px;background:var(--bg-subtle);border-radius:2px 13px 13px 2px;max-height:145px;overflow:auto;margin-top:10px}
+.tutor-ref button{float:right;padding:5px}
+.tutor-welcome{text-align:center;margin:clamp(16px,10vh,100px) auto 20px;padding-inline:12px}
+.tutor-welcome svg{margin:0 auto 12px}
+.tutor-welcome p{margin:12px auto;max-width:320px}
+.turn{margin:15px 0;white-space:pre-wrap;line-height:1.8;overflow-wrap:anywhere;animation:show-analysis .18s var(--ease-out)}
+.turn.user{margin-left:auto;background:var(--bg-subtle);padding:10px 15px;border-radius:22px;max-width:88%;width:fit-content}
+.turn.assistant{overflow-x:auto}
+.speak,.thinking{font-size:13px;padding:7px 0;color:var(--text-secondary)}
+.quick-ask{flex-wrap:nowrap;overflow:auto;flex:none;margin:2px;scrollbar-width:none}
+.chat-write{display:grid;grid-template-columns:minmax(0,1fr);border:1px solid var(--border-strong);border-radius:27px;box-shadow:var(--floating);padding:11px 12px 9px;background:var(--field);gap:6px}
+.chat-write textarea{padding:2px 4px;font-size:16px;resize:none;line-height:1.5;outline:none}
+.chat-write label{cursor:pointer;font-size:12px;padding:4px;gap:4px;white-space:nowrap}
+.chat-write label svg{width:19px}
+.chat-write button{width:38px;height:38px;justify-content:center;background:var(--ink);color:var(--bg-app);border-radius:50%;margin-left:auto}
+.tutor-photo img{max-height:74px;border-radius:10px}
+.tutor-photo{display:flex;align-items:center;gap:10px}
+.tutor-doc{flex:none}
+.tutor-doc .doc-page{max-height:20dvh}
+.tutor-doc .clip{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-width:85%;text-align:left}
+@media(max-width:370px){
+ .home-links button{font-size:12px;padding-inline:4px;gap:3px}
+ .coach-chat,.coach-form{padding-inline:12px}
+ .minute-row{gap:5px}
+ .minute-row button{font-size:13px}
+ .estimate-grid b{font-size:18px}
+}
+@media(max-height:720px){
+ .study-home .study-intro{padding-top:1px}
+ .home-plan h1{margin-bottom:12px;font-size:23px}
+ .plan-date{margin-bottom:6px}
+ .home-task{padding:12px 15px;border-radius:20px}
+ .study-home .study-routes{margin-top:4px;margin-bottom:0}
+ .home-links{margin-top:5px}
+ .study-home .study-routes button{min-height:46px}
+}
+@media(hover:hover){.coach-line:hover,.home-links button:hover,.coach-screen header button:hover,.test-option:hover{background:var(--bg-subtle)}}
+
+.connection{gap:13px;padding-top:12px}
+.connection fieldset{display:grid;gap:13px;min-width:0;border:0;margin:0;padding:0}
+.connection label{min-width:0}
+.connection select{width:100%;min-width:0;display:block;padding:11px 12px;margin-top:7px;font:inherit;font-size:16px;border:1px solid var(--border-subtle);border-radius:15px;color:var(--ink);background:var(--bg-subtle)}
+.connection .endpoint{font-size:13px;color:var(--text-secondary);overflow-wrap:anywhere;line-height:1.6}
+.connection code{display:block;font-size:12px}
+.connection-result{position:sticky;bottom:0;background:var(--bg-app);padding:8px 0 max(10px,env(safe-area-inset-bottom))}
+.connection-actions{display:grid;grid-template-columns:1fr 1.25fr;gap:12px}
+.connection-result [role=status]{margin-bottom:8px}
+.connection-actions .coach-line{justify-content:center;background:var(--bg-subtle);border-radius:25px;font-size:15px}
+.connection-note,.connection-ok{font-size:14px;padding:10px 14px;background:var(--bg-subtle);border-radius:15px}
+.connection-ok{color:var(--accent-success)}
+.profile-list{display:grid;gap:8px;padding:12px;border:1px solid var(--border-subtle);border-radius:18px}
+.profile-list>b{font-size:14px}
+.profile-list small{color:var(--text-secondary);font-size:12px;line-height:1.6}
+.profile-list .coach-row{gap:8px}
+.profile-list .coach-line{flex:1;min-width:0;justify-content:space-between;background:var(--bg-subtle);border-radius:22px}
+.profile-list .coach-line[aria-pressed=true]{background:var(--ink);color:var(--bg-app)}
+.profile-list .coach-line small{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:inherit;opacity:.75}
+.coach-chat .coach-row button.coach-small{max-width:170px;overflow:hidden;white-space:nowrap}
+
+/* Model discovery and capability settings. */
+.connection fieldset,.model-picker{min-width:0;grid-template-columns:minmax(0,1fr)}
+.connection input,.connection select{box-sizing:border-box;max-width:100%;text-overflow:ellipsis}
+.connection .model-picker{display:grid;gap:8px;border-top:1px solid var(--border-subtle);padding-top:12px}
+.model-title,.model-summary{display:flex;align-items:center;gap:13px;line-height:1.48}
+.model-title b{font-size:15px;margin-right:auto;font-weight:560}
+.model-title button,.model-summary button{display:flex;align-items:center;gap:4px;font-size:13px;color:var(--text-secondary);min-height:36px}
+.model-summary button[aria-pressed=true]{color:var(--accent-success);font-weight:650}
+.model-summary,.model-hints{font-size:12px;line-height:1.7;color:var(--text-muted)}
+.model-summary{justify-content:space-between}
+.model-picker>select,.connection .model-picker>input:not([type=checkbox]){margin:0}
+.model-options{display:grid;grid-template-columns:minmax(0, .87fr) minmax(0,1.13fr);gap:12px;margin-top:4px}
+.model-options select{padding-inline:10px}
+.connection-actions:has(>button:nth-child(3)){grid-template-columns:1fr 1fr 1.1fr;gap:6px}
+.connection-actions button{white-space:nowrap;padding:7px 8px;min-width:0}
+.connection-result{z-index:1}
+@media(max-width:430px){.connection{gap:10px;padding-top:8px}.connection .connection-actions button{font-size:14px}.connection .model-options select{font-size:14px}.connection h2{font-size:23px}}
+
+
+/* Preparation plan */
+.phase-link{display:inline-flex;align-items:center;gap:7px;line-height:1.45;min-height:36px;padding:6px 11px 6px 14px;margin-bottom:12px;border-radius:999px;color:var(--text-secondary);background:var(--bg-subtle);font-size:13px;font-variant-numeric:tabular-nums}
+.phase-link span:first-child{font-weight:600;color:var(--ink);border-right:1px solid var(--border-strong);padding-right:8px}
+.phase-summary{background:var(--bg-subtle);border-radius:18px;padding:8px 15px}
+.phase-summary summary,.phase-summary summary span+span{display:flex;align-items:center;justify-content:space-between;gap:4px}
+.phase-summary summary span+span{font-size:12px;color:var(--text-secondary)}
+.phase-summary[open] svg{transform:rotate(90deg)}
+.phase-summary ol{margin:8px 0 12px}
+.phase-summary li{display:grid;grid-template-columns:2.7em 6.2em 1fr;gap:3px;padding:9px 0;border-top:1px solid var(--border-subtle);color:var(--text-muted);font-size:13px}
+.phase-summary [aria-current]{color:var(--ink);font-weight:600}
+.coach-form .minute-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.school-editor{display:grid;gap:10px;padding:14px;border:1px solid var(--border-strong);border-radius:18px;min-width:0}
+.school-editor label{flex:1;min-width:0}
+.school-editor .coach-row:first-child{align-items:end}
+.school-editor button{min-width:36px;display:grid;place-items:center;margin-bottom:5px}
+.module-score table{width:100%;font-variant-numeric:tabular-nums;margin-top:10px;font-size:14px}
+.module-score td,.module-score th{text-align:right;padding:9px 0 9px 8px;border-bottom:1px solid var(--border-subtle);white-space:nowrap}
+.module-score :is(th,td):first-child{text-align:left;white-space:normal;padding-left:0}
+.coach-form .coach-check input{flex:none}
+
+.home-plan .daily-task-link,.skill-pair,.atlas-tabs,.ode-options{display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap}
+.home-plan .daily-task-link{margin:9px auto 3px;min-height:30px;font-size:14px;color:var(--text-secondary);line-height:1.45}
+.home-plan .daily-task-link+.home-subline{margin-top:4px}
+.skill-pair button{font-weight:500;font-size:13px;color:var(--text-secondary);padding:8px 9px;min-height:40px;text-decoration:underline;text-decoration-color:var(--border-strong);text-underline-offset:5px}
+.day-blocks{border-radius:18px;padding:16px;background:var(--bg-subtle)}
+.day-blocks .coach-small,.ode-options button,.atlas-tabs button{border-radius:14px;border:1px solid var(--border-strong);padding:9px 12px;font-size:14px;min-height:42px;background:var(--bg-card)}
+.day-blocks .coach-row{flex-wrap:wrap}
+.day-blocks .coach-line{font-size:15px}
+.day-blocks h3{margin-block:15px 6px;font-size:16px}
+.day-blocks .coach-line+.coach-line{border-top:1px solid var(--border-subtle)}
+.day-blocks .coach-line small{margin-left:auto}
+.day-blocks .coach-line small+svg{margin-left:3px}
+.day-blocks .coach-row:not(:first-child){margin-block:10px}
+.day-blocks p{margin-block:6px}
+.surface-atlas{width:100%;min-width:0;background:var(--bg-subtle);border-radius:18px;margin:12px 0;padding:16px}
+.surface-atlas svg{width:100%;max-width:375px;margin:auto;display:block}
+.surface-atlas input[type=range]{width:100%;margin:12px 0;padding:0;accent-color:#158879}
+.surface-atlas summary{font-weight:550;margin-top:10px}
+.surface-atlas .z-help{margin-top:12px;white-space:nowrap;align-self:flex-start}
+.surface-atlas p{font-size:14px;line-height:1.65;margin-top:6px}
+.atlas-tabs{margin-top:12px;justify-content:flex-start;gap:6px}
+.atlas-tabs button{font-size:13px;padding:5px 10px;min-height:36px}
+.atlas-tabs button[aria-pressed=true]{color:var(--bg-app);background:var(--ink)}
+.ode-sprint progress{width:100%;accent-color:#188c79}
+.ode-options button{flex:1 1 120px;justify-content:center;min-height:52px}
+.ode-sprint .coach-solid{width:100%;margin-top:10px}
+.ode-question{font-size:22px;padding-block:24px}
+.share-pick{width:100%;font-size:16px;padding:12px 16px;background:var(--bg-subtle);color:var(--text-primary);display:block;margin-top:8px;border-radius:15px}
+.module-score button{min-height:36px;text-align:left}
+@media(max-width:430px){.module-score :is(td,th){font-size:12px;padding-left:5px}.home-plan .phase-link{margin-bottom:6px}.home-plan .daily-task-link{font-size:13px}}
+.inline-math{max-width:100%;overflow-wrap:normal;word-break:normal}
+@media(max-width:760px){.inline-math{display:inline-block;overflow-x:auto;overflow-y:hidden;vertical-align:middle;padding:.15em 0}.katex-display>.katex{max-width:none}}

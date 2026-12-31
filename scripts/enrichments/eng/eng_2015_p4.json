@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2015_q66",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问的是“最快乐的人应该是那些______的人。”正确选项 C 的意思是“享受不同年龄段生活的人”。\n【原文定位】定位到第一段第二句：“Each age has its pleasures and its pains, and the happiest person is the one who enjoys what each age gives him without wasting his time in useless regrets.”（每个年龄段都有它的快乐和痛苦，最快乐的人是享受每个年龄段所给予的一切，而不把时间浪费在无用后悔上的人。）这里原文的 the happiest person 同义替换为题干的 The happiest people，原文的 enjoys what each age gives him 同义替换为选项 C 的 enjoy life in different age。\n【选项排雷与依据】A. 直面生活中的困难（无中生有，原文未将“面对困难”作为最快乐的人的定义）；B. 希望能再次年轻（偷换陷阱，这是第一句里老人常有的遗憾，正是作者反对的“无用的后悔”）；C. 享受不同年龄段的生活（正确，精准同义替换原文第一段主旨句）；D. 希望长大（偷换陷阱，这是第一句里小孩子常有的愿望，并非快乐的秘诀）。",
+    "cheatTip": "先定位 happiest，再找后文同义替换，拒绝原文干扰项！"
+  },
+  {
+    "id": "eng_2015_q67",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问的是“第二部分第5行画线的词 they 指代的是______。”正确选项 B 的意思是“新鲜事物”。\n【原文定位】定位到第二段第三句：“In addition, life is always presenting new things to the child —things that have lost their interest for older people because they are too well known.”（此外，生活总是向孩子展示新鲜事物——那些对年纪较大的人来说已经失去兴趣的事物，因为它们太为人熟知了。）这里破折号后面用 things that... 进一步解释前面的 new things，而 because 引导原因状语从句说明为什么失去了兴趣——因为“它们（这些新鲜事物）”对成年人/老人来说早就司空见惯了，因此 they 指代的就是 new things（新鲜事物）。\n【选项排雷与依据】A. 年纪较大的人（偷换对象，older people 是觉得没兴趣的人，而不是“被熟知”的事物本身）；B. 新鲜事物（正确，语法上为复数，语义上完美承接前面的 new things / things）；C. 孩子们（逻辑不符，孩子对这些事物感到新鲜，并非“太熟知”）；D. 兴趣（单复数与语义不符，原文为单数不可数概念 their interest，无法用复数 they 指代）。",
+    "cheatTip": "代词指代往前找，结合后面动作和单复数锁定真实主语！"
+  },
+  {
+    "id": "eng_2015_q68",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问的是“一个孩子有他的痛苦，因为______。”正确选项 A 的意思是“他不能想干什么就干什么”。\n【原文定位】定位到第二段第四句：“But a child has his pains: He is not so free to do what he wishes to do; he is continually being told not to do things or being punished for what he has done wrong.”（但孩子也有他的痛苦：他不能那么自由地做自己想做的事；他总是被告知不要做这做那，或者因为做错事而受罚。）原文中的 not so free to do what he wishes to do 直接同义替换为选项 A 的 can not do whatever he wants to。\n【选项排雷与依据】A. 他不能随心所欲地做想做的事（正确，与原文冒号后的解释完全一致）；B. 他不被允许在雨中玩耍（无中生有，原文根本没提到下雨）；C. 他有很多新东西要学（偷换关系，接触新鲜事物是前一句提到的童年乐趣，不是痛苦）；D. 他不能在海边自由玩耍（无中生有，原文未提及海边）。",
+    "cheatTip": "找准 pains 冒号后解释，同义改写秒杀无中生有项！"
+  },
+  {
+    "id": "eng_2015_q69",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问的是“当一个孩子变成成年人时，他应该/必须______。”正确选项 B 的意思是“承担责任”。\n【原文定位】定位到第三段第一句：“When the young man starts to earn his own living, he becomes free from discipline of school and parents; but at the same time he is forced to accept responsibilities.”（当年轻人开始自己谋生时，他摆脱了学校和父母的管教；但与此同时，他被迫要承担责任。）题干中的 becomes a grown-up 对应原文的 starts to earn his own living（成年独立谋生），题干的 is supposed to 对应原文的 is forced to，accept responsibilities 同义替换为选项 B 的 take responsibilities。\n【选项排雷与依据】A. 舒适地生活（偷换条件，原文第二句说如果他想舒适地生活就必须工作，不是成年后必定要做的责任）；B. 承担责任（正确，紧扣原文转折词 but 后的核心信息）；C. 在工作上取得进步（以偏概全/偷换条件，原文末句说只有努力工作、守法且健康时，才会看到工作取得稳步进展，不是一成年就必然如此）；D. 给社会留下深刻印象（偷换概念，原文是“在社会上为自己建立立足之地”，而不是“给社会留印象”）。",
+    "cheatTip": "grown-up 对应自食其力，紧盯转折词后核心责任！"
+  },
+  {
+    "id": "eng_2015_q70",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问的是“这篇文章最好的标题可能是______。”正确选项 D 的意思是“幸福与年龄（各年龄段的幸福）”。\n【原文定位】定位到第一段主旨句：“Each age has its pleasures and its pains, and the happiest person is the one who enjoys what each age gives him without wasting his time in useless regrets.”（每个年龄段都有它的快乐与痛苦，最快乐的人是享受每个年龄段所赐予的一切，不把时间浪费在无用遗憾上的人。）全文依次写了童年（第2段）、青年（第3段）、老年（第4段）各自如何拥有快乐与幸福，核心始终围绕“不同年龄”与“快乐/幸福”。\n【选项排雷与依据】A. 痛苦与年龄（以偏概全，文章既写痛苦也写快乐，且重点在于如何获得幸福）；B. 年龄的差异（偏离主题，文章不是科普年龄差异，而是讲各年龄段怎么活得快乐）；C. 最好的年龄（违背主旨，作者认为每个年龄段各有好坏，并没有说哪个年龄最好）；D. 幸福与年龄（正确，完整概括了“各年龄段”和“快乐幸福”两大核心）。",
+    "cheatTip": "最佳标题看首段总起与各段主线，拒绝以偏概全只讲苦！"
+  },
+  {
+    "id": "eng_2015_q71",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问的是“根据文章，富裕家庭的孩子______。”正确选项 D 的意思是“并不总是快乐的”。\n【原文定位】定位到第一段第二句：“But experts on psychological research now believe that silver spoons can leave a bitter taste.”（但心理学研究专家现在认为，含着金汤匙出生也可能留下苦涩的滋味。）以及第三段：“Rich kids have so much to choose from that they often become confused... which often makes them feel restless.”（富家孩子选择太多，常常感到困惑……这常让他们感到烦躁不安。）由此可知，富家孩子未必总是快乐。\n【选项排雷与依据】A. 喜欢旅行（与原文相反，第三段说他们比其他孩子旅行更多，但这“常常让他们感到烦躁不安 restless”，并非享受）；B. 能买到爱（与原文相反，第二段末句明确指出 Money can’t buy love，钱买不到爱）；C. 通常会自杀（偷换对象+绝对化，第一段只说自杀数据中富人自杀比例最高，并不是说富家孩子“通常”都会自杀）；D. 并不总是快乐（正确，准确概括了原文“富裕也会带来苦涩和烦恼”的观点）。",
+    "cheatTip": "银勺子也有苦味，富家孩子烦恼多，警惕绝对化与反向选项！"
+  },
+  {
+    "id": "eng_2015_q72",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问的是“罗伯特·科尔斯博士认为______。”正确选项 C 的意思是“富裕的孩子有时无法享受到他们最需要的东西”。\n【原文定位】定位到第二段 Dr. Robert Coles 的原话：“Obviously there are certain advantages to being rich... such as better health, education and future work expectation. But most important is the quality of family life. Money can’t buy love.”（“显然富有有一定优势，比如更好的健康、教育和未来工作预期。但最重要的是家庭生活的质量。金钱买不到爱。”）这里“最重要的”同义替换为选项 C 的“most in need of（最需要的）”，而“金钱买不到爱”说明富家孩子虽然有钱，却未必能享受到这种最需要的爱与家庭陪伴。\n【选项排雷与依据】A. 富有和贫穷一样多优势（偷换概念，原文说的是钱太多和钱太少引发的“问题”一样多 as many problems，而不是优势一样多）；B. 富家孩子常得到太少娱乐（无中生有，原文没有提到娱乐太少）；C. 富家孩子有时无法享受到他们最需要的东西（正确，精准对应“家庭生活质量与爱最重要，但钱买不到”）；D. 富家孩子得到的东西不够多（与原文相反，第三段说他们拥有的选择太多，甚至被溺爱）。",
+    "cheatTip": "博士金句定核心：金钱买不来爱，家庭爱才是最急需的！"
+  },
+  {
+    "id": "eng_2015_q73",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问的是“根据文章，下列哪一项陈述是不正确的（NOT TRUE）？”正确选项 A 的意思是“富人家庭和穷人家庭都总是缺少爱”。\n【原文定位】定位到第二段：“his research shows that too much money in the family can cause as many problems as too little... But most important is the quality of family life. Money can’t buy love.”（他的研究表明，家庭中钱太多和钱太少一样会引起同样多的问题……但最重要的是家庭生活质量。金钱买不到爱。）原文只说钱太多和钱太少都会引起很多问题、钱买不到爱，并没有说所有富人家庭和穷人家庭“总是（always）”一样缺爱。\n【选项排雷与依据】A. 富人和穷人家庭都总是缺少爱（选它！属于无中生有+always 绝对化，把原文的“钱多钱少都有问题”偷换成了“都总是缺爱”）；B. 银汤匙有时会留下苦味（符合第一段原句，陈述正确，不选）；C. 金钱买不到一切（符合第二段“钱买不到爱”及第三段主旨，陈述正确，不选）；D. 富家孩子常因选择太多而困惑（符合第三段第二句原意，陈述正确，不选）。",
+    "cheatTip": "选非题先盯绝对词 always，把选项逐一拉回原文排雷！"
+  },
+  {
+    "id": "eng_2015_q74",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问的是“第一段中的表达 silver spoons 意思是______。”正确选项 C 的意思是“财富”。\n【原文定位】定位到第一段第一、二句：“Life really should be one long journey of joy for children who are born with a world of wealth at their tiny feet. But experts on psychological research now believe that silver spoons can leave a bitter taste.”（对于脚下踩着满满财富出生的孩子来说，人生本该是一场漫长的快乐之旅。但心理学研究专家现在认为，银汤匙也可能留下苦涩的滋味。）英语俗语 born with a silver spoon in one's mouth（含着银/金汤匙出生）就是形容生在富贵人家，且前一句刚提到 a world of wealth（一个充满财富的世界），因此这里的 silver spoons 指代的就是 wealth（财富）。\n【选项排雷与依据】A. 非常昂贵的勺子（望文生义，只看了字面意思）；B. 富人（偷换对象，这里说“银勺子能留下苦味”，结合语境指财富本身带来的副作用，不是指人）；C. 财富（正确，精准对应前文 wealth 及俗语含义）；D. 银做的勺子（望文生义，字面直译陷阱）。",
+    "cheatTip": "猜词先读前一句语境，silver spoons 固定指代财富！"
+  },
+  {
+    "id": "eng_2015_q75",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题干问的是“写这篇文章主要是为了告诉读者______。”正确选项 D 的意思是“富裕的父母应该意识到在家庭中重要的是爱而不是钱”。\n【原文定位】定位到最后一段收尾点题句：“Today’s rich parents perhaps have realized that their riches can be more of a burden than a favor to their children. So their priority is to ensure that their families are as rich in love as they are in money.”（如今的富裕父母也许已经意识到，财富对孩子而言可能更像负担而非恩赐。因此，他们的首要任务是确保家庭在爱和金钱上同样富足。）再结合第二段“最重要的是家庭生活质量，钱买不到爱”，完美对应选项 D。\n【选项排雷与依据】A. 富人更有可能自杀（以偏概全，这只是第一段用来引出话题的数据细节，不是写作目的）；B. 金钱能带来很多东西，包括爱（与原文相反，原文明确说 Money can’t buy love）；C. 富家孩子的生活总是快乐的（与原文相反+绝对化 always，全文都在论证富家孩子未必快乐）；D. 富裕的父母应该意识到在家庭中重要的是爱而不是钱（正确，精准呼应全文首尾主旨）。",
+    "cheatTip": "主旨题直奔尾段看结论：钱不如爱重要，父母应重视陪伴！"
+  },
+  {
+    "id": "eng_2015_q76",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问的是“根据第一段，Charlene 把试卷带出去是因为______。”正确选项 D 的意思是“她不想在数学考试中不及格”。\n【原文定位】定位到第一段第一、二句：“Charlene, a 16-year-old student at a high school, found herself faced with a maths test to which she knew none of the answers. Rather than fail, she took the test out with her and filled in the answers with the help of her friends.”（16岁的高中生 Charlene 面对一场数学考试，发现自己一道题都不会做。因为不想不及格，她把试卷带了出去，在朋友的帮助下填好了答案。）原文中的 Rather than fail（不想挂科/宁愿不失败）同义替换为选项 D 的 did not want to fail in the math test。\n【选项排雷与依据】A. 她的朋友一道题都不会做（张冠李戴，是 Charlene 自己一道都不会，她的朋友是帮她填答案的人）；B. 她把试卷撕成了碎片（无中生有，她是把卷子踩皱 crumpled，没有撕碎）；C. 她用鞋踩在试卷上（偷换因果，踩试卷是她后来回到教室伪造“卷子掉在地上”的手段，不是把卷子带出教室的原因）；D. 她不想在数学考试中不及格（正确，直接对应 Rather than fail）。",
+    "cheatTip": "因果题找 Rather than fail，别把掩盖行为当成作弊动机！"
+  },
+  {
+    "id": "eng_2015_q77",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问的是“Charlene 通过了这次考试是因为______。”正确选项 B 的意思是“她靠作弊完成了考试”。\n【原文定位】定位到第一段：“Rather than fail, she took the test out with her and filled in the answers with the help of her friends... The teacher thought it had been dropped when the tests were collected; she corrected it, and Charlene received a B.”（不想挂科的她把卷子带出去，在朋友帮忙下填好答案，再偷偷放回教室地上假装收卷时掉了；老师信以为真并批改了试卷，Charlene 拿到了 B。）第二段紧接着说“Cheating is, of course, nothing new.”，把她这一行为定性为作弊（cheating）。\n【选项排雷与依据】A. 她自己回答了所有问题（与原文相反，她是找朋友帮忙填答案的）；B. 她通过作弊完成了考试（正确，高度概括了第一段行为及第二段定性）；C. 她说服老师给了她一个 B（无中生有，老师根本不知情，并不是被说服才给分）；D. 她回到教室重做了试卷（偷换行为，她回教室前答案就已经填好了，回去只是把卷子踩皱丢在地上）。",
+    "cheatTip": "找朋友代写再踩皱卷子蒙混过关，本质就是靠作弊及格！"
+  },
+  {
+    "id": "eng_2015_q78",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问的是“以下哪一项不是用来说明作弊变得越来越普遍的例子？”正确选项 C 的意思是“一名学生在考前把学习准备得很充分”。\n【原文定位】定位到第二段第三句：“Whether it is copying a friend's homework, using a prepared sheet on an exam, stealing advance copies of a final, writing down rules in one's hand, or paying someone else to write a term paper, cheating appears to have gained acceptance...” （无论是抄朋友作业、考试用小抄、偷期末考试卷提前看、把规则写在手上，还是花钱请人代写学期论文，作弊似乎正在被越来越多13到19岁的学生接受。）对照来看，考前认真学习备考是正当学习行为，根本不是作弊的例子。\n【选项排雷与依据】A. 学生花钱请别人做试卷（对应原文 paying someone else to write a term paper，属于作弊例子，不选）；B. 学生考前把要考的内容写下来带进场/准备小抄（对应原文 using a prepared sheet / writing down rules in one's hand，属于作弊例子，不选）；C. 学生考前认真学习做好充分准备（选它！正当努力备考，不属于作弊）；D. 学生拿同学的作业来抄（对应原文 copying a friend's homework，属于作弊例子，不选）。",
+    "cheatTip": "选非题把原文五个作弊例子逐一划掉，认真复习绝对不是作弊！"
+  },
+  {
+    "id": "eng_2015_q79",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问的是“1978年在佐治亚州进行的作弊研究表明______。”正确选项 B 的意思是“成绩好和成绩差的学生在考试中都作弊”。\n【原文定位】定位到第三段：“In a 1978 study of cheating at twenty-two high schools in Georgia, it was found that cheating was common among good and poor students alike-although both boys and girls said they thought boys cheated more.”（1978年在佐治亚州22所高中进行的作弊研究发现，作弊在好学生和差学生中同样普遍——尽管男生和女生都表示他们认为男生作弊更多。）原文的 cheating was common among good and poor students alike 直接同义替换为选项 B 的 both good and poor students cheated in examinations。\n【选项排雷与依据】A. 只有这24所高中的学生在考试中作弊（双重错误：数字偷换，原文是22所 twenty-two 而非24所；且 only 绝对化，原文未说“只有”这些学校作弊）；B. 好学生和差学生都在考试中作弊（正确，精准对应原文 alike 同等普遍）；C. 男生喜欢作弊而女生不喜欢（无中生有/曲解，原文只说大家认为男生作弊更多，没说女生不喜欢/不作弊）；D. 女生比男生作弊更多（与原文相反，原文说的是 boys cheated more 男生更多）。",
+    "cheatTip": "研究题紧盯数字和人群对比，22所高中及好坏学生都作弊！"
+  },
+  {
+    "id": "eng_2015_q80",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题干问的是“作弊增多的其中一个事实依据是______。”正确选项 A 的意思是“越来越多的公共物品遭到破坏”。\n【原文定位】定位到第四段第一至三句：“Why is student cheating on the rise? No one really knows. Some blame cheating on a general loss of good values among today's youth. They point to facts showing increased damage of public things and school stealing and think that reports, such as Watergate（水门事件）have disappointed youth about the honesty of people in higher positions.”（为什么学生作弊在上升？没人真正知道。一些人将其归咎于如今年轻人普遍缺失良好价值观。他们指出一些事实，表明公共物品的破坏和校园偷窃增多了，并且认为像水门事件这样的报道让年轻人对身居高位者的诚实感到失望。）原文的 increased damage of public things 直接同义替换为选项 A 的 more and more public things are damaged。\n【选项排雷与依据】A. 越来越多的公共物品遭到破坏（正确，直接同义替换原文 facts showing increased damage of public things）；B. 良好的价值观让学生失望（偷换因果，是“良好价值观的缺失”以及“高位者不诚实的新闻”让学生失望，不是好价值观让人失望）；C. 越来越多的学生开始偷窃（偷换概念，原文只说校园偷窃事件增多 school stealing，并没有明确说明是“越来越多的学生”去偷）；D. 诚实的人身居高位（与原文相反，原文说水门事件让人对身居高位者的诚实感到失望）。",
+    "cheatTip": "原因题定位 facts showing，公物受损直接同义替换！"
+  },
+  {
+    "id": "eng_2015_q81",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：这个漂亮干净的城市（This beautiful and clean city）留下了深刻印象（has left a deep impression）；修饰/对象放哪：“给外国旅游者”用介词短语 upon/on foreign tourists 放句末。\n【必背词组与句型】核心得分短语：leave a deep impression upon/on sb.（给某人留下深刻印象）；foreign tourists（外国旅游者）。时态要求：用现在完成时 has left（表示一直留存至今的深刻印象），也可用一般过去时 left，现在完成时最地道贴切。参考译文：This beautiful and clean city has left a deep impression upon foreign tourists.\n【避坑对比】✗ 新手常中式硬译为：This beautiful clean city gave foreign tourists deep impression.（错在两个形容词并列漏了 and，印象是可数名词单数漏了冠词 a，且没用高频固定搭配 leave... impression upon/on）。✓ 正确改写为：This beautiful and clean city has left a deep impression upon foreign tourists.",
+    "cheatTip": "“给某人留深刻印象”用 leave a deep impression on/upon sb.！"
+  },
+  {
+    "id": "eng_2015_q82",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：他们（They）住进了宾馆（checked in the best hotel）；状语/修饰放哪：“市里的”作地点定语修饰“宾馆”，英文习惯放名词后面，即 in the city 放句末；形容词最高级 the best 放 hotel 前。\n【必背词组与句型】核心得分短语：check in（在旅馆登记入住）；the best hotel（最好的宾馆，注意最高级前必须加定冠词 the）；in the city（在市里）。时态要求：叙述过去发生的事，动词用一般过去时 checked。参考译文：They checked in the best hotel in the city.\n【避坑对比】✗ 新手常中式硬译为：They lived in the city's best hotel.（错在用 live in 表示长期“居住”，而住宾馆/酒店的标准高频词组是 check in；另外地名修饰语放后面用 in the city 更自然）。✓ 正确改写为：They checked in the best hotel in the city.",
+    "cheatTip": "“入住宾馆”用 check in，“在市里”地点状语放句末！"
+  },
+  {
+    "id": "eng_2015_q83",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：教师（Teachers）应当关注差异（should pay more attention to the students’ differences）；修饰放哪：“更多的”用比较级 more 直接修饰名词 attention，“学生的”用复数名词所有格 the students’ 放 differences 前。\n【必背词组与句型】核心得分短语：pay attention to...（关注/注意……），“更多的关注”即 pay more attention to...；students' differences（学生们的差异，复数名词以 s 结尾，所有格直接加撇号 ’ 即可）。时态要求：情态动词 should 后接动词原形 pay。参考译文：Teachers should pay more attention to the students’ differences.\n【避坑对比】✗ 新手常中式硬译为：Teachers should more care about student difference.（错在把 more 直接放动词前当副词修饰，漏了高频搭配 pay attention to，且“学生们”和“差异”是复数概念，没变复数也没加所有格）。✓ 正确改写为：Teachers should pay more attention to the students’ differences.",
+    "cheatTip": "“关注”必背 pay attention to，复数名词所有格直接加撇号！"
+  },
+  {
+    "id": "eng_2015_q84",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：做某事是不礼貌的（It’s impolite to enter a room）；方式状语放哪：“不先敲门就……”属于伴随方式条件，用介词短语 without knocking at the door first 放句末。\n【必背词组与句型】核心得分句型：It is + 形容词 + to do sth.（做某事是……的，It 作形式主语，真正主语是后面的不定式 to enter a room）；高频短语：without doing sth.（没有做某事）；knock at the door（敲门，knock 为不及物动词，后面要加介词 at 或 on）。参考译文：It’s impolite to enter a room without knocking at the door first.\n【避坑对比】✗ 新手常中式硬译为：Don't knock the door and enter a room is impolite.（错在直接把“不敲门”当成动词祈使句放句首作主语，且漏掉了 knock 后面必加的介词 at）。✓ 正确改写为：It’s impolite to enter a room without knocking at the door first.",
+    "cheatTip": "做某事礼不礼貌用 It's adj. to do，“没做某事”用 without doing！"
+  },
+  {
+    "id": "eng_2015_q85",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：你系安全带吗？（Do you fasten the safety belt）；时间状语从句放哪：“开车时”放在句末，完整是 when you are driving，当从句主语和主句主语一致且含有 be 动词时，可省略成 when driving。\n【必背词组与句型】核心得分短语：fasten the safety belt（系安全带，不要用 tie）；when (you are) driving（开车的时候，时间状语从句的省略用法）。句型与时态：一般现在时的一般疑问句，因为主句有实义动词 fasten，句首要借用助动词 Do 提问。参考译文：Do you fasten the safety belt when driving?\n【避坑对比】✗ 新手常中式硬译为：When you drive car, you tie safety belt?（错在疑问句没把助动词 Do 提到主语前，变成陈述语序加问号；另外“系安全带”固定动词是 fasten，不是 tie）。✓ 正确改写为：Do you fasten the safety belt when driving?",
+    "cheatTip": "一般疑问句先提 Do，“开车时”可简写为 when driving，“系安全带”用 fasten！"
+  },
+  {
+    "id": "eng_2015_q86",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：我想（I’d like to = I would like to）；后续动作与目的放哪：约见（make an appointment）干嘛呢？去看史密斯大夫（to see Dr. Smith，不定式作目的/定语修饰预约）。\n【必背词组与句型】核心得分短语：would like to do sth.（想要做某事，口语常缩写为 ’d like to）；make an appointment（预约/约会）；Dr. Smith（史密斯大夫/医生，注意在看病预约语境下 Dr. 要翻成“大夫/医生”，不要翻成“博士”）。参考译文：我想约见史密斯大夫。\n【避坑对比】✗ 新手常生硬直译为：我喜欢做一个约定去看史密斯博士。（把 would like 错看成 like“喜欢”，把看病大夫 Dr. 机械翻成“博士”）。✓ 地道参考译文：我想约见史密斯大夫。",
+    "cheatTip": "would like 译“想要”，看病语境 Dr. 译“大夫”，make an appointment 译“预约”！"
+  },
+  {
+    "id": "eng_2015_q87",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：他是……（He is...）；经典比较结构：more of A (a poet) than B (a musician)，英文里把更像的那一方（A 诗人）放在前面，翻译成地道中文时要调换顺序。\n【必背词组与句型】核心得分句型：more of A than B（与其说是 B，不如说是 A）；poet（诗人）；musician（音乐家）。翻译技巧：千万不要按英文语序从左到右直译，先翻 than 后面的 B，再翻 more of 后面的 A，即“与其说他是个音乐家，不如说他是个诗人”。参考译文：与其说他是个音乐家,不如说他是个诗人。\n【避坑对比】✗ 新手常生硬直译为：他更是一个诗人比一个音乐家。（完全照搬英文词序，中文读起来不通顺，也没体现出“与其……不如……”的对比转折）。✓ 地道参考译文：与其说他是个音乐家,不如说他是个诗人。",
+    "cheatTip": "记住经典句型 more of A than B：翻译时前后调换，译成“与其说B不如说A”！"
+  },
+  {
+    "id": "eng_2015_q88",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：好教师经常鼓励他们的学生（Good teachers often encourage their students）；宾语补足语（鼓励学生去做什么）放句末：去独立思考（to think for themselves）。\n【必背词组与句型】核心得分短语：encourage sb. to do sth.（鼓励某人做某事）；think for oneself（独立思考，自己动脑筋；句中主语/宾语是复数 students，所以反身代词用 themselves）。参考译文：好教师总是鼓励学生独立思考。\n【避坑对比】✗ 新手常生硬直译为：好老师经常鼓励他们的学生为他们自己想。（把固定词组 think for themselves 望文生义拆开翻成“为自己考虑/自私”，意思完全跑偏）。✓ 地道参考译文：好教师总是鼓励学生独立思考。",
+    "cheatTip": "encourage 接 to do 表鼓励，think for oneself 固定译“独立思考”！"
+  },
+  {
+    "id": "eng_2015_q89",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：你能保证……吗？（Can you promise to...）；核心动作与双宾语：把这台电脑还给我（return me the computer，其中 me 是间接宾语，the computer 是直接宾语）。\n【必背词组与句型】核心得分短语：promise to do sth.（答应/保证做某事）；return sb. sth. = return sth. to sb.（把某物归还给某人，注意 return 本身就有“归还”的意思，不要再加 back）。句式：情态动词 Can 开头的一般疑问句，翻成“你能……吗？”。参考译文：你能保证把这台电脑还给我吗？\n【避坑对比】✗ 新手常生硬直译为：你能承诺返回我这台计算机吗？（“返回我”不符合中文表达习惯，遇到英文双宾语“归还某人某物”，中文翻成“把……还给我”最顺口）。✓ 地道参考译文：你能保证把这台电脑还给我吗？",
+    "cheatTip": "promise to do 表“保证做”，return sb. sth. 译成“把某物还给某人”！"
+  },
+  {
+    "id": "eng_2015_q90",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：一位典型的英国绅士（A typical English gentleman）经常带着一把雨伞（often takes an umbrella）；伴随状语放句末：随身（with him，翻译时顺口融入“带着”即可）。\n【必背词组与句型】核心得分词汇与短语：typical（典型的）；English gentleman（英国绅士，这里 English 作形容词指“英国的/英格兰的”，不要翻成“英语”）；take sth. with sb.（随身携带某物，其中 him 指代前面的绅士）。参考译文：典型的英国绅士总是带着一把雨伞。\n【避坑对比】✗ 新手常生硬直译为：一个典型的英语绅士经常拿一把雨伞和他一起。（把 English 错翻成“英语”，把 take... with him 拆开硬翻成“拿伞和他一起”）。✓ 地道参考译文：典型的英国绅士总是带着一把雨伞。",
+    "cheatTip": "English 在此指“英国的”，take sth. with sb. 译为“随身带着某物”！"
+  }
+]

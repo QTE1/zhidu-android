@@ -1,0 +1,74 @@
+.pet-dot,.pet-sign,.phone-button{display:grid;place-items:center;flex:none;position:relative;min-height:40px;min-width:40px;touch-action:manipulation}
+:root .pet-dot svg{width:39px;height:39px;filter:none;stroke-width:1}
+.pet-dot svg,.pet-sign svg{animation:pet-live 4s ease-in-out infinite}
+.pet-gaze{transform:translate(var(--look-x,0),var(--look-y,1px));transition:transform .16s}
+[data-testid=desk-pet-avatar] .pet-gaze{animation:look-page 5s ease infinite}
+@keyframes look-page{0%,100%{transform:translate(-1.6px,-1px)}50%{transform:translate(.5px,-.6px)}}
+@keyframes pet-live{50%{transform:translateY(-1.7px) rotate(-3deg)}}
+.coach-screen>header:has(.pet-dot){position:relative}
+.coach-screen>header:has(.pet-dot) h2{position:absolute;left:50%;transform:translateX(-50%)}
+.coach-screen>header .pet-dot{margin-left:auto}
+:root .companion .phone-button{width:40px;height:40px;background:var(--soft);color:var(--ink);border-radius:50%}
+:root .companion .phone-button:disabled{opacity:.5}
+:root .companion>.coach-row>div:last-child{gap:2px}
+:root .companion>.coach-row button.coach-small{min-width:0;padding-inline:8px}
+:root .companion>.coach-row button[data-testid=tutor-memory-btn]{flex:none}
+.pet-intro{display:flex;align-items:center;gap:14px;padding:8px 12px 13px;border-bottom:1px solid var(--line);font-size:15px}
+.pet-intro b,.pet-intro small,.agent-list b{display:block}
+.pet-intro small{color:var(--quiet)}
+.pet-intro svg{filter:none}
+[data-page=pet] .companion-hello .companion-kicker{display:none}
+[data-page=pet] .companion .companion-hello h2{font-size:22px}
+[data-page=pet] .companion .companion-hello{padding-block:12px}
+[data-page=pet] .turn.assistant{margin-right:5px}
+[data-page=pet] .byline{color:var(--good)}
+.agent-list{margin-top:14px;border:1px solid var(--line);border-radius:19px;overflow:hidden;white-space:normal}
+.agent-list button,.pet-receipt{width:100%;display:flex;align-items:center;gap:11px;text-align:left;font-size:14px;padding:13px;line-height:1.5}
+.agent-list button+button{border-top:1px solid var(--line)}
+.agent-list span{width:25px;height:25px;border-radius:50%;display:grid;place-items:center;flex:none;background:var(--soft);font-size:12px;color:var(--quiet)}
+.agent-list b{font-weight:540;flex:1;min-width:0}
+.agent-list small,.agent-list svg{color:var(--quiet);font-size:13px;flex:none}
+.agent-list button:active,.pet-receipt{background:var(--soft)}
+.pet-receipt,.pulse-tip{border-radius:17px}
+.pet-receipt{justify-content:space-between}
+.pulse-tip{padding:14px 16px;border:1px solid var(--line)}
+.pulse-tip p{margin:5px 0}
+:root .coach-screen:has(.voice-room)>header{display:none}
+.voice-room{display:flex;flex-direction:column;max-width:620px;height:100%;min-height:min(100%,460px);margin:auto;padding:calc(16px + env(safe-area-inset-top,0px)) 20px calc(24px + env(safe-area-inset-bottom,0px))}
+.voice-head{display:flex;justify-content:space-between;font-weight:570}
+.voice-head span{font-weight:400;font-size:14px;color:var(--quiet);font-variant-numeric:tabular-nums}
+.voice-content{flex:1;min-height:0;overflow:auto;display:flex;flex-direction:column;align-items:center;justify-content:safe center;text-align:center;gap:16px;padding:16px 0}
+.voice-content>*{flex:none}
+.voice-content h2{font-size:25px;font-weight:600}
+.voice-content p{max-width:445px;color:var(--text-secondary);font-size:16px;line-height:1.8;overflow-wrap:anywhere}
+.voice-content [role=alert]{color:var(--accent-error);font-size:14px}
+.voice-content small{color:var(--quiet);font-size:14px;overflow-wrap:anywhere}
+.voice-wave{display:flex;gap:5px;align-items:center;justify-content:center;border-radius:50%;width:clamp(106px,22dvh,176px);aspect-ratio:1;margin-bottom:10px;background:var(--ink);color:var(--paper)}
+.voice-wave i{border-radius:9px;background:currentColor;width:6px}
+.voice-room:is([data-phase=talk],[data-phase=listen],[data-phase=wait]) .voice-wave i{animation:voice-level .85s alternate infinite ease-in-out}
+.voice-room[data-phase=wait] .voice-wave i{animation-duration:1.6s}
+.voice-room[data-phase=pause] .voice-wave{opacity:.4}
+@keyframes voice-level{0%{transform:scaleY(.25)}100%{transform:scaleY(1.18)}}
+.voice-content button{border-radius:99px;border:1px solid var(--line);padding:10px 20px;font-size:14px}
+.call-controls{display:flex;justify-content:center;gap:clamp(16px,7vw,52px);padding-top:12px}
+.call-controls button{display:grid;justify-items:center;gap:8px;font-size:13px}
+.call-controls button svg{width:58px;height:58px;border-radius:50%;padding:17px;background:var(--soft)}
+.call-controls .call-start svg{background:#167e59;color:white}
+.call-controls .call-end svg{background:#dc3d38;color:white}
+@media(max-width:360px){:root .companion>.coach-row button.coach-small{font-size:12px;padding-inline:6px;gap:3px}.pet-intro{padding-block:2px}.pet-sign svg{width:42px;height:42px}}
+@media(max-height:550px){.pet-intro{display:none}.voice-wave{display:none}.call-controls button svg{width:44px;height:44px;padding:11px}}
+.night-post{position:fixed;z-index:155;top:calc(10dvh + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);background:#142440;color:white;width:min(280px,88%);border-radius:22px;box-shadow:0 13px 50px #0a12283b;overflow:hidden;animation:arrive .4s ease-out}
+.night-post.n2{background:#443461}.night-post.n3{background:#0b4443}
+.night-post>svg{display:block;width:100%}
+.night-post strong{display:block;padding:15px 8px 18px;font-size:14px;font-weight:520}
+.night-post>svg>path[fill=white]{animation:glint 1.6s alternate infinite}
+.float-note{transform-origin:50% 65%;animation:float-note 3s ease-in-out infinite}
+@keyframes arrive{from{opacity:0;transform:translate(-50%,-17px)}}
+@keyframes glint{to{opacity:.12}}
+@keyframes float-note{50%{transform:translateY(-4px) rotate(4deg)}}
+@media(prefers-reduced-motion:reduce){.pet-dot svg,.voice-wave i,.pet-gaze,.night-post,.night-post *{animation:none!important}}
+
+.voice-text{display:flex;margin:10px auto;width:100%;max-width:480px;border-radius:28px;gap:10px;align-items:center;background:var(--soft);padding:6px 15px}
+.voice-text input{flex:1;min-width:0;background:transparent;outline:none;font-size:16px;padding-block:9px}
+.voice-text button{font-weight:550;font-size:14px}
+.voice-text button:disabled{opacity:.4}

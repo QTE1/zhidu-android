@@ -1,0 +1,68 @@
+[
+  {
+    "id": "eng_2012_q91",
+    "routineId": "eng_ec_conj_parallel",
+    "analysis": "【整句翻译】他真好，到车站接我，还开车送我去他家。\n【错因拆解】(C) drove -> drive。这里的“去接我（meet me）”和“开车送我（drive me）”是并列关系，都是“他真好去做的两件事”，共同跟在不定式符号 to 的后面（即 It was kind of him to meet ... and (to) drive ...）。英语里并列连词 and 前后连接的动词形式必须保持一致，前面是跟在 to 后面的动词原形 meet，后面的 drove 也要变回原形 drive（第二个 to 习惯省略）。\n【同类搭配与口诀】同类结构：want to sing and dance（想唱歌跳舞，dance 用原形）；记忆口诀：and 就像天平，前后词形要对称，前有 to 动原，后面也动原。",
+    "cheatTip": "并列连词and前后动词要对齐，前有to meet原形，后面动词也得用原形drive。"
+  },
+  {
+    "id": "eng_2012_q92",
+    "routineId": "eng_ec_pronoun_noun",
+    "analysis": "【整句翻译】砖砌的房子比木头造的房子更耐住（寿命更长）。\n【错因拆解】(D) woods -> wood。这里要表达的是建造房子用的材料“木头、木材”。在英语中，表示物质材料的 wood 是不可数名词，不能在词尾加 -s。而加上 -s 变成 woods 之后，意思就完全变了，特指“树林、森林”，显然不能用“森林”来盖房子，所以必须把 woods 改成 wood。\n【同类搭配与口诀】容易考混的“加 s 变意思”名词：wood（木材）vs woods（树林）；glass（玻璃）vs glasses（眼镜）；paper（纸张）vs papers（论文/文件）；water（水）vs waters（水域）。",
+    "cheatTip": "表示材料“木材”的wood是不可数名词不能加s，加上s就变成“树林”啦！"
+  },
+  {
+    "id": "eng_2012_q93",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】他和他的两个哥哥都不对那场给家里造成巨大损失的火灾负责。\n【错因拆解】(B) was -> were。这句话的主语是 Neither he nor his two brothers（既不是他，也不是他的两个哥哥）。在英语中，neither...nor...（既不……也不……）连接两个主语时，后面的谓语动词单复数要遵循“就近原则”——离谓语动词最近的主语是单数就用单数，是复数就用复数。离空最近的 his two brothers（他的两个哥哥）是复数，因此不能用单数 was，必须改为复数 were。\n【同类搭配与口诀】同样适用“就近原则”的连接词组还有：either...or...（要么……要么……）、not only...but also...（不仅……而且……）。口诀：neither/either 靠后看，就近主语定单复。",
+    "cheatTip": "neither...nor连接主语按就近原则，离空格最近的是复数brothers就选were。"
+  },
+  {
+    "id": "eng_2012_q94",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】那位教授关于语法的讲座长达三个小时，山姆觉得非常无聊。\n【错因拆解】(D) boring -> bored。很多同学分不清 -ing 结尾和 -ed 结尾的形容词。记住一个最简单的规则：-ing 修饰事物或表示“令人感到……的”，-ed 修饰人（主语通常是人），表示“（人）自己感到……的”。这句话里是“Sam felt...（山姆自己感到……）”，描述人的主观感受，所以要用 -ed 结尾的 bored（感到无聊的），而不是 boring（令人无聊的）。\n【同类搭配与口诀】常见高频对比：interesting（有趣的，指物）vs interested（感兴趣的，指人）；exciting（令人激动的，指物）vs excited（感到激动的，指人）；surprising vs surprised。口诀：人用 ed 物用 ing，情感感受看主语。",
+    "cheatTip": "人作主语“感到无聊”用-ed的bored，事物“让人无聊”才用-ing的boring。"
+  },
+  {
+    "id": "eng_2012_q95",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】我问他想去哪里。\n【错因拆解】(D) go to -> go。很多同学会按中文习惯想成“去（go）+ 到（to）+ 哪里（where）”，但其实 where 是一个疑问副词，它本身就相当于“to + 地点”，不需要再在前面加介词 to。注意前面的 to（即 he'd like to 中的 to）是固定搭配 would like to do sth.（想要做某事）的标志，后面直接接动词原形 go 即可，第二个 to 纯属多余，删掉变成 go。\n【同类搭配与口诀】高频同类陷阱：go home（回家，不能说 go to home）、go there（去那儿，不能说 go to there）、go abroad（出国，不能说 go to abroad）。因为 home、there、abroad、where 都是地点副词，前面不加介词 to。",
+    "cheatTip": "where、there、home都是地点副词，前面绝对不能再加介词to，直接go就行。"
+  },
+  {
+    "id": "eng_2012_q96",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】人们常说这里的气候与日本的气候相似。\n【错因拆解】(C) in -> to。表示“与……相似”，英语里有铁打的固定介词搭配：be similar to...，绝对不能用介词 in。顺便提醒一下，D 处的 that 没有错，它是用来代替前面出现过的单数/不可数名词 the climate（避免重复说 the climate of Japan），属于非常标准的用法，千万别改错了。\n【同类搭配与口诀】专升本必背“to 家族”形容词搭配：be similar to（与……相似）、be close to（离……近/与……亲近）、be equal to（等于/胜任）、be different from（与……不同，注意这里用 from）。",
+    "cheatTip": "看到similar别犹豫，“与……相似”固定搭配就是be similar to，不配in。"
+  },
+  {
+    "id": "eng_2012_q97",
+    "routineId": "eng_ec_conj_parallel",
+    "analysis": "【整句翻译】虽然他被认为是一位伟大的作家，但他的作品并没有被广泛阅读。\n【错因拆解】(B) but -> 删掉。在中文里我们习惯说“虽然……，但是……”，两个词成对出现；但在英语语法里，although / though（虽然）和 but（但是）绝对不能同时出现在同一个句子里，二者只能留其一！因为句首已经有了 Although，所以后面的 but 必须删掉，直接用逗号隔开前后两句即可。\n【同类搭配与口诀】英语中另一对“绝对不能同时出现”的冤家：because（因为）和 so（所以），只能留一个。口诀：虽然但是不碰头，因为所以二选一。",
+    "cheatTip": "英语里“虽然”和“但是”水火不容，见到although后面千万不能再留but，直接删！"
+  },
+  {
+    "id": "eng_2012_q98",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】如果没有太阳，我们就会在几乎一片漆黑中冻死或饿死。\n【错因拆解】(C) die -> death。“冻死”在英语里是固定搭配 freeze to death。这里的 to 是介词，介词后面只能接名词（或动名词），不能直接接动词原形！die 是动词（死亡），而 death 才是名词（死亡），所以必须把动词 die 改成名词 death。\n【同类搭配与口诀】同样带有介词 to death 的高频短语：starve to death（饿死）、beat to death（打死）、scare to death（吓死）。区分词性：die（动词）、dead（形容词）、death（名词）。",
+    "cheatTip": "“冻死”固定搭配是freeze to death，介词to后面要接名词death，别误用动词die。"
+  },
+  {
+    "id": "eng_2012_q99",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】日本在二战之后迅速发展成为一个工业国家。\n【错因拆解】(D) rapid -> rapidly。这里考查形容词和副词的用法区别：形容词用来修饰名词（比如前面的 industrial country，用形容词 industrial 修饰名词 country），而修饰动词“成长、发展（grew into）”必须用副词！rapid 是形容词“迅速的”，放在句末修饰动词 grew into 时，要加上后缀 -ly 变成副词 rapidly（迅速地）。\n【同类搭配与口诀】专升本改错最爱在句末考“形副混用”：看到句末出现形容词（如 rapid、careful、quick），先回头看它是不是用来修饰前面动词的，若是修饰动作，果断加 -ly 变副词。",
+    "cheatTip": "形容词修饰名词，副词修饰动词；修饰动词grew“迅速地成长”必须用副词rapidly。"
+  },
+  {
+    "id": "eng_2012_q100",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】恐怕我得停止和你聊天了，因为我牙痛得去看医生。\n【错因拆解】(B) to talk -> talking。stop 后面接 doing 和接 to do 意思完全相反：stop doing sth. 表示“停下正在做的这件事”；stop to do sth. 表示“停下手头别的事，去做另外一件事”。根据后半句“因为我牙痛要去看医生”，说话人是要结束眼下“正在聊天”这个动作，所以必须用 stop talking，而不是停下来去聊天。\n【同类搭配与口诀】类似“接 doing 和 to do 意思不同”的高频动词：remember/forget doing（记得/忘记做过某事）vs remember/forget to do（记得/忘记要去做什么）；try doing（尝试做）vs try to do（努力去做）。",
+    "cheatTip": "stop doing是停下正在做的事，stop to do是停下来去做别的事，别弄混！"
+  },
+  {
+    "id": "eng_2012_q101",
+    "routineId": "eng_writing_argument",
+    "analysis": "【审题拆解】原卷写作未附参考范文，以下按专升本阅卷标准编写保底示范范文。本题属于典型的“社会现象+原因分析+个人观点”三段式议论文，主题是“微博的流行（The popularity of Microblog）”，必须写满 120 词以上，并且严格覆盖题干给出的 3 个中文要点：\n第一段（现象引入）：点明现代社会利用微博进行交流越来越普遍；\n第二段（原因剖析）：给出 2 个微博流行的核心原因（例如方便快速获取信息与交流、自由表达观点与关注兴趣话题）；\n第三段（个人看法）：肯定其便利性，同时理性提醒注意虚假信息或避免沉迷。\n\n【保底高分模板句】\n1. 现象引入句：In recent years, communicating through ... has become increasingly popular in modern society.（近年来，在现代社会通过……交流正变得越来越普遍。）\n2. 原因过渡句：There are several reasons behind this widespread trend. First of all, ... Moreover, ...（这一普遍趋势背后有几个原因。首先，……此外，……）\n3. 观点总结句：As far as I am concerned, ... brings great convenience to us, yet we should make good use of it in a wise and balanced way.（在我看来，……给我们带来了很大便利，但我们应当明智且适度地善用它。）\n\n【参考范文与白话译文】\nThe Popularity of Microblog\n\nIn recent years, communicating through microblogs has become increasingly popular in modern society. More and more people, especially college students and young office workers, are used to sharing their daily lives and expressing their opinions on microblogging platforms.\n\nThere are several reasons behind this widespread trend. First of all, microblogs offer a fast and convenient way for people to keep in touch with friends and get the latest news anytime and anywhere. Moreover, users can freely voice their ideas and follow celebrities or topics they are interested in, which greatly enriches their spare time.\n\nAs far as I am concerned, microblogging brings great convenience to our communication, yet it also has some drawbacks like false information. Therefore, we should make good use of microblogs in a wise and balanced way instead of spending too much time on them.\n\n白话译文：\n近年来，在现代社会中通过微博进行交流变得越来越普遍。越来越多的人，尤其是大学生和年轻上班族，习惯于在微博平台上分享日常生活和发表观点。\n这一普遍趋势背后有几个原因。首先，微博为人们提供了一种快捷方便的方式，可以随时随地与朋友保持联系并获取最新资讯。此外，用户可以自由发表想法，关注自己感兴趣的名人或话题，这大大丰富了他们的业余生活。\n在我看来，微博给我们的交流带来了极大便利，但它也存在诸如虚假信息之类的弊端。因此，我们应该以明智且适度的方式好好利用微博，而不是在上面花费太多时间。\n\n亮点句子注解：\n1. \"...are used to sharing their daily lives and expressing their opinions...\"：巧妙运用了固定搭配 be used to doing sth.（习惯于做某事），两个动名词短语并列，既地道又能稳稳拿到基础语法高分。\n2. \"...follow celebrities or topics they are interested in, which greatly enriches their spare time.\"：先用省略关系代词的定语从句修饰 topics，再用 which 引导非限制性定语从句指代整件事，句式层次丰富，是阅卷老师最喜欢的加分句型。",
+    "cheatTip": "现象类三段式：第一段引出微博流行，第二段两点分析原因，第三段亮明理性态度！"
+  }
+]

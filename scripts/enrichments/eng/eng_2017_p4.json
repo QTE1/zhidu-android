@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2017_q66",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问：根据这份雇佣合同，员工的薪水会怎样？正确选项 C 的大白话意思是“每年重新核查（评审）一次”。\n【原文定位】定位到 Salary 部分原句：“Your starting salary is 15,000 dollars. This is reviewed annually.”（你的起薪是 15,000 美元，每年评审一次。）这里实现了精准同义替换：原文的 is reviewed（被评审）替换成选项中的 is re-examined（被重新核查），annually（每年地）替换成 from year to year（逐年地）。\n【选项排雷与依据】A. 每周发一次（原文未提及按周发薪，属于无中生有）；B. 每季度调整一次（原文是每年而非每季度，属于偷换时间概念）；C. 每年重新核查一次（与 reviewed annually 完全对应，正确）；D. 在整个合同期内固定不变（与原文每年评审矛盾，属于曲解文意）。",
+    "cheatTip": "annually 意为“每年”，对应 from year to year，词义替换一秒锁定。"
+  },
+  {
+    "id": "eng_2017_q67",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问：如果员工遇到任何健康问题，他们应该怎么做？正确选项 B 的大白话意思是“通知高级护士”。\n【原文定位】定位到 Health and safety 部分原句：“If you have health problems, please inform the Senior Nurse, Chris Thomas.”（如果你有健康问题，请通知高级护士克里斯·托马斯。）原词直接重现，几乎没有改写。\n【选项排雷与依据】A. 给工厂打电话（原文写的是“因病不能上班”才打电话给工厂，这里偷换了前提条件，张冠李戴）；B. 通知高级护士（与原文 inform the Senior Nurse 完全一致，正确）；C. 向直属经理汇报（原文第一天报到、记录加班和安排年假找直属经理，健康问题不找他，属于张冠李戴）；D. 联系健康与安全专员（原文说明有安全条例相关疑问才联系该专员，同样属于张冠李戴）。",
+    "cheatTip": "圈出 health problem 回原文找同词句，看清生病找护士，请假才打电话。"
+  },
+  {
+    "id": "eng_2017_q68",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问：直属经理（line manager）负责什么工作？正确选项 C 的大白话意思是“安排年假”。\n【原文定位】定位到 Annual leave 部分原句：“During your first year of employment you are allowed twenty days’ leave. This should be arranged with your line manager.”（入职第一年你有二十天年假，这需要和你的直属经理一起安排。）原文的 arranged with line manager 对应选项的 responsible for arranging annual leave。\n【选项排雷与依据】A. 给员工涨工资（原文只说薪水每年评审，未提直属经理负责加薪，属于无中生有）；B. 签订合同（签合同是员工入职前自己阅读条款后签署，未说是直属经理职责，属于无中生有）；C. 安排年假（与 Annual leave 段落原句完美对应，正确）；D. 帮忙处理个人事务（原文未提及个人事务，属于无中生有）。",
+    "cheatTip": "人名职务题扫读 line manager，他管报到、记加班、安排年假三件事。"
+  },
+  {
+    "id": "eng_2017_q69",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问：如果员工在公共假期上班，通常他们会得到什么？正确选项 B 的大白话意思是“额外的钱（加班费）”。\n【原文定位】定位到 Overtime(加班) 部分原句：“If you work on public holidays, you will be paid at the current rates. If you prefer, time can be taken instead of extra pay for public holidays and overtime.”（如果你在公共假期工作，将按现行标准支付报酬。如果你更愿意，也可以用调休来代替公共假期和加班的额外报酬。）这里的 be paid 和 extra pay 同义替换成选项 B 的 extra money。\n【选项排雷与依据】A. 额外的休息日（原文说“如果你更愿意，可以用时间代替额外报酬”，说明调休是个人可选的替代方案，常规默认还是给钱，属于以偏概全）；B. 额外的钱（与 paid at the current rates 及 extra pay 一致，正确）；C. 一次涨薪（加班费不是长期涨工资，属于偷换概念）；D. 带薪假期（公休上班是领加班费，不是给带薪假，属于偷换概念）。",
+    "cheatTip": "看到 usually 别选备选方案，if you prefer 是调休，默认只拿加班费。"
+  },
+  {
+    "id": "eng_2017_q70",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问：当员工工作需要工作服时，他们应该告知物资部门（Supplies Department）什么信息？正确选项 A 的大白话意思是“尺码”。\n【原文定位】定位到最后一段 Clothing 部分原句：“The Supplies Department provides overalls. Inform Supplies of your size two days before you need them.”（物资部门提供工作服。在你需要工作服前两天，把你的尺码告诉物资部门。）原词 size 直接对应选项 A。\n【选项排雷与依据】A. 尺码（与原文 Inform Supplies of your size 完全吻合，正确）；B. 颜色（原文未提及颜色，属于无中生有）；C. 款式（原文未提及款式，属于无中生有）；D. 数量（原文未提及数量，属于无中生有）。",
+    "cheatTip": "找准 Clothing 段落，盯紧 inform sb of sth，后接 size 直接秒杀。"
+  },
+  {
+    "id": "eng_2017_q71",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问：根据文章，任何关心犯罪率的人都会意识到什么？正确选项 D 的大白话意思是“家里比以前更容易遭入室盗窃了”。（注：题干中 rakes 为原卷拼写印刷笔误，实为 takes an interest in，意为“对……感兴趣/关心”）。\n【原文定位】定位到第一段原句：“Are you worried by the rising crime rate? If you are, you probably know that your house, possessions and person are increasingly in danger of suffering from great rise in the cases of burglary and attack.”（你担心不断上升的犯罪率吗？如果是，你大概知道你的房子、财产和人身正越来越面临入室盗窃和袭击案件激增的危险。）其中 rising crime rate 与 increasingly in danger of burglary 同义替换为选项 D 的 more likely to be broken into than before。\n【选项排雷与依据】A. 比以往抓到更多窃贼（原文说的是案件数量上升，没说抓捕人数增多，属于无中生有）；B. 如今人们有更多财产要操心（原文说财产处于更危险的境地，不是财产数量变多，属于偷换概念）；C. 窃贼比过去更危险（原文是居民和房屋处于危险中，不是窃贼有危险，属于张冠李戴）；D. 房屋比以前更可能被闯入（break into 对应 burglary，more likely 对应 increasingly in danger，正确）。",
+    "cheatTip": "记牢同义替换：burglary 入室盗窃 = break into 闯入，rising = 更可能。"
+  },
+  {
+    "id": "eng_2017_q72",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问：看起来住在城市里的人会怎样？正确选项 A 的大白话意思是“比住在乡下的人更容易成为入室盗窃的受害者”。\n【原文定位】定位到第二段原句：“Unfortunately, statistics show that it really can happen to you and, if you live in a large city, you run twice the risk of being a victim.”（不幸的是，统计数据显示这真的可能发生在你身上，而且如果你住在大城市，你成为受害者的风险是两倍。）run twice the risk of being a victim 对应选项 A 的 more likely to fall victim to burglary。\n【选项排雷与依据】A. 比住乡下的人更可能沦为盗窃受害者（城市风险翻倍，即比非城市地区风险更高，正确）；B. 认为关于抢劫的统计数据是错的（原文引用数据证明危险真实存在，未说人们质疑数据，属于无中生有）；C. 生活得比乡下人好两倍（原文说的是风险两倍 twice the risk，不是生活更好，属于偷换概念）；D. 确信窃贼只抢未设防的房子（出现绝对化词 only，且并非本段城市居民的观点，属于偷换概念加绝对化）。",
+    "cheatTip": "看到 twice the risk 翻成“两倍风险”，就是更易中招，别被“生活更好”带偏。"
+  },
+  {
+    "id": "eng_2017_q73",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】问：这篇文章的作者想给人留下“Protect Alarm 防盗报警系统”是怎样的印象？正确选项 D 的大白话意思是“经济实惠的、省钱划算的”。\n【原文定位】定位到第三段和第五段原句：“Protect Alarms can help to protect your house with a burglar alarm system which is effective, simple to operate and easily affordable.”（……有效、操作简单且价格完全负担得起。）以及“how we can Protect Alarm your house quickly, easily and cheaply.”（如何快速、轻松又便宜地为您家安装报警器。）这里的 easily affordable 和 cheaply 同义替换成选项 D 的 economical（经济实惠的）。\n【选项排雷与依据】A. 初级的、基础的（原文说操作简单 simple to operate，不代表系统功能初级，属于偷换词义）；B. 昂贵的（与 affordable、cheaply 完全相反，属于正反颠倒）；C. 实验性的（原文未提及处于实验阶段，属于无中生有）；D. 经济实惠的（准确概括 affordable 与 cheaply，正确）。",
+    "cheatTip": "看准形容词串：affordable 负担得起 + cheaply 便宜 = economical！"
+  },
+  {
+    "id": "eng_2017_q74",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问：文章声称拥有一套报警系统将会怎样？正确选项 B 的大白话意思是“警告窃贼不要闯入你家”。\n【原文定位】定位到第四段原句：“It quite simply indicates to unwelcome visitors that yours is one house they will not break into easily, so they carry on to an unprotected house...” （它只是向不速之客表明，你家不是他们能轻易闯入的房子，于是他们会继续去找没设防的人家……）这里 unwelcome visitors 指窃贼，indicates... they will not break into 对应 warn burglars not to break into。\n【选项排雷与依据】A. 向窃贼表明你家没什么值得偷的东西（原文说的是“报警器并不说明你家装满贵重物品”，并非“没有可偷之物”，属于偷换概念）；B. 警告窃贼别闯入你家（与原文劝退不速之客、促使其换目标一致，正确）；C. 让窃贼的“任务”更复杂（原文只说没装报警器的房子让他们的行窃更容易 a lot easier，装了则会迫使窃贼直接放弃转去别家，贴合原意首选 B）；D. 说服窃贼改天再来试试（原文说他们会继续去下一家没设防的房子，没说改天再来你家，属于无中生有）。",
+    "cheatTip": "unwelcome visitors 委婉指窃贼，装报警器等于警告别闯入，直接选它。"
+  },
+  {
+    "id": "eng_2017_q75",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】问：这篇文章的写作目的是什么？正确选项 C 的大白话意思是“说服大家购买某样东西（即推销防盗报警器）”。\n【原文定位】定位到第三段和最后一段原句：“Protect Alarms can help to protect your house with a burglar alarm system...”（Protect Alarms 公司帮您保护房屋……）以及最后一段：“Send now for our free leaflet telling you how we can Protect Alarm your house... Complete and tear off the slip below and post it to us... telephone us on 3276721...”（现在就来信索取免费传单……撕下下方回执寄给我们……拨打电话 3276721……）。全文带有品牌名、联系电话、寄送回执，明显是一则商业广告。\n【选项排雷与依据】A. 警告人们警惕犯罪率上升的危险（这是第一段用来制造焦虑、引出产品的铺垫，并非最终写作目的，属于以偏概全）；B. 帮助人们保护房子（表面宣传护家，实则是为了卖货的广告切入点，C 更直接道出商业推销目的）；C. 说服人们买东西（符合广告文体的核心目的，正确）；D. 阻止（吓唬）窃贼（文章是写给潜在买家的房主看的，不是写给窃贼看的，受众对象错误）。",
+    "cheatTip": "结尾出现寄回执、留电话、免费领传单，妥妥商业广告，目的必选劝买！"
+  },
+  {
+    "id": "eng_2017_q76",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】问：这篇文章可能是由谁写的？正确选项 A 的大白话意思是“一名新生（大一新同学）”。\n【原文定位】定位到第一段与第三段原句：“College is a new and different experience for me.”（大学对我来说是一段崭新而不同的经历。）以及第三段：“On the first day I came to Mary mount University... Some students saw me and asked, 'Are you a new student?' ...”（我来到玛丽蒙特大学的第一天……一些学生看见我问：“你是新生吗？”……）。由此可以合理推断作者就是刚入学的大学新生。\n【选项排雷与依据】A. 一名新生（结合第一天到校、到处找楼、住学生宿舍以及被问“你是新生吗”，推理完全成立，正确）；B. 一名新老师（作者提到父母不再催做作业、自己住在学生宿舍 dorm，显然是学生而非老师，排除）；C. 一名外国记者（作者从纽约去弗吉尼亚州上大学，均在美国内部，且不是采访，属于无中生有）；D. 一名外国游客（作者住校且在当地开银行账户，不是短途游客，排除）。",
+    "cheatTip": "抓身份线索：初进大学、住 dorm 宿舍、被问 new student，必是大一新生。"
+  },
+  {
+    "id": "eng_2017_q77",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】问：第二段第一句中的“gives me a sense of responsibility”是什么意思？意思是让我觉得怎样？正确选项 D 的大白话意思是“对自己负责”。\n【原文定位】定位到第二段原句：“First of all, living at college gives me a sense of responsibility and of being on my own... Everything I do has to be my decision, and that makes me responsible for my own life.”（首先，住校生活给了我一种责任感和独立感……我做的每件事都得自己做决定，这让我对自己的生活负责。）其中 my own life 精准对应选项 D 的 myself。\n【选项排雷与依据】A. 对父母负责（原文说父母不在身边管自己了，不是对父母负责，属于曲解文意）；B. 对老师负责（本段根本没提到老师，属于无中生有）；C. 对学校负责（本段举例讲自己去银行开户办卡，和学校无关，属于无中生有）；D. 对自己负责（与后文 responsible for my own life 原词呼应，正确）。",
+    "cheatTip": "词义猜测看紧邻后文！本句后紧跟 responsible for my own life，锁定自己。"
+  },
+  {
+    "id": "eng_2017_q78",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问：他喜欢的一件事是什么？正确选项 D 的大白话意思是“友好的人们”。\n【原文定位】定位到第三段第一句原句：“Friendly people is another thing I like about college.”（友好的人们是我在大学里喜欢的另一件事。）几乎一字不差直接重现。\n【选项排雷与依据】A. 舒适的宿舍（原文最后说现在在宿舍感觉很舒服，是因为周围有友好的人可以聊天，核心喜欢的点是人，属于张冠李戴）；B. 到处认路（第一天作者对去哪儿感到困惑 confused，并非喜欢认路，属于曲解）；C. 作为大一新生的学业（原文只提父母不再催作业，完全没说喜欢学业，属于无中生有）；D. 友好的人们（与第三段首句原话完全一致，正确）。",
+    "cheatTip": "找“喜欢什么”直接瞄准段落首句，Friendly people 原词重现直接秒选！"
+  },
+  {
+    "id": "eng_2017_q79",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问：New Gerard 是什么？正确选项 C 的大白话意思是“它是一栋宿舍楼的名字”。\n【原文定位】定位到第三段原句：“My room was on the first floor of New Gerard... Even now I feel comfortable in the dorm because there are friendly people around to talk with.”（我的房间在 New Gerard 的一楼……直到现在，我住在宿舍里依然觉得很舒服，因为周围有友好的人可以聊天。）结合“我的房间在……一楼”以及紧接下文的“in the dorm（在宿舍里）”，可知它就是宿舍楼的名称。\n【选项排雷与依据】A. 一个学生的名字（人的名字不可能有“一楼的房间”，常识与文意均不符）；B. 一位老师的名字（同理，不可能住进老师的一楼）；C. 一栋宿舍的名字（room on the first floor 与下文 dorm 互相印证，正确）；D. 一所学校的名字（原文已经明确说明大学叫 Mary mount University，不能张冠李戴）。",
+    "cheatTip": "生词看搭配：room on the first floor 加下文 dorm，铁定是宿舍名！"
+  },
+  {
+    "id": "eng_2017_q80",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】问：下面哪一项是不正确的（NOT true）？正确选项 D 的大白话意思是“作者并不想家”。\n【原文定位】定位到最后一段原句：“Although I like college, I can still get homesick. New York is a very good place, too! And sometimes I miss it!”（虽然我喜欢大学，但我还是会想家。纽约也是个很棒的地方！有时我也很想念它！）原文明确说会想家（get homesick），所以 D 项说“不想家”是错的，正好符合本题选 NOT true 的要求。\n【选项排雷与依据】A. 玛丽蒙特大学的人很友好（第三段写了门卫微笑指路、同学热情带路，符合原文，不选）；B. 作者喜欢大学里的新体验（第一段说大学是新体验、有很多喜欢的地方，符合原文，不选）；C. 作者和妈妈开车去玛丽蒙特大学（第三段提到 My mother and I drove in，符合原文，不选）；D. 作者不想家（与最后一段 I can still get homesick 完全相反，属于正反颠倒，本题挑错，故 D 为答案）。",
+    "cheatTip": "做 NOT true 题标出三对一错，看到否定项 not homesick 回末段抓反义！"
+  },
+  {
+    "id": "eng_2017_q81",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：肺癌（lung cancer）源于/由……引起（results from）吸烟过多（smoking excessively）；修饰语放哪：句首放非限制性定语从句“众所周知”（As is known to us,），副词短语“至少部分地”（at least partly）插在动词 results 和介词 from 之间作状语。\n【必背词组与句型】固定句型：`As is known to us, ...`（众所周知，as 引导定语从句指代后面整句话）；核心词组：`lung cancer`（肺癌）、`result from`（由……引起，主语是结果，后面接原因）、`at least partly`（至少部分地）、`smoking excessively`（过度吸烟，介词 from 后动词要用动名词 -ing 形式）。表示客观事实，用一般现在时。参考译文：As is known to us, lung cancer results at least partly from smoking excessively.\n【避坑对比】✗ 新手常错：Everyone knows that lung cancer is caused by smoke too much.（介词 by 后直接放了动词原形 smoke，表达也偏口语）；✓ 正确改写：As is known to us, lung cancer results at least partly from smoking excessively.（用高分句型 As is known to us 开头，介词 from 后用动名词 smoking）。",
+    "cheatTip": "“众所周知”套 As is known to us，“由…引起”用 result from！"
+  },
+  {
+    "id": "eng_2017_q82",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：我们本来可以避免犯这样的错误（we could have avoided making such a mistake）；从句放哪：句首放 if 引导的虚拟条件状语从句（If we had taken his advice,），先交待过去的假设条件，再出结果。\n【必背词组与句型】核心语法：对过去情况的虚拟语气！固定结构为“If + 主语 + had done, 主语 + could/would have done”。核心词组：`take one's advice`（接受某人的忠告，注意 advice 不可数，不能加 s）、`avoid doing sth`（避免做某事，avoid 后必须跟动名词 -ing，不能接 to do）、`make a mistake`（犯错误）。参考译文：If we had taken his advice, we could have avoided making such a mistake.\n【避坑对比】✗ 新手常错：If we took his advices, we could avoid to make such a mistake.（① 没用过去完成时虚拟；② advices 误加复数；③ avoid 后面错接了不定式 to make）；✓ 正确改写：If we had taken his advice, we could have avoided making such a mistake.（过去虚拟“had done + could have done”，advice 无复数，avoid 后用 making）。",
+    "cheatTip": "“要是…本来可以”套过去虚拟：从句 had done，主句 could have done。"
+  },
+  {
+    "id": "eng_2017_q83",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】第一句主干：他接替父亲当总裁（He took over from his father as president of the company），时间状语“毕业后”（after graduation）放句末；第二句主干：形式主语 It 开头（It turned out that...），that 从句里放比较句型（he was more successful than his father）。\n【必背词组与句型】核心词组：`take over from sb`（接替某人）、`as president of the company`（担任公司总裁，注意表示唯一职位的头衔 president 前不加冠词 the/a）、`after graduation`（毕业后）、`It turned out that...`（结果证明……，It 作形式主语，that 引导真正主语从句）、`more successful than...`（比……更成功）。全句讲过去发生的事，时态统一用一般过去时（took over, turned out, was）。参考译文：He took over from his father as president of the company after graduation. It turned out that he was more successful than his father.\n【避坑对比】✗ 新手常错：He replaced his father to be a president after graduate. The result proved he is successful than his father.（① 介词 after 后误接动词原形 graduate；② 漏了比较级 more；③ 时态前后不统一）；✓ 正确改写：He took over from his father as president of the company after graduation. It turned out that he was more successful than his father.",
+    "cheatTip": "“接替任某职”用 take over from sb as，“结果证明”用 It turned out！"
+  },
+  {
+    "id": "eng_2017_q84",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：做某事对他来说很容易（it's easy for him to adapt to the life in Beijing），采用形式主语 it 占住句首，真正主语是不定式短语 to adapt to...；原因状语从句放句首（Since he can speak a little Chinese,），用来交代“会说点汉语”的原因。\n【必背词组与句型】核心句型：`Since..., it is + adj. + for sb. to do sth.`（因为/既然……，对某人来说做某事是……的）；核心词组：`speak a little Chinese`（说一点汉语，a little 修饰不可数名词语言，表“有一点”）、`adapt to`（适应，其中 to 是介词，后接名词 the life）、`the life in Beijing`（北京的生活）。表示当前能力与状态，用一般现在时。参考译文：Since he can speak a little Chinese, it's easy for him to adapt to the life in Beijing.\n【避坑对比】✗ 新手常错：He can speak little Chinese, so he easy adapt the life in Beijing.（① little 丢了 a 变成否定“几乎不会”；② 英文中 since 和 so 不能同时连用；③ adapt 漏了介词 to，且把形容词 easy 直接当副词修饰动词）；✓ 正确改写：Since he can speak a little Chinese, it's easy for him to adapt to the life in Beijing.",
+    "cheatTip": "“对某人做某事容易”套 it is easy for sb to do，“适应”用 adapt to！"
+  },
+  {
+    "id": "eng_2017_q85",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】外层主干：据报道（It's reported that...），用形式主语 It 加被动语态开头；that 从句主干：暴风雨极有可能到达本市（the rainstorm is very likely to reach this city），时间状语“在24小时内”（within 24 hours）放句末。\n【必背词组与句型】核心句型：`It is reported that...`（据报道……，专升本超高频形式主语+被动句型）；核心词组：`the rainstorm`（暴风雨）、`be (very) likely to do sth`（极有可能做某事，注意物和人都能直接作主语接 be likely to do，而 possible 不能这样用）、`reach this city`（到达本市，reach 是及物动词，直接接地点，不加介词）、`within 24 hours`（在 24 小时内）。参考译文：It's reported that the rainstorm is very likely to reach this city within 24 hours.\n【避坑对比】✗ 新手常错：According to report, the storm is possible to arrive this city in future 24 hours.（① 误用“物 + is possible to do”中式结构；② arrive 不及物，后面漏介词；③ 漏冠词）；✓ 正确改写：It's reported that the rainstorm is very likely to reach this city within 24 hours.",
+    "cheatTip": "“据报道”套 It is reported that，“极可能”用 be likely to do！"
+  },
+  {
+    "id": "eng_2017_q86",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：我们已经收到了你的来信并且会非常感激（We have received your letter and would be grateful）；条件状语从句放后半句（if you would tell us in detail the way of cooperation），其中 in detail 作状语修饰 tell，the way of cooperation 作 tell 的直接宾语。\n【必背词组与句型】核心句型：`would be grateful if you would...`（如果您能……，我们将非常感激，商务信函中最常见的委婉客气请求句式）；核心词组：`have received`（已经收到，现在完成时强调对现在的结果）、`in detail`（详细地）、`the way of cooperation`（合作方式/合作的细节）。参考译文：我们已经收到了你的来信，如果你们能够告知我们合作的细节，我们会非常感激。\n【避坑对比】✗ 新手常错：看到 would 就以为是过去时，硬翻成“曾经很感激”，或者把 in detail 翻成“在细节里面”；✓ 正确改写：记住商务书信中 would 只表示委婉客气的语气，不表过去时，整句自然顺畅地译为“我们已经收到了你的来信，如果你们能够告知我们合作的细节，我们会非常感激。”",
+    "cheatTip": "书信看到 would be grateful if 译“如能…将感激”，would 表客气不表过去！"
+  },
+  {
+    "id": "eng_2017_q87",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：良好的英语口语也是一个必要条件（excellent oral English is also a necessary requirement）；句首放评注性固定短语（As far as an Advertising and Sales Manager is concerned,），用来限定讨论对象范围。（注：原卷参考译文将 Manager 误印作“经历”，实际词义为“经理”，做题记住 Manager 指经理即可）。\n【必背词组与句型】核心句型：`As far as ... is concerned`（就……而言，专升本阅读、翻译与作文超高频过渡结构）；核心词组：`Advertising and Sales Manager`（广告销售经理）、`oral English`（英语口语）、`a necessary requirement`（一个必要条件）。参考译文：就广告销售经历而言，良好的英语口语能力也是一个必要条件。\n【避坑对比】✗ 新手常错：看到 is concerned 就望文生义翻成“广告销售经理很担心/被关心”，导致全句主干错乱；✓ 正确改写：把 As far as ... is concerned 当作一个整体框架，直接译为“就……而言”，再接后半句主系表结构，全句就非常通顺。",
+    "cheatTip": "As far as ... is concerned 固定译“就…而言”，切勿硬译为“关心”！"
+  },
+  {
+    "id": "eng_2017_q88",
+    "routineId": "eng_trans_ce_pattern",
+    "analysis": "【句子切分】主干（谁干啥）：这个方案似乎更可行（the plan seems to be more workable）；句首是独立主格结构作状语（Everything taken into consideration,），主语 plan 后紧跟过去分词短语作后置定语（put up by our manager，“被我们经理提出的”）。\n【必背词组与句型】核心结构：`Everything taken into consideration`（独立主格结构，“所有事”与“考虑”是被动关系，所以用过去分词 taken，意为“综合考虑各项因素”）；核心词组：`put up`（此处意为“提出”，相当于 put forward）、`seem to be`（似乎是）、`workable`（可行的，more workable 更可行的）。参考译文：综合考虑各项因素，我们经理提出的方案似乎是更可行的。\n【避坑对比】✗ 新手常错：把 put up 死记成“张贴/搭起”，或者把后置定语 put up by our manager 误当成全句谓语，错译成“这个方案提出了我们的经理”；✓ 正确改写：先找准全句真谓语动词 seems，再把夹在主语和谓语之间的 put up by our manager 往前挪到“方案”前作定语，译作“我们经理提出的方案”。",
+    "cheatTip": "先找真谓语 seems，中间 put up by 往前翻作定语，workable 指“可行”！"
+  },
+  {
+    "id": "eng_2017_q89",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：关键在于你把资金投向哪个国家（the key is which country you should put your capital in），其中 is 后是 which 引导的表语从句；句首是固定句型加定语从句（When it comes to successful overseas investments that can yield high profits,），that 从句修饰前面的海外投资。\n【必背词组与句型】核心句型：`When it comes to + 名词/动名词`（当谈及/就……而言，其中 to 是介词）；`the key is + 从句`（关键在于……）；核心词组：`overseas investments`（海外投资）、`yield high profits`（产生高额利润，yield 动词意为“产出/产生”）、`put one's capital in...`（把资金投入……）。参考译文：就海外投资能否成功的产生高额利润而言，关键在于你把资金投向哪个国家。\n【避坑对比】✗ 新手常错：把 When it comes to 直译成“当它来到……”，把 capital 硬翻成“首都”；✓ 正确改写：见到 When it comes to 一律打包译为“就……而言/说到……”，capital 在经济投资语境中译为“资金/资本”，yield profits 译为“产生利润”。",
+    "cheatTip": "When it comes to 译“就…而言”，capital 在此指“资金”，yield 表“产出”！"
+  },
+  {
+    "id": "eng_2017_q90",
+    "routineId": "eng_trans_ce_clause",
+    "analysis": "【句子切分】主干（谁干啥）：我们必须理解这种文化（we must understand the culture）；前面有连接副词 Thus（因此）和 if 条件状语从句（if we want to learn to communicate well in a foreign language）；句尾 culture 后跟着 that 引导的定语从句（that gives that language meaning，修饰 culture，“赋予那种语言意义的”）。\n【必背词组与句型】核心结构：`Thus, if..., we must...`（因此，如果……，我们必须……）；`the culture that gives...`（that 引导定语从句紧跟在名词 culture 后，译成中文时要把定语从句前置到“文化”前面）；核心词组：`communicate well in a foreign language`（用外语良好沟通，注意“用某种语言”介词用 in）、`give sth meaning`（赋予某物意义，双宾语结构）。参考译文：因此，如果我们想用外语进行良好的沟通，我们必须理解赋予那种语言的意义和文化。\n【避坑对比】✗ 新手常错：照着英文词序硬翻成“我们必须理解文化那个给那个语言意思”，读起来支离破碎；✓ 正确改写：遇到“名词 + that/which 从句”，把从句搬到名词前面加个“的”，并顺畅整合为“因此，如果我们想用外语进行良好的沟通，我们必须理解赋予那种语言的意义和文化。”",
+    "cheatTip": "遇到“名词+that从句”，翻译时把从句搬到名词前加“的”，give A B 译“赋予A以B”。"
+  }
+]

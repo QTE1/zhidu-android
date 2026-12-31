@@ -1,0 +1,16 @@
+{
+  "eng_cloze": 120,
+  "eng_error": 120,
+  "eng_fast_score": 150,
+  "eng_reading": 300,
+  "eng_trans_ce": 90,
+  "eng_writing": 120,
+  "math_deriv": 173,
+  "math_integral": 203,
+  "math_limit": 141,
+  "math_multi": 124,
+  "math_ode": 66,
+  "math_proof_curve": 57,
+  "math_series": 66,
+  "math_vector": 70
+}

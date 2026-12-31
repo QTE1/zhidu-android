@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eng_2014_q41",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】Many visitors to the United Kingdom go straight to London and never set foot outside the capital---which is a pity, for those that do are often surprised at the sheer variety of landscapes to be found within such a small geographical area. 许多到英国的游客直接去伦敦，从不踏出首都一步——这很遗憾，因为那些走出伦敦的人常常会惊讶于在如此小的地理区域内就能发现如此丰富多样的风景。\n【白话点拨】这道题考“非谓语动词作后置定语”的主被动关系。空格前面的名词是 landscapes（风景），在这么小的区域内，风景只能是“被发现”，而不是风景自己长眼睛去发现别人，所以要用被动语态的不定式 to be done 结构。\n【选项逐个排雷】A. to find 主动不定式“去发现”，但主语是“风景”，不能主动去发现，逻辑不通；B. to be found 被动不定式“被发现”，修饰前面的 landscapes，表示“能被看到的各种风景”，符合被动逻辑，正确；C. finding 现在分词，表示主动、正在进行，同样错在“风景不能主动去发现”；D. to have found 不定式的完成主动式，既错在主动关系，又错在时态（并没有发生在主句动作之前）。",
+    "cheatTip": "名词后定语表被动将发生，首选to be done；主动用doing。"
+  },
+  {
+    "id": "eng_2014_q42",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】If you want to see stunning, unspoilt scenery you should normally spend a few days in one of Britain’s largest areas of protected countryside, a natural park. 如果你想看令人惊叹、未被破坏的风景，你通常应该去英国面积最大的受保护乡村地区之一——自然公园待上几天。\n【白话点拨】这道题考状语从句连词的语境逻辑。前半句说“你想看绝美未受破坏的风景”，后半句给出建议“你应该在自然公园待几天”。很明显“想看风景”是提出后面建议的前提条件，中文就是“如果……，你就应该……”，所以选引导条件状语从句的 If。\n【选项逐个排雷】A. while 意为“当……时”或“然而”，表时间同时发生或前后对比，不符合“假设你想看风景”的前提；B. As 意为“因为/随着/正如”，表原因或伴随，语气不如“如果”贴合提建议的场景；C. If 意为“如果”，引导条件状语从句，完美连接“想看风景”和“应该去公园”，正确；D. Since 意为“自从”或“既然”，既然已经想看了才用既然，但这里是泛泛给游客提假设性建议，用 If 最自然。",
+    "cheatTip": "前后句呈“想看景就该去”的条件关系，句首直接选If引导条件句。"
+  },
+  {
+    "id": "eng_2014_q43",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】If you want to see stunning, unspoilt scenery you should normally spend a few days in one of Britain’s largest areas of protected countryside, a natural park. 如果你想看令人惊叹、未被破坏的风景，你通常应该去英国面积最大的受保护乡村地区之一——自然公园待上几天。\n【白话点拨】这道题考副词词义辨析与语境语气。作者在给来英国旅游的人提一个一般性的常规建议：“如果你想看自然风光，按常规/通常来说应该在自然公园待几天”，用 normally 显得客观合理，不武断。\n【选项逐个排雷】A. certainly 意为“当然、无疑”，语气过于绝对强硬，旅游并非只有去公园这一种绝对选择；B. formally 意为“正式地”，通常搭配着装、宣布、申请等，和“去公园待几天”搭不上边；C. normally 意为“通常、一般而言”，符合客观推荐旅游方式时的委婉、常态化语气，正确；D. gradually 意为“逐渐地”，强调时间推移的缓慢变化，不能修饰“待几天”这个动作。",
+    "cheatTip": "提建议说“通常应该怎么做”，用normally语气客观又地道。"
+  },
+  {
+    "id": "eng_2014_q44",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】Created in the second half of the 20th century after popular pressure for access to the country’s wilder places, there are now 15 of them throughout the British Isles. 这些自然公园创立于20世纪下半叶（当时民众呼吁开放进入国内更荒野地区的通道），如今整个不列颠群岛共有15座这样的公园。\n【白话点拨】这道题考句首非谓语动词作状语。首先看逗号后面是个完整句子（there are now 15 of them...），中间没有连词，所以句首不能用动词原形，只能用非谓语。这里描述的是前一句提到的 natural park（自然公园），公园不能自己“创立”自己，只能是“被创立”，表示被动且动作已完成，所以直接用过去分词 Created。\n【选项逐个排雷】A. To create 动词不定式表目的“为了创立”，但后半句“现在有15座公园”并不是为了去创立它们，逻辑不对；B. Creating 现在分词表主动，意味着“公园自己去创造什么”，主被动关系搞反了；C. Create 动词原形放句首会变成祈使句（“请去创立吧”），后面却接了陈述句，语法结构冲突；D. Created 过去分词，表被动和完成，意为“（自然公园）被创立于20世纪下半叶”，完美作状语，正确。",
+    "cheatTip": "句首非谓语先看主语被不被动：公园是“被创立”的，直接选过去分词。"
+  },
+  {
+    "id": "eng_2014_q45",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Created in the second half of the 20th century after popular pressure for access to the country’s wilder places, there are now 15 of them throughout the British Isles. 这些自然公园创立于20世纪下半叶（当时民众呼吁开放进入国内更荒野地区的通道），如今整个不列颠群岛共有15座这样的公园。\n【白话点拨】这道题考高频固定介词搭配。名词 access 表示“进入……的通道、接近……的权利/机会”时，后面永远固定搭配介词 to，构成 access to + 地点/事物，这是专升本完形和单选的必考铁律。\n【选项逐个排雷】A. for 意为“为了”，这里前面已经有 pressure for（对……的压力），access 后面不能再用 for；B. to 与 access 构成固定搭配 access to，意为“通往/进入……的途径”，此处指“进入更荒野地方的机会”，正确；C. by 表示“通过……方式”或“被……”，不能跟在 access 后表目标地点；D. in 表示“在……里面”，不与 access 搭配表示进入某地。",
+    "cheatTip": "看见access别犹豫，表“进入/接触……的通道”永远搭介词to。"
+  },
+  {
+    "id": "eng_2014_q46",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】The biggest is the Cairngorms in northern Scotland, named after some of the country’s highest mountains and the best place for skiing. 面积最大的是苏格兰北部的凯恩戈姆山国家公园，它是以该国几座最高峰命名的，也是最佳的滑雪胜地。\n【白话点拨】这道题考动词与介词的固定搭配。空格前是 named（被命名），后面是“该国几座最高峰”，意思就是公园的名字是跟着那几座山峰取的。英语里“以……命名”的标准固定短语就是 be named after...（名字排在……后面，即跟它同名）。\n【选项逐个排雷】A. for 表示“为了……”，虽然偶有 name for 用法，但在国内专升本考试和英式英语中，表达“以某人/某地命名”的标准考点搭配一直是 name after；B. by 表示“被某人命名”，后面通常接取名字的人，而不是山峰；C. with 无“以……命名”的固定用法；D. after 与 named 构成固定搭配 named after，意为“以……命名”，完全符合“用最高峰来给公园命名”的意思，正确。",
+    "cheatTip": "“以……命名”认准固定搭配name after，绝不混用with或for。"
+  },
+  {
+    "id": "eng_2014_q47",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】Pony---trekking, climbing and fishing are also popular, along with Scotland’s national game, golf. 骑矮种马徒步旅行、攀岩和钓鱼也很受欢迎，此外还有苏格兰的国民运动——高尔夫。\n【白话点拨】这道题考形容词词义辨析与上下文语义顺承。上一句刚夸完这里是“最好的滑雪胜地”，这一句紧接着用 also（也）引出另外几项户外运动和苏格兰国球高尔夫，想表达的意思自然是“这些运动在这里也很受欢迎/很热门”。\n【选项逐个排雷】A. pleasant 意为“令人愉快的、惬意的”，一般用来形容天气、声音、经历（如 a pleasant trip），不直接说某几项体育运动“是惬意的”来承接热门项目；B. favorite 意为“最喜爱的”，一般作定语修饰名词，且前面常需要加物主代词（如 my favorite sport），很少单独作表语说几样东西都是“最爱的”；C. popular 意为“受欢迎的、流行的”，可以单独放在 be 动词后作表语，精准呼应前面的“最佳滑雪地”和后面的“国民运动”，正确；D. favorable 意为“有利的、赞同的”，常用来形容条件、天气或评价（如 favorable weather），不能用来表示运动热门。",
+    "cheatTip": "形容运动项目“受欢迎、流行”做表语，闭眼选popular最地道。"
+  },
+  {
+    "id": "eng_2014_q48",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】Wildlife enthusiasts are well rewarded---this is the home of the red deer, red squirrel and golden eager. 野生动物爱好者们会得到丰厚的回报——这里是马鹿（红鹿）、红松鼠和金雕的家园。\n【白话点拨】这道题考上下文词汇复现。破折号后面的内容是专门用来解释前面内容的：红鹿（red deer）、红松鼠（red squirrel）和金雕（golden eagle，原文拼作 golden eager）全都是生活在自然界里的野生动物，所以破折号前面提到的“爱好者”必定是“野生动物爱好者”。\n【选项逐个排雷】A. Creature 意为“生物、动物”，是可数名词，极少直接用单数形式去修饰 enthusiasts，而且涵盖范围过宽；B. Wildlife 意为“野生动物（总称）”，是不可数名词，可以直接作定语修饰 enthusiasts，构成“野生动物爱好者”，完美呼应后文的三种野生动物，正确；C. Plant 意为“植物”，后面列举的全是动物，明显矛盾；D. Botany 意为“植物学”，同样与后面的鹿、松鼠和雕毫无关系。",
+    "cheatTip": "后文举出鹿、松鼠和雕全是野生动物，前空直接锁定Wildlife复现。"
+  },
+  {
+    "id": "eng_2014_q49",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】If you don’t like the way to the highest point, some 2,000 meters above sea level, you can take the railway which gets you to the summit in less than ten minutes. 如果你不喜欢去往最高点（海拔约2000米）的那段路，你可以乘坐不到十分钟就能把你送到山顶的铁路。\n【白话点拨】这道题考名词词义辨析与固定搭配。句意是“如果你不想走去最高点的那段路/觉得上去的过程太费劲，可以坐铁路”。英语里表示“通往某地的路/路线”最常用、最标准的搭配就是 the way to + 地点。\n【选项逐个排雷】A. way 意为“路、路线、方式”，固定搭配 the way to the highest point 意为“通往最高点的路”，既能指山路又能指上去的途径，正确；B. road 意为“公路、大马路”，通往两千米高山最高点的通常不是修好的汽车公路；C. walk 意为“步行、散步”，虽然也有走上去的意思，但一般说 a long walk to...，很少用 the walk to 特指路线，不如 the way to 地道；D. step 意为“台阶、脚步”，用单数形式“一步”无法表达上山到最高点的整段路程。",
+    "cheatTip": "表示“去往某地的路”用固定搭配the way to，山路通用不出错。"
+  },
+  {
+    "id": "eng_2014_q50",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】If you don’t like the way to the highest point, some 2,000 meters above sea level, you can take the railway which gets you to the summit in less than ten minutes. 如果你不喜欢去往最高点（海拔约2000米）的那段路，你可以乘坐不到十分钟就能把你送到山顶的铁路。\n【白话点拨】这道题考介词固定短语搭配。前面刚说了“最高点（the highest point）”和“山顶（summit）”，那高度肯定是在海平面之上，英语中表示“海拔……米”的固定表达就是 ...meters above sea level（在海平面以上……米）。\n【选项逐个排雷】A. below 意为“在……以下”，below sea level 是“海平面以下”，和“最高点、山顶”完全相反；B. up 意为“向上”，不能直接和 sea level 搭配表示海拔高度；C. above 意为“在……上方”，above sea level 是“海拔（在海平面之上）”的固定搭配，符合山峰高度，正确；D. under 意为“在……正下方”，不能用来形容山顶的海拔。",
+    "cheatTip": "记牢海拔对比：above sea level表海拔以上，below表以下。"
+  },
+  {
+    "id": "eng_2014_q51",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】If you don’t like the way to the highest point, some 2,000 meters above sea level, you can take the railway which gets you to the summit in less than ten minutes. 如果你不喜欢去往最高点（海拔约2000米）的那段路，你可以乘坐不到十分钟就能把你送到山顶的铁路。\n【白话点拨】这道题考定语从句引导词的辨析。先把句子切开看：主句是 you can take the railway（你可以坐铁路），后面的从句 ___ gets you to the summit 用来修饰前面的“铁路（the railway）”。从句一开头就缺主语（谁把你送到山顶？就是铁路！），先行词是物且从句缺主语，所以只能选关系代词 which。\n【选项逐个排雷】A. which 关系代词，专门指代前面的物（the railway），并在定语从句中充当主语，语法和语义完全正确；B. what 是大坑！记住口诀“what 绝不引导定语从句”，前面有先行词 railway 时千万不能选它；C. when 是关系副词，只能指代时间，而且在从句里不能作主语；D. where 是关系副词，指代地点且在从句里只能作状语（相当于 in/on the railway），而这里从句缺主语，不能选 where。",
+    "cheatTip": "定语从句先行词是物且从句缺主语，关系代词直接选which或that。"
+  },
+  {
+    "id": "eng_2014_q52",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】In the west of the park is another popular natural attraction, Loch Ness. 在这座公园的西部，是另一个广受欢迎的自然景点——尼斯湖。\n【白话点拨】这道题考方位介词 in / on / to 的经典区别。记住大白话口诀：“在里面用 in，挨着边用 on，隔开不挨着用 to”。这里是说在该国家公园的西部区域里（把它当作公园及周边风景区内部的西部位置来介绍，或按固定短语 in the west of... 表示“在……的西部”），所以用介词 In。\n【选项逐个排雷】A. At 通常指具体的小地点或点位（如 at the gate），不和 the west of 连用表示大区域方位；B. On 表示“在西边且紧挨着/接壤”，但此处并非强调两个政区接壤边界；C. To 表示“在……以西（隔开有一段距离，不接壤）”，不如直接用 In the west of（在……西部）符合介绍公园西部景点的语境；D. In 表示“在……（范围）的西部”，构成固定表达 in the west of the park，正确。",
+    "cheatTip": "表方位三介词：内部用in，接壤用on，隔开不接壤才用to。"
+  },
+  {
+    "id": "eng_2014_q53",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】In the west of the park is another popular natural attraction, Loch Ness. 在这座公园的西部，是另一个广受欢迎的自然景点——尼斯湖。\n【白话点拨】这道题考名词词义辨析与旅游话题高频搭配。逗号后面紧跟着著名景点“尼斯湖（Loch Ness）”，所以前面是说“另一个备受欢迎的自然景点”。英语中“景点、有吸引力的地方”最地道的词就是 attraction（常考搭配 tourist attraction 旅游景点 / natural attraction 自然景点）。\n【选项逐个排雷】A. interest 意为“兴趣”，如果表示“名胜古迹”固定搭配是 place of interest，不能直接说 natural interest；B. attraction 意为“有吸引力的地方、风景名胜”，natural attraction 意为“自然景点”，完美对应后面的尼斯湖，正确；C. pleasure 意为“快乐、乐趣”，是抽象感受，不能指代“尼斯湖”这个地方；D. place 意为“地方”，虽然放进去也能勉强读通，但前面有 popular natural 修饰，在完形填空中明显考察旅游高频固定词组 natural attraction，选 B 更精准。",
+    "cheatTip": "“自然景点/旅游胜地”认准高频词组natural attraction。"
+  },
+  {
+    "id": "eng_2014_q54",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】The lake is over 200 meters deep in places, and salmon, trout and eels are in abundance here. 这座湖有些地方水深超过200米，而且这里盛产三文鱼、鳟鱼和鳗鱼。\n【白话点拨】这道题考英语中“长、宽、高、深”的标准表达法。中文说“200米深”，英文的固定公式就是：数字 + 单位（meters）+ 形容词（deep/long/wide/high/tall）。记住单位后面要接形容词，千万不能接名词或副词。\n【选项逐个排雷】A. depth 是名词“深度”，前面已经有 200 meters 了，不能再接名词 depth（除非写成 200 meters in depth）；B. deeply 是副词“深深地”，一般用来修饰抽象的情感或程度（如 deeply moved 深受感动），不用来测量水的物理深度，且这里缺表语形容词；C. deep 是形容词“深的”，符合“数词 + 单位 + 形容词”的固定公式，意为“200多米深”，正确；D. deepness 是名词“深度”，同样词性不对。",
+    "cheatTip": "长宽高深表达套路：数词+单位+形容词（deep），不用名词depth。"
+  },
+  {
+    "id": "eng_2014_q55",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】Over the border in England is the Lake District, originally made famous by Romantic poets such as William Wordsworth two hundred years ago. 越过边界来到英格兰，就是湖区，它最初是在两百年前因威廉·华兹华斯等浪漫主义诗人而闻名的。\n【白话点拨】这道题考副词词义辨析与时间线索呼应。抓住句末最明显的时间信号词 two hundred years ago（两百年前）！两百年前诗人写诗让湖区出名，说明它“最早、起初”就是靠这些诗人成名的，一直火到现在，所以选“最初、起初”。\n【选项逐个排雷】A. recently 意为“最近”，和句末的“两百年前”时间完全打架；B. lately 意为“近来、最近”，同样和“两百年前”矛盾；C. eventually 意为“最终、终于”，强调经过漫长过程后的结果，不符合“两百年前最初成名”的时间逻辑；D. originally 意为“起初、最初”，精准呼应“两百年前”的成名起点，正确。",
+    "cheatTip": "看到two hundred years ago表早期起源，副词选originally。"
+  },
+  {
+    "id": "eng_2014_q56",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】People have been travelling here en mass since 1847 when a railway was built to its biggest lake, Windermere. 自从1847年通往这里最大湖泊温德米尔湖的铁路建成以来，人们就一直成群结队地来这里旅游。\n【白话点拨】这道题考动词时态（现在完成进行时）。句中有明显的标志词 since 1847（自从1847年以来），前面又给了助动词 have been，这正是“have/has been + 动词-ing”的现在完成进行时结构，表示“人们旅游这件事从1847年一直持续到现在，并且还在继续”。\n【选项逐个排雷】A. travelled 过去分词，跟在 have been 后面会变成被动语态（“人们被旅游”），意思完全荒谬；B. travelling 现在分词，构成 have been travelling 现在完成进行时，意为“（从过去到现在）一直来旅游”，完全正确；C. travel 动词原形，绝对不能直接放在 be 动词后面；D. to travel 动词不定式，have been 后不接 to do 来表示持续进行的动作。",
+    "cheatTip": "since+过去时间常搭现在完成进行时，have been后跟doing。"
+  },
+  {
+    "id": "eng_2014_q57",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】People have been travelling here en mass since 1847 when a railway was built to its biggest lake, Windermere. 自从1847年通往这里最大湖泊温德米尔湖的铁路建成以来，人们就一直成群结队地来这里旅游。\n【白话点拨】这道题考时间定语从句的引导词。空格前面是年份 1847（表时间），空格后面的句子 a railway was built to its biggest lake（一条铁路被修通到了最大湖泊）主谓成分已经完整了，不缺主语也不缺宾语，只缺一个时间状语“在那一年”，所以要用关系副词 when 来引导定语从句补充说明 1847 年发生了什么。\n【选项逐个排雷】A. when 关系副词，先行词是时间 1847，在定语从句中充当时间状语（相当于 in 1847），正确；B. because 意为“因为”，引导原因状语从句，但前面是“自从1847年以来”，用定语从句修饰年份“1847”解释那年发生了什么才通顺；C. while 意为“当……时”，通常搭配延续性动词，且不能用来作定语从句的关系副词修饰具体年份；D. as 意为“当……时/因为”，同样不能像 when 那样修饰具体年份 1847 引导定语从句。",
+    "cheatTip": "先行词是具体年份1847且从句不缺主宾，定语从句时间状语用when。"
+  },
+  {
+    "id": "eng_2014_q58",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】While in the past boats piled its waters transporting stone, timber and wood, today’s craft are more likely to carry tourists on pleasure cruises---over a million a year, in fact. 虽然在过去船只在这片水域往来运输石头、建材和木料，但如今的船只更有可能载着游客进行观光游览——事实上，每年游客超过一百万。\n【白话点拨】这道题考句首逻辑连词。读懂前后两半句的对比关系就秒杀了：前半句说 in the past（在过去，船运石头和木头），后半句说 today’s craft（如今的船，载游客观光）。很明显是把“过去”和“现在”作鲜明对比，用 While 放句首表示“虽然/尽管……，然而……”。\n【选项逐个排雷】A. As 意为“因为”或“随着”，前后是过去与现在的对比，不是因果或伴随关系；B. Because 意为“因为”，明显不存在因果关系；C. Since 意为“自从”或“既然”，放句首和过去、现在的转折对比不搭；D. While 放句首表示“虽然、尽管”（引导让步对比状语从句），完美形成“过去运货，如今载人”的前后对比，正确。",
+    "cheatTip": "前句“过去运货”后句“如今载客”，强烈对比直接用While放句首。"
+  },
+  {
+    "id": "eng_2014_q59",
+    "routineId": "eng_cloze_collocation",
+    "analysis": "【整句翻译】While in the past boats piled its waters transporting stone, timber and wood, today’s craft are more likely to carry tourists on pleasure cruises---over a million a year, in fact. 虽然在过去船只在这片水域往来运输石头、建材和木料，但如今的船只更有可能载着游客进行观光游览——事实上，每年游客超过一百万。\n【白话点拨】这道题考动词词义辨析。后面的宾语是 stone, timber and wood（石头、原木和木料），前面主语是 boats（船只）。船只在水上拉着大宗沉重的石头和木材走，对应的精准动词就是“运输、运送（transporting）”，而且和后半句的 carry（运载）正好形成动宾语义呼应。\n【选项逐个排雷】A. moving 意为“移动、搬动”，多指搬家或改变位置，形容船只货运太口语化，不如 transport 精准；B. running 意为“跑、经营”，不能直接加“石头、木材”作宾语表示运输货物；C. transporting 意为“运输、运送”，专指用船、车等交通工具成批运送货物或物资，完美搭配石材木料，正确；D. sending 意为“发送、寄送”，常指寄信、发消息或派人去某地，不用于船只沿水路运载建材。",
+    "cheatTip": "船只大宗“运送”石材木头，动宾搭配用transporting最精准。"
+  },
+  {
+    "id": "eng_2014_q60",
+    "routineId": "eng_cloze_context",
+    "analysis": "【整句翻译】While in the past boats piled its waters transporting stone, timber and wood, today’s craft are more likely to carry tourists on pleasure cruises---over a million a year, in fact. 虽然在过去船只在这片水域往来运输石头、建材和木料，但如今的船只更有可能载着游客进行观光游览——事实上，每年游客超过一百万。\n【白话点拨】这道题考上下文语境复现与常识逻辑。后面明确说了 on pleasure cruises（在愉快的观光游船上），破折号后面还补充说“事实上每年超过一百万人次（over a million a year）”。既要参加观光游船，又按“百万人次”算，那船上载的肯定不是货物，而是“游客（tourists）”。\n【选项逐个排雷】A. goods 意为“货物”，那是过去的船干的事，货物不可能去参加“观光游船（pleasure cruises）”；B. materials 意为“材料”，同样与观光旅游语境背道而驰；C. tourists 意为“游客、观光客”，完美契合“观光游船”及每年百万人次的旅游数据，正确；D. products 意为“产品”，不能去坐观光游船。",
+    "cheatTip": "看到pleasure cruises观光游船，乘船的人自然是tourists。"
+  },
+  {
+    "id": "eng_2014_q61",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】从这篇文章中，我们可以得知______。正确选项 D 的大白话意思是：有些人离婚是因为他们无法互相理解。\n【原文定位】定位到第一段第三句：“And similarly, I have met many divorced people who still love each other but yet they never really understood each other.”（同样，我见过许多离了婚的人，他们仍然彼此相爱，但他们却从未真正理解过彼此。）原文中的 never really understood each other（从未真正理解彼此）在 D 选项中同义替换为 couldn’t understand each other（无法理解彼此）。\n【选项排雷与依据】A. 作者抱怨她自己的父母太善解人意了——属于“偷换概念/曲解原意”，原文第二句说的是“作为心理学家我从未遇到过一个成年人抱怨父母太理解她”，并不是作者抱怨自己父母；B. 作者研究婚姻已经超过20年了——属于“偷换概念”，原文说的是 As a psychologist for more than twenty years（做心理学家20多年），没说专门研究婚姻20多年；C. 人们离婚主要是因为他们不再相爱了——属于“正反颠倒”，原文明确说了他们“仍然相爱（still love each other）”，只是缺乏理解；D. 有些人离婚是因为无法互相理解——精准对应第一段末句原意，正确。",
+    "cheatTip": "阅读细节题别瞎猜，直接用divorced回原文找同义转述最稳妥。"
+  },
+  {
+    "id": "eng_2014_q62",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】为什么我们有时无法理解别人？正确选项 C 的大白话意思是：因为我们认为自己永远是对的。\n【原文定位】定位到第三段第一、二句：“Our egos are what seem to get in the way of understanding those who we love and care about. Often it is our need to be right that makes what others think and feel so wrong for us.”（似乎正是我们的自负阻碍了我们去理解我们所爱和关心的人。通常正是我们想“证明自己是对的”这种执念，让我们觉得别人的想法和感受大错特错。）原文中的 our need to be right（我们总是想要成为对的一方）在 C 选项中同义替换为 we believe we are always right（我们相信自己总是对的）。\n【选项排雷与依据】A. 因为我们太关心别人了——属于“因果错位/无中生有”，原文说阻碍理解的是“自负（egos）”，而不是关心过度；B. 因为去理解别人本身相当困难——属于“答非所问/偷换原因”，第二段虽说理解不容易，但第三段专门回答了“是什么阻碍我们理解别人”，直接原因是我执和自负；C. 因为我们总认为自己是对的——精准同义替换第三段“our need to be right”，正确；D. 因为别人做错了某些事——属于“曲解原意”，不是别人做错了，而是我们的执念让我们觉得别人错了。",
+    "cheatTip": "问原因先找because/ego关键词，自我中心就是总觉得自己对。"
+  },
+  {
+    "id": "eng_2014_q63",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】根据文章，下列哪项陈述是正确的？正确选项 C 的大白话意思是：在某种程度上，理解比爱更重要。\n【原文定位】定位到第一段第一句：“I strongly believe that understanding is more important than love, especially when it comes to parenting and intimate relationships.”（我坚信理解比爱更重要，尤其是在亲子关系和亲密关系中。）以及第四段末句：“Yet all relationships that are meant to flourish in a healthy way, must stress understanding just as much, if not more, than love.”（然而所有想要健康蓬勃发展的关系，都必须像重视爱一样重视理解，甚至比爱更重视理解。）这两句共同支撑了 C 选项“在某种程度上，理解比爱更重要”的说法。\n【选项排雷与依据】A. 理解对亲子关系比对其他亲密关系更重要——属于“无中生有/强加比较”，原文只是把亲子关系和亲密关系并列（parenting and intimate relationships），并没有说前者比后者更重要；B. 就婚姻而言，理解没有爱重要——属于“正反颠倒”，作者通篇都在强调理解至少和爱一样重要甚至更重要，而不是 less important；C. 在某种程度上，理解比爱更重要——贴合首段中心句且用 to some degree 留有余地，表述严谨，正确；D. 在亲子关系中，理解更常被忽视——属于“无中生有”，原文并未比较哪种关系里更容易忽视理解。",
+    "cheatTip": "是非题警惕无中生有和反义替换，留有余地如to some degree多为对。"
+  },
+  {
+    "id": "eng_2014_q64",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】如果我们要理解我们的父母，我们首先应该______。正确选项 A 的大白话意思是：有去这样做的意愿（愿意去理解）。\n【原文定位】定位到第二段第三、四句：“The last willingness to understand is very important. It is not always easy, but healthy love is strengthened by the willingness to understand.”（去理解的意愿非常重要。这并不总是容易的，但健康的爱正是因愿意去理解而得到加强。）原文中反复出现的 willingness to understand（理解的意愿）在 A 选项中直接重现为 have willingness to do so（有这样做的意愿）。\n【选项排雷与依据】A. 有去理解的意愿——直接对应第二段核心词 willingness to understand，指出想要理解他人首先要有意愿，正确；B. 对他们心怀爱意——属于“违背原文核心”，第二段开头就说 love is just not enough（光有爱是不够的），有爱不一定能带来理解；C. 与他们取得联系——属于“无中生有”，原文未提及联系频率问题；D. 关心他们——属于“以偏概全/非关键点”，第三段提到即使对我们爱和关心的人（care about），我们依然可能因为自负而不理解对方，可见关键一步是“愿意去理解”。",
+    "cheatTip": "抓住原文反复出现的关键词willingness，首推意愿再谈理解。"
+  },
+  {
+    "id": "eng_2014_q65",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】在这篇文章中，短语“walk in the shoes of”在意思上与______相近。正确选项 B 的大白话意思是：理解。\n【原文定位】定位到第四段第一、二句：“As I have written repeatedly in my books, empathy, is truly the emotional glue that holds all close relationships together. Empathy allows us to slow down and try to walk in the shoes of those we love.”（正如我在书中反复写到的，共情/换位思考才是把所有亲密关系粘合在一起的情感胶水。共情能让我们放慢脚步，试着站在我们所爱之人的角度去体会/设身处地为他们着想。）结合全篇一直围绕 understanding（理解）展开的主旨，以及前句的 empathy（共情），这里的“穿别人的鞋走路”比喻换位思考、真正去“理解（understand）”别人。\n【选项排雷与依据】A. befriend 意为“与……交朋友”，对所爱之人不需要再去“交朋友”，语境不符；B. understand 意为“理解”，既符合字面“设身处地站在对方立场体会”的含义，又与全篇主题词 understanding 高度契合，正确；C. love 意为“爱”，短语后面紧跟着 those we love（我们所爱的人），如果选 love 就会变成“爱我们所爱的人”，语义重复且偏离共情主题；D. care about 意为“关心”，不如 understand 贴合“共情、换位理解”的深层含义。",
+    "cheatTip": "猜词题看上下文核心词：前句讲empathy共情，“穿别人的鞋”即理解。"
+  }
+]

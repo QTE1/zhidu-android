@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2016_q01",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Jane hadn't been to London before. Neither had her husband.（简以前没去过伦敦，她丈夫也没去过。）\n【白话点拨】这道题考的是“部分倒装”里的固定句型。当第一句话是否定句（这里有 hadn't），第二句话想表达“某某某也不……”时，英文固定用“Neither / Nor + 助动词/情态动词/be动词 + 主语”。因为前句用的是过去完成时助动词 had，所以后句也跟着把 had 提前放在主语 her husband 前面。\n【选项逐个排雷】A. Neither（两者都不/……也不）：符合前句否定、后句倒装表示“也不”的规则，正确；B. Either（也，用于否定句末）：只能放在正常语序的否定句末尾（如 Her husband hadn't, either），不能放在句首引导倒装，错误；C. So（……也一样）：只能承接前面是肯定句的情况（So + 助动词 + 主语），前句有 hadn't 否定词，不能用 So，错误；D. Or（或者/否则）：表示选择或“否则”，语义和倒装结构都不搭，错误。",
+    "cheatTip": "前句有否定词，后句“……也不”用Neither倒装，助动词和前句时态保持一致！"
+  },
+  {
+    "id": "eng_2016_q02",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】No sooner had he arrived in Rome than he heard of the good news.（他刚到罗马，就听到了这个好消息。）\n【白话点拨】这道题考的是经典“一……就……”倒装固定句型：No sooner ... than ...。只要看到句首出现否定意义的词组 No sooner（并且后面把 had 提前了），后面连词就必须搭配表示比较的 than，这属于考试送分级别的死搭配，千万不能跟 when 搞混。\n【选项逐个排雷】A. when（当……时）：要和 Hardly ... when ... 或 Scarcely ... when ... 搭配，不能和 No sooner 搭配，错误；B. than（比……；紧接着就）：No sooner 里带了个比较级 sooner（更早），所以固定跟 than 配对，正确；C. then（然后/那时）：是副词，不能用来连接前后两个完整句子，错误；D. until（直到……）：常见搭配是 not ... until ...，不符合“一……就……”句意，错误。",
+    "cheatTip": "记住黄金铁搭：No sooner 配 than，Hardly/Scarcely 配 when，前倒后不倒！"
+  },
+  {
+    "id": "eng_2016_q03",
+    "routineId": "eng_grammar_tense_subj",
+    "analysis": "【整句翻译】I'm for the suggestion that a special board be set up to examine the problem.（我赞成成立一个专门委员会来调查这个问题的建议。）\n【白话点拨】这道题考的是名词性从句里的“虚拟语气”。看到 suggestion（建议）、advice（忠告）、order（命令）、request（要求）这类“建议、命令、要求”相关的名词时，后面 that 引导的同位语从句里，谓语动词要用虚拟语气“should + 动词原形”，而且这个 should 经常被省略，只留下动词原形。因为委员会（board）是被成立（set up），所以是“(should) be set up”，省掉 should 后就是 be set up。\n【选项逐个排雷】A. be set up（被建立，省略了 should 的虚拟语气被动式）：完全符合 suggestion 后面同位语从句的虚拟语气规则，正确；B. will be set up（将被建立，一般将来时）：在“建议”类词后的从句里不能用普通的将来时，错误；C. must be set up（必须被建立）：虚拟语气固定省略 should，不用 must，错误；D. has to be set up（不得不被建立）：同样违背了固定虚拟语气结构，错误。",
+    "cheatTip": "见“建议命令要求”(suggestion等)后的从句，谓语动词用(should)+动词原形！"
+  },
+  {
+    "id": "eng_2016_q04",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The disabled children need many things, but first of all, they need love.（残疾儿童需要很多东西，但最重要的是，他们需要关爱。）\n【白话点拨】这道题考的是带有 all 的高频介词短语词义辨析。前半句说“残疾儿童需要很多东西”，but 转折后把其中最核心的一点挑出来强调，意思是“首先/最重要的是”，四个选项里只有 first of all 最符合逻辑。\n【选项逐个排雷】A. first of all（首先，最重要的是）：用来引出最核心、第一位的事项，完美贴合语境，正确；B. not at all（一点也不，根本不）：表示完全否定，放进句子逻辑不通，错误；C. after all（毕竟，终究）：用于补充说明理由或提醒事实，不符合这里列举重点的递进强调，错误；D. all in all（总的来说，总而言之）：一般用于最后总结概括，不用于强调其中最首要的一条，错误。",
+    "cheatTip": "句意转折强调“最首要的是”，直接锁定 first of all（首先，最重要的是）。"
+  },
+  {
+    "id": "eng_2016_q05",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The coal industry in the north of China is now barely half its former size.（中国北方的煤炭工业现在的规模几乎只有以前的一半。）\n【白话点拨】这道题考的是形近形容词词义辨析。句子把煤炭工业“现在（now）”的规模和过去作对比，说现在只是“以前”规模的一半，所以空格需要填一个表示“从前的、以前的”的词。\n【选项逐个排雷】A. formal（正式的，正规的）：和规模大小对比无关，错误；B. former（以前的，从前的）：对应前文的 now（现在），表示“以前的规模”，正确；C. latter（后者的）：通常和 former 连用指“前者……后者……”，不能单独用来修饰以前的规模，错误；D. later（更晚的，后来的）：指时间靠后，和“现在只有过去一半”句意相反，错误。",
+    "cheatTip": "长相相似别眼花：formal 正式，former 以前，latter 后者，later 更晚。"
+  },
+  {
+    "id": "eng_2016_q06",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The football player is hoping to transfer to another team soon.（这名足球运动员希望很快能转会到另一支球队。）\n【白话点拨】这道题考的是以 trans-（表示“转移、跨越”）开头的形近动词辨析。主语是“足球运动员”，目标是“另一支球队”，运动员换球队在中文里叫“转会”，对应的英文动词就是 transfer（调动、转移、转会）。\n【选项逐个排雷】A. transfer（转移，调动，转会）：专指人员调动、转学或球员转会，常搭配介词 to，正确；B. transport（运输，运送）：一般指用交通工具运送货物或旅客，不指球员转会，错误；C. transplant（移植）：通常指医学上的器官移植或植物移栽，错误；D. transact（办理，交易）：指处理业务、做买卖，不能和 to another team 搭配，错误。",
+    "cheatTip": "球员换队是“转会”transfer，trans前缀词记词根：port运、plant植、fer移！"
+  },
+  {
+    "id": "eng_2016_q07",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】Having watered the garden, the old man went to have a rest.（给花园浇完水后，老人就去休息了。）\n【白话点拨】这道题考的是非谓语动词作时间状语。一句话里已经有了谓语动词 went，逗号前面没有连词，所以动词 water 只能用非谓语形式。判断选哪一个只需两步：第一步看主被动——句子主语是 the old man（老人），老人主动给花园浇水，排除表被动的 A 和 D；第二步看时间先后——老人是“先浇完水”，然后“再去休息”，动作明显发生在谓语动词 went 之前，所以要用现在分词的完成式 Having watered。\n【选项逐个排雷】A. Having been watered（已经被浇过水，完成被动式）：老人不是“被浇水”的对象，逻辑主被动搞反了，错误；B. Watering（正在浇水，一般主动式）：表示浇水和去休息同时发生，不符合“干完活再休息”的先后顺序，错误；C. Having watered（已经浇完水，完成主动式）：既体现了老人主动浇水，又体现浇水在休息之前完成，正确；D. Being watered（正在被浇水，进行被动式）：同样是被动，主语应该是花园才能用，错误。",
+    "cheatTip": "动作明显分先后，主语主动干在前，非谓语果断用 Having done（完成式分词）！"
+  },
+  {
+    "id": "eng_2016_q08",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】Her devotion to the job left her with very little free time.（她对工作的全身心投入使她几乎没有空闲时间。）\n【白话点拨】这道题考的是名词词义辨析以及它后面搭配的介词。注意空格后面紧跟着介词 to，意思是“她对工作的……让她几乎没有空闲时间”。四个选项里，只有 devotion（奉献、投入）习惯搭配介词 to（devotion to sth.），另外三个词后面一般都搭配介词 in。\n【选项逐个排雷】A. devotion（奉献，热爱，投入）：固定搭配 devotion to sth.（对某事的投入），且语义完全符合“忙工作没空休息”，正确；B. faith（信念，信任）：常见搭配是 have faith in...（对……有信心），不接 to，错误；C. trust（信任，信赖）：常见搭配是 trust in...（信任……），不符合句意也不搭 to，错误；D. interest（兴趣）：常见搭配是 interest in...（对……的兴趣），不搭 to，错误。",
+    "cheatTip": "看到介词 to 和“奉献/投入”，秒配 devotion to；faith/trust/interest 都配 in！"
+  },
+  {
+    "id": "eng_2016_q09",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】The children have been out of control since their father left.（自从父亲离开后，这些孩子就失去了控制。）\n【白话点拨】这道题考的是介词短语固定搭配。句子说“自从父亲离开后，孩子们就……”，按照正常生活逻辑，爸爸走了没人管，孩子就会“失控、管不住了”，对应的英文固定短语是 out of control。\n【选项逐个排雷】A. out of style（过时的，不时髦的）：通常用来形容衣服或款式过时，不能用来形容小孩，错误；B. under control（处于控制之下，受控制的）：爸爸都在外面走了，孩子“受控制”与常规考题逻辑相反，错误；C. out of control（失去控制，无法控制）：用来形容秩序或人不受约束、乱套了，完全贴合语境，正确；D. in style（时髦的，流行的）：同样只形容穿着或风格，不用于形容孩子状态，错误。",
+    "cheatTip": "爸爸离开孩子“失控”了，固定短语 out of control；反义词“受控制”是 under control。"
+  },
+  {
+    "id": "eng_2016_q10",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】It is reported that great changes have been made with the application of the new policy.（据报道，随着新政策的实施，已经发生了巨大的变化。）\n【白话点拨】这道题考的是“It 作形式主语的主语从句”。因为真正的主语是一长串句子“随着新政策实施已经发生了巨变”，英文怕头重脚轻，就把 It 放在句首占个位置，把真正的主语从句甩到后面去。观察后面的从句 great changes have been made...，主谓宾结构完整，什么成分都不缺，所以只需要找一个没有任何意思、只起连接作用的引导词 that。\n【选项逐个排雷】A. which（哪一个）：通常用于定语从句，或在名词性从句中表示“哪一个”且充当成分，这里后面不缺成分，错误；B. that（无实际词义，仅引导从句）：It is reported that... 是高考和专升本最经典的主语从句固定句型，意为“据报道……”，正确；C. while（当……时；然而）：表示时间或对比转折，不能引导这种形式主语的从句，错误；D. what（什么；所……的）：在名词性从句中必须充当主语、宾语或表语，但这里从句成分齐全，放进 what 就重复了，错误。",
+    "cheatTip": "句型 It is reported that...“据报道……”，It做形式主语，that从句不缺成分直接选！"
+  },
+  {
+    "id": "eng_2016_q11",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】The manager promised to keep me informed of how the project was going on.（经理答应随时让我了解项目的进展情况。）\n【白话点拨】这道题考的是“keep + 宾语 + 宾语补足语”中的非谓语动词用法。这句话的意思是“让我保持被通知的状态”，也就是“随时向我汇报情况”。我们看宾语 me 和动词 inform（通知、告知）的关系：“我”是被经理通知的对象，是被动关系，所以要用过去分词 informed 作宾语补足语，构成固定短语 keep sb. informed of sth.（让某人随时了解某事）。\n【选项逐个排雷】A. be informed（动词原形被动式）：keep 后面不能直接跟动词原形 be，只能跟形容词、分词等，错误；B. informed（过去分词）：表示“被告知的、知情的”，和 me 构成被动关系，构成固定搭配 keep me informed of...，正确；C. inform（动词原形）：keep sb. 不能直接加动词原形 do，错误；D. informing（现在分词）：表示主动“我去通知别人”，但这里主语是经理承诺通知“我”，逻辑反了，错误。",
+    "cheatTip": "固定搭配 keep sb. informed of sth.，人和“通知”是被动关系，过去分词作宾补！"
+  },
+  {
+    "id": "eng_2016_q12",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】He announced that the company had been transferred to another city.（他宣布公司已经搬迁到另一个城市了。）\n【白话点拨】这道题考的是不定代词辨析。空格后面跟着一个单数可数名词 city（城市），句子没有说一共只有两个城市，而是泛指“搬到了另外一个城市”。表示三者或以上不确定范围内的“另一个”，并且后面要直接接单数名词，只能用 another。\n【选项逐个排雷】A. another（另一个，泛指三者及以上中的一个）：可以直接修饰单数可数名词 city，表示“另一座城市”，正确；B. others（其他人/物）：它本身已经是代词，相当于 other + 复数名词，后面绝对不能再加名词 city，错误；C. the other（两者中的另一个）：专门用于明确只有两个对象的场合（one... the other...），题干没有说只有两个城市，错误；D. one another（互相，彼此）：一般作动词或介词的宾语，不能放在名词 city 前面当定语修饰它，错误。",
+    "cheatTip": "泛指三者及以上“另一个”+单数名词用 another；others 后面绝不能再跟名词！"
+  },
+  {
+    "id": "eng_2016_q13",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】A great cheer went up from the crowd as they caught sight of the hero.（当人群看到这位英雄时，爆发出了一阵热烈的欢呼。）\n【白话点拨】这道题考的是动词固定短语搭配。句子想表达人群“一眼看见”英雄就欢呼起来。“看见、瞥见”在英文里有个高频固定词组叫 catch sight of sb./sth.，属于必背纯搭配题。\n【选项逐个排雷】A. vision（视力，视野，想象力）：不和 catch ... of 搭配，错误；B. view（风景，观点，视野）：常说 in view of（鉴于）或 have a good view of（看得清楚），不和 catch 搭配表示看见，错误；C. sight（视力，景象）：固定短语 catch sight of（看见，瞥见），完全符合句意，正确；D. glance（一瞥，扫视）：常见搭配是 take / cast a glance at（看一眼），不配 catch ... of，错误。",
+    "cheatTip": "看见某人/某物固定短语 catch sight of，考场见到 catch ... of 直接锁 sight！"
+  },
+  {
+    "id": "eng_2016_q14",
+    "routineId": "eng_grammar_inversion_emph",
+    "analysis": "【整句翻译】Physics was my favorite subject when I studied in the university.（我在大学学习时，物理是我最喜欢的学科。）\n【白话点拨】这道题一箭双雕，同时考“主谓一致”和“动词时态”。先看主语 Physics（物理学），虽然它长着一个以 -s 结尾的复数脸，但它表示的是“一门学科”，在语法上永远算作单数（类似的还有 maths、politics、news），所以先排除复数的 A 和 D；再看后面的时间状语从句 when I studied in the university，动词 studied 明显是一般过去时，讲的是“过去在大学时”，所以主句谓语也必须用过去时，最终锁定 was。\n【选项逐个排雷】A. were（复数过去式）：Physics 是学科名词算单数，不能用复数 were，错误；B. was（单数过去式）：既满足单数主谓一致，又呼应从句 studied 的一般过去时，正确；C. is（单数现在时）：时态不对，不能用现在时来描述“我在大学时”的过去情况，错误；D. are（复数现在时）：单复数和时态全错，错误。",
+    "cheatTip": "学科名词如 physics 虽带 s 但永远算单数，再看后面时间状语时态锁定 was！"
+  },
+  {
+    "id": "eng_2016_q15",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】Whether we can succeed or not depends on how well we cooperate with others.（我们能否成功取决于我们与他人合作得如何。）\n【白话点拨】这道题考的是主语从句的引导词。先找整个句子的主干谓语动词是 depends on（取决于），那前面整句话“我们是否能成功”就是主语从句。句中出现了极其明显的标志词 or not，在英文里，表示“是否……（or not）”，且放在句首引导主语从句，只能用 Whether，注意这里连 if 都不能用，更别说其他词了。\n【选项逐个排雷】A. Then（然后，那时）：是副词，没有资格引导名词性从句，错误；B. Thus（因此，这样）：也是副词，不能引导从句，错误；C. What（什么，……的事情）：在从句里必须充当主语或宾语，而且不能跟 or not 搭配，错误；D. Whether（是否）：专门用来引导表示“是否”的主语从句，且常与 or not 搭配，正确。",
+    "cheatTip": "句首挖空且句中有 or not，毫不犹豫选 Whether 引导主语从句表示“是否”！"
+  },
+  {
+    "id": "eng_2016_q16",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】I will lend you the book on condition that you return it to me in time.（只要你按时把书还给我，我就借给你。）\n【白话点拨】这道题考的是条件状语从句连接词的词义辨析。前半句说“我会把书借给你”，后半句说“你按时还给我”，显然“按时还”是“借书”的前提条件，中文就是“只要…… / 在……条件下”，对应词组 on condition that。\n【选项逐个排雷】A. on condition that（条件是……，只要……）：引导条件状语从句，语义和逻辑严丝合缝，正确；B. in case（万一，以防）：表示提前预防某种不好的情况发生（如带把伞以防下雨），放进句子就成了“以防你按时还书”，逻辑不通，错误；C. in order that（为了）：表示目的，通常从句里会有 can/may/will 等情态动词，且“为了你按时还书我借给你”语意别扭，错误；D. so that（以便，为了；以致）：同样表目的或结果，不符合“前提条件”逻辑，错误。",
+    "cheatTip": "“只要/条件是……”选 on condition that，和 in case（万一）、so that（为了）区分开！"
+  },
+  {
+    "id": "eng_2016_q17",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】Mr. Brown is supposed to have left for Italy last month.（布朗先生本该在上个月就动身去意大利了。）\n【白话点拨】这道题考的是动词不定式（to do）的时态和语态。固定短语 be supposed to do 表示“应该做某事”。注意句子末尾的时间状语是 last month（上个月），说明“动身去意大利”这个动作发生在“现在认为（is supposed）”之前。当不定式的动作比谓语动词发生得更早时，要把普通的 to do 升级成完成式 to have done。另外，布朗先生是自己“动身去（leave for）”意大利，是主动关系，所以不用被动。\n【选项逐个排雷】A. be leaving（不定式进行式）：表示正在动身或即将动身，不符合已经过去的 last month，错误；B. have left（不定式完成主动式）：与前面 to 构成 to have left，完美表达“动作在过去已完成/本该在过去发生”，且是主动语态，正确；C. leave（不定式一般式）：一般指现在或将来的动作，与 last month 冲突，错误；D. have been left（不定式完成被动式）：布朗先生不是“被留在/被离开”，主被动关系搞反了，错误。",
+    "cheatTip": "看见 last month 表过去动作先发生，不定式用完成式 to have done，主动选 have left！"
+  },
+  {
+    "id": "eng_2016_q18",
+    "routineId": "eng_vocab_collocation",
+    "analysis": "【整句翻译】--Did you enjoy the TV program last night? --No, particularly not.（——你喜欢昨晚的电视节目吗？——不，不算太喜欢。）\n【白话点拨】这道题考的是副词在日常交际语境中的词义辨析。对方问“你喜欢昨晚的电视节目吗”，回答说“No, ... not”，表示婉转地否定，“并没有特别喜欢、不算太喜欢”。英文口语里常用 not particularly 或 particularly not 来表达“不怎么、不算特别”。\n【选项逐个排雷】A. particularly（特别地，尤其）：和 not 搭配成 particularly not / not particularly，意思是“不怎么、并不特别”，符合委婉否定的口语习惯，正确；B. obviously（明显地）：回答“不，明显不喜欢”语气太生硬突兀，不符合常规语境，错误；C. surprisingly（令人惊讶地）：意思完全不搭，没有“令人惊讶地不喜欢”这种问答，错误；D. normally（正常地，通常）：意思不符，无法回应“昨晚喜不喜欢”，错误。",
+    "cheatTip": "回答喜不喜欢但“不算太/不怎么”，地道口语常用 not particularly 或 particularly not！"
+  },
+  {
+    "id": "eng_2016_q19",
+    "routineId": "eng_grammar_clause",
+    "analysis": "【整句翻译】We are disappointed yesterday because it wasn't such a good dinner as she had promised us.（我们昨天很失望，因为这顿晚餐并没有她向我们承诺的那么丰盛。）\n【白话点拨】这道题考的是定语从句里的特殊搭配：such ... as ...。当你看到先行词（这里是 a good dinner）前面带有 such（如此……的）或者 the same 时，后面引导定语从句的引导词不要用 which 或 that，而要固定选用关系代词 as。这里的 as 在从句中充当 promised 的宾语（即 promised us such a dinner），构成“没有像……那样的……”之意。\n【选项逐个排雷】A. like（像）：在规范语法里 like 是介词，后面只能跟名词或代词，不能直接用来引导后面带主谓宾的完整从句，错误；B. as（像……一样）：和前面的 such 构成固定搭配 such ... as ... 引导定语从句，正确；C. which（哪一个）：前面名词有 such 修饰时，定语从句关系代词不用 which，必须用 as，错误；D. what（什么）：永远不能用来引导定语从句，看到先行词 dinner 就直接排除 what，错误。",
+    "cheatTip": "前面有 such 后面找 as！such...as... 固定搭配引导定语从句，表示“像……那样的”！"
+  },
+  {
+    "id": "eng_2016_q20",
+    "routineId": "eng_grammar_nonfinite",
+    "analysis": "【整句翻译】She walked along the path, following her daughter close behind.（她沿着小路走，紧跟在她女儿后面。）\n【白话点拨】这道题考的是现在分词作伴随状语。先数一下句子的谓语动词：前面已经有一个过去式动词 walked（走），逗号后面并没有出现 and 这样的并列连词，按照“一句只能有一个谓语动词”的铁律，逗号后面的 follow 绝对不能再用谓语形式（先枪毙 B 和 D）。接下来看主语 She（她）和动作 follow（跟随）的关系：是“她”主动紧跟在女儿后面（her daughter 是 follow 的宾语），而且“走”和“跟着”是同时发生的伴随动作，所以要用主动的现在分词 following。\n【选项逐个排雷】A. following（现在分词，表主动和伴随）：既不抢谓语位置，又能体现主语 She 一边走一边主动跟着女儿，正确；B. follow（动词原形）：不能在没有连词的情况下充当第二个谓语，错误；C. to follow（不定式）：一般表示“为了去……”的目的或将来动作，不符合“一边走一边跟着”的伴随状态，错误；D. was followed（一般过去时被动语态）：不仅犯了双谓语大忌，而且后面直接接了宾语 her daughter，被动语态后面不能直接带宾语，错误。",
+    "cheatTip": "一句只能一个谓语，逗号后无连词用非谓语，主语主动去“跟随”选现在分词 following！"
+  }
+]

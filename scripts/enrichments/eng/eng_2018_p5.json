@@ -1,0 +1,68 @@
+[
+  {
+    "id": "eng_2018_q91",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】他撞坏了我的车，然后还指望我来付修车费。\n【错因拆解】(X) [paying] -> [to pay]。动词 expect 表示“期待、指望某人做某事”，固定句型是 expect sb. to do sth.，后面必须接动词不定式 to do 作宾语补足语，不能接动名词 paying。零基础同学可以这样理解：expect 表达的是“指望别人将要去做的事”，表示“目的、将要”要用 to do，而不是正在进行的 doing。\n【同类搭配与口诀】同样只能接 sb. to do sth. 的高频动词还有 want / ask / tell / advise / encourage sb. to do sth.（想要/要求/告诉/建议/鼓励某人做某事）。记忆口诀：期待要求劝和教（expect / ask / advise / teach），宾语后面接 to do。",
+    "cheatTip": "expect 后接人再接动作，固定用 expect sb. to do sth.，绝不用 doing。"
+  },
+  {
+    "id": "eng_2018_q92",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】这本书将向读者展示如何把他们观察到的事物应用到其他语境中。\n【错因拆解】(X) [how that] -> [how what]。这句话看起来两个引导词挨在一起，其实是从句“套娃”：动词 show the readers 后面接的是 how 引导的宾语从句（如何被使用）；而在 how 从句内部，主语又是一个从句（“他们观察到的东西”），整个作 can be used 的主语。因为动词 observed（观察）后面缺了宾语（观察“什么”），所以引导这个主语从句必须用既能连接句子、又能充当宾语的 what（表示“……的东西”）；而 that 在名词性从句中不作任何成分、也没有实义，不能填在这里，必须把 that 改为 what。\n【同类搭配与口诀】名词性从句常考辨析：what = “所……的事物”（从句缺主语或宾语时用）；that 只起连接作用，不作成分（从句结构完整时用）。记忆口诀：从句缺主缺宾语，二话不说选 what；成分完整不缺啥，老老实实用 that。",
+    "cheatTip": "名词性从句先看缺不缺成分：observed 缺宾语表示“观察到的东西”，必用 what 不用 that。"
+  },
+  {
+    "id": "eng_2018_q93",
+    "routineId": "eng_ec_clause_agree_subj",
+    "analysis": "【整句翻译】草地上躺着那位农夫和他的家人，正愉快地享受着阳光。\n【错因拆解】(X) [lays] -> [lie]。这道题藏了两重考点：第一，句首 On the grassland 是地点状语，放在开头引起句子完全倒装，真正的主语在动词后面，即 the farmer and his family（农夫和他的家人，是“复数”概念），所以谓语动词要用复数原形，不能加 s；第二，单词本身用错了，lay（及物动词）意思是“放置、下蛋”，后面必须直接跟宾语；而表示“躺、位于”的不及物动词是 lie。主语是复数且意为“躺着”，所以要把 lays 改成 lie。\n【同类搭配与口诀】易混动词词形对比：lie（躺/位于，不及物）-> 过去式 lay -> 过去分词 lain -> 现在分词 lying；lay（放置/下蛋，及物）-> 过去式/过去分词均为 laid。记忆口诀：地点状语放句首，主语在后倒装走；复数主语配原形，表示“躺着”要用 lie。",
+    "cheatTip": "地点介词短语放句首引发倒装，真正主语在后看单复数；“躺”用不及物 lie，“放”才用 lay。"
+  },
+  {
+    "id": "eng_2018_q94",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】既然让他按自己的方式去做，他肯定能按时完成这项工作。\n【错因拆解】(X) [in] -> [now]。前后两句是顺承的因果关系：“既然”已经放手让他按自己的方式去干了，他“肯定”能按时完成。英语中表示“既然、由于（双方都知道的前提）”的固定连词短语是 now that；而 in that 的意思是“在于、因为（用于解释具体区别或原因所在）”，不能用来表示“既然”。因此必须把 in 改为 now，构成固定搭配 now that。\n【同类搭配与口诀】常见 that 复合连词辨析：now that（既然，常接显而易见的前提）；in that（在于……，常见于 The difference lies in that...）；so that（以便/以至于）。记忆口诀：既然如此 now that，原因在于 in that，看清句意别混搭。",
+    "cheatTip": "看到“既然”表显然前提用 now that，不把 in that 当“既然”用，遇到 _ that 先辨固定连词。"
+  },
+  {
+    "id": "eng_2018_q95",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】我现在没法启动电脑了。一定是它的操作系统出了什么问题。\n【错因拆解】(X) [in] -> [with]。英语里表达“某物出了故障/毛病”，固定搭配是 something goes wrong with sth.（或者 there is something wrong with sth.），后面的介词必须用 with（表示“关于、在……方面”），不能用 in。句中的 must have gone wrong 是“情态动词 + have done”表示对过去已发生故障的肯定推测，语法完全正确，只需把介词 in 改成 with。\n【同类搭配与口诀】同类“出问题”高频固定搭配：What's wrong with...?（……怎么了？）、There is something wrong with...（……出了毛病）、go wrong with...（……出故障），全都是固定配介词 with。记忆口诀：机器身体出毛病，wrong 后面永远跟 with。",
+    "cheatTip": "“某物出故障”固定用 go wrong with sth.，记住 wrong 后面搭配介词 with，不跟 in。"
+  },
+  {
+    "id": "eng_2018_q96",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】鲍勃没来上夜校。他一定是生病了，因为他从来不请假。\n【错因拆解】(X) [may] -> [must]。后半句用 because 交代了一个非常强硬的依据：“因为他从来不请假”。既然他平时是一个从不缺课的人，今天却没来上课，说话人根据这个确凿线索作出的应该是把握极高的肯定推测，即“他一定是生病了”，必须用 must be；而 may be 只表示“也许、可能”，语气太不确定，和后半句的强逻辑不匹配。\n【同类搭配与口诀】情态动词表推测强度对比：must be（一定是，把握很大的肯定推测）；may / might be（可能是，没把握的推测）；can't be（不可能是，否定推测）。记忆口诀：线索确凿肯推测用 must，拿不准才用 may，否定推测用 can't。",
+    "cheatTip": "后文给出“从不请假”的强依据，表示“肯定是”的肯定推测要用 must be，不用语气弱的 may。"
+  },
+  {
+    "id": "eng_2018_q97",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】医生试图劝解那个女孩放下焦虑；然而，他最终还是失败了。\n【错因拆解】(X) [from] -> [out of]。这里考的是动词 reason 的固定介词搭配。reason sb. out of sth. 是固定短语，意思是“通过讲道理说服某人放弃某事或消除某种情绪/想法”；它的反义搭配是 reason sb. into sth.（说服某人做某事）。原句错用了 from，是把 prevent / stop sb. from sth.（阻止某人做某事）的介词套在了这里，必须把 from 改为 out of。\n【同类搭配与口诀】同类“劝说放弃”与“阻止”短语对比：talk / reason / argue sb. out of (doing) sth.（说服某人不做某事，用 out of）；prevent / stop / keep sb. from (doing) sth.（阻止某人做某事，用 from）。记忆口诀：讲道理劝人放下，reason / talk 配 out of；硬性阻拦才用 from。",
+    "cheatTip": "“说服某人放弃/消除某种想法”固定用 reason sb. out of sth.，记住 out of 表“脱离/放弃”。"
+  },
+  {
+    "id": "eng_2018_q98",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】在记下他的指示时，你要注意不要漏掉任何句子。\n【错因拆解】(X) [leave away] -> [leave out]。结合前文“记下他的指示”和宾语“任何句子”，空格需要表达“遗漏、漏掉”。英语中表示“遗漏、省去”的固定动词短语是 leave out（字面意为“把东西留在外面没收进来”，引申为“漏掉”）；英语里并没有表达“漏掉”的 leave away 搭配，因此必须把 leave away 改为 leave out。\n【同类搭配与口诀】leave 高频短语考前对比：leave out（遗漏、漏掉）；leave behind（留下、忘带）；leave off（停止、中断）；leave for（动身去某地）。记忆口诀：记笔记别漏掉，leave out 把“漏”找；忘带东西 leave behind。",
+    "cheatTip": "表示“遗漏、省去”固定用动词短语 leave out，切勿受中文“漏掉/拿走”影响错写成 leave away。"
+  },
+  {
+    "id": "eng_2018_q99",
+    "routineId": "eng_ec_collocation",
+    "analysis": "【整句翻译】虽然我们很欣赏贵方红茶的优良品质，但很遗憾你们的价格偏高了。\n【错因拆解】(X) [low] -> [high]。先抓句子的转折逻辑：句首 While 放这里表示让步，意思是“虽然、尽管”（虽然我们很认可你们红茶的好品质），紧接着主句说 we regret（我们感到很遗憾）。按照日常买东西的常识，品质好却“很遗憾”，问题肯定出在“价格偏高（on the high side）”，不可能是“价格偏低（on the low side）”。所以这里考的是逻辑反义词替换，要把 low 改为 high。\n【同类搭配与口诀】外贸与生活高频价格短语：on the high side（偏高）、on the low side（偏低）；另外形容价格（price）高低只能用 high / low，不能用 expensive / cheap。记忆口诀：While 放句首常表“虽然”，后接 regret 必转折，夸完品质遗憾价格“偏高”。",
+    "cheatTip": "句首 While 表“虽然”，后接 regret 转折，“品质好但遗憾”说明价格偏高，用 on the high side。"
+  },
+  {
+    "id": "eng_2018_q100",
+    "routineId": "eng_ec_nonfinite",
+    "analysis": "【整句翻译】人们认为当地的卫生组织是在三十年前乔治成为第一任主席时成立的。\n【错因拆解】(X) [be set up] -> [have been set up]。这句话用了固定句型 sth. is believed to ...（人们认为某事……），注意主句谓语 is believed 是一般现在时（现在人们这么认为），但后面的时间状语是 thirty years ago（三十年前），说明“成立”这个动作发生在“现在认为”之前！在英语中，当不定式动作发生在谓语动作之前时，必须用完成式 to have done；再加上“卫生组织”是“被建立”的，要同时用被动语态，合起来就是 to have been set up。\n【同类搭配与口诀】高频同类句型：sb. / sth. is said (believed / reported / thought) to have done（据说/被认为已经做了……），被动则用 to have been done。记忆口诀：动作先于谓语前，不定式变完成；若是被动别忘记，to have been done 来搞定。",
+    "cheatTip": "is believed 为现在时，而“建立”发生在三十年前，动作先于谓语且表被动，用 to have been done。"
+  },
+  {
+    "id": "eng_2018_q101",
+    "routineId": "eng_writing_argument",
+    "analysis": "【审题拆解】原卷写作未附参考范文，以下按专升本阅卷标准编写保底示范范文。本题属于议论文/观点说明类作文（On Lifelong Learning 论终身学习），题目明确给出了三点中文提纲，严格对应经典“三段式”结构：\n- 第一段（是什么）：直接点题，用通俗语言给“终身学习”下定义（学习贯穿一生，不随毕业而结束）。\n- 第二段（为什么）：阐述终身学习的重要性，给出 2 个最核心的原因（时代科技发展快，不学就会落伍；提升个人能力、拓宽眼界）。\n- 第三段（怎么办）：结合大学生身份谈“我的打算”，落到日常具体行动（定期读书学技能、保持好奇向身边人学习）。\n\n【保底高分模板句】\n1. 开头定义句：Nowadays, lifelong learning has become a widely discussed topic, which refers to the continuous process of gaining knowledge throughout one's life.（如今，终身学习已成为热议话题，它指的是一个人一生中持续获取知识的过程。）\n2. 原因过渡句：There are two main reasons why lifelong learning is of great importance to us.（终身学习对我们如此重要有两个主要原因。）\n3. 结尾表态句：As a college student, I am determined to make lifelong learning a habit from now on.（作为一名大学生，我决心从现在起把终身学习养成习惯。）\n\n【参考范文与白话译文】\nOn Lifelong Learning\n\nNowadays, lifelong learning has become a widely discussed topic. Simply put, it refers to the continuous process of gaining new knowledge and skills throughout one’s life, rather than stopping after graduation from school.\n\nThere are two main reasons why lifelong learning is of great importance. First of all, we live in a fast-changing world where new technology develops every day. Only by keeping learning can we keep pace with the times. Secondly, continuous learning helps us improve our working abilities, broaden our horizons, and achieve personal growth.\n\nAs a college student, I am determined to make lifelong learning a habit. On the one hand, I will read useful books regularly and learn practical skills online. On the other hand, I will stay curious and learn humbly from people around me in daily life.\n\n【白话译文】\n如今，终身学习已经成为一个被广泛讨论的话题。简单来说，它指的是一个人一生中持续获取新知识和新技能的过程，而不是从学校毕业后就停止学习。\n终身学习之所以如此重要，主要有两个原因。首先，我们生活在一个快速变化的世界里，新技术每天都在发展，只有坚持学习，我们才能跟上时代的步伐。其次，持续学习能帮助我们提升工作能力、拓宽眼界并实现个人成长。\n作为一名大学生，我下定决心把终身学习变成一种习惯。一方面，我会定期阅读有益的书籍，并在网上学习实用技能；另一方面，我会在日常生活中保持好奇心，虚心向身边的人学习。\n\n【亮点句子注解】\n1. Only by keeping learning can we keep pace with the times. —— 使用了“Only + 状语”放句首的部分倒装句（情态动词 can 提前到主语 we 之前），是专升本阅卷中非常稳妥的加分句型；同时搭配高频短语 keep pace with the times（跟上时代步伐）。\n2. ...improve our working abilities, broaden our horizons, and achieve personal growth. —— 运用了三个动宾短语的排比结构，句式工整有节奏感，其中 broaden our horizons（拓宽眼界）在各类学习与成长话题作文中都可以直接套用。",
+    "cheatTip": "审题抓三段提纲：首段下定义，二段用 First/Secondly 写两大原因，末段表决心写日常做法。"
+  }
+]

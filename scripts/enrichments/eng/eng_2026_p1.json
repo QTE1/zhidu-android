@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eng_2026_q01",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题目问：虽然树不会说话，人们怎样才能和树建立联系？正确选项 C 的大白话意思是“通过拥抱和观察它们”。\n【原文定位】定位到第一段第二句：“Although they cannot speak, we can still connect with them by hugging and observing them.”（虽然它们不会说话，但我们依然可以通过拥抱和观察它们来建立联系。）原文中的 connect with them 直接同义替换为题干的 establish connections with trees，后面的方式状语 by hugging and observing them 原封不动对应 C 选项。\n【选项排雷与依据】A 项“通过温暖地拥抱它们”只提到了拥抱，漏掉了观察，属于以偏概全；B 项“通过仔细观察它们”只提到了观察，漏掉了拥抱，同样属于以偏概全；C 项“通过拥抱和观察它们”完整覆盖原文两个并列动作，为正确答案；D 项“通过与它们密切交谈”与原文“trees cannot speak（树不会说话）”相矛盾，属于无中生有/反向干扰。",
+    "cheatTip": "细节题找并列连词and，答案必须全覆盖，只选一半就是以偏概全陷阱。"
+  },
+  {
+    "id": "eng_2026_q02",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题目问：画线词 greenery 最可能是什么意思？正确选项 A 的大白话意思是“绿叶和植物（绿色植被）”。\n【原文定位】定位到第二段第一句：“As we step into a summer filled with greenery, many people are excited to embrace nature.”（当我们步入一个充满绿意的夏天时，很多人都很兴奋地去拥抱大自然。）结合构词法：green（绿色的）+ -ery（表示集合、总称的名词后缀），且后半句提到 embrace nature（拥抱自然），可知夏天大自然里满眼的绿意指的是成片的绿叶与植物，同义对应 A 选项 Green leaves and plants。\n【选项排雷与依据】A 项“绿叶和植物”准确概括了 greenery 作为集合名词“绿色植物/葱茏草木”的含义，为正确答案；B 项“绿色草地”范围过窄且偏重草坪，属于偷换概念；C 项“绿叶”只包含叶子，漏掉了树木花草等植物整体，属于以偏概全；D 项“绿色的树枝”同样范围过窄，无法代表整个夏日的自然绿意，属于以偏概全。",
+    "cheatTip": "词义猜测看词根加语境，green加集合后缀再配拥抱自然，锁定绿叶植物。"
+  },
+  {
+    "id": "eng_2026_q03",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题目问：关于抱树疗法的功效，哪一项是不正确的？正确选项 B 的大白话意思是“改变大脑的营养成分”。\n【原文定位】定位到第二段第三句和第三段第二句：“...it can ease stress and anxiety and help people give it a heartfelt hug.”（它能缓解压力和焦虑……）以及“Research shows that spending some time each day hugging a tree can indeed lower stress, lift your mood, boost immunity, and even change your brain chemistry to make you feel happier.”（研究表明，每天花些时间抱树确实能减轻压力、改善情绪、增强免疫力，甚至改变大脑化学物质让你感到更快乐。）注意原文说的是 change your brain chemistry（改变大脑化学物质），而不是选项中的 brain's nutrients（大脑的营养物质），此处故意做了词汇偷换。\n【选项排雷与依据】A 项“缓解压力和焦虑”与第二段 ease stress and anxiety 完全一致，不符合题意（题目问 not true）；B 项“改变大脑的营养成分”把原文的 brain chemistry 偷换成了 brain's nutrients，属于偷换概念，符合“选非题”要求，为正确答案；C 项“帮助人们重拾快乐和放松”是对文中 lift your mood、ease stress and anxiety、feel happier 的合理同义概括；D 项“提高免疫力并让人更快乐”对应 boost immunity 和 make you feel happier，原文均有明确表述。",
+    "cheatTip": "选非题紧盯细微名词偷换，原文brain chemistry绝不是nutrients。"
+  },
+  {
+    "id": "eng_2026_q04",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题目问：关于通过抱树提高催产素（oxytocin）水平，下列哪一项在文中没有提到？正确选项 A 的大白话意思是“详细研究树根”。\n【原文定位】定位到第三段第三句至第六句：“Tree hugging helps increase the level of oxytocin , there's actually quite a lot you can do. You can study a tree by examining the bark's texture and color and searching for thing. Pores on the trunk that allow the tree to \"breathe\". You can tell single leaves from compound leaves, observe the shape, edges, tips and veins of the leaves, and even touch and smell them.”（抱树有助于提高催产素水平，其实你能做的还有很多。你可以通过检查树皮的纹理和颜色来研究一棵树，还可以寻找树干上让树“呼吸”的小孔。你可以区分单叶和复叶，观察树叶的形状、边缘、叶尖和叶脉……）通读全段，文中提到了树皮、树干气孔、树叶、花朵和树干能量流动，唯独没有提到树根（roots）。\n【选项排雷与依据】A 项“详细研究树的根部”在原文中完全没有出现，属于无中生有，正符合题目 Not mentioned 的要求，为正确答案；B 项“检查树皮的纹理和颜色”对应原文 examining the bark's texture and color，已提及；C 项“在树干上寻找微小的气孔”对应 searching for... Pores on the trunk，已提及；D 项“从不同方面观察树叶”对应 observe the shape, edges, tips and veins of the leaves，已提及。",
+    "cheatTip": "NOT mentioned题把四个选项当清单回原文划勾，找不到原词根的直接选。"
+  },
+  {
+    "id": "eng_2026_q05",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题目问：这篇文章主要讲了什么？正确选项 D 的大白话意思是“与树建立联系的情感作用和具体做法”。\n【原文定位】综合全文脉络：第一段总起“we can still connect with them by hugging and observing them”（通过拥抱和观察与树建立联系）；第二、三段前半部分讲抱树能缓解焦虑、提升情绪、提高催产素等情感/心理作用（emotional functions）；第三段后半部分详细列举看树皮、摸树叶、闻花香、闭眼贴树干等具体互动做法（practices）。D 选项将全文“为什么抱树（情感功效）+ 怎么和树互动（具体做法）”两大板块完整串联，是最精准的同义概括。\n【选项排雷与依据】A 项“抱树疗法的起源”文中根本没讲它最早怎么来的，属于无中生有；B 项“社交媒体上创造的抱树方法”曲解了文意，第二段只是说抱树热潮在社交媒体引起轰动（made waves on social media），方法并非社交媒体发明的，属于偷换概念；C 项“抱树的流行程度”只对应第二段开头的一句热潮背景，忽略了第三段核心的科学功效与观察做法，属于以偏概全；D 项“与树建立联系的情感功能与实践做法”全面覆盖全文核心，为正确答案。",
+    "cheatTip": "主旨题先串联各段首尾句，能同时包住“作用+做法”两大块的选项才最稳。"
+  },
+  {
+    "id": "eng_2026_q06",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题目问：吴淼为什么在赴任前学习玻利维亚的历史、环境和文化？正确选项 D 的大白话意思是“为了给她在世界粮食计划署（WFP）的工作做准备”。\n【原文定位】定位到第二段第二、三句：“She studied the UN's structure and the WFP's mission, taught herself basic Spanish and learned about Bolivia's history, environment and culture. Her hard work paid off, and she was finally accepted into the program.”（她学习了联合国架构和世界粮食计划署的使命，自学了基础西班牙语，并了解了玻利维亚的历史、环境和文化。她的努力得到了回报，最终被该项目录取。）由此可见，她做这些功课就是为了入选并胜任 WFP 的志愿服务岗位，与 D 选项 prepare for her role in world food programme 构成因果同义替换。\n【选项排雷与依据】A 项“为了给联合国评选委员会留下好印象”文中未提选拔委员会及“留印象”这一动机，属于无中生有；B 项“为了通过联合国项目的语言测试”文中只说她自学基础西语，未提任何语言考试，属于无中生有；C 项“为了学做传统玻利维亚菜”与第五段相反，第五段说的是她向当地人分享中国菜，属于偷换概念/张冠李戴；D 项“为她在世界粮食计划署的角色做准备”贴合第二段申请并服务 WFP 的语境，为正确答案。",
+    "cheatTip": "原因题回原文找前后句因果，选拔前的学习备考必定指向“为岗位做准备”。"
+  },
+  {
+    "id": "eng_2026_q07",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题目问：吴淼到达拉巴斯后遇到了什么挑战？正确选项 C 的大白话意思是“高原反应以及吃当地食物引起的肠胃不适”。\n【原文定位】定位到第三段第一、二句：“After arriving in La Paz, Bolivia, the world's highest capital city, Wu had trouble with altitude sickness（高原反应）. She also found it hard to get used to the local food so she upset stomach.”（到达世界海拔最高的首都玻利维亚拉巴斯后，吴淼饱受高原反应之苦。她还发现很难适应当地食物，因此肠胃不适。）原文的 had trouble with altitude sickness 对应选项 Altitude sickness；upset stomach（胃部不适）同义替换为 digestive issues（消化/肠胃问题），local food 同义替换为 local cuisine（当地饮食）。\n【选项排雷与依据】A 项“与当地人沟通困难”文中未提语言交流障碍，反而第五段她和当地人相处融洽，属于无中生有；B 项“缺乏 WFP 团队成员的支持”文中未提团队不配合，属于无中生有；C 项“高原反应和当地饮食引起的消化问题”精准对应第三段两句话，为正确答案；D 项“与来自不同地区的同伴发生冲突”与最后一段“united by the same belief（被同一信念团结在一起）”完全相反，属于反向干扰。",
+    "cheatTip": "遇到生词upset stomach别慌，结合local food就能锁定“肠胃不适”。"
+  },
+  {
+    "id": "eng_2026_q08",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题目问：吴淼为世界粮食计划署（WFP）的社交媒体做了什么？正确选项 D 的大白话意思是“她用自己的摄影新闻技能拍摄了采访视频”。\n【原文定位】定位到第四段最后一句：“She also used her photojournalism skills from university to film interviews for WFP's social media.”（她还利用大学学到的新闻摄影技能，为世界粮食计划署的社交媒体拍摄采访。）句中的核心词 photojournalism skills、film interviews 与 WFP's social media 在 D 选项中几乎原词重现。\n【选项排雷与依据】A 项“她组织了志愿者招募活动”在原文中找不到依据，属于无中生有；B 项“她写了关于玻利维亚传统文化的文章”文中没提写文化文章，属于无中生有；C 项“她把很多 WFP 材料翻译成西班牙语”属于将第二段自学西语与第四段 WFP 工作强行嫁接，属于无中生有；D 项“她运用新闻摄影技能拍摄采访”与第四段末句完全吻合，为正确答案。",
+    "cheatTip": "看到专有名词WFP's social media直接扫读定位，原词复现句就是送分答案。"
+  },
+  {
+    "id": "eng_2026_q09",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题目问：吴淼是如何履行自己作为国际志愿者的职责的？说明：原卷第 9 题与第 10 题题干及选项完全重复（参考答案分别给出 A 与 B），本题按原卷参考答案 A 解析，A 项大白话意思是“通过掌握基础西班牙语来与当地人交流”。\n【原文定位】定位到第二段第二句：“She studied the UN's structure and the WFP's mission, taught herself basic Spanish and learned about Bolivia's history, environment and culture.”（她学习了联合国架构和 WFP 的使命，自学了基础西班牙语，并了解了玻利维亚的历史、环境和文化。）原文中的 taught herself basic Spanish（自学基础西班牙语）直接对应 A 选项中的 mastering basic Spanish（掌握基础西班牙语），这是她赴当地开展志愿沟通的语言基础。\n【选项排雷与依据】A 项“掌握基础西班牙语与当地人交流”在第二段有 taught herself basic Spanish 的直接文本依据，按原卷第 9 题给定参考答案选 A；B 项“兼顾专业技能、文化共情与服务奉献精神”实际上高度概括了第二、四、五段全部内容（原卷第 10 题重复此题干时给了 B）；C 项“用摄影新闻技能为 WFP 拍摄社交媒体内容”只是第四段的一项具体工作，属于以偏概全；D 项“在不同组织中优先考虑西方志愿者而非本地人才”与末段“各国志愿者因共同信念团结一致”的文意完全相悖，属于无中生有/反向干扰。",
+    "cheatTip": "遇到重题先看原卷题号定位细节，第二段自学西语是支持A项的直接文本抓手。"
+  },
+  {
+    "id": "eng_2026_q10",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题目问：吴淼是如何履行自己作为国际志愿者的职责的？说明：原卷第 9 题与第 10 题题干及选项完全重复（参考答案分别给出 A 与 B），本题按原卷参考答案 B 解析，B 项大白话意思是“通过平衡专业技能、文化共情以及对服务的投入承诺”。\n【原文定位】综合第二、四、五段内容：第四段提到她作为资源调配助理奔赴灾区前线并运用摄影新闻技能（对应 professional skills 专业技能）；第五段讲到她与当地人及志愿者分享中国美食、教用筷子（对应 cultural empathy 文化共情）；第二段和末段强调她热爱志愿服务、秉持“帮助和服务他人”的信念（对应 commitment to service 对服务的奉献）。B 选项把全篇三大亮点完美同义整合。\n【选项排雷与依据】A 项“掌握基础西班牙语与当地人交流”仅涵盖第二段语言准备这一小点，未能体现灾区救援与文化交流等核心职责，相对 B 项属于以偏概全；B 项“兼顾专业技能、文化共情与服务奉献”全面囊括文章对吴淼履职表现的多维度描写，最符合原卷第 10 题参考答案 B；C 项“用新闻摄影技能拍摄社媒内容”只抓了第四段末尾一个细节，属于以偏概全；D 项“优先西方志愿者而轻视本地人才”与原文精神完全相反，属于无中生有。",
+    "cheatTip": "总结人物履职表现时，能把“专业技能+文化交流+服务信念”全包圆的选项最优选。"
+  },
+  {
+    "id": "eng_2026_q11",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题目问：根据文章内容，名为“Sam”的这款应用主要功能是什么？正确选项 C 的大白话意思是“把常用的数字工具整合在同一个平台里”。\n【原文定位】定位到第二段第二、三句：“One of his inventions is an app called \\\"Sam\\\", which is also Liu's English name. \\\"The app keeps the tools I often use in one place, like my browser, environmental noise m-onitoring, QR code generation.\\\" He said.”（他的发明之一是一个叫“Sam”的应用，这也是刘的英文名。他说：“这个应用把我常用的工具都放在一个地方，比如浏览器、环境噪音监测、二维码生成。”）原文的 keeps the tools I often use in one place（把常用工具放在一处）同义替换为 C 选项的 organize frequently used digital tools in one platform（在一个平台上整理常用数字工具）。\n【选项排雷与依据】A 项“监测环境噪音和生成二维码”只是原文 like（比如）后面举的两个例子，漏掉了浏览器等其它常用工具以及“整合在一处”的核心功能，属于以偏概全；B 项“代替学校饭卡买午饭”说的是第三段的“饭卡手机”，而不是 Sam 这款软件，属于张冠李戴/偷换概念；C 项“把常用数字工具集中在同一平台”精准复现第二段核心定义，为正确答案；D 项“帮助学生在校园活动中躲避发现”也是把第三段小学生想带饭卡手机瞒过老师的细节安在了 Sam 应用上，属于张冠李戴。",
+    "cheatTip": "看到原文like举例就警觉，举例词本身是局部细节，前面总说句才是主要功能。"
+  },
+  {
+    "id": "eng_2026_q12",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题目问：刘亦阳为什么要在小红书上分享这个视频？正确选项 D 的大白话意思是“为了回应很多向他索要教程的人”。\n【原文定位】定位到第三段第三句：“\\\"Seeing that everyone was asking for a tutorial, I made one myself and shared a video on my Xiaohongshu\\\" Liu said.”（刘说：“看到大家都在要教程，我就自己做了一个，并在小红书上分享了视频。”）原文的 everyone was asking for a tutorial 直接同义对应 D 选项的 respond to many people asking for a tutorial。\n【选项排雷与依据】A 项“为了把 Sam 应用卖给学生”把第二段免费的下载应用偷换为卖产品，且分享视频的是饭卡手机教程，属于张冠李戴/无中生有；B 项“为了展示如何在课堂上作弊”与刘亦阳发现小学生想偷带手机后立刻取消订单的做法相违背，属于偷换概念；C 项“为了推广他的医疗专利申请”属于把第四段末尾正在研发的医疗专利强行安到第一、三段的视频上，属于时间与对象张冠李戴；D 项“回应众多求教程的网友”与第三段原话严丝合缝，为正确答案。",
+    "cheatTip": "人物动机题直接看引号里的原话，“Seeing that...”就是最直白的因果交代。"
+  },
+  {
+    "id": "eng_2026_q13",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题目问：刘亦阳为什么取消了所有饭卡手机的订单？正确选项 B 的大白话意思是“他意识到这个设备可能会被滥用去作弊（违规瞒过老师）”。\n【原文定位】定位到第三段第四至六句：“However, Liu realized that the idea could also have a bad influence on young people.He once talked to a primary school student on WeChat who planned to use a lunch card phone at school , hoping his teachers wouldn't realize .\\\"I canceled all the orders \\\" Liu said...”（然而，刘意识到这个点子也可能对年轻人产生不良影响。他曾在微信上和一名小学生聊过，对方打算在学校里用这种饭卡手机，希望老师发现不了。“我取消了所有订单，”刘说道。）其中“在学校偷用且不让老师发现”在选项中被合理概括为 misused for cheating（被滥用于作弊/违规欺瞒）。\n【选项排雷与依据】A 项“这款应用对学生来说太难用了”原文未提操作难度问题，且被取消订单的是硬件饭卡手机而非软件，属于无中生有；B 项“他意识到设备可能被滥用来作弊”准确提炼了“对青少年有坏影响、小学生打算瞒着老师在学校用”的深层原因，为正确答案；C 项“专利流程延误了生产”在原文中找不到任何依据，属于无中生有；D 项“小学生要求退款”原文只说刘主动取消全部订单，没说买家要求退款，属于无中生有。",
+    "cheatTip": "取消订单前必有转折词However，紧跟转折后的负面案例就是真正原因。"
+  },
+  {
+    "id": "eng_2026_q14",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题目问：刘亦阳在第四段说科技是一把“双刃剑（double-edged sword）”，他想表达什么意思？正确选项 A 的大白话意思是“它能解决问题，但如果被滥用也会带来新问题”。\n【原文定位】定位到第四段第一、二句：“This situation made Liu reflect on the role of technology, which he believes is a double-edged sword. \\\"As innovators, we should consider the negative impacts of what we create , and my lunch card phone is a good example of that\\\" Liu said.”（这件事促使刘反思科技的作用，他认为科技是一把双刃剑。刘说：“作为创新者，我们应该考虑我们所创造事物的负面影响，我的饭卡手机就是一个很好的例子。”）结合前文他发明初衷很酷、便利生活，但被小学生拿去瞒骗老师产生负面影响，可知“双刃剑”正是指“有利也有弊、用错会惹麻烦”，对应 A 选项。\n【选项排雷与依据】A 项“能解决问题，但在被滥用时会制造新问题”完美解释了科技正反两面性，紧扣语境中饭卡手机既有趣又可能带来校园负面影响的事实，为正确答案；B 项“需要硬件和软件共同开发才能运转”曲解了“双刃剑”的比喻义，只是把第二段“designed both hardware and software”硬塞进来，属于偷换概念；C 项“对学生和教育者同样有益”与前文学生瞒着老师用手机造成困扰相反，属于无中生有；D 项“在医疗领域应用有限”与第四段末尾他希望借专利帮助医疗行业完全相悖，属于反向干扰。",
+    "cheatTip": "理解比喻句绝不望文生义，紧扣紧跟在后面的解释句negative impacts就稳拿分。"
+  },
+  {
+    "id": "eng_2026_q15",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题目问：作者写这篇文章的主要目的是什么？正确选项 C 的大白话意思是“强调创新者的伦理（道德）责任”。\n【原文定位】定位到第四段中心句：“This situation made Liu reflect on the role of technology, which he believes is a double-edged sword. \\\"As innovators, we should consider the negative impacts of what we create , and my lunch card phone is a good example of that\\\" Liu said.”（这件事促使刘反思科技的作用……“作为创新者，我们应该考虑我们创造之物的负面影响……”）文章前半部分讲述高中生发明饭卡手机走红，后半部分笔锋一转，重点落脚在他因担心害了孩子而毅然取消全部订单、反思创新者必须考虑负面影响并转向研发助益医疗的原创产品，核心主旨正是呼吁创新者具备社会责任与伦理担当（ethical responsibilities of innovators）。\n【选项排雷与依据】A 项“推广刘亦阳新的医疗专利申请”只是最后两句提到的个人新动向，属于以偏概全；B 项“解释制作卡通（饭卡）手机的技术过程”全文根本没有讲硬件制作的技术步骤，属于无中生有；C 项“强调创新者的道德责任”精准提炼了第四段的议论升华主旨，为正确答案；D 项“批评学生在学校滥用/缺失科技”把赞扬少年创新者有担当的文章误读成批判学生，属于偷换核心对象与态度。",
+    "cheatTip": "叙事加议论的阅读题，作者写作目的永远藏在最后一段的反思和升华金句里。"
+  },
+  {
+    "id": "eng_2026_q16",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题目问：“全球味道在上海（Global Taste in Shanghai）”庆典活动的主要目的是什么？正确选项 B 的大白话意思是“展示上海国际化的餐饮风貌与文化融合”。\n【原文定位】定位到第二段第一句：“The festival kicked off this month,representing a move showcase Shanghai's rich and diverse international dining scene and fusion of flavors and cultural intersections.”（该美食节本月拉开帷幕，此举旨在展示上海丰富多元的国际餐饮风貌以及风味交融与文化交汇。）原文的 showcase Shanghai's rich and diverse international dining scene and fusion of flavors and cultural intersections 被精炼同义替换为 B 选项的 showcase Shanghai's international dining scene and cultural fusion。\n【选项排雷与依据】A 项“推广上海的无塑餐饮倡议”在原文中只字未提，属于无中生有；B 项“展示上海国际餐饮风貌与文化融合”与第二段首句核心词完全对应，为正确答案；C 项“在全球范围与其他大型美食节竞争”文中没有提及任何与其他美食节的竞争，属于无中生有；D 项“培训外国厨师地道的中餐烹饪技巧”文中第五段只说西餐厅向中餐厅学习采购优质食材，并非培训厨师做中餐，属于偷换概念。",
+    "cheatTip": "活动目的题重点抓represent a move to或aim to后面的核心动宾短语。"
+  },
+  {
+    "id": "eng_2026_q17",
+    "routineId": "eng_reading_infer_main",
+    "analysis": "【题干翻译】题目问：文中提到的“用于国际交流的通用语言（a universal language for international exchange）”是什么意思？（注：原题干括号标注 para 3，按本卷段落划分该句实际位于第二段第三句）。正确选项 B 的大白话意思是“它跨越国界并在情感上把人们连接在一起”。\n【原文定位】定位到第二段第三句：“Global cuisine is not just a carrier of city culture, but is also a universal language for international exchange that transcends borders and speaks directly to hearts.”（全球美食不仅是城市文化的载体，也是一种跨越国界、直击心灵的国际交流通用语言。）句中的定语从句 that transcends borders（跨越边界）同义替换为 B 选项的 goes beyond the borders；speaks directly to hearts（直抵心灵）同义替换为 connects people emotionally（在情感上连接人们）。\n【选项排雷与依据】A 项“它在商业往来中替代了口头语言”把比喻性的“通用语言”理解成真的取代说话，属于望文生义/无中生有；B 项“它跨越国界并在情感上连接人们”精准翻译了后面的定语从句解释，为正确答案；C 项“它只用于外交活动”出现了绝对化词 only，且文中未提外交场合，属于 only 绝对化+无中生有；D 项“它为了全球一致性简化食品法规”原文根本没提食品法规，属于无中生有。",
+    "cheatTip": "引号短语后面紧跟that定语从句时，从句就是出题人自己给的“标准释义”。"
+  },
+  {
+    "id": "eng_2026_q18",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题目问：14年来，Scarpetta Trattoria 餐厅的顾客群体发生了什么主要变化？正确选项 A 的大白话意思是“从以外国人为主变成了以中国人为主”。\n【原文定位】定位到第四段第二、三句：“\\\"When we first opened nearly 14 years ago, high-level international restaurants were not as common, and expatriates(外籍工作人员)dominated our customer base,\\\" Liu recalled. \\\"Today, 80 to 90 percent of our clientele is Chinese, reflecting a remarkable shift in local palates and preferences.\\\"”（刘回忆道：“大约14年前我们刚开业时，高端国际餐厅还不算常见，当时外籍工作人员主导了我们的客源。”“如今，我们80%到90%的顾客都是中国人，这反映出本地口味和偏好的显著转变。”）原文的 expatriates dominated（外籍人士占主导）对应 A 选项的 dominated by foreigners；80 to 90 percent... is Chinese 对应 shifted... to Chinese。\n【选项排雷与依据】A 项“从以外国人为主转变为中国人为主”完全贴合14年前与如今的客源对比，为正确答案；B 项“餐厅菜单从欧洲菜转变为亚洲菜”第四段末句只说那不勒斯披萨等招牌菜迎合本地口味改良，并未说菜单整体换成亚洲菜，属于偷换概念；C 项“它更专注于融合菜以吸引国际游客”客源主力已经变成中国本地顾客而非国际游客，属于偷换对象；D 项“与14年前相比外国顾客增加了”与外籍主导变成80%到90%是中国人的变化方向正好相反，属于反向干扰。",
+    "cheatTip": "对比变化题抓准时间锚点14 years ago和Today，看清是从谁变成谁别选反。"
+  },
+  {
+    "id": "eng_2026_q19",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题目问：根据刘（注：题干人名拼写误印为 Lin，原文实为 John Liu）的说法，为什么西餐厅现在正在向中餐厅学习？正确选项 B 的大白话意思是“中餐厅擅长从不同地区采购高品质食材”。\n【原文定位】定位到第五段：“\\\"We're seeing a fascinating convergence,\\\" Liu noted.\\\"Western restaurants are now learning from Chinese restaurants, particularly their expertise in sourcing exceptional ingredients from across regions.\\\"”（刘指出：“我们正在见证一种迷人的融合。西餐厅现在正在向中餐厅学习，尤其是学习他们在各地采购优质食材的专业能力。”）原文的 expertise in（在……方面的专长）同义替换为 B 选项的 excel at（擅长）；exceptional ingredients（卓越的食材）同义替换为 high-quality ingredients（高品质食材）；from across regions（来自各地区）对应 from different regions。\n【选项排雷与依据】A 项“中餐厅如今主导全球餐饮趋势并制定新标准”在原文中毫无根据，属于过度拔高/无中生有；B 项“中餐厅擅长从不同地区采购优质食材”精准同义复现第五段引语，为正确答案；C 项“西餐厅旨在通过采用中餐烹饪方法来削减成本”原文未提削减成本，也未提烹饪方法，属于无中生有；D 项“西餐厅寻求通过中国风理念吸引更多顾客”原文强调的是学习食材采购能力而非靠中国风概念揽客，属于偷换概念。",
+    "cheatTip": "原因题找learning from后面的细节，专长expertise常同义替换为excel at。"
+  },
+  {
+    "id": "eng_2026_q20",
+    "routineId": "eng_reading_detail",
+    "analysis": "【题干翻译】题目问：下列哪一项在开幕季（opening season）中没有被提到？正确选项 D 的大白话意思是“亚洲美食（Asian cuisines）”。\n【原文定位】定位到最后一段第一、二句：“Italian food and wine carnivals, Greek food markets, and Spanish ham-tasting master classes. Subsequent quarters will celebrate flavors inspired by the Americas, Asian cuisines,and innovative fusion concepts.”（意大利美食美酒狂欢节、希腊美食市集以及西班牙火腿品鉴大师课。随后的几个季度将庆祝来自美洲的风味、亚洲美食以及创新的融合料理理念。）前一句列举的是当前开幕季活动，而第二句的 Subsequent quarters（后续季度）才包含 Asian cuisines，因此“亚洲美食”并不在开幕季里。\n【选项排雷与依据】A 项“意大利美食美酒狂欢节”在末段第一句明确出现，属于开幕季内容，不选；B 项“希腊美食市集”在末段第一句明确出现，属于开幕季内容，不选；C 项“西班牙火腿品鉴大师课”在末段第一句明确出现，属于开幕季内容，不选；D 项“亚洲美食”被放在了 Subsequent quarters（后续季度）中，与题干询问的 opening season（开幕季）时间段错位，正符合选非题要求，为正确答案。",
+    "cheatTip": "列举型选非题不仅看有没有出现，更要看时间状语，后续季度绝对不算开幕季。"
+  }
+]

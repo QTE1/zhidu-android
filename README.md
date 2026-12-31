@@ -2,7 +2,7 @@
 
 面向河南专升本高等数学和公共英语的个人练习工具，支持离线答题、限时练习、诊断报告与错题复习。
 
-**[下载最新版 APK](https://github.com/QTE1/zhidu-android/releases/latest)**
+**[下载最新版 APK](https://github.com/QTE1/zhidu-android/releases/latest)**　[下载 3.22.1 源码 ZIP](https://github.com/QTE1/zhidu-android/releases/download/v3.22.1/Zhidu-3.22.1.source.zip)　[本地运行与开发](DEVELOPMENT.md)
 
 **当前版本 [3.22.1](https://github.com/QTE1/zhidu-android/releases/tag/v3.22.1)**　[下载 APK](https://github.com/QTE1/zhidu-android/releases/download/v3.22.1/Zhidu-3.22.1.apk)
 
@@ -14,6 +14,12 @@
 - 公式、语法和常考套路附真题场景。练习提交后点公式右侧的“＋”可追问老师。
 - 在「设置 → 模型与语音」试听 5 种中文音色、运行语音自检或下载[中文语音包](https://github.com/QTE1/zhidu-android/releases/download/v3.19.2/Zhidu-Mandarin-1.zip)。也可以导入 3.19.0 至 3.19.3 的完整 APK。模型费用和权限以服务商为准。
 - 已通过模拟安卓接口、界面和单元测试。**语音、耳机路由及系统安装流程待真机验证**。
+
+## 3.22.1 源码
+
+当前仓库的 `main` 分支提供 3.22.1 的 Android 和 Web 源码。可以直接浏览 [应用源码](src/)、[安卓工程](android/)、[测试](tests/) 和 [配套云函数](supabase/)。
+
+下载源码请选 [Zhidu-3.22.1.source.zip](https://github.com/QTE1/zhidu-android/releases/download/v3.22.1/Zhidu-3.22.1.source.zip)，也可以点上方 **Code → Download ZIP**。原始发布标签创建于源码公开之前，发行页自动生成的 `Source code (zip)` 和 `Source code (tar.gz)` 仍是当时的说明文档。
 
 ## 安装与更新
 
